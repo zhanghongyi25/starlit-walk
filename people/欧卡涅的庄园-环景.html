@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="robots" content="noindex"><title>返回庄园</title></head><body style="background:#121f28;color:#eadaac">正在回到庄园…
+<script>
+const state=location.hash.slice(1,512);
+if(parent!==window&&window.name==='starlit-manor'){parent.postMessage({star:'folio-back',state},'*')}
+else{
+ const a=new URLSearchParams(state),b=new URLSearchParams({map:'FARM',eye:'1'});
+ for(let key of ['focus','tea','cup','pose','reply','visits','music'])if(a.has(key))b.set(key,a.get(key));
+ location.replace((location.protocol==='file:'?'../星灯同行.html':'../index.html')+'#'+b.toString())
+}
+</script></body></html>

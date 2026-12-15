@@ -76,7 +76,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=starlit-v2"></script></head><body><canvas id="view" tabindex="0" aria-label="欧卡涅的庄园环景"></canvas><canvas id="safe" tabindex="0" aria-label="庄园环景"></canvas><div role="status" id="status">走进庄园…</div><main id="hud" hidden>
+<script src="lantern.js?v=river-316c"></script></head><body><canvas id="view" tabindex="0" aria-label="欧卡涅的庄园环景"></canvas><canvas id="safe" tabindex="0" aria-label="庄园环景"></canvas><div role="status" id="status">走进庄园…</div><main id="hud" hidden>
  <div id="placeName"><strong>欧卡涅的庄园</strong><span id="timeName">午后　·　南牧场</span></div>
  <nav id="people" class="glass" aria-label="庄园里的人">
   <button id="findFarmer"><img alt="">农夫</button><span class="split"></span><button id="findHost"><img alt="">欧卡涅</button>
@@ -1094,7 +1094,7 @@ async function start(){
 }
 
 ;
-const SOUND={"._Book1":"assets/c1ae9ab33f51cf0049a.mp3","._Chime1":"assets/c1ae9ab33f51cf0049a.mp3","._Cow":"assets/c1ae9ab33f51cf0049a.mp3","._Decision2":"assets/c1ae9ab33f51cf0049a.mp3","._Horse":"assets/c1ae9ab33f51cf0049a.mp3","._Jump1":"assets/c1ae9ab33f51cf0049a.mp3","._Knock":"assets/c1ae9ab33f51cf0049a.mp3","._Water1":"assets/c1ae9ab33f51cf0049a.mp3","._music":"assets/c1ae9ab33f51cf0049a.mp3","._rain":"assets/c1ae9ab33f51cf0049a.mp3","Book1":"assets/fd7c9091320eb1850da.mp3","Chime1":"assets/2e9db0f161c563fed37.mp3","Cow":"assets/aea1fa7f3260efe7e02.mp3","Decision2":"assets/03b3ca805afaeea4a9f.mp3","Jump1":"assets/f1837066e918f98e31d.mp3","Knock":"assets/a447f64dad0eb6d7ef8.mp3","Water1":"assets/b59c7c6cf282ccdf0ce.mp3","music":"assets/b211676c7bbd1154737.mp3","rain":"assets/594befd7d617a27f1b6.mp3"};
+const SOUND={"._Book1":"assets/c1ae9ab33f51cf0049a.mp3","._Chime1":"assets/c1ae9ab33f51cf0049a.mp3","._Cow":"assets/c1ae9ab33f51cf0049a.mp3","._Decision2":"assets/c1ae9ab33f51cf0049a.mp3","._Horse":"assets/c1ae9ab33f51cf0049a.mp3","._Jump1":"assets/c1ae9ab33f51cf0049a.mp3","._Knock":"assets/c1ae9ab33f51cf0049a.mp3","._Water1":"assets/c1ae9ab33f51cf0049a.mp3","._music":"assets/c1ae9ab33f51cf0049a.mp3","._rain":"assets/c1ae9ab33f51cf0049a.mp3","Book1":"assets/fd7c9091320eb1850da.mp3","Chime1":"assets/2e9db0f161c563fed37.mp3","Cow":"assets/aea1fa7f3260efe7e02.mp3","Decision2":"assets/03b3ca805afaeea4a9f.mp3","Jump1":"assets/f1837066e918f98e31d.mp3","Knock":"assets/a447f64dad0eb6d7ef8.mp3","Water1":"assets/b59c7c6cf282ccdf0ce.mp3","music":"score","rain":"score"};
 ;
 function makeManorSound(){
  const name='elias.panorama.sound.v1',q=new URLSearchParams(location.hash.slice(1)),cache={};
@@ -1116,7 +1116,7 @@ function makeManorSound(){
  function stop(){for(let a of Object.values(cache))a.pause()}
  function listen(){
   if(!on||document.hidden||away)return;
-  let a=file('music'),b=file('rain');gain();play(a);if(shower>.002)play(b)
+  gain()
  }
  function set(b){on=!!b;save();if(on)listen();else stop();gain();return on}
  function effect(key,vol=.26,rate=1){
@@ -1133,7 +1133,7 @@ function makeManorSound(){
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else listen()});
  window.addEventListener('pageshow',()=>{away=false;fade=1;listen()});
  window.addEventListener('pagehide',()=>{away=true;stop()});
- return {get on(){return on},set,effect,listen,weather,stop,duck:f=>{fade=f;gain()},room:(value,dozing=false)=>{room=value?'room':'field';idle=dozing;gain()}}
+ return {get soundscape(){let m=(room==='room'?.84:1)*(idle?.69:1);return{music:(.285-.079*shower)*m,Rain:.23*shower*(idle?1.23:m)}},get on(){return on},set,effect,listen,weather,stop,duck:f=>{fade=f;gain()},room:(value,dozing=false)=>{room=value?'room':'field';idle=dozing;gain()}}
 }
 const band=makeManorSound()
 

@@ -101,7 +101,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=starlit-v2"></script></head><body><canvas id="view" tabindex="0" aria-label="边境的村落环景"></canvas><canvas hidden id="safe" tabindex="0" aria-label="边境的村落环景"></canvas><div role="status" id="status">走进村落…</div><main id="hud" hidden>
+<script src="lantern.js?v=river-316c"></script></head><body><canvas id="view" tabindex="0" aria-label="边境的村落环景"></canvas><canvas hidden id="safe" tabindex="0" aria-label="边境的村落环景"></canvas><div role="status" id="status">走进村落…</div><main id="hud" hidden>
  <div id="placeName"><strong>边境的村落</strong><span id="timeName"></span></div>
  <nav id="people" class="glass" aria-label="附近的人和地点"><button id="find-ghost" aria-label="找到幽魂剑士"><img alt=""><span>幽魂剑士</span></button><span class="split"></span><button id="find-keeper" aria-label="找到看护员"><img alt=""><span>看护员</span></button><span class="split"></span><button id="find-jilo" aria-label="找到吉洛"><img alt=""><span>吉洛</span></button><span class="split"></span><button id="find-shop" aria-label="走进杂货铺"><img alt=""><span>杂货铺</span></button></nav>
  <div id="guide"></div>
@@ -922,7 +922,7 @@ function gardens(){
   box('box',x,0,496,25,19,23,1.14,[0,.065,1,.94]);deck(x===813?'openbin':'basket',x-12.5,x+12.5,484,508,19.3,1.1,[.066,.024,.93,.53]);
   shadow(x,496,20,16,.66)
  }
- post(176,252);plankBench(568,428);
+ post(176,220);plankBench(568,428);
  for(let [x,z]of [[144,219],[144,355],[400,218],[627,450]]){
    drum(x,z,1,9,3,'#4c382c');shadow(x,z,16,8,.65);torches.push([x,z]);
    light(x,34,z,57,.515,'#ff9f32',1.1)
@@ -1074,7 +1074,7 @@ async function start(){
 }
 
 ;
-const FOREST=false,SOUND={"Bell1":"assets/befc7b906ec41f1e8c5.mp3","Book1":"assets/afa1b6de5010de41bbd.mp3","Chicken":"assets/8a44c13077b9f614e50.mp3","Chime1":"assets/d6e7381cf640b9341de.mp3","Decision2":"assets/388b8fe030a7f99443c.mp3","Fire":"assets/fe3175a60244e6ebcef.mp3","Frog":"assets/bba60d0ddd25d616dbb.mp3","Item1":"assets/2bea861cbadba256225.mp3","Jump1":"assets/e5274739891b942a07b.mp3","Knock":"assets/7b4ad5694a1b90f2c8c.mp3","Open1":"assets/14ffc00101f97102249.mp3","Rain":"assets/2c9ec0a79dc913f5914.mp3","Shop":"assets/17b39ba4abb50d245f1.mp3","Water1":"assets/9f55672222917b6e325.mp3","eat02":"assets/37169607b48c7130741.mp3","se005":"assets/ee9f4af30c762d4e391.mp3","music":"assets/c193c8e67818effe2a1.mp3"};SOUND.step="assets/61d3d7e2db950c5daff.mp3";
+const FOREST=false,SOUND={"Bell1":"assets/befc7b906ec41f1e8c5.mp3","Book1":"assets/afa1b6de5010de41bbd.mp3","Chicken":"assets/8a44c13077b9f614e50.mp3","Chime1":"assets/d6e7381cf640b9341de.mp3","Decision2":"assets/388b8fe030a7f99443c.mp3","Fire":"assets/fe3175a60244e6ebcef.mp3","Frog":"assets/bba60d0ddd25d616dbb.mp3","Item1":"assets/2bea861cbadba256225.mp3","Jump1":"assets/e5274739891b942a07b.mp3","Knock":"assets/7b4ad5694a1b90f2c8c.mp3","Open1":"assets/14ffc00101f97102249.mp3","Rain":"score","Shop":"assets/17b39ba4abb50d245f1.mp3","Water1":"assets/9f55672222917b6e325.mp3","eat02":"assets/37169607b48c7130741.mp3","se005":"assets/ee9f4af30c762d4e391.mp3","music":"score"};SOUND.step="assets/61d3d7e2db950c5daff.mp3";
 ;
 // 单一总线，环境音和乐曲分组；背景页一律暂停。所有采样来自嵌入的原作音轨。
 function localSound(files,forest){
@@ -1095,7 +1095,7 @@ function localSound(files,forest){
   return set(!on)
  }
  function announce(){window.dispatchEvent(new Event('soundready'))}
- const loops=['music','Rain','Fire',...(forest?['River']:[])];
+ const loops=[];let soundscape={};
  function create(){
   if(ctx||soft)return;
   try{
@@ -1135,7 +1135,10 @@ function localSound(files,forest){
      amp.Rain*=1-.39*cover; amp.River*=1-.81*cover;
      amp.Fire=a*(.44+blaze*.84);amp.music*=.988-.116*cover
    }
+   if(!forest)amp.River=0;
+   if(!files.Fire)amp.Fire=0;
    if(solo){amp.music=amp.Fire=amp.River=0}
+   soundscape=amp;
    if(ctx&&main){ramp(main.gain,f,.035);ramp(roomFilter.frequency,indoor?1150:17500*Math.pow(.109,cover),.14)}
    for(const k of loops){
      if(tracks[k]?.bus)ramp(tracks[k].bus.gain,amp[k],k==='Rain'?.12:.17);
@@ -1183,7 +1186,7 @@ function localSound(files,forest){
     const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=b;s.playbackRate.value=rate;g.gain.value=v;
     let n=g;s.connect(g);
     if(pos&&ctx.createStereoPanner){n=ctx.createStereoPanner();n.pan.value=Math.max(-.75,Math.min(.75,pos));g.connect(n)}
-    n.connect(main);s.start()
+    n.connect(main);if(k==='Fire'){g.gain.setTargetAtTime(.00001,ctx.currentTime+1.12,.188);s.start(0,3.71,2.52)}else s.start()
    }).catch(()=>{})
  }
  function weatherChange(v){
@@ -1204,7 +1207,7 @@ function localSound(files,forest){
  addEventListener('pageshow',()=>{away=false;fade=1;listen()});
  addEventListener('pagehide',()=>{away=true;stop()});
  if(q.has('mix')||q.has('music'))save();
- return {get on(){return on},get locked(){return locked()},get levels(){return [...levels]},get active(){return !!(ctx?.state==='running'||fallback.music&&!fallback.music.paused)},get status(){return Object.fromEntries(loops.map(k=>[k,tracks[k]?.bus?.gain.value??(fallback[k]?.paused?0:fallback[k]?.volume??0)]))},
+ return {get soundscape(){return soundscape},get on(){return on},get locked(){return locked()},get levels(){return [...levels]},get active(){return !!(ctx?.state==='running'||fallback.music&&!fallback.music.paused)},get status(){return Object.fromEntries(loops.map(k=>[k,tracks[k]?.bus?.gain.value??(fallback[k]?.paused?0:fallback[k]?.volume??0)]))},
  get only(){return solo},solo(v){solo=v;volume();announce()},listen,set,toggle,adjust,effect,weather:weatherChange,shelter,near,scene,stop,duck(v){fade=v;volume()}}
 }
 const band=localSound(SOUND,FOREST);

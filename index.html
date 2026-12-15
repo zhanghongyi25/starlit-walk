@@ -21,21 +21,218 @@ svg .spark{animation:pulse 1.65s ease-in-out infinite alternate;transform-origin
 <div id="dawn"><div><svg viewBox="0 0 120 82"><g class="spark"><path d="m60 5 3.5 16 14 4-14 3.5L60 45l-4-16.5L42 25l14-4z" fill="#ffde97"/><path d="m91 24 2 7 7 2-7 2-2 7-2-7-7-2 7-2zM22 21l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g><path d="M15 45Q45 44 60 61Q58 51 39 38Q42 59 60 62Q91 46 105 45Q98 65 60 66Q22 64 15 45ZM60 61Q72 53 78 37Q59 44 60 61ZM28 72h65M44 77h30"/></svg>
 <h1>星灯同行</h1><p id="where">灯火渐近…</p><button id="again" hidden onclick="location.reload()">再试一次</button></div></div>
 <script>
-const scenes={"HALL":"hall.html","FARM":"farm.html","INN":"inn.html","EDGE":"edge.html","LAKE":"lake.html"},paths={PINES:'FARM',VOW:'LAKE',ASTRA:'HALL',SUPPER:'HALL',COURT:'HALL'};
-const query=new URLSearchParams(location.hash.slice(1));
+const scenes={"HALL":"hall.html?v=river-316c","FARM":"farm.html?v=river-316c","INN":"inn.html?v=river-316c","EDGE":"edge.html?v=river-316c","LAKE":"lake.html?v=river-316c"},paths={PINES:'FARM',VOW:'LAKE',ASTRA:'HALL',SUPPER:'HALL',BATH:'HALL',COURT:'HALL'};
+const originalRoute=location.hash;
+const query=new URLSearchParams(originalRoute.slice(1));
+addEventListener('hashchange',()=>{if(location.hash!==originalRoute)location.reload()});
 let code=query.get('map'),way=query.get('trail');
 if(!Object.hasOwn(scenes,code))code=Object.hasOwn(paths,way)?paths[way]:'LAKE';
-if(!query.has('map')&&!query.has('trail')&&!query.has('overture')){
+if(!query.has('map')&&!query.has('trail')&&!query.has('overture')&&!query.has('spark')){
  query.set('trail','VOW');query.set('start','1');query.set('time','2')
 }
 query.set('shell','1');query.delete('warm');query.delete('map');if(!query.has('eye'))query.set('eye','1');
 let current,waiting=null,retired=null,target='',committing=false,cleanup,failAfter;
 const file=key=>new URL(scenes[key],location.href),request=(node,type,data={})=>node?.contentWindow?.postMessage({star:'loom-v1',type,...data},location.protocol==='file:'||location.origin==='null'?'*':location.origin);
 function frame(src,active){
- const n=document.createElement('iframe');n.allow='autoplay; fullscreen';n.title='星灯同行';n.tabIndex=active?0:-1;n.inert=!active;
+ const n=document.createElement('iframe');n.allow='autoplay; fullscreen; clipboard-write'+(navigator.share?'; web-share':'');n.title='星灯同行';n.tabIndex=active?0:-1;n.inert=!active;
  n.src=src;if(active)n.className='live';
  document.body.prepend(n);return n
 }
+// The top document owns the decks. A warmed renderer can never start a second mix.
+// Two streaming media elements per audible stem. Web Audio controls the envelope
+// without keeping a six-minute PCM buffer in memory.
+function makeWalkScore(isCurrent=()=>true){
+ const {sqrt,min,max,sin,cos,PI}=Math;
+ let ctx=null,out=null,media=null,target=null,unlocked=false,off=false,skip=false,loadCount=0,hidden=false;
+ let prior=performance.now(),savedAt=0,silentAt=0,clockId=0,failures=0,lastStamp=0;
+ const stems=new Map(),memo=new Map(),visits=new Map();
+ const gate=()=>off||document.hidden||!target||!target.enabled;
+ const read=()=>{try{
+   const previous=JSON.parse(sessionStorage.getItem('elias.score.v3')||'{}');
+   if(Date.now()-previous.time<21600000)for(const [k,n] of Object.entries(previous.heads||{}))if(typeof n==='number'&&n>=0&&n<400)memo.set(k,n)
+ }catch{}};
+ read();
+ function write(){
+   try{
+    const heads=Object.fromEntries(memo);
+    for(const p of stems.values())if(p.a?.el.currentTime>0)heads[p.a.key]=+p.a.el.currentTime.toFixed(3);
+    sessionStorage.setItem('elias.score.v3',JSON.stringify({time:Date.now(),heads}))
+   }catch{}
+ }
+ function create(){
+   if(ctx||skip)return;
+   try{
+     const Context=window.AudioContext||window.webkitAudioContext;
+     ctx=new Context({latencyHint:'playback'});out=ctx.createGain();out.gain.value=.00001;out.connect(ctx.destination);
+     ctx.onstatechange=()=>{if(ctx?.state==='running'){unlocked=true;wake()}}
+   }catch{ctx=null;skip=true}
+ }
+ function curve(node,level,time=.055){
+    const value=max(0,min(1,level));
+    if(!node?.gain||!ctx)return;
+    try{node.gain.setTargetAtTime(value,ctx.currentTime,time)}catch{node.gain.value=value}
+ }
+ function stopDeck(a,remember=false){
+   if(!a)return;
+   a.dead=true;
+   if(remember&&a.el.currentTime>.13)memo.set(a.key,a.el.currentTime);
+   a.el.onplaying=a.el.onerror=a.el.onloadedmetadata=null;
+   a.el.pause();a.node?.disconnect();a.bus?.disconnect();
+   a.el.removeAttribute('src');a.el.load()
+ }
+ function volume(a,value){
+   if(!a||a.dead)return;
+   const g=min(.9,max(0,value*a.ratio));
+   if(Math.abs(a.gain-g)<.00017)return;
+   a.gain=g;
+   if(a.bus)curve(a.bus,g,.041);
+   else try{a.el.volume=g}catch{}
+ }
+ function play(a,gesture=false){
+   if(!a||a.dead||a.failed||a.running||gate()||a.pending&&!gesture||a.locked&&!gesture)return;
+   if(ctx&&ctx.state!=='running'&&!gesture)return;
+   if(!a.el.paused&&!a.el.ended)return;
+   a.pending=true;a.locked=false;
+   const task=a.el.play();if(!task){a.pending=false;return}
+   task.then(()=>{a.pending=false;if(!a.dead){a.running=true;unlocked=true}}).catch(e=>{
+    a.pending=false;if(a.dead||gate()||e?.name==='AbortError')return;
+    if(e?.name==='NotAllowedError'){a.locked=true;return}a.failed=true;failures++
+   })
+ }
+ function deck(key,resume,gesture){
+   const [path,length,ratio]=media[key];
+   const el=new Audio();el.preload='auto';el.setAttribute('playsinline','');el.loop=false;
+   const start=resume?memo.get(key)||0:0;
+   const a={key,el,ratio,length,dead:false,failed:false,running:false,gain:-1,token:++loadCount};
+   if(ctx){
+     try{
+       a.bus=ctx.createGain();a.bus.gain.value=0;
+       a.node=ctx.createMediaElementSource(el);a.node.connect(a.bus);a.bus.connect(out)
+     }catch{a.bus?.disconnect();a.bus=null}
+   }
+   if(!a.bus)try{el.volume=0}catch{}
+   el.onerror=()=>{if(!a.dead){a.failed=true;failures++}};
+   el.onloadedmetadata=()=>{
+    if(a.dead)return;
+    if(Number.isFinite(el.duration)&&el.duration>5)a.length=el.duration;
+    if(start>.47&&start<a.length-8.3)try{el.currentTime=start}catch{}
+   };
+   el.onplaying=()=>{if(!a.dead){a.running=true;unlocked=true}};
+   el.onpause=()=>{a.running=false};
+   el.src=path;volume(a,0);play(a,gesture);return a
+ }
+ function ensureStem(key){
+  if(!stems.has(key))stems.set(key,{a:null,b:null,mix:0,len:0,sleep:0,gain:0,key,phase:'',gainAt:0});
+  return stems.get(key)
+ }
+ function finish(p,looping){
+    const prev=p.a;
+    if(prev)stopDeck(prev,!looping&&prev.key!==p.b.key);
+    p.a=p.b;p.b=null;p.mix=0;
+    if(looping){
+      if(p.key==='song')visits.set(p.phase,p.a.key);
+      memo.delete(p.a.key)
+    }
+ }
+ function replace(p,key,looping,duration,gesture){
+    if(p.b){
+      if(p.mix>=.51)finish(p,p.looping);
+      else{stopDeck(p.b);p.b=null}
+    }
+    if(p.a?.key===key&&!looping&&!p.a?.failed)return;
+    p.b=deck(key,!looping,gesture);p.len=duration;p.looping=looping;p.mix=0;
+    if(!p.a){finish(p,false);p.gain=0}
+ }
+ const areaLoop=(zone,which)=>zone==='EDGE'?(which==='EDGE'?'HARVEST':'EDGE'):
+     zone==='STAR'?(which==='STAR'?'LAKE':'STAR'):which;
+ function step(p,name,amount,dt,gesture){
+   if(amount<.0006&&!p.a)return;
+   if(amount<.0006){
+     p.sleep+=dt;
+     if(p.sleep>2.62){
+       stopDeck(p.a,true);stopDeck(p.b);p.a=p.b=null;p.gain=0;p.phase='';return
+     }
+   }else p.sleep=0;
+   const changed=p.phase!==name;
+   if(changed||!p.a||p.a.failed&&performance.now()-p.gainAt>6800){
+      if(p.a?.failed){stopDeck(p.a);p.a=null}
+      const selected=visits.get(name)||name;
+      if(!media?.[selected])return;
+      p.phase=name;p.gainAt=performance.now();
+      replace(p,selected,false,p.key==='song'?2.66:1.73,gesture)
+   }
+   if(!p.a)return;
+   if(gesture){play(p.a,true);play(p.b,true)}
+   p.gain+=(amount-p.gain)*(1-Math.exp(-dt/(amount>p.gain?.58:.47)));
+   let left=p.a.length-p.a.el.currentTime;
+   let span=p.key!=='song'?3.6:p.a.key==='EDGE'?5.28:p.a.key==='HARVEST'?6.68:4.5;
+   if(amount>.0006&&!p.b&&(left<=span||p.a.el.ended)&&!p.a.failed){
+      let next=p.key==='song'?areaLoop(p.phase,p.a.key):p.a.key;
+      replace(p,media[next]?next:p.a.key,true,max(.48,left-.093),gesture)
+   }
+   if(!p.b){play(p.a);volume(p.a,p.gain);return}
+   if(p.b.failed){
+     stopDeck(p.b);p.b=null;p.mix=0;volume(p.a,p.gain);
+     if(left<.28){p.a.el.currentTime=.05;p.a.running=false;play(p.a)}
+     return
+   }
+   play(p.b);
+   if(p.b.running&&!p.b.el.paused&&p.b.el.readyState>=2){
+      const dur=p.looping?max(.124,min(p.len*(1-p.mix),left-.07)):max(.01,p.len*(1-p.mix));
+      p.mix=min(1,p.mix+dt*max(.002,1-p.mix)/dur);
+      if(p.a.el.ended)p.mix=1
+   }
+   const x=p.mix*PI*.5;
+   volume(p.a,cos(x)*p.gain);volume(p.b,sin(x)*p.gain);
+   if(p.mix>=.99995)finish(p,p.looping)
+ }
+ function tick(gesture=false){
+   const now=performance.now(),dt=min(.37,max(0,(now-prior)/1000));prior=now;
+   if(!target||!media)return;
+   if(gate()){
+    if(silentAt&&now-silentAt<149&&!document.hidden)return;
+    if(clockId){clearInterval(clockId);clockId=0}
+    for(const p of stems.values())for(const a of [p.a,p.b])if(a){a.el.pause();a.running=false}
+    if(ctx?.state==='running')ctx.suspend().catch(()=>{});
+    silentAt=0;return
+   }
+   if(ctx&&ctx.state!=='running'&&!gesture)return;
+   const {zone,master,music,Rain,Fire,River}=target;
+   const level=out?1:master;
+   step(ensureStem('song'),zone,music*level,dt,gesture);
+   for(let k of ['Rain','River','Fire'])step(ensureStem(k),k,target[k]*level,dt,gesture);
+   if(now-savedAt>8000){write();savedAt=now}
+ }
+ function wake(gesture=false){
+   if(gate()){
+    if(clockId&&!silentAt){
+      silentAt=performance.now();curve(out,0,.024);
+      if(document.hidden||off)tick()
+    }
+    return
+   }
+   create();
+   if(ctx&&ctx.state!=='running'&&(gesture||!clockId))ctx.resume().catch(()=>{});
+   silentAt=0;
+   curve(out,target.master,.066);
+   if(!clockId){prior=performance.now()-35;clockId=setInterval(tick,81)}
+   tick(gesture)
+ }
+ function update(source,conf,registry,gesture){
+   if(!isCurrent(source))return;
+   target=conf;media=registry;
+   const now=performance.now();
+   if(target.enabled||clockId||gesture)wake(gesture);
+   lastStamp=now
+ }
+ addEventListener('pagehide',()=>{off=true;write();wake()});
+ addEventListener('pageshow',()=>{off=false;wake()});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)write();wake()});
+ const report=()=>({enabled:!!target?.enabled,master:target?.master,ctx:ctx?.state||'',zone:target?.zone,failures,tracks:Object.fromEntries(Array.from(stems,([k,p])=>[k,[p.a,p.b].filter(Boolean).map(a=>({key:a.key,seconds:a.el.currentTime,gain:a.gain,playing:!a.el.paused,token:a.token}))]))});
+ return {update,report,get unlocked(){return unlocked}}
+}
+
+window.StarScorePlayer=makeWalkScore(source=>source===current?.contentWindow);
 const first=file(code);first.hash=query.toString();current=frame(first.href,true);
 const dawn=document.getElementById('dawn');
 function reveal(){
@@ -53,7 +250,7 @@ addEventListener('message',e=>{
  if(!inCurrent&&!inWaiting&&!inOld)return;
  if(location.protocol!=='file:'&&location.origin!=='null'&&e.origin!==location.origin)return;
  if(m.type==='ready'){
-   if(inCurrent){once=true;reveal();code=m.map;return}
+   if(inCurrent){if(waiting&&!committing){waiting.remove();waiting=null;target=''}once=true;reveal();code=m.map;return}
    if(inWaiting&&m.road===target)request(current,'warmed',{road:target});
  }
  if(m.type==='prepare'&&inCurrent&&Object.hasOwn(scenes,m.map)&&!committing){

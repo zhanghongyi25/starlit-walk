@@ -122,7 +122,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=starlit-v2"></script></head><body>
+<script src="lantern.js?v=river-316c"></script></head><body>
 <canvas id="view" aria-label="夜色里的林间酒馆。左右拖动旋转，上下拖动俯仰，滚动缩放，点选对焦。"></canvas>
 <div id="status" role="status">点灯中…</div><div id="focusmark"></div>
 <main id="hud" hidden>
@@ -1700,7 +1700,7 @@ const loft=(()=>{
 
 
 ;
-const FOREST=true,SOUND={"Bell1":"assets/befc7b906ec41f1e8c5.mp3","Book1":"assets/afa1b6de5010de41bbd.mp3","Chime1":"assets/d6e7381cf640b9341de.mp3","Decision2":"assets/388b8fe030a7f99443c.mp3","Fire":"assets/fe3175a60244e6ebcef.mp3","Item1":"assets/2bea861cbadba256225.mp3","Jump1":"assets/e5274739891b942a07b.mp3","Knock":"assets/7b4ad5694a1b90f2c8c.mp3","Open1":"assets/14ffc00101f97102249.mp3","Rain":"assets/2c9ec0a79dc913f5914.mp3","River":"assets/815e2183cdeb6876e83.mp3","Shop":"assets/17b39ba4abb50d245f1.mp3","Water1":"assets/9f55672222917b6e325.mp3","music":"assets/ec32dc2b975148a7781.mp3","eat02":"assets/37169607b48c7130741.mp3","se005":"assets/ee9f4af30c762d4e391.mp3"};SOUND.step="assets/61d3d7e2db950c5daff.mp3";
+const FOREST=true,SOUND={"Bell1":"assets/befc7b906ec41f1e8c5.mp3","Book1":"assets/afa1b6de5010de41bbd.mp3","Chime1":"assets/d6e7381cf640b9341de.mp3","Decision2":"assets/388b8fe030a7f99443c.mp3","Fire":"assets/fe3175a60244e6ebcef.mp3","Item1":"assets/2bea861cbadba256225.mp3","Jump1":"assets/e5274739891b942a07b.mp3","Knock":"assets/7b4ad5694a1b90f2c8c.mp3","Open1":"assets/14ffc00101f97102249.mp3","Rain":"score","River":"score","Shop":"assets/17b39ba4abb50d245f1.mp3","Water1":"assets/9f55672222917b6e325.mp3","music":"score","eat02":"assets/37169607b48c7130741.mp3","se005":"assets/ee9f4af30c762d4e391.mp3"};SOUND.step="assets/61d3d7e2db950c5daff.mp3";
 ;
 // 单一总线，环境音和乐曲分组；背景页一律暂停。所有采样来自嵌入的原作音轨。
 function localSound(files,forest){
@@ -1721,7 +1721,7 @@ function localSound(files,forest){
   return set(!on)
  }
  function announce(){window.dispatchEvent(new Event('soundready'))}
- const loops=['music','Rain','Fire',...(forest?['River']:[])];
+ const loops=[];let soundscape={};
  function create(){
   if(ctx||soft)return;
   try{
@@ -1761,7 +1761,10 @@ function localSound(files,forest){
      amp.Rain*=1-.39*cover; amp.River*=1-.81*cover;
      amp.Fire=a*(.44+blaze*.84);amp.music*=.988-.116*cover
    }
+   if(!forest)amp.River=0;
+   if(!files.Fire)amp.Fire=0;
    if(solo){amp.music=amp.Fire=amp.River=0}
+   soundscape=amp;
    if(ctx&&main){ramp(main.gain,f,.035);ramp(roomFilter.frequency,indoor?1150:17500*Math.pow(.109,cover),.14)}
    for(const k of loops){
      if(tracks[k]?.bus)ramp(tracks[k].bus.gain,amp[k],k==='Rain'?.12:.17);
@@ -1809,7 +1812,7 @@ function localSound(files,forest){
     const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=b;s.playbackRate.value=rate;g.gain.value=v;
     let n=g;s.connect(g);
     if(pos&&ctx.createStereoPanner){n=ctx.createStereoPanner();n.pan.value=Math.max(-.75,Math.min(.75,pos));g.connect(n)}
-    n.connect(main);s.start()
+    n.connect(main);if(k==='Fire'){g.gain.setTargetAtTime(.00001,ctx.currentTime+1.12,.188);s.start(0,3.71,2.52)}else s.start()
    }).catch(()=>{})
  }
  function weatherChange(v){
@@ -1830,7 +1833,7 @@ function localSound(files,forest){
  addEventListener('pageshow',()=>{away=false;fade=1;listen()});
  addEventListener('pagehide',()=>{away=true;stop()});
  if(q.has('mix')||q.has('music'))save();
- return {get on(){return on},get locked(){return locked()},get levels(){return [...levels]},get active(){return !!(ctx?.state==='running'||fallback.music&&!fallback.music.paused)},get status(){return Object.fromEntries(loops.map(k=>[k,tracks[k]?.bus?.gain.value??(fallback[k]?.paused?0:fallback[k]?.volume??0)]))},
+ return {get soundscape(){return soundscape},get on(){return on},get locked(){return locked()},get levels(){return [...levels]},get active(){return !!(ctx?.state==='running'||fallback.music&&!fallback.music.paused)},get status(){return Object.fromEntries(loops.map(k=>[k,tracks[k]?.bus?.gain.value??(fallback[k]?.paused?0:fallback[k]?.volume??0)]))},
  get only(){return solo},solo(v){solo=v;volume();announce()},listen,set,toggle,adjust,effect,weather:weatherChange,shelter,near,scene,stop,duck(v){fade=v;volume()}}
 }
 const band=localSound(SOUND,FOREST);

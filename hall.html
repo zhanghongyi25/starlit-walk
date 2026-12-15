@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#142122">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'none'">
 <title>训练学院 · 广场　｜　全员环景</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -131,7 +131,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=starlit-v2"></script></head>
+<script src="lantern.js?v=river-316c"></script></head>
 <body>
 <main id="stage" tabindex="0" aria-label="训练学院广场，拖动环视，滚轮缩放，点选人物，按斜杠打开名册">
 <canvas id="view"></canvas><canvas id="safe" hidden></canvas>
@@ -143,7 +143,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
 <div id="notice" role="status"></div><div id="focusmark"></div><div id="hover" hidden></div>
 <section id="selection" class="frost" hidden aria-label="当前人物">
 <button id="prev" aria-label="上一人"></button><div class="info"><span id="selName"></span><span id="selInfo"></span></div>
-<button id="visitPerson" hidden type="button" aria-haspopup="dialog" aria-controls="profiles">旅伴册</button>
+<button id="visitPerson" hidden type="button" aria-haspopup="dialog" aria-controls="profiles">个人页</button>
 <button id="next" aria-label="下一人"></button><button id="hideSel" aria-label="结束跟随"></button>
 </section>
 <div id="bar" hidden>
@@ -168,8 +168,8 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
 <dt>缩放</dt><dd>滚轮、双指捏合或 ＋ / －</dd>
 <dt>对焦</dt><dd>点空地，双击复位</dd>
 <dt>跟随</dt><dd>点小人拉近镜头，点空地结束跟随</dd>
-<dt>旅伴册</dt><dd>点姓名牌上的「旅伴册」，Esc 返回</dd>
-<dt>名册</dt><dd>按 / 搜索，带 › 的名字可直达旅伴册</dd>
+<dt>个人页</dt><dd>点姓名牌上的「个人页」，Esc 返回</dd>
+<dt>名册</dt><dd>按 / 搜索，带 › 的名字可直达个人页</dd>
 <dt>切换人物</dt><dd>[　]　　Esc 退出</dd>
 <dt>四面视角</dt><dd>1　2　3　4</dd>
 <dt>俯瞰、复位</dt><dd>5　0</dd>
@@ -179,8 +179,8 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
 </dl>
 <p>点选场中的人，或到漫步里邀请一位旅伴。</p>
 </aside>
-<audio id="bgm" loop preload="none" src="assets/d55de3be35c04b38a7b.mp3"></audio>
-<audio id="shower" loop preload="none" src="assets/594befd7d617a27f1b6.mp3"></audio>
+<audio id="bgm" preload="none"></audio>
+<audio id="shower" preload="none"></audio>
 
 <!-- End Huche 85 art -->
 <script>
@@ -319,7 +319,7 @@ function courtProps(){
  // Cut timber practice posts. Edge bevel and separate endgrain keep
  // the top round, even from the two end stops of the camera.
  for(let side of [-1,1])for(let j=0;j<3;j++)for(let rank of [-1,1]){
-  let x=656+side*(160+64*j),z=416+rank*(144-32*j);
+  let x=656+side*(160+64*j+(rank<0&&j===1?37:0)),z=416+rank*(144-32*j);
   let {wall,lid}=vessel(x,z,16,.16*sin(x*.141+z));
   shadow(x,z,19,16,.72);shadow(x+6,z+6,20,15,.29);
   wall(269,-.4,26,12.6,12.25,cut(4.6,.35,28.4,23.8));
@@ -570,6 +570,50 @@ function terrace(l,r,a,b,h){
  shadow((l+r)/2,b,(r-l)*.76,27,.5);
  for(let x=l+22;x<r-4;x+=32)shadow(x,b-1,42,11,.38)
 }
+// Retain the academy's original enamel signs above both entrance arches.
+// A lit sill and two bands of metal read from across the practice yard.
+function arcadeDoor(x,z,id,bath){
+ const hue=bath?'#275765':'#823f34',trim=bath?'#bb8d55':'#bb7141',shine=bath?'#90f5ed':'#ffcf7d',ink='#392626';
+ const at=(u,y,d=11)=>[x+u,y,z+d];
+ const rail=(a,b,t,c,v)=>beam(at(...a),at(...b),t,c,v);
+ function ring(p,q,h,d,k,v){
+   const f=(i,w,r)=>at(w*cos(i*TAU/40),h+w*sin(i*TAU/40),r);
+   for(let j=0;j<20;j++)quad(k,f(j,p,d),f(j+1,p,d),f(j,q,d),f(j+1,q,d),v*(.96+.085*sin(j*TAU/40)))
+ }
+ for(let d of [-1,1]){
+   const a=x+24.7*d;
+   box('brickFoot',a,.07,z+6,9.42,12,12,1.17);
+   box('exwood',a,12,z+6,9.34,45.7,11,1.33);
+   box(hue,a,13,z+11.58,5.86,42,.48,1.11);
+   for(let u of [-1,1])box(trim,a+u*3.18,12,z+11.64,.66,44,.62,1.29);
+   for(let y of [11.7,14.3,54,56])box(trim,a,y,z+7.2,9.51,1.39,12.5,1.27);
+   front(shine,a-.59,a+.59,19,50,z+12.1,.96,undefined,11);
+   for(let u of [-1,1])for(let t of [-1,1])
+     rail([d*24.7+2.98*u,34,12.24],[d*24.7,34+6.28*t,12.24],1.09,trim,1.23);
+   light(a,39,z+13.7,53,.13,bath?'#88ebff':'#ff9841');
+ }
+ // Carved spandrels. The mouth opens to the exact width of the walkable slot.
+ for(let j=0;j<20;j++){
+   let q=i=>at(20*cos(i*TAU/40),52.3+20*sin(i*TAU/40),14.2),a=q(j),b=q(j+1);
+   quad(hue,a,b,[a[0],74.1,a[2]],[b[0],74.1,b[2]],1.15,undefined,20);
+ }
+ ring(19.9,28.2,52.3,14.6,hue,1.2);ring(19.9,21.3,52.3,14.8,'#f5bc65',1.32);
+ ring(25.4,28.3,52.3,14.9,trim,1.2);ring(23,23.65,52.3,15,shine,1.17);
+ for(let j=1;j<10;j++){
+   let r=j*TAU/20,v=at(25.2*cos(r),52.3+25.2*sin(r),15.13);
+   beam(v,at(28.62*cos(r),52.3+28.62*sin(r),15.13),1.2,'#d89c4a',1.16)
+ }
+ box(ink,x,81,z+6.8,44,4,8,1.08);
+ front('tile'+id,x-15,x+15,69.3,99.3,z+16.45,1.18,undefined,11);
+ light(x,84,z+23,39,.26,'#ffd884');
+ for(let d of [-1,1]){
+   front('door0',d<0?x-19.78:x+.3,d<0?x-.3:x+19.78,0,72.17,z+3,1.14,[d<0?0:.5,0,d<0?.5:1,1]);
+   box(trim,x+d*1.04,0,z+3.5,1.2,72.16,1,1.2)
+ }
+ shadow(x,z+6,33,13,.45)
+}
+
+
 function buildAcademy(){
  block(-2,1314,-27,154,-65,-.7,'brickR','graniteR',.79);
  for(let flip of [false,true]){
@@ -580,7 +624,7 @@ function buildAcademy(){
   for(let x of [f(240),f(496)])banner(x,192,97);
   for(let i of [0,1]){
    let x=f(304+128*i);
-   drape(x,192);sign(x,192,flip?[516,539][i]:[525,537][i])
+   if(i===1)arcadeDoor(x,192,flip?539:537,!flip);else{drape(x,192);sign(x,192,flip?516:525)}
   }
   // A rear gallery and the small return walls.
   for(let i=0;i<6;i++){
@@ -1458,7 +1502,7 @@ function showCostume(entry){
   const icon=row.querySelector('canvas'),ctx=icon.getContext('2d');
   ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,icon.width,icon.height);
   ctx.drawImage(atlas,rect[0]+p.w,rect[1],p.w,p.h,(44-p.w)/2,0,p.w,48);
-  row.title='打开'+p.key+'的旅伴册';row.dataset.role=entry.actorId;
+  row.title='打开'+p.key+'的个人页';row.dataset.role=entry.actorId;
   row.setAttribute('aria-label',p.name+'，'+p.job+'，打开角色页')
  }
  if(selected===i)$('selName').textContent=p.name;
@@ -1494,7 +1538,7 @@ function infoForPerson(i){
  const has=portraits.has(p.id);
  button.hidden=!has;
  info.classList.toggle('roleLink',has);
- if(has)button.setAttribute('aria-label','打开'+p.key+'的旅伴册');
+ if(has)button.setAttribute('aria-label','打开'+p.key+'的个人页');
  else button.removeAttribute('aria-label')
 }
 function choosePerson(i){if(!openPortrait(i)){selectPerson(i);stage.focus({preventScroll:true})}}
@@ -1514,7 +1558,7 @@ function drawBackdrop(){
 function openPortrait(i){
  if(!loaded||i<0||!cast[i])return false;
  const r=portraits.get(cast[i].id);if(!r)return false;
- if(!r.factory){closeBook();routeMap.street.profile(cast[i].id);return true}
+ if(!r.factory){closeBook();return routeMap.street.openOriginal(cast[i].id)}
  if(visiting)return true;
  clearHover();closeBook();dismissIntro();$('help').hidden=true;
  clearTimeout(quietTimer);clearTimeout(noteTimer);
@@ -1529,7 +1573,7 @@ function openPortrait(i){
  }
  visiting={record:r,time:tick,sound:true};resize=true;
  for(let node of mount.children)node.hidden=node!==r.wall;
- mount.hidden=false;mount.setAttribute('aria-label',cast[i].key+'的旅伴册');
+ mount.hidden=false;mount.setAttribute('aria-label',cast[i].key+'的个人页');
  document.body.classList.add('visiting');
  stage.inert=true;$('bar').inert=true;$('selection').inert=true;
  adjustAudio();if(!routeMap.street.active)drawBackdrop();r.controller.open();
@@ -1622,23 +1666,11 @@ function wake(){
 }
 function dismissIntro(){$('tips').classList.remove('on');$('intro').classList.remove('on');clearTimeout(introTimer)}
 function changed(){needs=true;dismissIntro();wake()}
-function mute(){audioOn=false;for(let k of ['bgm','shower'])$(k).pause()}
+function mute(){audioOn=false;window.updateWalkAudio?.()}
 async function music(){
- if(audioOn){mute();sync();return}
- audioOn=true;
- try{
-   const a=$('bgm'),b=$('shower');a.volume=.36;b.volume=wet?.24:0;
-   await Promise.all([a.play(),b.play()]);
-   if(audioOn)notify('原声  ·  mayoinomori')
- }catch(e){if(audioOn){mute();notify('点一下音符重新播放')}}
- sync()
+ audioOn=!audioOn;sync();window.updateWalkAudio?.()
 }
-function adjustAudio(){
- if(!audioOn)return;
- let a=$('bgm'),b=$('shower');const level=visiting?(visiting.sound?.41:0):1,v=(.36-.09*rain)*level;
- if(abs(a.volume-v)>.002)a.volume=v;
- if(abs(b.volume-.24*rain*level)>.001)b.volume=.24*rain*level
-}
+function adjustAudio(){}
 function restore(wide=false){
  stopFollow();orbiting=false;clearHover();
  let v=wide?far():{...initial};
@@ -1653,7 +1685,7 @@ function bestFace(p){
  const base=-dirAngle[p.face]*PI/4;
  const obs=[];
  for(let o of cast)if(o!==p&&abs(p.X-o.X)<126&&abs(p.Z-o.Z)<126)obs.push([o.X,o.Z,16,46]);
- for(let j=0;j<3;j++)for(let i of [-1,1])for(let f of [-1,1])obs.push([656+i*(160+64*j),416+f*(144-32*j),15,45]);
+ for(let j=0;j<3;j++)for(let i of [-1,1])for(let f of [-1,1])obs.push([656+i*(160+64*j+(f<0&&j===1?37:0)),416+f*(144-32*j),15,45]);
  obs.push([656,400,18,14],[1024,624,30,43],[560,688,13,53],[752,688,13,53],[560,208,13,53],[752,208,13,53]);
  let best={score:1e9};
  for(let df of [.13,-.13,.28,-.28,0,.357,-.357,.54,-.54,.72,-.72,1.05,-1.05]){
@@ -1938,7 +1970,7 @@ function initControls(){
   e.preventDefault();sync();changed()
  });
  addEventListener('resize',()=>{resize=true;needs=true});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){if(audioOn)for(let id of ['bgm','shower'])$(id).pause()}else{last=performance.now();needs=true;if(audioOn)for(let id of ['bgm','shower'])$(id).play().catch(()=>{mute();sync()})}});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){last=performance.now();needs=true}});
 }
 function animate(ms){
  requestAnimationFrame(animate);/*__EliasLocalRoad01__*/if(routeMap.opened)return;/*__EliasLocalRoadEnd__*/

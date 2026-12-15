@@ -153,7 +153,13 @@ function walkingGates(id){
     if(key==='COURT'&&s>238&&s<L-238&&abs(u)>71)return false;
     return true
   };
-  const g={...def,key,idx,sign,x,z,y,width,L,dx,dz,gateName,road,next,angle,heading,forward,point,along,flat,local,lane,level,pass,smooth};
+  // Clearances inside the *existing* map. The east lake bridge has a
+  // bollard on one side, and the tavern path is narrower than its arch.
+  const apron=road==='fork'?(d,v)=>d<144?19:Infinity:
+      road==='west'?(d,v)=>d<77?30:Infinity:
+      road==='east'?(d,v)=>d<106?(v>0&&d>23&&d<59?4.1:17):Infinity:
+      road==='cloister'?(d,v)=>d<27?29:Infinity:null;
+  const g={...def,apron,key,idx,sign,x,z,y,width,L,dx,dz,gateName,road,next,angle,heading,forward,point,along,flat,local,lane,level,pass,smooth};
   list.push(g)
  }
  return list
@@ -161,13 +167,17 @@ function walkingGates(id){
 function roadGrid(old,gates){
  const {hypot,abs,sin,cos,max,min}=Math;
  function gateAt(x,z,margin=0){
+  let candidate=null,gap=Infinity;
   for(const g of gates){
    const d=g.forward(x,z);
    if(d< -margin||d>g.L+1)continue;
-   const [u,t]=g.local(x,z);
-   if(abs(u)<=max(g.width+min(36,margin*.45),g.lane(u,t))+min(58,max(0,d)*.62))return g
+   const [u,t]=g.local(x,z),w=d<0?g.width:g.lane(u,t);
+   // An adjoining room's outside margin must never mask a walkable corridor.
+   if(abs(u)<=w&&(d<0||g.pass(u,t)))return g;
+   const dist=abs(u)-w;
+   if(dist<gap&&abs(u)<=max(g.width+min(36,margin*.45),w)+min(58,max(0,d)*.62)){candidate=g;gap=dist}
   }
-  return null
+  return candidate
  }
  const branch=(x,z)=>{
    const g=gateAt(x,z,30);if(!g)return null;
@@ -1535,7 +1545,7 @@ function softFoot(canvas,id,sky,wayBook){
        let X=(cx+xc*h-xs*z)*.125,Z=(cz-xs*h-xc*z)*.125;
        if(X>0&&Z>0&&X<mapW-1&&Z<mapH-1)power=illum[round(X)+round(Z)*mapW]*silver
       }
-      let br=high?.93:tag?.32:0;
+      let br=high||extension&&vb===16?.93:tag?(extension?.64:.32):0;
       let R=book[i]*scaleR*(red*(1-br)+br+power*.74)+power*34;
       let G=book[i+1]*scaleG*(green*(1-br)+br+power*.39)+power*17;
       let B=book[i+2]*scaleB*(blue*(1-br)+br+power*.143)+power*4;
@@ -1560,7 +1570,7 @@ function softFoot(canvas,id,sky,wayBook){
      let ox=mesh[i],oy=mesh[i+1],oz=mesh[i+2],vx=ox-cx,vz=oz-cz;
      if(gate&&!extension){
       let dp=gate.forward(ox,oz);
-      if(dp>=0&&Math.abs(gate.local(ox,oz)[0])<gate.width+6+dp*.5&&oy<86)continue
+      if(dp>=0&&(Math.abs(gate.local(ox,oz)[0])<gate.width+6+dp*.5&&oy<86||dp>48&&gate.key==='SUPPER'))continue
      }
      if(actor){
        if(-(vx*xs+vz*xc)*yc+(oy-cy)*ys< -120)continue;
@@ -1613,12 +1623,13 @@ function softFoot(canvas,id,sky,wayBook){
   silver=wood?.37:.1+.23*e+.69*n;
   red=wood?.84:1.033-n*.667;green=wood?.86:1-.5*n-.206*e;blue=wood?.89:.953-.219*n-.309*e;
   if(rain>.2){red*=.83;green*=.94}
+  if(gate?.key==='SUPPER'&&gate.forward(cx,cz)>20){red=1.14;green=.98;blue=.76}
   if(wood&&loft.on){red=1.04;green=.918;blue=.827}
   function pass(reflect){
    color=reflect?mirror:img.data;back=reflect;
    new Uint32Array(color.buffer).fill(0xff402819);depth.fill(0);
    dome(back);
-   if(!gate||gate.forward(cam.x,cam.z)<196){
+   if(!gate||gate.forward(cam.x,cam.z)<(gate.key==='SUPPER'?48:196)){
     group(wood&&loft.on?loft.mesh():opaque);group(dynamic);
     if(!wood&&!back){group(ambient);group(marks)}
     group(halo)
@@ -1630,9 +1641,9 @@ function softFoot(canvas,id,sky,wayBook){
      [taw,tah,book]=oldBook;extension=false;
    }
   }
-  if(lake||rain>.1||id==='FARM')pass(true);pass(false);
+  if(gate?.key==='PINES'||!(gate?.key==='SUPPER'&&gate.forward(cx,cz)>36)&&(lake||rain>.1||id==='FARM'))pass(true);pass(false);
   ctx.putImageData(img,0,0);
-  if(rain>.03&&!(wood&&loft.on)){
+  if(rain>.03&&!(wood&&loft.on)&&!(gate?.key==='SUPPER'&&gate.forward(cx,cz)>23)){
     ctx.strokeStyle='rgba(198,220,255,'+rain*.4+')';ctx.beginPath();
     for(let i=0;i<251;i++){
       let x=(i*215.3717)%W,y=(i*i*11.8+fx*(343+i*.37))%H;
@@ -2922,7 +2933,7 @@ function makeStroll(id,ui,pack){
      }
      if(district?.key==='VOW'&&lightShow){
        const g=district,[x,z]=g.flat(6,635);
-       Object.assign(cam,{x,z,y:g.level(635)+g.y+34,yaw:g.heading-1.513,pitch:small()?.066:.19,fov:small()?1.465:1.174});
+       Object.assign(cam,{x,z,y:g.level(635)+g.y+34,yaw:g.heading-(small()?1.636:1.513),pitch:small()?.066:.19,fov:small()?1.465:1.174});
        lightShow={...lightShow,age:8.47}
      }
      render(0,true);
@@ -3004,24 +3015,37 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  function easeThrough(dx,dz){
     if(!grid||(!dx&&!dz)||boat()||upstairs())return [dx,dz];
     const length=hypot(dx,dz);
-    for(let g of gates){
-     let d=g.forward(cam.x,cam.z),[u,s]=g.local(cam.x,cam.z);
-     if(d>g.L||d>=0&&(abs(u)>g.lane(u,s)+3||district&&district!==g))continue;
-     let ahead=dx*g.dx+dz*g.dz,lateral=-dx*g.dz+dz*g.dx;
-     if(d>60&&d<g.L-67){
-       if(abs(u)<g.lane(0,s)-11||abs(ahead)<length*.76)continue;
-     }else if(d< -105||d>g.L+1||d<0&&(ahead<length*.58||abs(u)>g.width+min(31,-d*.4+4)))continue;
-     const widening=d<0?g.width:g.lane(0,s);
-     const soft=Math.max(0,widening-9);
-     if(abs(u)<soft||abs(ahead)<length*.48)continue;
-     const diff=abs(u)-soft,dir=Math.sign(u)*g.sign;
-     // Keep deliberate sideways motion. Ease a diagonal step toward the opening
-     // only when its forward component is dominant.
-     const f=clamp(diff/10)*clamp(abs(ahead)/length*2-.68);
-     if(lateral*dir>0)lateral*=1-f;
-     lateral-=dir*min(diff*.28,length*.29)*f;
-     const scale=length/max(.001,hypot(lateral,ahead));
-     return [(ahead*g.dx-lateral*g.dz)*scale,(ahead*g.dz+lateral*g.dx)*scale]
+    for(const g of gates){
+     const d=g.forward(cam.x,cam.z),[u,s]=g.local(cam.x,cam.z);
+     if(d< -143||d>g.L||d>=0&&(abs(u)>g.lane(u,s)+3||district&&district!==g))continue;
+     const ahead=dx*g.dx+dz*g.dz,lateral=-dx*g.dz+dz*g.dx,straight=abs(ahead)/length;
+     if(straight<.51||d<0&&(ahead<0&&(!g.apron||abs(u)>g.width+4)||abs(u)>g.width+min(48,10-d*.60)))continue;
+     // Sample the visible edges ahead. Begin easing toward a narrowing bridge
+     // before the character reaches a rail, cliff or door jamb.
+     const dir=Math.sign(ahead)*g.sign,side=Math.sign(u||lateral*g.sign)*g.sign;
+     if(g.key==='SUPPER'&&abs(u)>117&&s>96&&s<290)continue;
+     let slope=lateral*side/abs(ahead),limit=slope;
+     for(let reach of [3,7,12,19,28,39,53,69,87,108,130,153,179]){
+       const t=s+dir*reach,z=max(0,min(g.L,t));
+       const plane=d+Math.sign(ahead)*reach;
+       if(plane<0&&!g.apron)continue;
+       let width=plane<0?g.apron(-plane,side):g.lane(u,z);
+       if(g.key==='PINES'&&z>=406&&z<640&&u<0)width=min(width,60);
+       if(g.key==='COURT'&&z>=235&&z<g.L-235)width=min(width,71);
+       if(g.key==='SUPPER'&&z>=97&&z<287&&abs(u)<117)width=min(width,37);
+       const margin=min(6.6,width*.22);
+       const edge=width-margin;
+       const bias=reach<29?0:(reach-29)*.27;
+       limit=min(limit,(edge+bias-abs(u))/max(reach,abs(ahead)))
+     }
+     // A gentle lateral correction keeps walking speed constant. Strafing
+     // stays manual so a player can step up to a window or turn around.
+     if(limit>=slope-.001)continue;
+     const adjust=(max(-.94,limit)-slope)*g.smooth(.51,.76,straight);
+     if(adjust>=0)continue;
+     const crossed=(slope+adjust)*abs(ahead)*side;
+     const scale=length/max(.001,hypot(crossed,ahead));
+     return [(ahead*g.dx-crossed*g.dz)*scale,(ahead*g.dz+crossed*g.dx)*scale]
     }
     return [dx,dz]
  }

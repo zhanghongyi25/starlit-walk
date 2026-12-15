@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-CN"><head><link rel="icon" type="image/svg+xml" href="./star.svg"><meta name="referrer" content="no-referrer"><meta property="og:type" content="website"><meta property="og:url" content="https://zhanghongyi25.github.io/starlit-walk/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://zhanghongyi25.github.io/starlit-walk/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="柯鲁和戮路库在极光下等你出发">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0c1d2d">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="邀一个伙伴，沿磐林溪谷去水车旁唤萤，和风铃一起叫醒星鲸。">
+<meta property="og:title" content="星灯同行 · 一场可走进的像素夜游"><meta property="og:description" content="今晚去哪儿？选个旅伴，一起出发。">
+<title>星灯同行 · 夜游手记</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#0c1b29;color:#fff6dc;overscroll-behavior:none}
+body{font-family:"Songti SC","Noto Serif CJK SC",serif}
+iframe{display:block;position:fixed;inset:0;border:0;width:100%;height:100%;background:#0c1b29;outline:0;opacity:0;pointer-events:none}
+iframe.live{opacity:1;pointer-events:auto}
+#dawn{position:fixed;inset:0;display:grid;place-items:center;text-align:center;transition:opacity .55s;z-index:10;background:radial-gradient(ellipse at 53% 44%,#183d4c,#101d32 60%,#0b1223)}
+#dawn[hidden]{display:none}#dawn.ready{opacity:0;pointer-events:none}
+h1{font:500 clamp(27px,5vw,52px) "Songti SC",serif;letter-spacing:.33em;padding-left:.33em;line-height:1.5;margin:.35em 0 .7em;text-shadow:0 2px 20px #6adcca88}
+p{margin:.8em 0;letter-spacing:.18em;font:12px/1.65 system-ui;color:#ffe8b6}
+svg{width:88px;color:#ffdc99;fill:none;stroke:currentColor;stroke-width:1.25;filter:drop-shadow(0 0 9px #ffd77480)}
+svg .spark{animation:pulse 1.65s ease-in-out infinite alternate;transform-origin:50% 45%}
+@keyframes pulse{to{opacity:.56;transform:translateY(-4px)}}#again{font:14px system-ui;background:#fff1cb;color:#203335;border:none;border-radius:28px;padding:9px 17px;cursor:pointer}
+</style></head><body>
+<div id="dawn"><div><svg viewBox="0 0 120 82"><g class="spark"><path d="m60 5 3.5 16 14 4-14 3.5L60 45l-4-16.5L42 25l14-4z" fill="#ffde97"/><path d="m91 24 2 7 7 2-7 2-2 7-2-7-7-2 7-2zM22 21l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g><path d="M15 45Q45 44 60 61Q58 51 39 38Q42 59 60 62Q91 46 105 45Q98 65 60 66Q22 64 15 45ZM60 61Q72 53 78 37Q59 44 60 61ZM28 72h65M44 77h30"/></svg>
+<h1>星灯同行</h1><p id="where">灯火渐近…</p><button id="again" hidden onclick="location.reload()">再试一次</button></div></div>
+<script>
+const scenes={"HALL":"hall.html","FARM":"farm.html","INN":"inn.html","EDGE":"edge.html","LAKE":"lake.html"},paths={PINES:'FARM',VOW:'LAKE',ASTRA:'HALL',SUPPER:'HALL',COURT:'HALL'};
+const query=new URLSearchParams(location.hash.slice(1));
+let code=query.get('map'),way=query.get('trail');
+if(!Object.hasOwn(scenes,code))code=Object.hasOwn(paths,way)?paths[way]:'LAKE';
+if(!query.has('map')&&!query.has('trail')&&!query.has('overture')){
+ query.set('trail','VOW');query.set('start','1');query.set('time','2')
+}
+query.set('shell','1');query.delete('warm');query.delete('map');if(!query.has('eye'))query.set('eye','1');
+let current,waiting=null,retired=null,target='',committing=false,cleanup,failAfter;
+const file=key=>new URL(scenes[key],location.href),request=(node,type,data={})=>node?.contentWindow?.postMessage({star:'loom-v1',type,...data},location.protocol==='file:'||location.origin==='null'?'*':location.origin);
+function frame(src,active){
+ const n=document.createElement('iframe');n.allow='autoplay; fullscreen';n.title='星灯同行';n.tabIndex=active?0:-1;n.inert=!active;
+ n.src=src;if(active)n.className='live';
+ document.body.prepend(n);return n
+}
+const first=file(code);first.hash=query.toString();current=frame(first.href,true);
+const dawn=document.getElementById('dawn');
+function reveal(){
+ clearTimeout(failAfter);dawn.classList.add('ready');
+ setTimeout(()=>dawn.hidden=true,616)
+}
+let once=false;
+failAfter=setTimeout(()=>{if(!once){document.getElementById('where').textContent='这段路加载得有些久';document.getElementById('again').hidden=false}},25000);
+function cleanRetired(){clearTimeout(cleanup);if(retired){retired.remove();retired=null}}
+function retry(){if(waiting)waiting.remove();waiting=null;target='';committing=false;request(current,'retry')}
+let lastStick=[0,0],pendingRelease=new Set(),forward=false;
+addEventListener('message',e=>{
+ const m=e.data;if(!m||m.star!=='loom-v1')return;
+ const inCurrent=e.source===current?.contentWindow,inWaiting=e.source===waiting?.contentWindow,inOld=e.source===retired?.contentWindow;
+ if(!inCurrent&&!inWaiting&&!inOld)return;
+ if(location.protocol!=='file:'&&location.origin!=='null'&&e.origin!==location.origin)return;
+ if(m.type==='ready'){
+   if(inCurrent){once=true;reveal();code=m.map;return}
+   if(inWaiting&&m.road===target)request(current,'warmed',{road:target});
+ }
+ if(m.type==='prepare'&&inCurrent&&Object.hasOwn(scenes,m.map)&&!committing){
+   const next=file(m.map),given=new URL(m.url,location.href);
+   if(next.protocol!==given.protocol||next.host!==given.host||next.pathname!==given.pathname)return;
+   if(waiting)waiting.remove();cleanRetired();
+   next.hash=given.hash;target=m.road;
+   waiting=frame(next.href,false);waiting.setAttribute('aria-hidden','true');
+   const check=waiting;check.onerror=()=>{if(check===waiting)retry()}
+ }
+ if(m.type==='cross'&&inCurrent&&waiting&&!committing&&m.state?.road===target){
+   committing=true;pendingRelease.clear();lastStick=m.state.stick;forward=lastStick.some(Boolean);
+   request(waiting,'cross',{state:m.state});
+   const ready=waiting;setTimeout(()=>{if(waiting===ready&&committing)retry()},1200)
+ }
+ if(m.type==='painted'&&inWaiting&&m.road===target&&committing){
+   cleanRetired();retired=current;current=waiting;waiting=null;code=m.map;target='';
+   retired.tabIndex=-1;retired.className='';current.removeAttribute('aria-hidden');current.inert=false;current.className='live';current.tabIndex=0;
+   request(retired,'deactivate');request(current,'activate');
+   for(const k of pendingRelease)request(current,'release',{code:k});
+   request(current,'drive',{stick:lastStick});pendingRelease.clear();committing=false;
+   if(!forward){current.contentWindow.focus();cleanup=setTimeout(cleanRetired,400)}
+ }
+ if(m.type==='drive'&&(inOld||inCurrent&&committing)){
+    lastStick=m.stick;forward=lastStick.some(Boolean);
+    if(inOld){request(current,'drive',{stick:m.stick});if(!forward){current.contentWindow.focus();cleanup=setTimeout(cleanRetired,240)}}
+ }
+ if(m.type==='release'){
+    if(inCurrent&&committing)pendingRelease.add(m.code);
+    if(inOld)request(current,'release',{code:m.code})
+ }
+ if(m.type==='sleep'&&inCurrent&&!once){once=true;reveal()}
+ if(m.type==='drop'&&inCurrent&&waiting)retry()
+});
+addEventListener('keydown',e=>{if(e.target===document.body)current?.contentWindow.focus()});
+addEventListener('keyup',e=>request(current,'release',{code:e.code}));
+addEventListener('pagehide',()=>{cleanRetired();if(waiting)retry()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)request(current,'pause-input')});
+</script></body></html>

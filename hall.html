@@ -131,7 +131,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=look-320"></script></head>
+<script src="lantern.js?v=dawn-410"></script></head>
 <body>
 <main id="stage" tabindex="0" aria-label="训练学院广场，拖动环视，滚轮缩放，点选人物，按斜杠打开名册">
 <canvas id="view"></canvas><canvas id="safe" hidden></canvas>
@@ -573,7 +573,7 @@ function terrace(l,r,a,b,h){
 // Retain the academy's original enamel signs above both entrance arches.
 // A lit sill and two bands of metal read from across the practice yard.
 function arcadeDoor(x,z,id,bath){
- const hue=bath?'#275765':'#823f34',trim=bath?'#bb8d55':'#bb7141',shine=bath?'#90f5ed':'#ffcf7d',ink='#392626';
+ const hue=id===525?'#31544c':bath?'#275765':'#823f34',trim=bath?'#bb8d55':'#bb7141',shine=id===525?'#b7ffac':bath?'#90f5ed':'#ffcf7d',ink='#392626';
  const at=(u,y,d=11)=>[x+u,y,z+d];
  const rail=(a,b,t,c,v)=>beam(at(...a),at(...b),t,c,v);
  function ring(p,q,h,d,k,v){
@@ -624,7 +624,7 @@ function buildAcademy(){
   for(let x of [f(240),f(496)])banner(x,192,97);
   for(let i of [0,1]){
    let x=f(304+128*i);
-   if(i===1)arcadeDoor(x,192,flip?539:537,!flip);else{drape(x,192);sign(x,192,flip?516:525)}
+   if(i===1)arcadeDoor(x,192,flip?539:537,!flip);else if(!flip)arcadeDoor(x,192,525,false);else{drape(x,192);sign(x,192,flip?516:525)}
   }
   // A rear gallery and the small return walls.
   for(let i=0;i<6;i++){

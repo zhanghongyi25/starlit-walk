@@ -2,9 +2,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#0c1d2d">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="description" content="邀一个伙伴，沿磐林溪谷去水车旁唤萤，和风铃一起叫醒星鲸。">
-<meta property="og:title" content="星灯同行 · 一场可走进的像素夜游"><meta property="og:description" content="今晚去哪儿？选个旅伴，一起出发。">
-<title>星灯同行 · 夜游手记</title>
+<meta name="description" content="沿溪听一声蛙叫，在自室的窗上画一笔，等一位会记得你的旅伴。">
+<meta property="og:title" content="星灯同行 · 明天见"><meta property="og:description" content="一起走到海边。等明早，去看看谁在敲你的窗。">
+<title>星灯同行 · 明天见</title>
 <style>
 *{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#0c1b29;color:#fff6dc;overscroll-behavior:none}
 body{font-family:"Songti SC","Noto Serif CJK SC",serif}
@@ -23,10 +23,15 @@ svg .spark{animation:pulse 1.65s ease-in-out infinite alternate;transform-origin
 <div id="dawn"><div><svg viewBox="0 0 120 82"><g class="spark"><path d="m60 5 3.5 16 14 4-14 3.5L60 45l-4-16.5L42 25l14-4z" fill="#ffde97"/><path d="m91 24 2 7 7 2-7 2-2 7-2-7-7-2 7-2zM22 21l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g><path d="M15 45Q45 44 60 61Q58 51 39 38Q42 59 60 62Q91 46 105 45Q98 65 60 66Q22 64 15 45ZM60 61Q72 53 78 37Q59 44 60 61ZM28 72h65M44 77h30"/></svg>
 <h1>星灯同行</h1><p id="where">灯火渐近…</p><button id="again" hidden onclick="location.reload()">再试一次</button></div></div>
 <script>
-const scenes={"HALL":"hall.html?v=look-320","FARM":"farm.html?v=look-320","INN":"inn.html?v=look-320","EDGE":"edge.html?v=look-320","LAKE":"lake.html?v=look-320"},paths={PINES:'FARM',VOW:'LAKE',ASTRA:'HALL',SUPPER:'HALL',BATH:'HALL',COURT:'HALL'};
+const scenes={"HALL":"hall.html?v=dawn-410","FARM":"farm.html?v=dawn-410","INN":"inn.html?v=dawn-410","EDGE":"edge.html?v=dawn-410","LAKE":"lake.html?v=dawn-410"},paths={MIST:'FARM',TIDE:'FARM',BROOK:'FARM',ROOM:'HALL',CORRIDOR:'HALL',CLINIC:'HALL',PINES:'FARM',VOW:'LAKE',ASTRA:'HALL',SUPPER:'HALL',BATH:'HALL',COURT:'HALL'};
 const originalRoute=location.hash;
 const query=new URLSearchParams(originalRoute.slice(1));
 addEventListener('hashchange',()=>{if(location.hash!==originalRoute)location.reload()});
+const dates={frog:'PINES',laps:'HALL',window:'ROOM',hush:'PINES',supper:'SUPPER',frost:'ROOM',apple:'FARM',stone:'BROOK',lastlight:'TIDE'};
+if(Object.hasOwn(dates,query.get('meet'))){
+ const turn=dates[query.get('meet')];if(Object.hasOwn(paths,turn))query.set('trail',turn);
+ query.set('map',paths[turn]||turn)
+}
 let code=query.get('map'),way=query.get('trail');
 if(!Object.hasOwn(scenes,code))code=Object.hasOwn(paths,way)?paths[way]:'LAKE';
 if(!query.has('map')&&!query.has('trail')&&!query.has('overture')&&!query.has('spark')){
@@ -45,7 +50,7 @@ function frame(src,active){
 // without keeping a six-minute PCM buffer in memory.
 function makeWalkScore(isCurrent=()=>true){
  const {sqrt,min,max,sin,cos,PI}=Math;
- let ctx=null,out=null,media=null,target=null,unlocked=false,off=false,skip=false,loadCount=0,hidden=false;
+ let ctx=null,out=null,tone=null,media=null,target=null,unlocked=false,off=false,skip=false,loadCount=0,hidden=false;
  let prior=performance.now(),savedAt=0,silentAt=0,clockId=0,failures=0,lastStamp=0;
  const stems=new Map(),memo=new Map(),visits=new Map();
  const gate=()=>off||document.hidden||!target||!target.enabled;
@@ -65,7 +70,9 @@ function makeWalkScore(isCurrent=()=>true){
    if(ctx||skip)return;
    try{
      const Context=window.AudioContext||window.webkitAudioContext;
-     ctx=new Context({latencyHint:'playback'});out=ctx.createGain();out.gain.value=.00001;out.connect(ctx.destination);
+     ctx=new Context({latencyHint:'playback'});out=ctx.createGain();out.gain.value=.00001;
+     tone=ctx.createBiquadFilter();tone.type='lowpass';tone.frequency.value=min(20200,ctx.sampleRate*.48);tone.Q.value=-3;
+     out.connect(tone);tone.connect(ctx.destination);
      ctx.onstatechange=()=>{if(ctx?.state==='running'){unlocked=true;wake()}}
    }catch{ctx=null;skip=true}
  }
@@ -145,8 +152,14 @@ function makeWalkScore(isCurrent=()=>true){
     p.b=deck(key,!looping,gesture);p.len=duration;p.looping=looping;p.mix=0;
     if(!p.a){finish(p,false);p.gain=0}
  }
- const areaLoop=(zone,which)=>zone==='EDGE'?(which==='EDGE'?'HARVEST':'EDGE'):
-     zone==='STAR'?(which==='STAR'?'LAKE':'STAR'):which;
+ // Stay in the mood of the current place but let a second melody breathe.
+ const turns={EDGE:'HARVEST',STAR:'LAKE',HARVEST:'INN',INN:'HARVEST',LAKE:'STAR',
+   HALL:'GLOW',SUPPER:'GLOW',BATH:'DROPS',FARM:'BROOK',PINES:'MIST',MIST:'PINES',TIDE:'GLOW',BROOK:'FARM',
+   GLOW:'SUPPER',DROPS:'GLOW'};
+ function areaLoop(zone,which){
+   if(zone!==which)return zone;
+   const other=turns[zone];return other&&media?.[other]?other:zone
+ }
  function step(p,name,amount,dt,gesture){
    if(amount<.0006&&!p.a)return;
    if(amount<.0006){
@@ -202,7 +215,10 @@ function makeWalkScore(isCurrent=()=>true){
    const {zone,master,music,Rain,Fire,River}=target;
    const level=out?1:master;
    step(ensureStem('song'),zone,music*level,dt,gesture);
-   for(let k of ['Rain','River','Fire'])step(ensureStem(k),k,target[k]*level,dt,gesture);
+   for(let k of ['Rain','River','Fire']){
+     const bed=k==='River'&&zone==='TIDE'?'Sea':k==='Rain'&&zone==='MIST'?'Drip':k;
+     step(ensureStem(k),media[bed]?bed:k,target[k]*level,dt,gesture)
+   }
    if(now-savedAt>8000){write();savedAt=now}
  }
  function wake(gesture=false){
@@ -222,7 +238,11 @@ function makeWalkScore(isCurrent=()=>true){
  }
  function update(source,conf,registry,gesture){
    if(!isCurrent(source))return;
+   const oldTone=target?.soften;
    target=conf;media=registry;
+   if(tone&&oldTone!==conf.soften)try{
+     tone.frequency.setTargetAtTime(min(20200,ctx.sampleRate*.48)*Math.pow(.027,1-(conf.soften??1)),ctx.currentTime,.101)
+   }catch{}
    const now=performance.now();
    if(target.enabled||clockId||gesture)wake(gesture);
    lastStamp=now
@@ -300,5 +320,9 @@ addEventListener('message',e=>{
 addEventListener('keydown',e=>{if(e.target===document.body)current?.contentWindow.focus()});
 addEventListener('keyup',e=>request(current,'release',{code:e.code}));
 addEventListener('pagehide',()=>{cleanRetired();if(waiting)retry()});
-document.addEventListener('visibilitychange',()=>{if(document.hidden)request(current,'pause-input')});
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden)return;
+ lastStick=[0,0];forward=false;cleanRetired();request(current,'pause-input');
+ if(waiting&&!committing)retry();else if(waiting)request(waiting,'pause-input')
+});
 </script></body></html>

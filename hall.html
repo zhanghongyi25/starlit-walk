@@ -131,7 +131,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=moon-317a"></script></head>
+<script src="lantern.js?v=folio-318b"></script></head>
 <body>
 <main id="stage" tabindex="0" aria-label="训练学院广场，拖动环视，滚轮缩放，点选人物，按斜杠打开名册">
 <canvas id="view"></canvas><canvas id="safe" hidden></canvas>
@@ -1558,7 +1558,6 @@ function drawBackdrop(){
 function openPortrait(i){
  if(!loaded||i<0||!cast[i])return false;
  const r=portraits.get(cast[i].id);if(!r)return false;
- if(!r.factory){closeBook();return routeMap.street.openOriginal(cast[i].id)}
  if(visiting)return true;
  clearHover();closeBook();dismissIntro();$('help').hidden=true;
  clearTimeout(quietTimer);clearTimeout(noteTimer);
@@ -1633,6 +1632,11 @@ const icons={
 const svg=n=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[n]+'</svg>';
 const touch=matchMedia('(pointer:coarse)').matches,stage=$('stage'),doc=document.documentElement;
 let audioOn=false,quietTimer,introTimer,noteTimer,hoverTimer,selectedIndex=-1,atlasImage,drag=null,pinch=null,contacts=new Map(),hoverX=0,hoverY=0,uiHidden=false;
+openPortrait=function(i){
+ if(!loaded||i<0||!cast[i]||!portraits.has(cast[i].id))return false;
+ clearHover();closeBook();dismissIntro();$('help').hidden=true;
+ return routeMap.street.openOriginal(cast[i].id)
+};
 const far=()=>({...initial,yaw:.045,pitch:.929,zoom:Math.min(.73,H/(sizeFor(W,H,1)*1045),W/(sizeFor(W,H,1)*1544)),x:656,z:426,y:5});
 const nearYaw=(a,now=cur.yaw)=>a+TAU*round((now-a)/TAU);
 function icon(id,img,label,on){

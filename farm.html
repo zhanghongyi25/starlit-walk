@@ -76,7 +76,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=moon-317a"></script></head><body><canvas id="view" tabindex="0" aria-label="欧卡涅的庄园环景"></canvas><canvas id="safe" tabindex="0" aria-label="庄园环景"></canvas><div role="status" id="status">走进庄园…</div><main id="hud" hidden>
+<script src="lantern.js?v=folio-318b"></script></head><body><canvas id="view" tabindex="0" aria-label="欧卡涅的庄园环景"></canvas><canvas id="safe" tabindex="0" aria-label="庄园环景"></canvas><div role="status" id="status">走进庄园…</div><main id="hud" hidden>
  <div id="placeName"><strong>欧卡涅的庄园</strong><span id="timeName">午后　·　南牧场</span></div>
  <nav id="people" class="glass" aria-label="庄园里的人">
   <button id="findFarmer"><img alt="">农夫</button><span class="split"></span><button id="findHost"><img alt="">欧卡涅</button>
@@ -1235,6 +1235,7 @@ function pokePig(){
  band.effect('Jump1',.15,.97);bubble('农夫吹了声口哨，小猪摇摇摆摆地跑来了。',3350)
 }
 function openSheet(i=selected,purpose=''){
+ if(!purpose&&(i===0||i===1)&&routeMap?.street?.openOriginal(201+i))return;
  if(i<0)return;
  if(i>1){
    if(i===2&&!farmState.pig){pokePig();return}

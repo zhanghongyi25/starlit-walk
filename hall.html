@@ -131,7 +131,7 @@ if(new URLSearchParams(location.hash.slice(1)).get('eye')==='1'||/^(HALL|FARM|IN
  addEventListener('DOMContentLoaded',()=>setTimeout(()=>document.documentElement.classList.remove('onRoad'),10500),{once:true})
 }
 </script>
-<script src="lantern.js?v=dawn-411"></script></head>
+<script src="lantern.js?v=academy-412"></script></head>
 <body>
 <main id="stage" tabindex="0" aria-label="训练学院广场，拖动环视，滚轮缩放，点选人物，按斜杠打开名册">
 <canvas id="view"></canvas><canvas id="safe" hidden></canvas>
@@ -332,14 +332,14 @@ function courtProps(){
   let X=u=>flipX?1312-u:u,Z=v=>flipZ?832-v:v;
   const path=[[368,240],[352,240],[336,240],[320,240],[304,240],[288,240],[272,240],[272,256],[272,272],[256,272],[240,272],[240,288],[240,304]];
   for(let i=0;i<path.length;i++){
-   let [xx,zz]=path[i],x=X(xx),z=Z(zz),h=25+.5*sin(x+z);
+   let [xx,zz]=path[i],x=X(xx),z=Z(zz),h=25+.5*sin(x+z);if(!flipZ&&zz===240&&Math.abs(xx-304)<32)continue;
    const {wall,lid}=vessel(x,z,8);
    shadow(x,z,10,8,.62);
    wall('base',-.3,h-2,4.9,4.8,rect(268,235,276,254),1.07);
    wall('base',h-2,h,4.8,4.35,rect(268,231,276,234));
    lid('base',h,4.35,rect(268.15,224.65,275.85,231.9),1.06);
    if(i>0){
-    const [px,pz]=path[i-1],dx=X(px)-x,dz=Z(pz)-z;
+    if(!flipZ&&zz===240&&xx===272)continue;const [px,pz]=path[i-1],dx=X(px)-x,dz=Z(pz)-z;
     for(let y of [6,15])box('base',x+dx/2,y,z+dz/2,Math.abs(dx)||3,3.3,Math.abs(dz)||3,.88,rect(276,237,284,241));
    }
   }

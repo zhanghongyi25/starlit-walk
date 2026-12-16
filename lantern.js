@@ -1,10 +1,10 @@
 const STAR_TRACKS={"HALL":["assets/6c167a75e34ed9b4fc9.mp3",166.55,1.137],"FARM":["assets/363a9e63773112d23aa.mp3",169.1,1.167],"INN":["assets/5c25794097391f6ea6b.mp3",163.05,1.049],"LAKE":["assets/ea5d953f170cb114be1.mp3",132.15,1.189],"EDGE":["assets/5b375a11c681f4e0fb6.mp3",46.2651,0.986],"BATH":["assets/52c5d5ee9c12996de88.mp3",342.9878,1.43],"SUPPER":["assets/359421fb47974f312d4.mp3",123.35,0.984],"PINES":["assets/1100af39c81f7075902.mp3",97.7977,1.044],"HARVEST":["assets/b947da97caa141655f1.mp3",100.5453,1.266],"STAR":["assets/bf7e69cd2ef6249b46a.mp3",139.5,1.43],"Rain":["assets/0592a0d4604c317063f.mp3",83.0,1.0],"River":["assets/d31d45d1dec35ec98ac.mp3",71.0,1.0],"Fire":["assets/139a96f439e3bddbc5c.mp3",59.0,1.0],"MIST":["assets/bc9218986797f8cfba5.mp3",134.4522,1.43],"TIDE":["assets/05db765b591ee55c742.mp3",102.5086,0.985],"BROOK":["assets/ef30f2e66784b938d02.mp3",70.2,0.984],"GLOW":["assets/72b38ab0f3d22ea2f31.mp3",122.55,1.362],"DROPS":["assets/7e6661a85f1e1350608.mp3",109.25,1.424],"Sea":["assets/c6bbc932354fd6583b8.mp3",103.0,1.0],"Drip":["assets/d903083774a94b4be81.mp3",118.6706,1.0]};
 ;
-const STAR_EDITION={"build":"web","native":{"111":"天凌-互动立绘.html","112":"白小泽-互动立绘.html","115":"凯洛尔-互动立绘.html","120":"死神-互动立绘.html","122":"萨提尔-互动立绘.html","125":"幸央-互动立绘.html","201":"农夫-互动立绘.html","202":"欧卡涅-互动立绘.html","42":"摩摩奇-互动立绘.html","44":"诺本-互动立绘.html","50":"火焰领主-互动立绘.html","63":"龙崎-互动立绘.html","68":"岚崖-互动立绘.html","85":"虎彻-互动立绘.html","88":"柯鲁-互动立绘.html","92":"莱恩索尔-互动立绘.html","97":"戮路库-猎阳-互动立绘_副本.html","98":"寒冰领主-互动立绘.html","model":"戮路库-猎阳.html","pair":"摸头互动-柯鲁与戮路库.html","sun":"戮路库-猎阳-互动立绘.html"},"rev":{"111":"b640913a285f6a62","112":"31d8b9214467f78a","115":"02ad0fdd61b3b4e6","120":"63178223ef3f1ba6","122":"7dc29a46f837143c","125":"b8c462eaf09b4d81","201":"463034906a06f2be","202":"5cdecefb8d4e1fdd","42":"4f85c1d8004a62f4","44":"c5db2c22fd110731","50":"88157008e43d1ebd","63":"11eae2fae4c99d80","68":"f6d5dc0c240ae3c8","85":"06c32213cddf5937","88":"d80060de8d06e9f1","92":"e1ae4e9d2c6ab012","97":"9710a1306b614e43","98":"dbb5f460db43bfe2","model":"d4c64ab6e12ed72c","pair":"0ef14b09e814058f","sun":"bdb6ee72eb5e5eb8"},"heads":{"f1":0,"f2":1,"f3":2,"f4":3,"f5":4,"f6":5,"f7":6,"f8":7,"f9":8,"f10":9,"f11":10,"f12":11,"f13":12,"f14":13,"f15":14,"f16":15,"f17":16,"f18":17,"f19":18,"f20":19,"f21":20,"f22":21,"f23":22,"f24":23,"f25":24,"f26":25,"f27":26,"f28":27,"f29":28,"f30":29,"f31":30,"f32":31,"f33":32,"f34":33,"f35":34,"f36":35,"f37":36,"f38":37,"f39":38,"f40":39,"f41":40,"f42":41,"f43":42,"f44":43,"f45":44,"f46":45,"f47":46,"f48":47,"f49":48,"f50":49,"f51":50,"f52":51,"f53":52,"f54":53,"f55":54,"f56":55,"f57":56,"f58":57,"f59":58,"f60":59,"f61":60,"f62":61,"f63":62,"f64":63,"f65":64,"f66":65,"f67":66,"f68":67,"f69":68,"f70":69,"f71":70,"f72":71,"f73":72,"f74":73,"f75":74,"f76":75,"f77":76,"f78":77,"f79":78,"f80":79,"f81":80,"f82":81,"f83":82,"f84":83,"f85":84,"f86":85,"f87":86,"f88":87,"f89":88,"f90":89,"f91":90,"f94":91,"f95":92},"salts":[{"n":35,"label":"荒域桃香","for":"边境之民","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABTklEQVRIie2VPU7DQBCFfRlKTuCSE7jkFjkFTTgB4gQpaZI6VGmc0iUcIKJ3NWhW+0Uvk3FioVAgUTx5La/fN39eN2bW/Kaaf4DdokRd21qmm/Sga1vrFxs7vH0U+Xr98Fo0Bzor8n6xseHpvQiQa9x9ncj3RchFY4/SX4qKMMzJahKgxp8v+6OGaujKYLFsKQBjIvIrANZAfK2ZKPwiwDdRT8zHCqPBrLVEQP0as0gnhYjVHEPNLmYKZBKgGzEYE0NtrgaUZTEJ0DHsa3YKjPeUif6cARhJmgXkILXPMoqA2OwjYHX/bNvHVZHChvoCBlmTdari93AyRcu7rsg3OIhZB6ijqiXV78P3usckwDd4Nr6OGSlAA6CxBJgCtFRs9jUiK4XyDFPuz8Y0Oy7IZl2N1FChKEZ+9TSNx/BSgFmGPzqu5/x0rv18/v5P/xsEXX/SvBMGbgAAAABJRU5ErkJggg==","ids":[31,91,78,67,95,16]},{"n":36,"label":"浪者迷迭香","for":"流浪者","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABF0lEQVRIieWVMQrCQBBFcyuLvYOSG9il08bCSsEDWAmprARByAWEdKksLcRGMKCNjZ2VwspfMmGyJDqJm8rik2GT+W8zmcl6WmuvTXn/A/CV0lxOAb5SerXd6ePtboRYChEDhtOlMYYQOwf0OgNjDCF2Dpj0FwU5B0TzWCfrvbk6A1DHhONNDoAACLozUUfVMo6yGOtUqm+gUnMkkWlimZ/iq4kB4SKQCEAGvO5kfkkf+Ro99+nDVwIoKcxAMOYCjJepFoBemRIJBOPz61kw5s/VBmCgSGSajg6Fe40B3DxgO0W5KLY3IAYgmXdHUAHgEDGAz0EZiAPsWWg8yQED8Q6TTLP4X+RnIJL04BEBtAVyfqL9otYBb7HFRCqY2eolAAAAAElFTkSuQmCC","ids":[115,49,85,103,89,27,44,28,35,36,113,106,74,55,77]},{"n":37,"label":"皇柠香浴盐","for":"战争俘虏","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABBElEQVRIie2UvQ2DMBCF2ctTMAIbpEvHDNQpmIABUrlFacgANEyQPtVFD+lFF4PPJglFpCA9YX7ufXfnn0JEij1V/AHyMy0qnROtrwJK5+RYVdJ7PwvjXEh25r33wgvj3EqyMu/a9gmYxnEeN3WdVYlpTmOYwlC3CN8gvLcgyZ7zIgSiOWVVEs0cgun9cnuBsAr+MxzOZiWrALYFgaH5dLouIBxnA5h9mDXNcdfzYy1dc9UQQpDOGM98h5jYqloAuFqYWaeqCdsFQ5pTmwAawom0lKwgnAMNSYE2TTIDciHWXohuNAb2Qbu03tpo4SHXKJA21j3ffFSsgcqIUvFJwKfaHfAAbPWOm+PYkj4AAAAASUVORK5CYII=","ids":[92,108,73,26,104,19,12,82,23]},{"n":38,"label":"幻梦香薰","for":"异教徒","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABTElEQVRIic2VMW6DMBiFuUaVM3ACxp4gY3MK5hwgU4ccIFJVZWPs0q5tpyytlIUxWybULUMmR8/KQw8XbBNACtKTLNu87/9//4bEGJNMqeQuAPMsM6pRAfMsM5+L1OxfciuM+0CizE+/rzUA4z4Qr3n1dqijPx23VswCazEQL6BcfVujr6fCmkIYYw5rNwF4kEX6bM3eHzfmvPurRSDWodDBt5YF0alJcYVxbj1bWXHel82/kmhUy4dlA0JjCGtutm2QBsDdxDkX0LUvCEC9NQOmz/JQnNMM8K4XoBCa8zx+8o+GMAdxb5d5K4D1hDm7xoWwfQlh1tFtCgCfs7SnSksX3aaaBUzw0IyGiFjPwxd9503WW1xJKSgFhG5zJ4DdUnkAoeiD3yKYuQCa+zonCqClKlsAgz/XmkXpAGKjDwIUohrtj6aQyf7JQ3UBIthU6NE4DhUAAAAASUVORK5CYII=","ids":[69,93,30,51,52,99,54,39,37,62,96]},{"n":39,"label":"山野甘菊","for":"半兽人","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABcElEQVRIibWVMU4DMRBF9zTbIHEAUtEgWkSL0lDT5QwuIlHkAjSpuAHQUGxNS0mZMkpD7ehb/tFfr3fGRKIY2WuP/5sZ2+suxtj9p3XW5N1iEf8qiDW6znRcrS9Hzi3i71+3ybjOdH55uz4LoOvM6OHcmgXXQPzhqW8DwFkhFogZlwGZEW1er04QCzQXfRXASS7aZEgN5EU/AWByeL44OTHaEqRinJ/bq4n47247gsQ8F5Z9GodREIaSsG0GHD4eR1mEZZ/G4s99MnxD0BOvAiCgWYQsjjGYAihOMzMgZP+5SkJoNSsaYADoHhDWBIAgxGHoszQEcA9qp62WxQTAzQQAfbSsPcfKA8ATZgIYPSL+3t6kvsKYEQFanvLouoASEjKIrZaNN9jNQCEQh1FcMyk3nOVB626y3t7ycgWBIHqI49sqj/mzK0/VUCmX1t+9aB5kyBdPjeWx3gwXECvvrB5P70FqAsxBW167swGEeD5HNtz2M171ZtoAAAAASUVORK5CYII=","ids":[68,118,88,120,111,97,58,75,84,42,24,18,72]}],"faces":"heads.webp?v=dawn-411","wrap":"<style>\n*{box-sizing:border-box}\n[hidden]{display:none!important}\nbutton{all:unset;display:inline-flex;box-sizing:border-box;justify-content:center;align-items:center;min-height:40px;min-width:40px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}\nbutton:focus-visible{outline:2px solid #ffe3a8;outline-offset:-3px}\narticle{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#111d23}\n#viewport{position:absolute;inset:max(env(safe-area-inset-top),var(--outer-top,0px)) max(env(safe-area-inset-right),var(--outer-right,0px)) max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) max(env(safe-area-inset-left),var(--outer-left,0px));overflow:hidden}\niframe{position:absolute;inset:0;height:100%;width:100%;border:0;display:block;outline:0;background:#142323}\n#from{position:absolute;z-index:3;top:50%;left:0;transform:translateY(-50%);height:56px;width:44px;border-radius:0 28px 28px 0;justify-content:flex-start;opacity:.96;transition:opacity .25s}\n#from svg{display:block;width:29px;height:44px;padding:11px 5px 11px 3px;border:1px solid #f7e2b547;border-left:0;border-radius:0 22px 22px 0;background:#14272cc4;box-shadow:0 2px 10px #0916192b;stroke:#fff3d5;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n#waiting[hidden]~#from{opacity:.33;transition:opacity .62s 1.85s}\n#waiting[hidden]~#from:is(:active,:focus-visible){opacity:1;transition:opacity .12s}\n@media(hover:hover){#waiting[hidden]~#from:hover{opacity:1;transition:opacity .12s}}\n#waiting{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;background:radial-gradient(ellipse 45% 85% at 50% 38%,#344f54,#0c1e2c),#142b3a;font:14px/1.75 system-ui;color:#e6e0d2;z-index:2}\n#crest{box-shadow:0 9px 30px #071a286c,0 0 0 5px #f2d49b12;border:1px solid #e9c17cca;border-radius:50%;background:#304c58;overflow:hidden;margin-bottom:16px}\n.folioFace{position:relative;display:block;width:96px;height:96px;background-size:1000% 1000%}\n#waitingName{font:600 25px/1.5 \"Songti SC\",serif;letter-spacing:.1em;margin-bottom:6px;color:#fbdfab}\n#hint{opacity:.85;font-size:13px;max-width:calc(100% - 94px)}\n#retry{margin-top:11px;padding:0 16px;border:1px solid #efdbad6b;border-radius:24px}\n#sweep{margin-top:21px;width:120px;height:2px;overflow:hidden;border-radius:4px;background:#d8e2d11f}\n#sweep:after{display:block;width:72px;height:100%;content:\"\";background:linear-gradient(90deg,transparent,#f5d692,transparent);animation:travelling 1.5s ease-in-out infinite alternate}\n@keyframes travelling{0%{transform:translateX(-40%)}100%{transform:translateX(117%)}}\n@media(max-height:350px){.folioFace{height:64px;width:64px}#crest{margin-bottom:8px}#sweep{margin-top:10px}}\n@media(prefers-reduced-motion:reduce){#sweep:after{animation:none;margin:auto}#from{transition:none!important}}\n</style>\n<article><div id=\"viewport\"><div id=\"waiting\" role=\"status\" aria-live=\"polite\"><div id=\"crest\" aria-hidden=\"true\"></div><b id=\"waitingName\"></b><span id=\"hint\"></span><span id=\"sweep\"></span><button id=\"retry\" hidden>重试</button></div><button id=\"from\" aria-label=\"返回上一页\" title=\"返回上一页\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button></div></article>\n"};
+const STAR_EDITION={"build":"web","native":{"111":"天凌-互动立绘.html","112":"白小泽-互动立绘.html","115":"凯洛尔-互动立绘.html","120":"死神-互动立绘.html","122":"萨提尔-互动立绘.html","125":"幸央-互动立绘.html","201":"农夫-互动立绘.html","202":"欧卡涅-互动立绘.html","42":"摩摩奇-互动立绘.html","44":"诺本-互动立绘.html","50":"火焰领主-互动立绘.html","63":"龙崎-互动立绘.html","68":"岚崖-互动立绘.html","85":"虎彻-互动立绘.html","88":"柯鲁-互动立绘.html","92":"莱恩索尔-互动立绘.html","97":"戮路库-猎阳-互动立绘_副本.html","98":"寒冰领主-互动立绘.html","model":"戮路库-猎阳.html","pair":"摸头互动-柯鲁与戮路库.html","sun":"戮路库-猎阳-互动立绘.html"},"rev":{"111":"b640913a285f6a62","112":"31d8b9214467f78a","115":"02ad0fdd61b3b4e6","120":"63178223ef3f1ba6","122":"7dc29a46f837143c","125":"b8c462eaf09b4d81","201":"463034906a06f2be","202":"5cdecefb8d4e1fdd","42":"4f85c1d8004a62f4","44":"c5db2c22fd110731","50":"88157008e43d1ebd","63":"11eae2fae4c99d80","68":"f6d5dc0c240ae3c8","85":"06c32213cddf5937","88":"d80060de8d06e9f1","92":"e1ae4e9d2c6ab012","97":"9710a1306b614e43","98":"dbb5f460db43bfe2","model":"d4c64ab6e12ed72c","pair":"0ef14b09e814058f","sun":"bdb6ee72eb5e5eb8"},"heads":{"f1":0,"f2":1,"f3":2,"f4":3,"f5":4,"f6":5,"f7":6,"f8":7,"f9":8,"f10":9,"f11":10,"f12":11,"f13":12,"f14":13,"f15":14,"f16":15,"f17":16,"f18":17,"f19":18,"f20":19,"f21":20,"f22":21,"f23":22,"f24":23,"f25":24,"f26":25,"f27":26,"f28":27,"f29":28,"f30":29,"f31":30,"f32":31,"f33":32,"f34":33,"f35":34,"f36":35,"f37":36,"f38":37,"f39":38,"f40":39,"f41":40,"f42":41,"f43":42,"f44":43,"f45":44,"f46":45,"f47":46,"f48":47,"f49":48,"f50":49,"f51":50,"f52":51,"f53":52,"f54":53,"f55":54,"f56":55,"f57":56,"f58":57,"f59":58,"f60":59,"f61":60,"f62":61,"f63":62,"f64":63,"f65":64,"f66":65,"f67":66,"f68":67,"f69":68,"f70":69,"f71":70,"f72":71,"f73":72,"f74":73,"f75":74,"f76":75,"f77":76,"f78":77,"f79":78,"f80":79,"f81":80,"f82":81,"f83":82,"f84":83,"f85":84,"f86":85,"f87":86,"f88":87,"f89":88,"f90":89,"f91":90,"f94":91,"f95":92},"salts":[{"n":35,"label":"荒域桃香","for":"边境之民","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABTklEQVRIie2VPU7DQBCFfRlKTuCSE7jkFjkFTTgB4gQpaZI6VGmc0iUcIKJ3NWhW+0Uvk3FioVAgUTx5La/fN39eN2bW/Kaaf4DdokRd21qmm/Sga1vrFxs7vH0U+Xr98Fo0Bzor8n6xseHpvQiQa9x9ncj3RchFY4/SX4qKMMzJahKgxp8v+6OGaujKYLFsKQBjIvIrANZAfK2ZKPwiwDdRT8zHCqPBrLVEQP0as0gnhYjVHEPNLmYKZBKgGzEYE0NtrgaUZTEJ0DHsa3YKjPeUif6cARhJmgXkILXPMoqA2OwjYHX/bNvHVZHChvoCBlmTdari93AyRcu7rsg3OIhZB6ijqiXV78P3usckwDd4Nr6OGSlAA6CxBJgCtFRs9jUiK4XyDFPuz8Y0Oy7IZl2N1FChKEZ+9TSNx/BSgFmGPzqu5/x0rv18/v5P/xsEXX/SvBMGbgAAAABJRU5ErkJggg==","ids":[31,91,78,67,95,16]},{"n":36,"label":"浪者迷迭香","for":"流浪者","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABF0lEQVRIieWVMQrCQBBFcyuLvYOSG9il08bCSsEDWAmprARByAWEdKksLcRGMKCNjZ2VwspfMmGyJDqJm8rik2GT+W8zmcl6WmuvTXn/A/CV0lxOAb5SerXd6ePtboRYChEDhtOlMYYQOwf0OgNjDCF2Dpj0FwU5B0TzWCfrvbk6A1DHhONNDoAACLozUUfVMo6yGOtUqm+gUnMkkWlimZ/iq4kB4SKQCEAGvO5kfkkf+Ro99+nDVwIoKcxAMOYCjJepFoBemRIJBOPz61kw5s/VBmCgSGSajg6Fe40B3DxgO0W5KLY3IAYgmXdHUAHgEDGAz0EZiAPsWWg8yQED8Q6TTLP4X+RnIJL04BEBtAVyfqL9otYBb7HFRCqY2eolAAAAAElFTkSuQmCC","ids":[115,49,85,103,89,27,44,28,35,36,113,106,74,55,77]},{"n":37,"label":"皇柠香浴盐","for":"战争俘虏","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABBElEQVRIie2UvQ2DMBCF2ctTMAIbpEvHDNQpmIABUrlFacgANEyQPtVFD+lFF4PPJglFpCA9YX7ufXfnn0JEij1V/AHyMy0qnROtrwJK5+RYVdJ7PwvjXEh25r33wgvj3EqyMu/a9gmYxnEeN3WdVYlpTmOYwlC3CN8gvLcgyZ7zIgSiOWVVEs0cgun9cnuBsAr+MxzOZiWrALYFgaH5dLouIBxnA5h9mDXNcdfzYy1dc9UQQpDOGM98h5jYqloAuFqYWaeqCdsFQ5pTmwAawom0lKwgnAMNSYE2TTIDciHWXohuNAb2Qbu03tpo4SHXKJA21j3ffFSsgcqIUvFJwKfaHfAAbPWOm+PYkj4AAAAASUVORK5CYII=","ids":[92,108,73,26,104,19,12,82,23]},{"n":38,"label":"幻梦香薰","for":"异教徒","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABTElEQVRIic2VMW6DMBiFuUaVM3ACxp4gY3MK5hwgU4ccIFJVZWPs0q5tpyytlIUxWybULUMmR8/KQw8XbBNACtKTLNu87/9//4bEGJNMqeQuAPMsM6pRAfMsM5+L1OxfciuM+0CizE+/rzUA4z4Qr3n1dqijPx23VswCazEQL6BcfVujr6fCmkIYYw5rNwF4kEX6bM3eHzfmvPurRSDWodDBt5YF0alJcYVxbj1bWXHel82/kmhUy4dlA0JjCGtutm2QBsDdxDkX0LUvCEC9NQOmz/JQnNMM8K4XoBCa8zx+8o+GMAdxb5d5K4D1hDm7xoWwfQlh1tFtCgCfs7SnSksX3aaaBUzw0IyGiFjPwxd9503WW1xJKSgFhG5zJ4DdUnkAoeiD3yKYuQCa+zonCqClKlsAgz/XmkXpAGKjDwIUohrtj6aQyf7JQ3UBIthU6NE4DhUAAAAASUVORK5CYII=","ids":[69,93,30,51,52,99,54,39,37,62,96]},{"n":39,"label":"山野甘菊","for":"半兽人","icon":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABcElEQVRIibWVMU4DMRBF9zTbIHEAUtEgWkSL0lDT5QwuIlHkAjSpuAHQUGxNS0mZMkpD7ehb/tFfr3fGRKIY2WuP/5sZ2+suxtj9p3XW5N1iEf8qiDW6znRcrS9Hzi3i71+3ybjOdH55uz4LoOvM6OHcmgXXQPzhqW8DwFkhFogZlwGZEW1er04QCzQXfRXASS7aZEgN5EU/AWByeL44OTHaEqRinJ/bq4n47247gsQ8F5Z9GodREIaSsG0GHD4eR1mEZZ/G4s99MnxD0BOvAiCgWYQsjjGYAihOMzMgZP+5SkJoNSsaYADoHhDWBIAgxGHoszQEcA9qp62WxQTAzQQAfbSsPcfKA8ATZgIYPSL+3t6kvsKYEQFanvLouoASEjKIrZaNN9jNQCEQh1FcMyk3nOVB626y3t7ycgWBIHqI49sqj/mzK0/VUCmX1t+9aB5kyBdPjeWx3gwXECvvrB5P70FqAsxBW167swGEeD5HNtz2M171ZtoAAAAASUVORK5CYII=","ids":[68,118,88,120,111,97,58,75,84,42,24,18,72]}],"faces":"heads.webp?v=academy-412","wrap":"<style>\n*{box-sizing:border-box}\n[hidden]{display:none!important}\nbutton{all:unset;display:inline-flex;box-sizing:border-box;justify-content:center;align-items:center;min-height:40px;min-width:40px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}\nbutton:focus-visible{outline:2px solid #ffe3a8;outline-offset:-3px}\narticle{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#111d23}\n#viewport{position:absolute;inset:max(env(safe-area-inset-top),var(--outer-top,0px)) max(env(safe-area-inset-right),var(--outer-right,0px)) max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) max(env(safe-area-inset-left),var(--outer-left,0px));overflow:hidden}\niframe{position:absolute;inset:0;height:100%;width:100%;border:0;display:block;outline:0;background:#142323}\n#from{position:absolute;z-index:3;top:50%;left:0;transform:translateY(-50%);height:56px;width:44px;border-radius:0 28px 28px 0;justify-content:flex-start;opacity:.96;transition:opacity .25s}\n#from svg{display:block;width:29px;height:44px;padding:11px 5px 11px 3px;border:1px solid #f7e2b547;border-left:0;border-radius:0 22px 22px 0;background:#14272cc4;box-shadow:0 2px 10px #0916192b;stroke:#fff3d5;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n#waiting[hidden]~#from{opacity:.33;transition:opacity .62s 1.85s}\n#waiting[hidden]~#from:is(:active,:focus-visible){opacity:1;transition:opacity .12s}\n@media(hover:hover){#waiting[hidden]~#from:hover{opacity:1;transition:opacity .12s}}\n#waiting{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;background:radial-gradient(ellipse 45% 85% at 50% 38%,#344f54,#0c1e2c),#142b3a;font:14px/1.75 system-ui;color:#e6e0d2;z-index:2}\n#crest{box-shadow:0 9px 30px #071a286c,0 0 0 5px #f2d49b12;border:1px solid #e9c17cca;border-radius:50%;background:#304c58;overflow:hidden;margin-bottom:16px}\n.folioFace{position:relative;display:block;width:96px;height:96px;background-size:1000% 1000%}\n#waitingName{font:600 25px/1.5 \"Songti SC\",serif;letter-spacing:.1em;margin-bottom:6px;color:#fbdfab}\n#hint{opacity:.85;font-size:13px;max-width:calc(100% - 94px)}\n#retry{margin-top:11px;padding:0 16px;border:1px solid #efdbad6b;border-radius:24px}\n#sweep{margin-top:21px;width:120px;height:2px;overflow:hidden;border-radius:4px;background:#d8e2d11f}\n#sweep:after{display:block;width:72px;height:100%;content:\"\";background:linear-gradient(90deg,transparent,#f5d692,transparent);animation:travelling 1.5s ease-in-out infinite alternate}\n@keyframes travelling{0%{transform:translateX(-40%)}100%{transform:translateX(117%)}}\n@media(max-height:350px){.folioFace{height:64px;width:64px}#crest{margin-bottom:8px}#sweep{margin-top:10px}}\n@media(prefers-reduced-motion:reduce){#sweep:after{animation:none;margin:auto}#from{transition:none!important}}\n</style>\n<article><div id=\"viewport\"><div id=\"waiting\" role=\"status\" aria-live=\"polite\"><div id=\"crest\" aria-hidden=\"true\"></div><b id=\"waitingName\"></b><span id=\"hint\"></span><span id=\"sweep\"></span><button id=\"retry\" hidden>重试</button></div><button id=\"from\" aria-label=\"返回上一页\" title=\"返回上一页\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button></div></article>\n"};
 ;
-const STAR_BOOK={"width":2048,"height":2336,"tex":{"f43":[3,3,192,384],"f1":[201,3,96,384],"f2":[303,3,96,384],"f3":[405,3,96,384],"f4":[507,3,96,384],"f5":[609,3,96,384],"f6":[711,3,96,384],"f7":[813,3,96,384],"f8":[915,3,96,384],"f9":[1017,3,96,384],"f10":[1119,3,96,384],"f11":[1221,3,96,384],"f12":[1323,3,96,384],"f13":[1425,3,96,384],"f14":[1527,3,96,384],"f15":[1629,3,96,384],"f16":[1731,3,96,384],"f17":[1833,3,96,384],"f18":[1935,3,96,384],"f19":[3,393,96,384],"f20":[105,393,96,384],"f21":[207,393,96,384],"f22":[309,393,96,384],"f23":[411,393,96,384],"f24":[513,393,96,384],"f25":[615,393,96,384],"f26":[717,393,96,384],"f27":[819,393,96,384],"f28":[921,393,96,384],"f29":[1023,393,96,384],"f30":[1125,393,96,384],"f31":[1227,393,96,384],"f32":[1329,393,96,384],"f33":[1431,393,96,384],"f34":[1533,393,96,384],"f35":[1635,393,96,384],"f36":[1737,393,96,384],"f37":[1839,393,96,384],"f38":[1941,393,96,384],"f39":[3,783,96,384],"f40":[105,783,96,384],"f41":[207,783,96,384],"f42":[309,783,96,384],"f44":[411,783,96,384],"f45":[513,783,96,384],"f46":[615,783,96,384],"f47":[717,783,96,384],"f48":[819,783,96,384],"f49":[921,783,96,384],"f50":[1023,783,96,384],"f51":[1125,783,96,384],"f52":[1227,783,96,384],"f53":[1329,783,96,384],"f54":[1431,783,96,384],"f55":[1533,783,96,384],"f56":[1635,783,96,384],"f57":[1737,783,96,384],"f58":[1839,783,96,384],"f59":[1941,783,96,384],"f60":[3,1173,96,384],"f61":[105,1173,96,384],"f62":[207,1173,96,384],"f63":[309,1173,96,384],"f64":[411,1173,96,384],"f65":[513,1173,96,384],"f66":[615,1173,96,384],"f67":[717,1173,96,384],"f68":[819,1173,96,384],"f69":[921,1173,96,384],"f70":[1023,1173,96,384],"f71":[1125,1173,96,384],"f72":[1227,1173,96,384],"f73":[1329,1173,96,384],"f74":[1431,1173,96,384],"f75":[1533,1173,96,384],"f76":[1635,1173,96,384],"f77":[1737,1173,96,384],"f78":[1839,1173,96,384],"f79":[1941,1173,96,384],"f80":[3,1563,96,384],"f81":[105,1563,96,384],"f82":[207,1563,96,384],"f83":[309,1563,96,384],"f84":[411,1563,96,384],"f85":[513,1563,96,384],"f86":[615,1563,96,384],"f87":[717,1563,96,384],"f88":[819,1563,96,384],"f89":[921,1563,96,384],"f90":[1023,1563,96,384],"f91":[1125,1563,96,384],"f92":[1227,1563,96,384],"f93":[1329,1563,96,384],"f94":[1431,1563,96,384],"f95":[1533,1563,96,384],"meadow":[1635,1563,192,192],"large":[1833,1563,160,192],"pine":[3,1953,96,192],"oak":[105,1953,160,160],"slim":[271,1953,96,160],"round":[373,1953,96,128],"poplar":[475,1953,32,128],"short":[513,1953,96,96],"orb":[615,1953,96,96],"aos":[717,1953,96,96],"haze":[819,1953,96,96],"elm":[921,1953,64,64],"window2":[991,1953,64,64],"shelf":[1061,1953,32,64],"rock":[1099,1953,32,32],"stone":[1137,1953,32,32],"flowers":[1175,1953,32,32],"blue":[1213,1953,32,32],"shrub":[1251,1953,32,32],"fern0":[1289,1953,32,32],"fern1":[1327,1953,32,32],"leaf":[1365,1953,32,32],"cherry":[1403,1953,32,32],"blossom":[1441,1953,32,32],"lichen":[1479,1953,32,32],"pebble":[1517,1953,32,32],"weed":[1555,1953,32,32],"dirt":[1593,1953,32,32],"boards":[1631,1953,32,32],"logs":[1669,1953,32,32],"cliff":[1707,1953,32,32],"bank":[1745,1953,32,32],"grass":[1783,1953,32,32],"whitebell":[1821,1953,32,32],"peach":[1859,1953,32,32],"stem":[1897,1953,32,32],"scrub":[1935,1953,32,32],"slab":[1973,1953,32,32],"rocky":[2011,1953,32,32],"firepit":[3,2151,32,32],"stack":[41,2151,32,32],"cut":[79,2151,32,32],"lotus":[117,2151,32,32],"stump":[155,2151,32,32],"wall":[193,2151,32,32],"cap":[231,2151,32,32],"tile":[269,2151,32,32],"eave":[307,2151,32,32],"timber":[345,2151,32,32],"clay":[383,2151,32,32],"straw":[421,2151,32,32],"hatch":[459,2151,32,32],"drape":[497,2151,32,32],"sill":[535,2151,32,32],"jar":[573,2151,32,32],"bucket":[611,2151,32,32],"ring":[649,2151,32,32],"flags":[687,2151,32,32],"pail":[725,2151,32,32],"openbin":[763,2151,32,32],"boxfull":[801,2151,32,32],"keg":[839,2151,32,32],"barrel":[877,2151,32,32],"daffodil":[915,2151,32,32],"fungus":[953,2151,32,32],"bud":[991,2151,32,32],"vase":[1029,2151,32,32],"box":[1067,2151,32,32],"basket":[1105,2151,32,32],"wood":[1143,2151,32,32],"plank":[1181,2151,32,32],"case":[1219,2151,32,32],"sack":[1257,2151,32,32],"pumpkin":[1295,2151,32,32],"berry":[1333,2151,32,32],"boulder":[1371,2151,32,32],"trail":[1409,2151,32,32],"small":[1447,2151,32,32],"corn":[1485,2151,32,32],"baby":[1523,2151,32,32],"redbud":[1561,2151,32,32],"paper":[1599,2151,24,32],"chair":[1629,2151,17,17],"daisy":[1652,2151,16,16],"heart":[1674,2151,13,12],"tea":[1693,2151,12,12],"white":[1711,2151,8,8],"onyx":[8,2200,128,128],"chalk":[152,2200,128,128],"seaMarble":[296,2200,128,128],"tessera":[440,2200,128,128],"rosette":[584,2200,128,128],"ribbon":[728,2200,128,128],"poolTile":[872,2200,128,128],"nightInlay":[1016,2200,128,128],"woven":[1160,2200,128,128],"homePhoto0":[1312,2204,168,112],"homePhoto1":[1492,2204,168,112],"homePhoto2":[1672,2204,168,112],"homePhoto3":[1852,2204,168,112]},"roster":[{"id":68,"name":"岚崖","job":"游侠","default":"grove","looks":{"plain":{"key":"f1","name":"岚崖","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"grove":{"key":"f2","name":"岚崖-森栖","feet":[1,3,1,1,3,1,3,1,3,4,2,4,4,2,4,4,2,4,3,1,3,1,3,1]}}},{"id":118,"name":"亚雷","job":"圣骑士","default":"main","looks":{"main":{"key":"f3","name":"亚雷-祈愿","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":114,"name":"尼德霍格","job":"咏唱者","default":"main","looks":{"main":{"key":"f4","name":"尼德霍格","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":115,"name":"凯洛尔","job":"剑帝","default":"emperor","looks":{"plain":{"key":"f5","name":"凯洛尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"emperor":{"key":"f6","name":"凯洛尔-幻帝","feet":[1,2,1,1,2,1,2,1,1,2,1,2,2,1,2,2,1,2,1,1,1,1,2,1]}}},{"id":88,"name":"柯鲁","job":"盗贼","default":"plain","looks":{"plain":{"key":"f7","name":"柯鲁","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"river":{"key":"f8","name":"柯鲁-逐流","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":120,"name":"死神","job":"杀手","default":"plain","looks":{"plain":{"key":"f9","name":"死神","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":123,"name":"鬼雀","job":"盗贼","default":"main","looks":{"main":{"key":"f10","name":"鬼雀","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":31,"name":"雪鹰","job":"长枪斗士","default":"main","looks":{"main":{"key":"f11","name":"雪鹰-沐夏","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":111,"name":"天凌","job":"杀手","default":"swim","looks":{"plain":{"key":"f12","name":"天凌","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"swim":{"key":"f13","name":"天凌-畅游","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"snow":{"key":"f14","name":"天凌-踏雪","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":97,"name":"戮路库","job":"拳斗士","default":"sun","looks":{"sun":{"key":"f15","name":"戮路库-猎阳","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"plain":{"key":"f16","name":"戮路库","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":98,"name":"寒冰领主","job":"破坏者","default":"frost","looks":{"plain":{"key":"f17","name":"寒冰领主","feet":[0,1,0,0,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"ark":{"key":"f18","name":"寒冰领主-方舟","feet":[0,1,0,0,1,0,2,1,2,1,1,1,1,1,1,1,1,1,2,1,2,0,1,0]},"cycle":{"key":"f19","name":"寒冰领主-更迭","feet":[1,2,1,1,2,1,2,1,2,1,1,1,1,1,1,1,1,1,2,1,2,1,2,1]},"frost":{"key":"f20","name":"寒冰领主-遗霜","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":50,"name":"火焰领主","job":"黑炎魔龙","default":"prism","looks":{"plain":{"key":"f21","name":"火焰领主","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,0,2,0,1,0]},"dawn":{"key":"f22","name":"火焰领主-破晓","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,0,0,0,0,1,0]},"prism":{"key":"f23","name":"火焰领主-逝彩","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":126,"name":"鹰翼","job":"双剑士","default":"main","looks":{"main":{"key":"f24","name":"鹰翼","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":25,"name":"优利","job":"守护者","default":"main","looks":{"main":{"key":"f25","name":"优利-游羽","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":92,"name":"莱恩索尔","job":"巨剑士","default":"grace","looks":{"plain":{"key":"f26","name":"莱恩索尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"grace":{"key":"f27","name":"莱恩索尔-倾姿","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":58,"name":"雷多","job":"巨剑士","default":"main","looks":{"main":{"key":"f28","name":"雷多-纨绔","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":75,"name":"驱契","job":"游侠","default":"main","looks":{"main":{"key":"f29","name":"驱契","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":49,"name":"武轩","job":"武道家","default":"main","looks":{"main":{"key":"f30","name":"武轩-芽吹","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":108,"name":"托卡","job":"守护者","default":"main","looks":{"main":{"key":"f31","name":"托卡","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":63,"name":"龙崎","job":"双剑士","default":"royal","looks":{"plain":{"key":"f32","name":"龙崎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"royal":{"key":"f33","name":"龙崎-御行","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":84,"name":"自恧","job":"杀手","default":"main","looks":{"main":{"key":"f34","name":"自恧-浊夜","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":85,"name":"虎彻","job":"剑斗士","default":"grand","looks":{"plain":{"key":"f35","name":"虎彻","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"grand":{"key":"f36","name":"虎彻-华章","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":80,"name":"斐迪南","job":"剑斗士","default":"main","looks":{"main":{"key":"f37","name":"斐迪南","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":91,"name":"狄拉克","job":"守护者","default":"main","looks":{"main":{"key":"f38","name":"狄拉克","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":73,"name":"拉结尔","job":"圣骑士","default":"main","looks":{"main":{"key":"f39","name":"拉结尔-沧霁","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":121,"name":"爱臣","job":"圣骑士","default":"main","looks":{"main":{"key":"f40","name":"爱臣","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":105,"name":"浮生","job":"武士","default":"main","looks":{"main":{"key":"f41","name":"浮生-浪际","feet":[0,1,0,0,1,0,0,0,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,0]}}},{"id":69,"name":"巴迪亚","job":"杀手","default":"main","looks":{"main":{"key":"f42","name":"巴迪亚","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":122,"name":"萨提尔","job":"弯刀手","default":"plain","looks":{"plain":{"key":"f43","name":"萨提尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":93,"name":"蜡炬","job":"破坏者","default":"main","looks":{"main":{"key":"f44","name":"蜡炬","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":103,"name":"阿海","job":"弯刀手","default":"main","looks":{"main":{"key":"f45","name":"阿海-欢渡","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":89,"name":"飞流","job":"盗贼","default":"main","looks":{"main":{"key":"f46","name":"飞流","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":125,"name":"幸央","job":"狂战士","default":"plain","looks":{"plain":{"key":"f47","name":"幸央","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":27,"name":"隐鳞王","job":"游侠","default":"main","looks":{"main":{"key":"f48","name":"隐鳞王-溯汐","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":112,"name":"白小泽","job":"长枪斗士","default":"plain","looks":{"plain":{"key":"f49","name":"白小泽","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"spirit":{"key":"f50","name":"白小泽-灵依","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":26,"name":"泰赫","job":"剑斗士","default":"main","looks":{"main":{"key":"f51","name":"泰赫-从戎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":30,"name":"巴依布","job":"盗贼","default":"main","looks":{"main":{"key":"f52","name":"巴依布","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":42,"name":"摩摩奇","job":"武道家","default":"seal","looks":{"plain":{"key":"f53","name":"摩摩奇","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"seal":{"key":"f54","name":"摩摩奇-迦印","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":51,"name":"沙银","job":"杀手","default":"main","looks":{"main":{"key":"f55","name":"沙银","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":52,"name":"苍岚","job":"双剑士","default":"main","looks":{"main":{"key":"f56","name":"苍岚","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":44,"name":"诺本","job":"拳斗士","default":"plain","looks":{"plain":{"key":"f57","name":"诺本","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":24,"name":"尼奇","job":"狂战士","default":"main","looks":{"main":{"key":"f58","name":"尼奇-燎烈","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":104,"name":"烈德","job":"狂战士","default":"main","looks":{"main":{"key":"f59","name":"烈德-耀光","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":99,"name":"黑兔","job":"咏唱者","default":"main","looks":{"main":{"key":"f60","name":"黑兔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":102,"name":"琉歌","job":"咏唱者","default":"main","looks":{"main":{"key":"f61","name":"琉歌","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":78,"name":"罗奎耳","job":"咏唱者","default":"main","looks":{"main":{"key":"f62","name":"罗奎耳","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":54,"name":"东","job":"长枪斗士","default":"main","looks":{"main":{"key":"f63","name":"东-南风","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":67,"name":"阿刻","job":"杀手","default":"main","looks":{"main":{"key":"f64","name":"阿刻","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":39,"name":"巴洛斯特","job":"拳斗士","default":"main","looks":{"main":{"key":"f65","name":"巴洛斯特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":37,"name":"斯卡雷特","job":"咏唱者","default":"main","looks":{"main":{"key":"f66","name":"斯卡雷特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":18,"name":"迷鼠","job":"游侠","default":"main","looks":{"main":{"key":"f67","name":"迷鼠","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":28,"name":"洛兹","job":"拳斗士","default":"main","looks":{"main":{"key":"f68","name":"洛兹","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":35,"name":"夏天狼","job":"双剑士","default":"main","looks":{"main":{"key":"f69","name":"夏天狼","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":19,"name":"萨岚","job":"拳斗士","default":"main","looks":{"main":{"key":"f70","name":"萨岚-黑兽","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":90,"name":"埃尔冯斯","job":"破坏者","default":"main","looks":{"main":{"key":"f71","name":"埃尔冯斯","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":12,"name":"布雷克","job":"剑斗士","default":"main","looks":{"main":{"key":"f72","name":"布雷克-待夜","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":72,"name":"托雷伽斯","job":"拳斗士","default":"main","looks":{"main":{"key":"f73","name":"托雷伽斯-枫语","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":36,"name":"林水杉","job":"拳斗士","default":"main","looks":{"main":{"key":"f74","name":"林水杉-华浪","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":62,"name":"夜澄枫","job":"杀手","default":"main","looks":{"main":{"key":"f75","name":"夜澄枫","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":82,"name":"西泽尔","job":"双剑士","default":"main","looks":{"main":{"key":"f76","name":"西泽尔","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":95,"name":"象牙","job":"武道家","default":"main","looks":{"main":{"key":"f77","name":"象牙","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":96,"name":"安东尼","job":"双剑士","default":"main","looks":{"main":{"key":"f78","name":"安东尼-翠翎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":113,"name":"卡斯托尔","job":"巨剑士","default":"main","looks":{"main":{"key":"f79","name":"卡斯托尔-白皇","feet":[0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":119,"name":"波吕克斯","job":"弯刀手","default":"main","looks":{"main":{"key":"f80","name":"波吕克斯-裂闪","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":65,"name":"净流","job":"游侠","default":"main","looks":{"main":{"key":"f81","name":"净流","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":16,"name":"岩鹫","job":"拳斗士","default":"main","looks":{"main":{"key":"f82","name":"岩鹫-赤砂","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":106,"name":"库洛希","job":"双剑士","default":"main","looks":{"main":{"key":"f83","name":"库洛希","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":74,"name":"布渝","job":"弯刀手","default":"main","looks":{"main":{"key":"f84","name":"布渝","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":43,"name":"穆","job":"盗贼","default":"main","looks":{"main":{"key":"f85","name":"穆","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":55,"name":"狱尊","job":"巨剑士","default":"main","looks":{"main":{"key":"f86","name":"狱尊-豪脉","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":48,"name":"奎鲁特","job":"剑斗士","default":"main","looks":{"main":{"key":"f87","name":"奎鲁特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":77,"name":"炎一郎","job":"巨剑士","default":"main","looks":{"main":{"key":"f88","name":"炎一郎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":110,"name":"白黎","job":"破坏者","default":"main","looks":{"main":{"key":"f89","name":"白黎-星芒","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":23,"name":"沙朗","job":"狂战士","default":"main","looks":{"main":{"key":"f90","name":"沙朗-盛祭","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":117,"name":"猛角","job":"拳斗士","default":"main","looks":{"main":{"key":"f91","name":"猛角","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":-1,"name":"教练","job":"学院教练","default":"main","looks":{"main":{"key":"f92","name":"教练","feet":[0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0]}}},{"id":-2,"name":"主角","job":"学院长","default":"main","looks":{"main":{"key":"f93","name":"主角","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":201,"name":"农夫","job":"南牧场","default":"main","looks":{"main":{"key":"f94","name":"农夫","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":202,"name":"欧卡涅","job":"庄园主人","default":"main","looks":{"main":{"key":"f95","name":"欧卡涅","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}}]},STAR_TEXTURE='star.webp?v=dawn-411',STAR_WEB=true;
+const STAR_BOOK={"width":2048,"height":2800,"tex":{"f43":[3,3,192,384],"f1":[201,3,96,384],"f2":[303,3,96,384],"f3":[405,3,96,384],"f4":[507,3,96,384],"f5":[609,3,96,384],"f6":[711,3,96,384],"f7":[813,3,96,384],"f8":[915,3,96,384],"f9":[1017,3,96,384],"f10":[1119,3,96,384],"f11":[1221,3,96,384],"f12":[1323,3,96,384],"f13":[1425,3,96,384],"f14":[1527,3,96,384],"f15":[1629,3,96,384],"f16":[1731,3,96,384],"f17":[1833,3,96,384],"f18":[1935,3,96,384],"f19":[3,393,96,384],"f20":[105,393,96,384],"f21":[207,393,96,384],"f22":[309,393,96,384],"f23":[411,393,96,384],"f24":[513,393,96,384],"f25":[615,393,96,384],"f26":[717,393,96,384],"f27":[819,393,96,384],"f28":[921,393,96,384],"f29":[1023,393,96,384],"f30":[1125,393,96,384],"f31":[1227,393,96,384],"f32":[1329,393,96,384],"f33":[1431,393,96,384],"f34":[1533,393,96,384],"f35":[1635,393,96,384],"f36":[1737,393,96,384],"f37":[1839,393,96,384],"f38":[1941,393,96,384],"f39":[3,783,96,384],"f40":[105,783,96,384],"f41":[207,783,96,384],"f42":[309,783,96,384],"f44":[411,783,96,384],"f45":[513,783,96,384],"f46":[615,783,96,384],"f47":[717,783,96,384],"f48":[819,783,96,384],"f49":[921,783,96,384],"f50":[1023,783,96,384],"f51":[1125,783,96,384],"f52":[1227,783,96,384],"f53":[1329,783,96,384],"f54":[1431,783,96,384],"f55":[1533,783,96,384],"f56":[1635,783,96,384],"f57":[1737,783,96,384],"f58":[1839,783,96,384],"f59":[1941,783,96,384],"f60":[3,1173,96,384],"f61":[105,1173,96,384],"f62":[207,1173,96,384],"f63":[309,1173,96,384],"f64":[411,1173,96,384],"f65":[513,1173,96,384],"f66":[615,1173,96,384],"f67":[717,1173,96,384],"f68":[819,1173,96,384],"f69":[921,1173,96,384],"f70":[1023,1173,96,384],"f71":[1125,1173,96,384],"f72":[1227,1173,96,384],"f73":[1329,1173,96,384],"f74":[1431,1173,96,384],"f75":[1533,1173,96,384],"f76":[1635,1173,96,384],"f77":[1737,1173,96,384],"f78":[1839,1173,96,384],"f79":[1941,1173,96,384],"f80":[3,1563,96,384],"f81":[105,1563,96,384],"f82":[207,1563,96,384],"f83":[309,1563,96,384],"f84":[411,1563,96,384],"f85":[513,1563,96,384],"f86":[615,1563,96,384],"f87":[717,1563,96,384],"f88":[819,1563,96,384],"f89":[921,1563,96,384],"f90":[1023,1563,96,384],"f91":[1125,1563,96,384],"f92":[1227,1563,96,384],"f93":[1329,1563,96,384],"f94":[1431,1563,96,384],"f95":[1533,1563,96,384],"meadow":[1635,1563,192,192],"large":[1833,1563,160,192],"pine":[3,1953,96,192],"oak":[105,1953,160,160],"slim":[271,1953,96,160],"round":[373,1953,96,128],"poplar":[475,1953,32,128],"short":[513,1953,96,96],"orb":[615,1953,96,96],"aos":[717,1953,96,96],"haze":[819,1953,96,96],"elm":[921,1953,64,64],"window2":[991,1953,64,64],"shelf":[1061,1953,32,64],"rock":[1099,1953,32,32],"stone":[1137,1953,32,32],"flowers":[1175,1953,32,32],"blue":[1213,1953,32,32],"shrub":[1251,1953,32,32],"fern0":[1289,1953,32,32],"fern1":[1327,1953,32,32],"leaf":[1365,1953,32,32],"cherry":[1403,1953,32,32],"blossom":[1441,1953,32,32],"lichen":[1479,1953,32,32],"pebble":[1517,1953,32,32],"weed":[1555,1953,32,32],"dirt":[1593,1953,32,32],"boards":[1631,1953,32,32],"logs":[1669,1953,32,32],"cliff":[1707,1953,32,32],"bank":[1745,1953,32,32],"grass":[1783,1953,32,32],"whitebell":[1821,1953,32,32],"peach":[1859,1953,32,32],"stem":[1897,1953,32,32],"scrub":[1935,1953,32,32],"slab":[1973,1953,32,32],"rocky":[2011,1953,32,32],"firepit":[3,2151,32,32],"stack":[41,2151,32,32],"cut":[79,2151,32,32],"lotus":[117,2151,32,32],"stump":[155,2151,32,32],"wall":[193,2151,32,32],"cap":[231,2151,32,32],"tile":[269,2151,32,32],"eave":[307,2151,32,32],"timber":[345,2151,32,32],"clay":[383,2151,32,32],"straw":[421,2151,32,32],"hatch":[459,2151,32,32],"drape":[497,2151,32,32],"sill":[535,2151,32,32],"jar":[573,2151,32,32],"bucket":[611,2151,32,32],"ring":[649,2151,32,32],"flags":[687,2151,32,32],"pail":[725,2151,32,32],"openbin":[763,2151,32,32],"boxfull":[801,2151,32,32],"keg":[839,2151,32,32],"barrel":[877,2151,32,32],"daffodil":[915,2151,32,32],"fungus":[953,2151,32,32],"bud":[991,2151,32,32],"vase":[1029,2151,32,32],"box":[1067,2151,32,32],"basket":[1105,2151,32,32],"wood":[1143,2151,32,32],"plank":[1181,2151,32,32],"case":[1219,2151,32,32],"sack":[1257,2151,32,32],"pumpkin":[1295,2151,32,32],"berry":[1333,2151,32,32],"boulder":[1371,2151,32,32],"trail":[1409,2151,32,32],"small":[1447,2151,32,32],"corn":[1485,2151,32,32],"baby":[1523,2151,32,32],"redbud":[1561,2151,32,32],"paper":[1599,2151,24,32],"chair":[1629,2151,17,17],"daisy":[1652,2151,16,16],"heart":[1674,2151,13,12],"tea":[1693,2151,12,12],"white":[1711,2151,8,8],"onyx":[8,2200,128,128],"chalk":[152,2200,128,128],"seaMarble":[296,2200,128,128],"tessera":[440,2200,128,128],"rosette":[584,2200,128,128],"ribbon":[728,2200,128,128],"poolTile":[872,2200,128,128],"nightInlay":[1016,2200,128,128],"woven":[1160,2200,128,128],"a_a0_pattern":[5,2341,320,192],"a_cross":[335,2341,160,160],"a_a0_crop":[505,2341,192,128],"a_column":[707,2341,32,128],"a_a0_carpet":[749,2341,256,96],"a_frame":[1015,2341,32,96],"a_cabinet":[1057,2341,32,96],"a_knight":[1099,2341,32,96],"a_guard":[1141,2341,32,96],"a_b_pale":[1183,2341,32,96],"a_w_pillar":[1225,2341,32,96],"a_w_silver":[1267,2341,32,96],"a_sofa":[1309,2341,128,64],"a_rug":[1447,2341,96,64],"a_matroom":[1553,2341,96,64],"a_top":[1659,2341,96,64],"a_bond":[1765,2341,64,64],"a_stone":[1839,2341,64,64],"a_rugmed":[1913,2341,64,64],"a_hide":[5,2543,64,64],"a_writing":[79,2543,64,64],"a_desk":[153,2543,64,64],"a_book":[227,2543,64,64],"a_china":[301,2543,64,64],"a_quilt":[375,2543,64,64],"a_fireside":[449,2543,64,64],"a_grain":[523,2543,64,64],"a_cloth":[597,2543,64,64],"a_b_towel":[671,2543,64,64],"a_w_mural":[745,2543,64,64],"a_w_lion":[819,2543,64,64],"a_w_whitehide":[893,2543,64,64],"a_w_hood":[967,2543,64,64],"a_w_forge":[1041,2543,64,64],"a_w_cloth":[1115,2543,64,64],"a_w_pine":[1189,2543,64,64],"a_w_stand":[1263,2543,64,64],"a_w_stand2":[1337,2543,64,64],"a_chair":[1411,2543,32,64],"a_chair2":[1453,2543,32,64],"a_bottles":[1495,2543,32,64],"a_silver":[1537,2543,32,64],"a_planter":[1579,2543,32,64],"a_bloom":[1621,2543,32,64],"a_lamp":[1663,2543,32,64],"a_window":[1705,2543,32,64],"a_sash":[1747,2543,32,64],"a_arch":[1789,2543,32,64],"a_cell":[1831,2543,32,64],"a_bed":[1873,2543,32,64],"a_blue":[1915,2543,32,64],"a_fruit":[1957,2543,32,64],"a_bread":[1999,2543,32,64],"a_b_tall":[5,2617,32,64],"a_b_drape":[47,2617,32,64],"a_b_post":[89,2617,32,64],"a_b_bird":[131,2617,32,64],"a_b_locker":[173,2617,32,64],"a_b_locker2":[215,2617,32,64],"a_w_brass":[257,2617,32,64],"a_w_flag":[299,2617,32,64],"a_w_drape":[341,2617,32,64],"a_w_crown":[383,2617,32,64],"a_w_shade":[425,2617,32,64],"a_w_curtainL":[467,2617,32,64],"a_w_curtainR":[509,2617,32,64],"a_w_ash":[551,2617,32,64],"a_w_plate":[593,2617,32,64],"a_w_plan":[635,2617,32,64],"a_w_arm":[677,2617,32,64],"a_w_cabinet":[719,2617,32,64],"a_w_scroll":[761,2617,32,64],"a_w_scrollR":[803,2617,32,64],"a_w_tree":[845,2617,32,64],"a_w_flame":[887,2617,32,64],"a_w_smith":[929,2617,32,48],"a_w_farmer":[971,2617,32,48],"a_w_chief":[1013,2617,32,48],"a_w_host":[1055,2617,32,48],"a_w_rack":[1097,2617,160,32],"a_a0_small":[1267,2617,128,32],"a_runner":[1405,2617,96,32],"a_b_banister":[1511,2617,96,32],"a_produce":[1617,2617,64,32],"a_b_border":[1691,2617,64,32],"a_b_threshold":[1765,2617,64,32],"a_b_pic":[1839,2617,64,32],"a_w_anvil":[1913,2617,64,32],"a_w_chest":[5,2691,64,32],"a_w_bench":[79,2691,64,32],"a_w_fruit":[153,2691,64,32],"a_flag":[227,2691,32,32],"a_tan":[269,2691,32,32],"a_mat":[311,2691,32,32],"a_wall":[353,2691,32,32],"a_lip":[395,2691,32,32],"a_foot":[437,2691,32,32],"a_plank":[479,2691,32,32],"a_bench":[521,2691,32,32],"a_step":[563,2691,32,32],"a_straw":[605,2691,32,32],"a_seat":[647,2691,32,32],"a_vase":[689,2691,32,32],"a_daisy":[731,2691,32,32],"a_pitcher":[773,2691,32,32],"a_round":[815,2691,32,32],"a_pot":[857,2691,32,32],"a_sack":[899,2691,32,32],"a_barrel":[941,2691,32,32],"a_keg":[983,2691,32,32],"a_pail":[1025,2691,32,32],"a_bucket":[1067,2691,32,32],"a_linen":[1109,2691,32,32],"a_jar":[1151,2691,32,32],"a_box":[1193,2691,32,32],"a_meal":[1235,2691,32,32],"a_rack":[1277,2691,32,32],"a_stool":[1319,2691,32,32],"a_cask":[1361,2691,32,32],"a_b_white":[1403,2691,32,32],"a_b_pooldeck":[1445,2691,32,32],"a_b_cold":[1487,2691,32,32],"a_b_coldTop":[1529,2691,32,32],"a_b_coldFoot":[1571,2691,32,32],"a_b_aqua":[1613,2691,32,32],"a_b_tile":[1655,2691,32,32],"a_b_bridge":[1697,2691,32,32],"a_b_water":[1739,2691,32,32],"a_b_channel":[1781,2691,32,32],"a_b_bottle":[1823,2691,32,32],"a_b_bluebottle":[1865,2691,32,32],"a_b_salts":[1907,2691,32,32],"a_b_jars":[1949,2691,32,32],"a_b_tub":[1991,2691,32,32],"a_b_bathseat":[5,2733,32,32],"a_b_basket":[47,2733,32,32],"a_b_petal":[89,2733,32,32],"a_w_damask":[131,2733,32,32],"a_w_sconce":[173,2733,32,32],"a_w_roses":[215,2733,32,32],"a_w_pool":[257,2733,32,32],"a_w_wall":[299,2733,32,32],"a_w_lip":[341,2733,32,32],"a_w_base":[383,2733,32,32],"a_w_crate":[425,2733,32,32],"a_w_sack":[467,2733,32,32],"a_w_ingot":[509,2733,32,32],"a_w_box":[551,2733,32,32],"a_w_posts":[593,2733,32,32],"a_w_logs":[635,2733,32,32],"a_w_hammer":[677,2733,32,32],"a_w_log":[719,2733,32,32],"a_w_spigot":[761,2733,32,32],"a_w_rug":[803,2733,32,32],"a_w_boards":[845,2733,32,32],"a_w_beam":[887,2733,32,32],"a_w_timber":[929,2733,32,32],"a_w_brick":[971,2733,32,32],"a_w_mat":[1013,2733,32,32],"a_w_grass":[1055,2733,32,32],"a_w_dirt":[1097,2733,32,32],"a_w_dirt2":[1139,2733,32,32],"a_w_fence":[1181,2733,32,32],"a_w_wood":[1223,2733,32,32],"a_w_stone":[1265,2733,32,32],"a_w_seed":[1307,2733,32,32],"a_w_pole":[1349,2733,32,32],"a_w_pot":[1391,2733,32,32],"a_w_sprout":[1433,2733,32,32],"a_w_lettuce":[1475,2733,32,32],"a_w_beans":[1517,2733,32,32],"a_w_onion":[1559,2733,32,32],"a_w_herb":[1601,2733,32,32],"a_w_hay":[1643,2733,32,32],"a_w_cart":[1685,2733,32,32],"a_w_grass2":[1727,2733,32,32],"a_w_animalA":[1769,2733,32,32],"a_w_animalB":[1811,2733,32,32],"a_w_animalC":[1853,2733,32,32],"a_counter":[1895,2733,32,21],"a_grainwood":[1937,2733,32,20],"a_cover":[1979,2733,26,20],"a_linenTop":[2015,2733,24,17],"a_fabric":[5,2775,32,16],"a_sheet":[47,2775,26,16],"a_peg":[83,2775,26,16],"a_stepedge":[119,2775,32,14],"a_navy":[161,2775,24,14],"a_grainrim":[195,2775,32,11],"a_leather":[237,2775,32,11],"a_poolEdge":[279,2775,16,7],"homePhoto0":[1312,2204,168,112],"homePhoto1":[1492,2204,168,112],"homePhoto2":[1672,2204,168,112],"homePhoto3":[1852,2204,168,112]},"roster":[{"id":68,"name":"岚崖","job":"游侠","default":"grove","looks":{"plain":{"key":"f1","name":"岚崖","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"grove":{"key":"f2","name":"岚崖-森栖","feet":[1,3,1,1,3,1,3,1,3,4,2,4,4,2,4,4,2,4,3,1,3,1,3,1]}}},{"id":118,"name":"亚雷","job":"圣骑士","default":"main","looks":{"main":{"key":"f3","name":"亚雷-祈愿","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":114,"name":"尼德霍格","job":"咏唱者","default":"main","looks":{"main":{"key":"f4","name":"尼德霍格","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":115,"name":"凯洛尔","job":"剑帝","default":"emperor","looks":{"plain":{"key":"f5","name":"凯洛尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"emperor":{"key":"f6","name":"凯洛尔-幻帝","feet":[1,2,1,1,2,1,2,1,1,2,1,2,2,1,2,2,1,2,1,1,1,1,2,1]}}},{"id":88,"name":"柯鲁","job":"盗贼","default":"plain","looks":{"plain":{"key":"f7","name":"柯鲁","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"river":{"key":"f8","name":"柯鲁-逐流","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":120,"name":"死神","job":"杀手","default":"plain","looks":{"plain":{"key":"f9","name":"死神","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":123,"name":"鬼雀","job":"盗贼","default":"main","looks":{"main":{"key":"f10","name":"鬼雀","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":31,"name":"雪鹰","job":"长枪斗士","default":"main","looks":{"main":{"key":"f11","name":"雪鹰-沐夏","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":111,"name":"天凌","job":"杀手","default":"swim","looks":{"plain":{"key":"f12","name":"天凌","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"swim":{"key":"f13","name":"天凌-畅游","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"snow":{"key":"f14","name":"天凌-踏雪","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":97,"name":"戮路库","job":"拳斗士","default":"sun","looks":{"sun":{"key":"f15","name":"戮路库-猎阳","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"plain":{"key":"f16","name":"戮路库","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":98,"name":"寒冰领主","job":"破坏者","default":"frost","looks":{"plain":{"key":"f17","name":"寒冰领主","feet":[0,1,0,0,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"ark":{"key":"f18","name":"寒冰领主-方舟","feet":[0,1,0,0,1,0,2,1,2,1,1,1,1,1,1,1,1,1,2,1,2,0,1,0]},"cycle":{"key":"f19","name":"寒冰领主-更迭","feet":[1,2,1,1,2,1,2,1,2,1,1,1,1,1,1,1,1,1,2,1,2,1,2,1]},"frost":{"key":"f20","name":"寒冰领主-遗霜","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":50,"name":"火焰领主","job":"黑炎魔龙","default":"prism","looks":{"plain":{"key":"f21","name":"火焰领主","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,0,2,0,1,0]},"dawn":{"key":"f22","name":"火焰领主-破晓","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,0,0,0,0,1,0]},"prism":{"key":"f23","name":"火焰领主-逝彩","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":126,"name":"鹰翼","job":"双剑士","default":"main","looks":{"main":{"key":"f24","name":"鹰翼","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":25,"name":"优利","job":"守护者","default":"main","looks":{"main":{"key":"f25","name":"优利-游羽","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":92,"name":"莱恩索尔","job":"巨剑士","default":"grace","looks":{"plain":{"key":"f26","name":"莱恩索尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"grace":{"key":"f27","name":"莱恩索尔-倾姿","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":58,"name":"雷多","job":"巨剑士","default":"main","looks":{"main":{"key":"f28","name":"雷多-纨绔","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":75,"name":"驱契","job":"游侠","default":"main","looks":{"main":{"key":"f29","name":"驱契","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":49,"name":"武轩","job":"武道家","default":"main","looks":{"main":{"key":"f30","name":"武轩-芽吹","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":108,"name":"托卡","job":"守护者","default":"main","looks":{"main":{"key":"f31","name":"托卡","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":63,"name":"龙崎","job":"双剑士","default":"royal","looks":{"plain":{"key":"f32","name":"龙崎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"royal":{"key":"f33","name":"龙崎-御行","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":84,"name":"自恧","job":"杀手","default":"main","looks":{"main":{"key":"f34","name":"自恧-浊夜","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":85,"name":"虎彻","job":"剑斗士","default":"grand","looks":{"plain":{"key":"f35","name":"虎彻","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"grand":{"key":"f36","name":"虎彻-华章","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":80,"name":"斐迪南","job":"剑斗士","default":"main","looks":{"main":{"key":"f37","name":"斐迪南","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":91,"name":"狄拉克","job":"守护者","default":"main","looks":{"main":{"key":"f38","name":"狄拉克","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":73,"name":"拉结尔","job":"圣骑士","default":"main","looks":{"main":{"key":"f39","name":"拉结尔-沧霁","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":121,"name":"爱臣","job":"圣骑士","default":"main","looks":{"main":{"key":"f40","name":"爱臣","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":105,"name":"浮生","job":"武士","default":"main","looks":{"main":{"key":"f41","name":"浮生-浪际","feet":[0,1,0,0,1,0,0,0,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,0]}}},{"id":69,"name":"巴迪亚","job":"杀手","default":"main","looks":{"main":{"key":"f42","name":"巴迪亚","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":122,"name":"萨提尔","job":"弯刀手","default":"plain","looks":{"plain":{"key":"f43","name":"萨提尔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":93,"name":"蜡炬","job":"破坏者","default":"main","looks":{"main":{"key":"f44","name":"蜡炬","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":103,"name":"阿海","job":"弯刀手","default":"main","looks":{"main":{"key":"f45","name":"阿海-欢渡","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":89,"name":"飞流","job":"盗贼","default":"main","looks":{"main":{"key":"f46","name":"飞流","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":125,"name":"幸央","job":"狂战士","default":"plain","looks":{"plain":{"key":"f47","name":"幸央","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":27,"name":"隐鳞王","job":"游侠","default":"main","looks":{"main":{"key":"f48","name":"隐鳞王-溯汐","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":112,"name":"白小泽","job":"长枪斗士","default":"plain","looks":{"plain":{"key":"f49","name":"白小泽","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]},"spirit":{"key":"f50","name":"白小泽-灵依","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":26,"name":"泰赫","job":"剑斗士","default":"main","looks":{"main":{"key":"f51","name":"泰赫-从戎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":30,"name":"巴依布","job":"盗贼","default":"main","looks":{"main":{"key":"f52","name":"巴依布","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":42,"name":"摩摩奇","job":"武道家","default":"seal","looks":{"plain":{"key":"f53","name":"摩摩奇","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]},"seal":{"key":"f54","name":"摩摩奇-迦印","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":51,"name":"沙银","job":"杀手","default":"main","looks":{"main":{"key":"f55","name":"沙银","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":52,"name":"苍岚","job":"双剑士","default":"main","looks":{"main":{"key":"f56","name":"苍岚","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":44,"name":"诺本","job":"拳斗士","default":"plain","looks":{"plain":{"key":"f57","name":"诺本","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":24,"name":"尼奇","job":"狂战士","default":"main","looks":{"main":{"key":"f58","name":"尼奇-燎烈","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":104,"name":"烈德","job":"狂战士","default":"main","looks":{"main":{"key":"f59","name":"烈德-耀光","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":99,"name":"黑兔","job":"咏唱者","default":"main","looks":{"main":{"key":"f60","name":"黑兔","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":102,"name":"琉歌","job":"咏唱者","default":"main","looks":{"main":{"key":"f61","name":"琉歌","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":78,"name":"罗奎耳","job":"咏唱者","default":"main","looks":{"main":{"key":"f62","name":"罗奎耳","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":54,"name":"东","job":"长枪斗士","default":"main","looks":{"main":{"key":"f63","name":"东-南风","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":67,"name":"阿刻","job":"杀手","default":"main","looks":{"main":{"key":"f64","name":"阿刻","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":39,"name":"巴洛斯特","job":"拳斗士","default":"main","looks":{"main":{"key":"f65","name":"巴洛斯特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":37,"name":"斯卡雷特","job":"咏唱者","default":"main","looks":{"main":{"key":"f66","name":"斯卡雷特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":18,"name":"迷鼠","job":"游侠","default":"main","looks":{"main":{"key":"f67","name":"迷鼠","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":28,"name":"洛兹","job":"拳斗士","default":"main","looks":{"main":{"key":"f68","name":"洛兹","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":35,"name":"夏天狼","job":"双剑士","default":"main","looks":{"main":{"key":"f69","name":"夏天狼","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":19,"name":"萨岚","job":"拳斗士","default":"main","looks":{"main":{"key":"f70","name":"萨岚-黑兽","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":90,"name":"埃尔冯斯","job":"破坏者","default":"main","looks":{"main":{"key":"f71","name":"埃尔冯斯","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":12,"name":"布雷克","job":"剑斗士","default":"main","looks":{"main":{"key":"f72","name":"布雷克-待夜","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":72,"name":"托雷伽斯","job":"拳斗士","default":"main","looks":{"main":{"key":"f73","name":"托雷伽斯-枫语","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":36,"name":"林水杉","job":"拳斗士","default":"main","looks":{"main":{"key":"f74","name":"林水杉-华浪","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":62,"name":"夜澄枫","job":"杀手","default":"main","looks":{"main":{"key":"f75","name":"夜澄枫","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":82,"name":"西泽尔","job":"双剑士","default":"main","looks":{"main":{"key":"f76","name":"西泽尔","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":95,"name":"象牙","job":"武道家","default":"main","looks":{"main":{"key":"f77","name":"象牙","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":96,"name":"安东尼","job":"双剑士","default":"main","looks":{"main":{"key":"f78","name":"安东尼-翠翎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":113,"name":"卡斯托尔","job":"巨剑士","default":"main","looks":{"main":{"key":"f79","name":"卡斯托尔-白皇","feet":[0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":119,"name":"波吕克斯","job":"弯刀手","default":"main","looks":{"main":{"key":"f80","name":"波吕克斯-裂闪","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":65,"name":"净流","job":"游侠","default":"main","looks":{"main":{"key":"f81","name":"净流","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":16,"name":"岩鹫","job":"拳斗士","default":"main","looks":{"main":{"key":"f82","name":"岩鹫-赤砂","feet":[1,2,1,1,2,1,2,1,2,2,1,2,2,1,2,2,1,2,2,1,2,1,2,1]}}},{"id":106,"name":"库洛希","job":"双剑士","default":"main","looks":{"main":{"key":"f83","name":"库洛希","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":74,"name":"布渝","job":"弯刀手","default":"main","looks":{"main":{"key":"f84","name":"布渝","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":43,"name":"穆","job":"盗贼","default":"main","looks":{"main":{"key":"f85","name":"穆","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":55,"name":"狱尊","job":"巨剑士","default":"main","looks":{"main":{"key":"f86","name":"狱尊-豪脉","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":48,"name":"奎鲁特","job":"剑斗士","default":"main","looks":{"main":{"key":"f87","name":"奎鲁特","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":77,"name":"炎一郎","job":"巨剑士","default":"main","looks":{"main":{"key":"f88","name":"炎一郎","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":110,"name":"白黎","job":"破坏者","default":"main","looks":{"main":{"key":"f89","name":"白黎-星芒","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":23,"name":"沙朗","job":"狂战士","default":"main","looks":{"main":{"key":"f90","name":"沙朗-盛祭","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":117,"name":"猛角","job":"拳斗士","default":"main","looks":{"main":{"key":"f91","name":"猛角","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":-1,"name":"教练","job":"学院教练","default":"main","looks":{"main":{"key":"f92","name":"教练","feet":[0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0]}}},{"id":-2,"name":"主角","job":"学院长","default":"main","looks":{"main":{"key":"f93","name":"主角","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":201,"name":"农夫","job":"南牧场","default":"main","looks":{"main":{"key":"f94","name":"农夫","feet":[0,1,0,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}},{"id":202,"name":"欧卡涅","job":"庄园主人","default":"main","looks":{"main":{"key":"f95","name":"欧卡涅","feet":[0,1,0,0,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,2,0,1,0]}}}]},STAR_TEXTURE='star.webp?v=academy-412',STAR_WEB=true;
 ;
-const FIRST_VIEWS={"assets/9bc47939cc55e33cfbf.webp":"data:image/webp;base64,UklGRuABAABXRUJQVlA4INQBAABQCwCdASpQACMAPxF4sFCsJ6SnMRYKSYAiCWwAuGPLCDpgNNyBnNrAdxf1CFYowap/I0tq50yzRSrw/mh79eLSRU0UqWlMntcAOV0e8gRDfUH1X1cR/bD4d5ej7MSOcwudqIAA/u69tUwJX8WmA5nNHOPOzdQVKhVU3K3PiABxx85SUuZE4zX94Gj4tLG5yMq93HkL7Ok0ksuVXB4HzItRSzW7g4fa6xZFdu2b/KXiRV/lBZmr3wMqK9sXek1SWMz6OR6QjXmVGuNilgplMezEVP21K5LUFk58Ump6eJhSkD1K0AXOl9Y7DKRO1EnizuvySfLHGoL/yBeE3ktwdNZH8fFRRcivTn7S7Li5/D9gyrLiIeC393wkp4TwsHK2yJAFUXCOcKCqRzhlV5Xpb3My4aQKo62rMv0dMQjfjH31dldafxDjSg5ekcO7a/i82K1GnzVYZNlcSrmv8DxAD1GGMKzVZF+31k4K3YWnLQBQ48UKnfUNqbNOGkvrFw1OeCOWPLmS963Em+u5xDXuA5MpXOai5/MK41G7ReoLDI13DqewbrWAeKqxfRGukt0bj2jE/FavPgPGQ9USAVGGzNXn7qUD+ANG/ltTSyWtr28HbHtwAAA=","assets/f38eac2d99fb13267ac.webp":"data:image/webp;base64,UklGRn4CAABXRUJQVlA4IHICAACwDgCdASpQACMAPxFusFAsJiSiszjpWYAiCWwAvYuX+1C5K3c9Jppu7pUEbIzNHYNjKXtHMxXlzRQJ61jj8EQLet+NAPqvybeFif7QTXdu7wbivZa1eAIeerowIBo2ilWQXOr+veVPIBdD5dMgj8Sf5jwoshHR1e87trXDLEAA/uQIOIsZ991aHJmACfUSa03OiL8Qzkqs+sAnsWfo0cXPoglmNPw1Zso2pLx0jnA3h9v9EfX0zDp5/jqZUsJBTALuflbWx6f7Wh2F0o7YtrmrTAsNvcBK/AAn3f5L/8uOA2QiNQmbttHHPVyYRbRXv5A30TQe1rv8YIuipEP8upAVPqASGIbm6pg0kBcFxIkQgyKPBua/bNs9fZNnkYnBp+6/Sh3GVoJ6hayOycclw2t59Wpo4LgKtXpc/b4/0pJcdbYD1rMFs4Y9zYCG19YYw4LFBAA9//ArY73HsXuS9wvKJqgcq+zfe2QNotpdFlN/unmp3w0QZuw8C81/OiP/UZGNSAD3tW6pFhnWqtwTCnvxxbhKVvNCmNT7yVD93dtUMRAYNGUPQZoGg1BHwsGrTKO719mOWriOUTA61VdA90c9zpTqJWoN609XxumlcdH2zBUE/LfXAxyfUsVbiaAsiCszhcEmnG8JUl7Bl3R7Dcx+iJEWRdT0FX4N7uDSLu7rYVid64xeW58tgZwD9X8SKvLMfJlD/VwZmrCsAuZeIdBRauGDSRjai2xAKa4Hiti04gTFXSG9Vrp0odMHABt+YG66O1Tfhip3OKHE+QMlKs1BcjuaTV0bZSlK2fgcmQn1T1/bnbREwqimjJPqRFxY3+BwAA==","assets/9b8a55aec5bb6321d53.webp":"data:image/webp;base64,UklGRtYCAABXRUJQVlA4IMoCAAAwDQCdASpQACMAPv1oqFArJiOitVs8yWAfiWwAsR9r8sj35/znvPPVbddbrRKhKuDUekAdGP0/t91ZYm1VUF/QzCtbniyut2sv5I8DncO15acwgitZLMW7kZXohKbeD0koY4df5R2N4HKpaVJAUJGd+AAA/uwq4p1EQZrW4tGz5jTQVVVvyoRfH9I2E65dPZt2iNvN+XJaP66XA/ADse2hsSo4rbJuAu/umdNCSnSUPLH6zobi+SlICaaxjaaDG+BzucZTvRFYTMHfchGPLPvLKirF796ruyQBx6wwWZleJd9VIYp++djkZcnCAMhzuZnErWwLzK2VKAv8Ez055syLURvi1l9F2h/S4EsM3i8ubSo3BsgSrwK/mPmltN+ugt4ZlXEh6L2SX0+qznRWPpVcYhz4ApmAajaztHGF96BW77FKc08PfL9sNzOoRZrsg3zMs25pnntnpgzVY3ZVwDlFjx0m9UcFV47LIcErl2xznf1Vdbh4BrEzanINVHoEKy3g1j7dHhgxjzDgUXPpU1WNVpriICCksx9b4EonAD6tcg4Tu4QW3bKRXnB7muwfMFxDx7TZK5VdquiixMskKngPtHKI+OBul6fIKlSWAyL2CNqRZEu/xWbsxhJPKejNrCm6rB9b768R9WYtl2RYnoQmn0K04nuldndYRsbCvNErpl+m+W5z8FheIpAknUGjOyhVQNd9NEoZ+Sa/C4yXTv7rqcn2qTys7HiS7yc2uCkpTW6JdVDSqtvVqHs3eK0vUP/F5tbo2L31aPkbI8o8UMALnMZtF4ujJnA9hQcYiL8/vpFNVbk3L8yVB+c2DNssUqS04b29DCtGJ99N/gnrGZA25UwN16hxju4WUA8EY6sgR1ymaowfWNf08r0spvIqlu7nLlPQBXcj131Hz8zbs1/WjY/qgxBbMBuxVdBTnXCJQZAYA0TAN2deIAA=","assets/16e45f354393c93a472.webp":"data:image/webp;base64,UklGRm4CAABXRUJQVlA4IGICAACwDQCdASpQACMAPwFyplArJ6QiszquqWAgCWwAwQ8IQakN+kbbU88755m+6EhE7+Spl/+l6IPfoElrgrflV3Lz4beb3/eihw614grAYH3J4HKhDFOrHH2gDsSDaDIL1nBv+5lDZ4leaaMhJ0bft4QdVQJ3mZ8QAP4lKeDGzZ0nnLskvJ0McCXJrOmco0FqtVueu6SxH3gmMX32vta7UOSKTpq8lnfwDwy29T2GhbcoMk/JQDAfxkvhnl1yQXjo0I8C+1UZO1vBpFhyK0Xeb5g1NYgezNDkM4L18UnZO/ULkJUnCgYALRYTqJelnmFoe7ufi0C9NwZ5AdsufQ1XDh6acbJc18s9CvRvtvWKcYwmpO9Yhb1oBntmuxzUnFAgu8GC6Xr1N64sgEyGHQVWLis7R30sQk9VczbxASLoXm8jEbf4vVd5Gtry8ROLE97CzjqQmi5z4vWm6TysXEpMDxnJJ7kU1eszhx5FxsBG4PLi8XfQav2XXGodJ1cLl0UtDytiKhf2jDm+lk7U8KK2ZTmYDQJhlSzLANBnztyQLZ70KgKuGDqG3EVMurDF90yaKwm+lghmTUl6XBfX2rSagBBzLQruPJQpap1HMkHuTmE3WzhIyZ2/GumwS7Is7PElFzOHXXY28ysmrkjOPlLqANw9kJ15ilEFZ2UhQTWzi5b+VodfoOtHYcwDcn9VwTczQw6YJ2U0NbzQpSIWqUaj9e8CO50BDvtp9xFEwNTg8xKAlX71e/zNP1ApkjunlDZLFkxexkG6b/OJPEKhMvvLD62Pn2fvDP9/PuvoPKbVUfuv4AAA","assets/60da03d66cba96c4cc1.webp":"data:image/webp;base64,UklGRiICAABXRUJQVlA4IBYCAABQDACdASpQACMAPxFwq1AsJiOisRgMkYAiCWwAs7OlBV3q/8CYmRy/G4xuXiLbOTXMplQHZgq1QU3HzhFn/CN1546ZWMxlgcl+xzDIJy4QbE7cWLA2I9zXccXk8coPl8zQtPvCPiCyabBMAAD+7DsXEhAp7z8R7ixjaqwZcCD/XS7XrOEno1AtNndB2lA50Mf3roJmQFKQLeKJCGdGDKlrPo7aY6U1DHqKYqOTS73xPv6op+gUPip6IUPeLG5TIOemNjj4RSccrIfTKX1t+SjKDZ9GxzfhuhHKa0fpevM7e7kEDp4eP2LMZd/twmliZx5XVQF5xnXSayPyt7CWc47UAFL2vM2D12uCrLAc284u2WNb7xnUQQ9kvOs1EZXuNftZejya55oCdxVXUi0h4lN5mr8wDLqHAhYAM2nyh5hcLuyj198WmQXJswYCpkgPEWYy7BpQwH7TV0d/kRMrcX8MCIKKnqJfRQLfWEh5oA5XEjkcW3mJUKRedP5OMCwV+1s6gFkjk/G7b+RbM28rTEQ9FZz1k2vs0NUBUCfPJexiGKqzrYvx3XdLJ5rmbfYgWCNLPkpRy9g3hQ82UtE7NUqdwda4zmbMKs3ko5dKyc2/fSV/gXg7wuCDe6SX4r7Hy6vWtTRrvcTLCzuZBbwXxI55A5iZ1fo3rfKhxibZTrBZOTmZ0LIMtHGsLnl64S/86L6TqsAAAAA=","assets/36be7ddde04d2f18161.webp":"data:image/webp;base64,UklGRkIDAABXRUJQVlA4IDYDAADQEACdASpQACIAPv1iplArJSMitUgBYB+JbACpJqqIfJZ7RwpuZaLFdQ9JH/W3WfO76dp0YlLu4mubsQkr0fQkz1yKW+pdfWaRJu5WvSKrKBglnyQgyZFL2urFAsuxTyc97uBSm7akraOFMywCs4226fVxUrlk5ndFgblhlPCtPKyfo5zEIVSfSqt+arHwAAD9URvfakC3nD688o6PNXaso/WOQOWfh8mtdiiJDr+xVh1mgjlMl+aE7shLmqZA4ksHKO9B6Xb0A7bJRCOx6lvtF8urO6plxEnYjZPm/gpLX/SSrxYtDIYFRtD41AKkjLNk1Vbg0GluMyqiiJjsgEcER5xW14/3O0X+mBgKimMZwtsxkye2Dt3cnjWA4/67GcZqsWqc8Vujltbn8toPBncRN7uhrRGxCKWnwYTcimppFultGj5dT0ZVUUS6EiTWBTZr5HJEHLrIRTnVAkNoJpMcsaKdtwVR56pxjKavvp+0zd8Df3lI+boRo5wBDhZrrxQc6v3YxS9D/GP7m3/uLUE8Uhm8tQAhChnL3Xo5an1z7ndGmg/GHd/mrvOEse9skk3teuzk07rodbpX5ZNcvoyxwwYveC1YbqqVtESDB7D/gy6fqRd6hDBFwbd4dd0FlCybGiyOHXGLcpthkrCUVs0gxiDhR8/d7++Li7NYkdnt6Wb0+g+cVCEfxT+VH+QxVxGAwf78FzbXU8gk8pK+2V951Lca+bFbiL53fQg8/bBOlSjdiqEr/SzxKQqA68Z42FBBkV/7jVaKcknLwM2lUozi+zEjuP1LVMcnd30U3735MGEKrXovwA7ha7rokbZL/AGEU9JIKKChGca9jaOdhuTxy3vVpvqNisxG2Fa2omrjWAjXIkYIJwNY5EX0YzzG9UsfEWZ8wVGSCUm8KescR3Z63AQFq5cUo17MKI27m6XCMTZJmfNhPuC2ng1/zFaHpWAn7qGnvWsuObxTPego35jxfhxhxM7+Dj25aORxBBLKbkb6t8nNmMXHTFqd+YqgB51/Qb+utdJirJV8dbJS/4FSU2cpoTja1oXVCVLBriTB4s3C7qvTxR9tDa0HH3NwElSbeYysAAA=","assets/f926efdd708920ccf8f.webp":"data:image/webp;base64,UklGRmICAABXRUJQVlA4IFYCAACwDQCdASpQACQAPw1urVAsJiQiszccAYAhiWwAuzOIeWz3embbbc9F58a0qEfaVASQvAuL7CLnGd1PC7hbQSo3LmrQa4V+TK54pVcBJ5W6HcO1cs6zEdq12vptl5RCOPwnTP7OehrGpJ0FTDxmiBr+J0fKnSVEAP6jStsbEMeu7pEZt9gwmOpETe5GRHDwd17/zf8qui1M3rno1NWxiilZsbSusZ4y89Db3n6kff+8ogHzwX2qyfchX66vznV979bIF2dZZLomJPfffgm4P9ybe4VZSSxbXS8BdZBUuhv4KEaY2igPsEGtV0YxnrQ6wRugVMVFBmwJnd/9aDn35Jvkoifyg2oaXB5kTQCp937w7BirQkI08JU+br/cho0tlTFUFfFK1Y4xTSuvKWl/YzyzFUhk1K4KvXTDGWj14wVPGJ7dPQxZFJw8DME6bXW3uAIP629KKwyqdBxkYYwi1tkngFv+nXQMztKHnGAMAF5oK9CV4zIhI+i6hCkYIZnpsihAoQsU3I86Ux9GhjcVSuyRR3oAfpsj9dfibXdGeFsr5SDC+vWw7EsUZLH5hADv/DlOTrHjQoUapQ/mc3PfK+liFsuJhLcj643vpd22QejayO6NiivoOcUyfDSJyGHJK3PHa7CsdW52ptc+QBcA0cXIPBw2o/as98jBaHXzJu0ljLSDtuPMxQzlzkT8RHR2vGbgeLe1eOsDxI3tWY/S97fKuNASSWaFSSVkEHzIQNUwMw4Rj1HOkfgPHi+ce4Tou7+AuvVD+pEfa9PZM2viHqf7u7/ZgAAA","assets/ce988c8fcdb4d102d08.webp":"data:image/webp;base64,UklGRvQCAABXRUJQVlA4IOgCAADQDwCdASpQACQAPxFwrFAsJiQirv27AYAiCWwAnTM9UdnpXvdqX0mf8706Oibzsf/A9RvQ+erx6ADlzggO2+XkwpIIaxNbsHutdcMQmIGVOl1VRdb7nV5nyf7HAzuO+Ydrwo9bNSI+KDk7uDy2eY5o3W2TMEorZaytj6WUmCX6ncD3qEUkbwAA/pu73M95aK/Q1gwgKqL4IE8l42vERX+ddHsMTs/W40KhOhnOeauUmCBS7aqHgrm0pvGKsZ46NDQmBrYuLtt9my+95ua3nrPZ8PFblVgXuUPl785H5rTh5i4LRmW7kymO9js5TpeLFjJFTKQ4JxfFO60mmyYiKgVByIGuXnlj2J4jPIf6h9p5UoA/ghpBvG6XoBMjyI6iqQo5wBM+dHnyJKz/8UUMt1LQYBPjEOICKoe3EOVT5n+bsoneV4ZIz+nGXBHraEeeAzfRD6OwOh4dteITI8nWfoX/y55B/w/NscJmbqgU6vjEdSK9cy0/VfmMWw0Tz760y+0DX1D9AIRTrZ48/CsIDXsWvnOqvPYgZvAJ5CXHV8d2XVCsSA85hDQtykbFoOlhXryn8RjuV+IaH7N6uiG9M6VNMqr7brUgXAaGbJHI/8iyakgv4x0F81F2CeauHHkoAakHP7PWFhjOhJ8ExZcb8S0ntf4/SLrhZiituqHZExD1th0+ZrvURkgA02baq614Iq6I/oELCNdY5o9bTnM5MMh1Atoc+4aQLyiVjKy/tDGSfV6WBBPgSeqB+4KYZvAAk3Fj/8VLuK3LnbNd718ur8tZvgY0+nAxq0iUiNVq/w5XTtxDqweOffxIA2aU1I+WsObYZ7NIH12cTrMfn6teoF68RWu9oyzlgKsndL93DngMoUqdEZ1CpvJjJIqdLITRWRjq5+HQ/Q9sRvNJOs1hf8OwoUKtVEQCpOZH/OLo1n7i4XmjHZE8jPrr9DdzwIK7BeHC3M/6ifNE6zBmaOd3yP03scczAVtBgAA=","assets/3c3789100f6196b3c87.webp":"data:image/webp;base64,UklGRoACAABXRUJQVlA4IHQCAACwDQCdASpQACQAPxF4s1IsJySirNgKqYAiCWwAnTNaUIh3vNHr/O+ef+tKigCMtHjHOmp4OIIobJWQxWSpWpwpEuGCOxzYWbZKXZ/CxkaeUSpdbAtuNo5S+VhCPPdiPipkTFJaD007UPIMnhLgIb7jNd6YneoAAP5ehXRIccL1HjQAuMngZSY2MOjt5IyEz32uNsNbebWoFTjjq66WFB6IQmWqYyIlIBdFPDO6XYC4604yaOvx48K6t0jhlvIspvQAjrAgsJDiGyNiCWyuUshNtj1h2n3b9dXofmqeA1cuJzc2bwQcBuk5rbT5WjvTcFjGWO4gp0p5rNXb5B9rKE42jPJjiyYr/xgkGZQ0YE2CqIABES7qACLwi/wdQdK0YEoFzhjtX89X1ZPftlRRxdqUC3nRardNf8oLg3YxyEsGad0+3YONGE9W7A9o8Mtia8oZMY8J/lB9oQbg53CwKuoURdtkbs/df25yU21GR8PsO4TIDkwsxg9ht6HUrDrWlILQWqqCblLCoUwu5TlyZgFs19Vjw8hrw3jfOIN9H8lDggUyBUFeIHMAcw/1fbfCaj+cKY4AhsV4kH3xOaUDBBmmNU1MrQyP1WU0g3eNJssX42r5Vmb52KQXoNVSqQCOymgjmeCnGhoAs3G9WMkJxQh2KROceRyYuOmcACYwyZyMo4907s7vAwulTqExjhBuBv68A606A07GF0WtLO+Ez5dQ55cz+XymRr5zgEYxToeyG4X//sT2V8O+MWFW0Su8UPMgobfywVoQdkIZFV9LcPLpSkgD/4Trw8ewTQm7dl/zXYNaCYymjdPUe0sS2p/jK9wIAAAA","assets/bb316506333bd8dd0bb.webp":"data:image/webp;base64,UklGRugBAABXRUJQVlA4INwBAABQCgCdASpQACQAPxFqq1CsJSOisRgNsYAiCWwAsSADTHW0gBsiSEzz8GcBu5VUo1rJEl1BrTGB2j4Pna15rglVG6nqwvSv56kRTzDspHw+m78w/9DO5MRTn/IAAP7wdHW0Nuh7zxJXLXbbi2ztZs9mAJNZKI9G9PLUpyS7K6CuyY4myGNtcjmZ7y2nBws/Vz7sH7es1bU4cUUfADPGXhEtFAlUfckkslXFi9ny/n5B1TRaZkn6OWwpqQxy54+roRnyh5EcSkkvwR8TsXfFW0ef/SPOo7p0PH5spCzmoiY4uEldh6MlbPDbQnw9hCrbDs89Nm519MqsM0tJT4WT3bovlb5uyMK1VOnt8zfvtgmE0Qd+vte2y1+tOa54R1g3fZCPGFwP45IvRbAHx4rVql3Ewi7jdyeefu7c+nn9rdaMVhxEET2SjIJHtR7Rec3O83IqMxBHi8o56R40nfEQsCw9JIS2G2/u7aPZrTJ9OQIGds4uhsG1ksfDdf1AGikdVSHhfnCNmtqHpTQRj6nE2dqJiCNzWEZKogCBLZuVYolR7OEi9L2SVxYy6Oj+Wlgr0ZBGAGD/F+cXe7SURTldQbAh9ENy0jWQWZkgguIPhzChj2e+HTmydmNyoB+AAA==","assets/d1d5729c6d0a521f51a.webp":"data:image/webp;base64,UklGRsoBAABXRUJQVlA4IL4BAABwCwCdASpQACQAPxF2sFIsJyQzLvScAmAiCWgAt+wXT/8NKunPzF7IifloK9tRjdDb7j1mTCCX5RzOxxRR6je3kadx/gqskO1eM9Luy8K+E4VYCN8SX4l7mJpOmdLfWHsvw24AAP7fmtiMpVnF+q1bVb/YOl2Llp3Z+nM5n4qiWO5Jz7I7mv47jPIKdU5Ez6kLbz00vbUnNeXug67jqNNxoBGLKFsbvO3xEOH7CEORpw8YWhf/uZNiM2W3NYXLsjB5FxYm33UZ8TXPSA9abHqzo4pf8sGf1OjQA95bskLr0a3cKWigAbQ9NTqayFCTbEsZGnH+u0zF5TX99qQ3sDQB2i7LzfZ6z/qtJMgDMgfgVqFp+HZTMU6LIg+Ex99K5cTbayf6scqywyRQhhOlY3zfpzl5Al7iGRA9y121YuBSGV0nCw4EFYi/IBWnqKwrCz5CUtTDyoILkwwEVQaJzsyG6iM1rAMGDYNfsn6schm7COTS0u3vGvq2sdSdCe4BUUCfEwGl3pclCys6cpHOoba3zB1bjXfTHSqgYmkfqULEQojSUWg0BQSrXV3+XIWACPRtN8TT+dEi5Pt+4AAAAA==","assets/93d4d21279d790bd743.webp":"data:image/webp;base64,UklGRjICAABXRUJQVlA4ICYCAAAwDQCdASpQACQAPwlsqFArpaOjNVZsyXAhCWwAp0c9zshXK0c8zpo38AbF8zctB5O9U45WC+5DT8wfKVeFmj3OLnEH7zpQMPX/wZuaSE3E2oT8kGVaogGu63vBckYdA/+hSficx0Qnjkb4r8o3Cpi0xAAA/uPB9dRk43jbWI+3NzkBNvT+MfOdm8+IEdQHKaj0cXT0Bh0lNDkRtZO+rEIGR+TmPhVQmaty0YlAVJr0TmEX+dEdp7jxMlHrxXfmwkP/R8RqoSuv+R+EMMGgT9PJrtEpsyWegSvKbHyvncYHGueJ9wzk61rvSaHPjNlnr3rNZNLnUhGxZpEC5bQ78PSwAHiokMXJ+BZxoYggh2ZuoU+MjMyZ/helyHQoyto2J4ARQI8CjlDXTC3LaVN0McMtrChzpoFFqk9cYnHr6tlMDYYflmxN2863BXXPkiHsNckVUbm45Aomoc04uIfiLGugQ9Y1FqlZ8urtkw5ZBtM0jOYjUSOV2n/bPCNhfaBSHCvZPBRJsULZK7/Twbd/Uo6dLBz5MQAQR3bb+fUENmOCbaDhB3G2kj6SUku98ZwHWrSbIA5rzjDgt1O0sHJO/SlgfuMDnnvyjaC7CNlVrXum2gnnUgF/HiQXsKAy1bTVarRB+UIOA1LTT3c3LCnu1S2M+VkfAp4FSBLU1m9hoFgXIldTayVEhIUx/1erer8VTN+SG4Ww8eH0A1pCGFzusDuItLCAmgAA","assets/3370594d97fafd298aa.webp":"data:image/webp;base64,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","assets/0dd3e879a13506ea1d7.webp":"data:image/webp;base64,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","assets/1acda351984fccaea53.webp":"data:image/webp;base64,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","assets/60bb9d5e86a8f83a9ad.webp":"data:image/webp;base64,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","assets/f6200fc4d076898017f.webp":"data:image/webp;base64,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","assets/378e773b1014c927d0a.webp":"data:image/webp;base64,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","assets/8be1bf958d9ba09ac13.webp":"data:image/webp;base64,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","assets/be291fa115c08a3b1a9.webp":"data:image/webp;base64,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","assets/be86fb06c2a17f4abfb.webp":"data:image/webp;base64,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","assets/b0740e13c5cc3c680a4.webp":"data:image/webp;base64,UklGRpIEAABXRUJQVlA4IIYEAAAwFgCdASpQAEMAPvlmo1AqpaMitxxskVAfCWwAwn4TWZ60EO/pGZv9b34/OHiRNjn2pC1U10lqGMVzgdUsw8L66o4ojrdjdW9OgNkNooHFT4yYZEMNNURs+XB/dwDEAu2kOfkql1JKf097GkgNTa+GPYyPdSuwtotTcR0Y35sbdLFTAElwAGq18t9oAeCXNKnLAGpf3kfkIcZLoUKfSDKkzwMHBfkLwNyYwMs9eXSxcRKQ/yIN0UH8MIAA+5quU6hBt9WkpU6BGrrp6mPKabVpdXPri5hekNCKhycLBp+mRVCyDuZSpW3KDqOejZSQWyMy6jTeB8ceF6TLKviXdDbg1bl+V7YyHsMyf7gTbDqxZ6Mx0xxRPQP0TcgnsNvMTUp0qWVe12opnRGrwurHxDvSCq3y+xWZShZVTO0HOnC51bDw+3OD0gqf15EYxdyy9QxafeTNpr2BZS7TB8pP5eCbgSRqPdWbuoo0/W5B6FtTng0dO9HyedhMLYqKikPzjItGKysMCdSftpFDdQnKIAfJhhIo7BhOOp/PuwMNC82howvUdaO1cixmTDB70dt2/nF1MxgTJGdFKDzCM1hRfKci07hpvxd0Cga3qaHcI0aUpD09v1OyZ5GBiG2wX8a5bDKl2hpvLLG8ZZWm585JFOsEtZAhYbhrYf1W+y4t+aSaskGklmwCZB/EfjbgriRIVgZodYiqksK3e8tDwpk6711cxazXGJ5s5+bC6TjW1Z7BcgIIxFldPaWZAvtaxZRvgbvFdbNMwhKeqBXw1T/DFFa0EKrDm4xM2kRpaURVX37GqO1XEWhh6lA+Esqsoh4l+JKYxLO5AOryftiP/S91GiwXUYAqGiIJujweHYMwoJoTv4mxke0cm9Xre70H6z/KaHT1kP3TnBxxV08ENutsTA/cRE+IJjQXz/dAvzj7lV0C4m/wyrTRz4mRtJkQHZhhS15kzaDdPgX02NbQBVxvR+AEj7SQq6BK4L508P0tfJnvocRgtN4dNr5QHPF+kHNkZubc4kABVIwxAwdQfdaqwlliHLtRa2JTHKA2mkDBZYAAGeD7do8fJsL4MwundW5f2QchjWRTM+hbR4UerISgCswfulzWhDXQr5WuSYE+ZHVlkstfPWLLevFxIP1n1Vrjzwa8eEgW6on871SX1xYkhbFSa2JyLDa7djaS9zJNuHmEMV0amk4BAwSDqEw/ZTCWcReVYRLfqjPSOm98oEW1udVL7219VBIwGnEVbq2KoYaf20+1MAVrS0yeQz3pM/O74DXORCDDRUxIgs+bX4mANB9Qut/jHrf8n4Rx4HX8TCskdmrRMXO7W3fIogi+QNU5EcQKIX9E767KejFlMOtks/SzwkoijVKlYqNGnU0B/EE4jEL/M7GSM3N20RDGhvictBICzWOwzaAnZAItqLJ5q4ds8C5M/E0ZckcbZxx4kjOFAwUBUtKV6MBwfKZYhCqwOnydCeIzum5g83xizp1kClMWCfvVX8GSpU4IxTewUahg5YvCIDlBRqlhffb/4/sL8+mEVTSYAAA=","assets/33c7b573cc5389fd176.webp":"data:image/webp;base64,UklGRroCAABXRUJQVlA4IK4CAADwEACdASpQAEMAPxF2sFAsJ6Sir1qrEYAiCWxotk7jTZtbVy2p3JbIL0hrNI0sxF1XrTIyM03HagOLUvouaqwmV9uTSUrUGtijqchYPZb7grSLns8aonYkliv3JC9PtZQ7NKhtuPjC3h9mS4g/mH60UfzpyxhII6a2IR3+kuy3TrUy6LT1w07rqob3MU+qLTgA/uw3GpzZWnSsXYzCG4Af2sVPCHTh5ZA+AWD6OmTnDgVS/70ihDfCzOPXvhJgVBwZIP7rFFmIIoyuZ6mirXWb3FuggBKUPDvayD8EeLCMuqYnWoFxTqvkquBWBtLCoRzH8csLtSzEJuL5RQaMnWiTPbGPhcwOJsQcN5ACbazGE+kF1Cd9H0tK0ns1wY7Pw1TWCBPBcsMm1UgC9AuUYTg5HSWEDj4YeTWI66c2jrHumin245b8D197DBGrHDO9E2Bp/5emGmI2kN6p4KH0SEyHQviBM7PHLgPLKX0XPppQ7m3vqpMkXHykBdai3IAFQbHxxmGPoG+RkL2YDK9ez3BM2EvtAgcGyCpAaOaTkfBPpdkfSMB5Fkp4MuJWHTKMBYtbyQnnKvQAiq3aO6hCB5fBb5oY8fnOOFoTi2GIgqKZVJh2xk169RjG0RRgpxm1ihkPgXfIn1jD6NTLMOW7OyIBMBvr8HBvrKkEdwyOxWpzO7ThjNplGciCgarb+evPIR1+43nNf2KRveQjsX0ilN5EPiwKA0Lc+v5qpGR9cHMbrlhxfjYOQMJ3QTC73QamvYNa+oAk6BGgx13Da2OCLZzG5dD0A7GiEEUf8y2LCzJvCA/Au4eM5ho/ydjISetUNRBusg/OwAnc6aiJn4Cm7ImFCqbBkkG2O3u10mNtixj5sTHhUSeNGXK0TUbrTsHXKHu46ZVLrqSxPB/eDHAAAA==","assets/dfd1d98398b4faa940b.webp":"data:image/webp;base64,UklGRoACAABXRUJQVlA4IHQCAADQDwCdASpQAEMAPxFwrFAsJiQjMLnbUYAiCWxrlVBwxSAbYW25gUbeqDDHIFUyBNMMCd0q1OFs6dwYgQTIXvq8lX5taSLLoSPvOYQGBGumOAgNIQKtYA8on/zMQtuI8VAIxzyAgtvFOdGQEFT+XqWGnMM/GIEdv9dchu2MAg1TwUr61zrxhgAA/vEP4cI/SXQajxqSvi7kUHWD23ux8IL59xKq3nUwMC8SdKzPR6yvcs/+271KH9M5vigPOukgxpO+I+TPXCUy2VhpK70ejGBOPkDaGBmroA47kjo+4QvbqUG+wPyB9/TSL9GXHivRT2UAdmqA3xGFDImMRlFG7Q0aWwc4oCe++0S3BfZh0xciCAt4xksEiglB6JvjCD5+Kc2CxCTkfOQYRYcEujnfS19pxWMKcsfumbcv1Fcojo6G8IO8ISZUU1Px96QOfbiH8F6Rfsv63Dsu9gSfBIV2JVnY0MZvyqCIKkWCqHssDztdjmddY4KM8PVtZ4PnPOyYBmUUzynnGBBo5qT+JJEpNmdQmdvbFXIbyy01OuPaRHOfcZJpxpxCor0VVYIEw50OEYpVVTiUwZCre3GxNSMzH04UxBdvIYKaiinfDmPbdvRzc/IPgylT4bRxUIS9MIjTT5r7jEVNQui1VuZRAqj7d8noMIujIdWn4/pms/7v5ytofTe8bniJkHqVD5RwCXafHzaxBnhnsB+XNTl68UsvZSex7HUCZHHqUg2+Q6pnSOkcvXlF1bleBDJaYedCYQZ0Ub7G9S0il6YXOqY8FIWKGTQp5OhqJF3LAHy392/Oo4T3EjwxvcUpRP6AhTYOo4V6QqOzUAAA","assets/2a407c70c0efc1f38eb.webp":"data:image/webp;base64,UklGRuwCAABXRUJQVlA4IOACAABwEQCdASpQAEMAPwlyrFArpyQisfpLoXAhCWwAwjxRUyjc72+lXbs8+YzctioOPqUxOmJRr9hAgUw/PYdLq/+wYE32QO9ywZWu6wMFEd3pPeITSWK5osf3iytzj9RGn9v3fSlmjNP92rMbBtuDLW8JCICgEots52kfsJEj1jIPSu/sXtcr4r6fgds/i0KrJxbErXDUAP7wjW7vc/HwzAjBqxr1JVXZ2fA4eLbDpROHj3sFqsmncSL8RqiDHNUsmAb8gEa7FkJc2F5zm7EcpRdvBkzH2bmrC1ELM1mo28ngo5bOJK4eY8kvI4iWWLzJLHtcg7BfRo4l03pY3X1xRNS1x/tI2SVF4whvIhy/GlWN0VH2gUUidD+xQzPnBswyLIhizmjfU5/mTJBDifTocEt63YJR1W3mq3jPApqg6FNWVI1hmMurbf0ZAzWaLgGSq1i91RkyZtzJB/E0BdtsCXB836404U15nbf3y/FZ0qP+/27KCnwsq6wHP+IXKhy0jyedbK7Rjv5nFrvTd4zbjf5nfgtcm7uGTUbP6u3z2tZbaSiH+mZvFecvUaidjqK2QMTtjGENnqVj1NtF9UfIhGdnNgkUn7TBi5lVnnfw4nU23nOtAZo4PVdokmaCvJSkJN0Kezmt/qxubv+oAdwEAtlB+wlPZSHlwK8F2D1QVYyIvalRl/2V58kKRnzcw4UHhzPTmQNfRfyu2CBtlaxM5SQPBVyBIlQZ5OFN52Rk+sSUP9+KLOlBv5zS5s2wg3JM1AkJKczHLMy7thLoh0wwujeZwVbnaPtFUywNXBOXqLqbBNspjM0xTfQvPn4xlApFw5tbF6DMxZO0Xep+zOPslv65K8wu6F6wT2lqQ10I3dn650eSA/oLqPt2ToBnejMpJbCKz2ICkjwrrkCTG6VmWoQz3UjU/1ua+qdu1MVhu2cKWglvV3bLT7au9BIHy9YW3WKISnx0Ch9Y3mBZU8qgQAAA","assets/9cef274746b243592ef.webp":"data:image/webp;base64,UklGRrwCAABXRUJQVlA4ILACAABQEACdASpQADsAPxF0sVIsJqSirNgMAYAiCWwAshAEAnT5ekfCotMrBfvbjOsbJxYM3gmxjYAm2sKwPO3j0YlN0/F8wu431DnETlkioYjSfLsw+QPSBLOT26HdZ90ReKxqbKcgXZFbpI73AHQW9TMZW9cSswgSWBRpP0/IepLKhSlyyyUd0Va1S/YgAP70TzqGA/k+T6HDGkcQKXNtq7AFHKDXaQH/xOD9rTMdw9TOJrNpCN+Y2UesRynl7rx3Or/5CZ6djjbht8bDgVsQVpBJ/Qj8XTWG4r4D3O1RtA8VWnTTbxfZm5mCW9scQil3oYPG5WVm/BByTLuHkbsVsWh6mcWsWN/zXX4bOlgCTa8Ne+DfcywmPmvSRXUtLgQUQLaF98j56g9gFT83jCZBGnJNOr6YzSqvBaDGbonitI1DD87NGv83U7nk9m6mDkfTfGjqnRvXSR1Q1Dh7KhZ4E49Cwk8OxZhjLWlwV97eLaw3ZbXsMfVYCqHEXXYIDSGrC/zOYp9e3FmJ04SVVM+8DnMUm3+udfjVqcvB/T1AGtAaGBc2PCo3CtL0UBHVjGMgwgdShGvtmEuSpiHarJYlJLcxeo001TQ+JfZzw1HaaK/MkXTafG7oHiFdU9ogEJBUDx5ouAbgPhj8nz6J/BMREtiAvS2dQa9E5nGTWjSFuZQAcKzokBo+QCcyxMjEG7lV5j3UGvfxaRnnvSHbbC4Bsj+uBxlLNrgqvcmuj080iIuZtnAaY+ZD62ZhYDZqnrwmV7+VbsiTayF7PcnbuIJJex5CCIxHJgP+O0CjHWhEFgG5tXUzHjCLoFSSvPQC/eTCq5vOdlX+BrpD4cvjqi8/TsepOsU7woaoQLgT+pcxFJZdWKwKPKx3SnKSOJAtkpCdPS4gYZSH9T+M8+++WAOoIAAA"};
+const FIRST_VIEWS={"assets/9bc47939cc55e33cfbf.webp":"data:image/webp;base64,UklGRuABAABXRUJQVlA4INQBAABQCwCdASpQACMAPxF4sFCsJ6SnMRYKSYAiCWwAuGPLCDpgNNyBnNrAdxf1CFYowap/I0tq50yzRSrw/mh79eLSRU0UqWlMntcAOV0e8gRDfUH1X1cR/bD4d5ej7MSOcwudqIAA/u69tUwJX8WmA5nNHOPOzdQVKhVU3K3PiABxx85SUuZE4zX94Gj4tLG5yMq93HkL7Ok0ksuVXB4HzItRSzW7g4fa6xZFdu2b/KXiRV/lBZmr3wMqK9sXek1SWMz6OR6QjXmVGuNilgplMezEVP21K5LUFk58Ump6eJhSkD1K0AXOl9Y7DKRO1EnizuvySfLHGoL/yBeE3ktwdNZH8fFRRcivTn7S7Li5/D9gyrLiIeC393wkp4TwsHK2yJAFUXCOcKCqRzhlV5Xpb3My4aQKo62rMv0dMQjfjH31dldafxDjSg5ekcO7a/i82K1GnzVYZNlcSrmv8DxAD1GGMKzVZF+31k4K3YWnLQBQ48UKnfUNqbNOGkvrFw1OeCOWPLmS963Em+u5xDXuA5MpXOai5/MK41G7ReoLDI13DqewbrWAeKqxfRGukt0bj2jE/FavPgPGQ9USAVGGzNXn7qUD+ANG/ltTSyWtr28HbHtwAAA=","assets/f38eac2d99fb13267ac.webp":"data:image/webp;base64,UklGRn4CAABXRUJQVlA4IHICAACwDgCdASpQACMAPxFusFAsJiSiszjpWYAiCWwAvYuX+1C5K3c9Jppu7pUEbIzNHYNjKXtHMxXlzRQJ61jj8EQLet+NAPqvybeFif7QTXdu7wbivZa1eAIeerowIBo2ilWQXOr+veVPIBdD5dMgj8Sf5jwoshHR1e87trXDLEAA/uQIOIsZ991aHJmACfUSa03OiL8Qzkqs+sAnsWfo0cXPoglmNPw1Zso2pLx0jnA3h9v9EfX0zDp5/jqZUsJBTALuflbWx6f7Wh2F0o7YtrmrTAsNvcBK/AAn3f5L/8uOA2QiNQmbttHHPVyYRbRXv5A30TQe1rv8YIuipEP8upAVPqASGIbm6pg0kBcFxIkQgyKPBua/bNs9fZNnkYnBp+6/Sh3GVoJ6hayOycclw2t59Wpo4LgKtXpc/b4/0pJcdbYD1rMFs4Y9zYCG19YYw4LFBAA9//ArY73HsXuS9wvKJqgcq+zfe2QNotpdFlN/unmp3w0QZuw8C81/OiP/UZGNSAD3tW6pFhnWqtwTCnvxxbhKVvNCmNT7yVD93dtUMRAYNGUPQZoGg1BHwsGrTKO719mOWriOUTA61VdA90c9zpTqJWoN609XxumlcdH2zBUE/LfXAxyfUsVbiaAsiCszhcEmnG8JUl7Bl3R7Dcx+iJEWRdT0FX4N7uDSLu7rYVid64xeW58tgZwD9X8SKvLMfJlD/VwZmrCsAuZeIdBRauGDSRjai2xAKa4Hiti04gTFXSG9Vrp0odMHABt+YG66O1Tfhip3OKHE+QMlKs1BcjuaTV0bZSlK2fgcmQn1T1/bnbREwqimjJPqRFxY3+BwAA==","assets/93e48985ba4bd120f4b.webp":"data:image/webp;base64,UklGRsQBAABXRUJQVlA4ILgBAAAQDACdASpQACQAPxF2r1AsJ6Qirvbc+YAiCWJMAFHUf/jfA6cqR0EtxtE8l20tFfB/+GS8JqG3QTIiJQUz8cfqqKmJKHao/dvZ1AtHJpuLfXmQuDQhCWySRfDt1y0xkgMf9UwIO5FxMLAA/qdki8lB4SK2BbsitIE3jBJAyvu9y0V+wTfR/L+o0DWbm8zPHPSko8FXAUaok6mSZME4WzWp6ujpV9K6Ze/m7QuGe82BgCbqeDfRPnMeE69ZKdaTQMpDBE5/EjxkVK5nTtmHNTvCiJBRXnSKLQHLrNXUaQnOlhP2TC5MCyTS6E+5oZzLFoQnZHYcBJ/4L+c23U6p6/p9wKrS+mZCmNhkTzKvYvfUNu6mZW0WRr5Wo9Q2N+zWvkr1vk3Uh/YECzxlFSlI9v9OVjRaFzzAXiq+WcnWd+5dbUR/+8vGRcIjWmxy6JTt+LB/gmR4a9jssIH71QASc949zyujXqQNJpe3O6KK8e0IXyYvGl0CDM7N9qffuvgKnvTj3B5fny/+9GP1egrGjlTLfQYh7IVfQn63OsTcN00FbQnZ8Q7bVHR15zJUHy2REBm49N3vWQAAAA==","assets/804992833d48fea5ef0.webp":"data:image/webp;base64,UklGRuwCAABXRUJQVlA4IOACAACQDQCdASpQACQAPwFwoVArJyKitVs8yWAgCWwAsR/aiuSUtje3D56bIAOl4/11AxYvoP3gFJcXxB4ElV0z0IjlYRmn2ulEx7QEV6PHwvrz883i04+nqi0/BuVMQ1EgaFb6crx3r54ifsH7o3zgO2f730YmIAAA/pcfw6iXS0rnK4eLimJgQOSaVpN4odlu8Ef6Duqy5ltIBeBVpCcBUmSrBPHB86WWPDe1rh53poKHDIc5qOyEnQNPequrGfMD780n5oNVc1ikynw1SS7diuBe9uyvCc5dAT0sGOLLCHKl6vToCD/H2u6RFlV2yFj8/wYC6gxp4LqceLxIRKfa0grsFJrkCW6keqICtoakOBMlN3oxqxMdy8/kXP7E8HrueS2IrtRe4B2CaPTAghH/AGBPxbx8rmSkp+5ADzZpwM4PJe679qh9WWlB4V61M4sS4YWrnBQc8hmB1Kk2ow6QAgufvQmAn6zqrujTuuX/rYCwM/KUWESEavpSaWS7CHz8+JHgCbrl9C+QtTaisyYCpB4xoegxSSuhgVxvs3QGdqyiSzpCAXYYDCTDiHzgFyViJMgDeVip+Y0EclGN1DB2X5076e2goMjmXpfqyWvrR9A7xuzCwfjJPKXDyXdUOFSp5xyIwHpJMNjsYczWzf5/vzRLRD9K6nYERQEeQibeBmcbrdPwBgy3PAItbkaANaFyAywzwrTHu1pdR9RJ8KUs+uP3Vcldfl7hMaiTzmWJs77J/LCwPAwvPG7+qurNc1q8mIP22BdAGdAYp7WgtqPCStXOkzuU16YsQjAAX6hEZSA/B4IWeWSLj//EE/pG/4xND0HPzqTw6KOPvBnC6MgRu2X5gC+gBTuGeh9O04HA3mtD13HOOKi1oRHNFWGyH9cHRI/50nwF9RHkmCGOGBT/hBCW+/OZ+BmLMYqZUGKbKis686ouvACPuNbna1fILKY1VFvxpjVklGYkveZ2yIfN7cAA","assets/abba436d089ae6402cf.webp":"data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAAAQBwCdASpQACQAPxF8rlMsJ6OirNVbiYAiCUAYv4AYh8f99/ERkF1XwY2PFYAnyJIyBzqvzLLEGwj3yw0JBSGOUAD+71Su8qTz5+LxBRCXZvUD8FlxpZFtzfYFY//sQdXZ4GGnQ8PrPJPkKOVeIrS5FCSZMpN/RUYrE3vdTQtNbbL+PxG73/yvlHj88p6kUYZ3HkxerGjNNOgnb4o9WXkkj/TLYUfrMh8IUKe02PtQkz5sw+J2Fa14B2snR2ovV2mw+HVnWfay/Ou9XcfiTmb227GAY2UmzrTKtjSuywztOTmDgGQqM/NTxbDAUfH9X3PymD6V6YGpnMlFlOOfAlDzaABAKWQmnK8cqgAA","assets/5ce2c3c19850d28de03.webp":"data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAAAwCQCdASpQACQAPxGAt1asJ6UkpEpxgCIJZQDOsGGNzNm8piCIOMBkZmc76ptB96ILoGm5D9fLPIrcWqKlsEfj7lv6jzmn9PBqDMhHYkqfHyJAAP7LiY2VxJyqKS6oqruDX1IpIeOZLlqmb0s1ivjjniCOsiAQuqFsQP5KdcH4KhxBbrrh51EoZv0MyodNKq98TI83spccoc6ZtDfBf+3GCukubSXLC0pgaowDZX8KhLmdCWpwNvkIQEkauqPeyJSGwfBg9K5UPzrF+hwdAbM36zkYerTWg+43UgTudUzLxAuCx9v30dMTZOlEKKCuIulABuwLTglynVDx/H53WXivwDy+x45YGOF0E3hUAh0n9iOnxmMYiVsAAAA=","assets/65d314d2725c1ff73bd.webp":"data:image/webp;base64,UklGRo4BAABXRUJQVlA4IIIBAADwCgCdASpQACQAPxF2rVGsJyQisRYJIYAiCWMAzUgy6XIOJzFbViOqxZuwP66QOgzGuzfqlKQV9m6kJUBtmxyjcS4Ylh9LXlOcrIAUMLSgosc53BN8OdJMrMQkGP7ITgAA/uSNP7RlV+6hZ8QZwam3Br+4jFJmKQzt+CKZIlxrkr3W8xd96bjBGOLM5PPqn67xB+cR6DRqgq096WXUZIb1dChHUYCAGF3FfDJrUKoC0Wsf07IkhtFszn2y0yigaq0Ygp/sHHD3bUpxb2BGZ2e1qaT7JsjSOYKo+4wnBOmAgoGAvx2z+9S2m6cb33yd2z7v43MribPcrCNJ8ya8RbuPx/v1U4nRVrzhISSIlRaCNDaN74DHzNc5yYS2xfmxXo53dmGusSQPEdAzZh1Mnj0TWUhHnZK1R5xerjDujBkC2uO9axWwpWZzCPGMRgh66e3Gjvkqa70zsDNu75Tzx+X3A18q1it91R+JowQwn/RLMxQrZNkZWrfvg0BEcie6WbcAAA==","assets/99d41bf3a68dfcc095c.webp":"data:image/webp;base64,UklGRpABAABXRUJQVlA4IIQBAACQCQCdASpQACQAPxFwsFEsJiSirvSd+YAiCWMA0BgnLsCwgSisCM1Dbr+lDT65SDS7AAek0b5OdKA1UQa1Hw/XR6jo5401rEcTosPkicYAdgZdC0SAAP7jvcfgEXcYSHJxkAjuKCbdXTQKKzZFHHpLWD4zTzq60iD67viJdD4J6blXBFJ3EY9UZHk15Gn5QuoGihHLPH1bW2BbtkWGJ20YNygzIvvR8f5c5vrYTcuKBLR5ILsxSLafspT9JXh0gtNb9Jy1mOklusd/KEKGSIRe/qou+kdOk6hDng90rf0M712C1NITJ2Xm8vLeu5a3PVBazronJg3jxr8edQLYEZmuKppr6Xuc0sNQ8PM055SDRanPslcHitScCbOwZ7TcPdImoIqk79KKMWPSgPrND8ZRek9JOVACMtoMcgFMviSJuoUNwRiRybs4irJuK7owohILnfBjTuhONoqWiKY8yZJ7UzWXuG7BNamomVVSGpmEmgWjJSCHHK9Xh2WCDDwUFARPEAAA","assets/701991e246811985a53.webp":"data:image/webp;base64,UklGRqABAABXRUJQVlA4IJQBAABwCwCdASpQACQAPxF0sFMsJiQirNVccYAiCWNMAFhtIkrjPsCUhRKEgG7Mr0irU+2QPfwNIHtuhl5l0IFQ+kml2mxG4bfkbgmhkUAP2VlKiN5YjJTkCktRIBKmObDcjhqU55IAAP7sQV7D1EYCwNKZWgfoPjKK0atf/yIz8Pu9LLYu+Kl6dNnjjGLsmNwZ/dgxWEStkEIyGWAab8OfmIp3umY4EMN3x6XwAnPWBQNHbhnOJqoFTpXKDaDaZRhEv3hX74qDlwH0mXwxavbj2CO0PVNXGP4jrAL+jzHv+w8Ms2oHO0rQdEX9YTHHHf7GFWViBW3WDe9xRTepObGrefbTq85cl3y9S5g15dRvK0yffB2raRCUEt0kPtGBMWHpYlxm7U4k9S9xiLtzD9TITJxM4HmzwDIJEw+/DYouM+nFLRC8GdKc0lFaXqGkRuJxpXNmD9zuRz81sSGuchbYwuAGPTb3vJVHa0Ea9KYEagUylwVZkFj01E6biLEcheCI/Q/MVn8qzROV/hlVjI5JQQEKuQAAAA==","assets/bb316506333bd8dd0bb.webp":"data:image/webp;base64,UklGRugBAABXRUJQVlA4INwBAABQCgCdASpQACQAPxFqq1CsJSOisRgNsYAiCWwAsSADTHW0gBsiSEzz8GcBu5VUo1rJEl1BrTGB2j4Pna15rglVG6nqwvSv56kRTzDspHw+m78w/9DO5MRTn/IAAP7wdHW0Nuh7zxJXLXbbi2ztZs9mAJNZKI9G9PLUpyS7K6CuyY4myGNtcjmZ7y2nBws/Vz7sH7es1bU4cUUfADPGXhEtFAlUfckkslXFi9ny/n5B1TRaZkn6OWwpqQxy54+roRnyh5EcSkkvwR8TsXfFW0ef/SPOo7p0PH5spCzmoiY4uEldh6MlbPDbQnw9hCrbDs89Nm519MqsM0tJT4WT3bovlb5uyMK1VOnt8zfvtgmE0Qd+vte2y1+tOa54R1g3fZCPGFwP45IvRbAHx4rVql3Ewi7jdyeefu7c+nn9rdaMVhxEET2SjIJHtR7Rec3O83IqMxBHi8o56R40nfEQsCw9JIS2G2/u7aPZrTJ9OQIGds4uhsG1ksfDdf1AGikdVSHhfnCNmtqHpTQRj6nE2dqJiCNzWEZKogCBLZuVYolR7OEi9L2SVxYy6Oj+Wlgr0ZBGAGD/F+cXe7SURTldQbAh9ENy0jWQWZkgguIPhzChj2e+HTmydmNyoB+AAA==","assets/d1d5729c6d0a521f51a.webp":"data:image/webp;base64,UklGRsoBAABXRUJQVlA4IL4BAABwCwCdASpQACQAPxF2sFIsJyQzLvScAmAiCWgAt+wXT/8NKunPzF7IifloK9tRjdDb7j1mTCCX5RzOxxRR6je3kadx/gqskO1eM9Luy8K+E4VYCN8SX4l7mJpOmdLfWHsvw24AAP7fmtiMpVnF+q1bVb/YOl2Llp3Z+nM5n4qiWO5Jz7I7mv47jPIKdU5Ez6kLbz00vbUnNeXug67jqNNxoBGLKFsbvO3xEOH7CEORpw8YWhf/uZNiM2W3NYXLsjB5FxYm33UZ8TXPSA9abHqzo4pf8sGf1OjQA95bskLr0a3cKWigAbQ9NTqayFCTbEsZGnH+u0zF5TX99qQ3sDQB2i7LzfZ6z/qtJMgDMgfgVqFp+HZTMU6LIg+Ex99K5cTbayf6scqywyRQhhOlY3zfpzl5Al7iGRA9y121YuBSGV0nCw4EFYi/IBWnqKwrCz5CUtTDyoILkwwEVQaJzsyG6iM1rAMGDYNfsn6schm7COTS0u3vGvq2sdSdCe4BUUCfEwGl3pclCys6cpHOoba3zB1bjXfTHSqgYmkfqULEQojSUWg0BQSrXV3+XIWACPRtN8TT+dEi5Pt+4AAAAA==","assets/93d4d21279d790bd743.webp":"data:image/webp;base64,UklGRjICAABXRUJQVlA4ICYCAAAwDQCdASpQACQAPwlsqFArpaOjNVZsyXAhCWwAp0c9zshXK0c8zpo38AbF8zctB5O9U45WC+5DT8wfKVeFmj3OLnEH7zpQMPX/wZuaSE3E2oT8kGVaogGu63vBckYdA/+hSficx0Qnjkb4r8o3Cpi0xAAA/uPB9dRk43jbWI+3NzkBNvT+MfOdm8+IEdQHKaj0cXT0Bh0lNDkRtZO+rEIGR+TmPhVQmaty0YlAVJr0TmEX+dEdp7jxMlHrxXfmwkP/R8RqoSuv+R+EMMGgT9PJrtEpsyWegSvKbHyvncYHGueJ9wzk61rvSaHPjNlnr3rNZNLnUhGxZpEC5bQ78PSwAHiokMXJ+BZxoYggh2ZuoU+MjMyZ/helyHQoyto2J4ARQI8CjlDXTC3LaVN0McMtrChzpoFFqk9cYnHr6tlMDYYflmxN2863BXXPkiHsNckVUbm45Aomoc04uIfiLGugQ9Y1FqlZ8urtkw5ZBtM0jOYjUSOV2n/bPCNhfaBSHCvZPBRJsULZK7/Twbd/Uo6dLBz5MQAQR3bb+fUENmOCbaDhB3G2kj6SUku98ZwHWrSbIA5rzjDgt1O0sHJO/SlgfuMDnnvyjaC7CNlVrXum2gnnUgF/HiQXsKAy1bTVarRB+UIOA1LTT3c3LCnu1S2M+VkfAp4FSBLU1m9hoFgXIldTayVEhIUx/1erer8VTN+SG4Ww8eH0A1pCGFzusDuItLCAmgAA","assets/3370594d97fafd298aa.webp":"data:image/webp;base64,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","assets/0dd3e879a13506ea1d7.webp":"data:image/webp;base64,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","assets/1acda351984fccaea53.webp":"data:image/webp;base64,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","assets/60bb9d5e86a8f83a9ad.webp":"data:image/webp;base64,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","assets/eaa0a0a39de87cf4c43.webp":"data:image/webp;base64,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","assets/179516760e19c2e9241.webp":"data:image/webp;base64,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","assets/8be1bf958d9ba09ac13.webp":"data:image/webp;base64,UklGRtgJAABXRUJQVlA4IMwJAAAQLQCdASqSAHsAPvFipk4ppaMjMtuK6TAeCWwzgLaUMzKHFvfXrxg1s9J+7d8ERR9p4avR//ft3t5gPOI9Nv+h33Hos/WB/wFr5txwCzP3CAPIWZuLMLrRmRnTKrEhL/pjklZVPqFzm54qYDx7ky4YA6EgUZU1YcM5t+rBWyP+f2EvbWbTF6xVb8vsj25u2xtV9STwJ6XKa/KCY98mW86fXvjZCLgMxT3yq6SffCGaBPykwYQmVlvMUV+psuLJwSZKJ253UAYZPzi/J/lUEeLetgiQ9UuS1bu11RNnqXi6D+csxHYCWw0/R2Lt+kc+1/Vqlz24LOeBfGQpmIMuY0a5hYBnW+Ap60dPSuqQz/Vh4gRBYkMdCcvaZa4emDlkUX8GBWBtoYvlLWbZ1c9XlAFLujb7iPkk4BJ6wn6Ci56aI2Sw/93QbqkkvHp33GEiAHfbB8ScYvZ+IJZ1pOcz2t+W/NG178e3YwdDjL+9BFQWDsAA/rn+Gei7tYZVQ1SnOaj0N/btEbuG8Dem/2WjY4FtICARepwd6M6p84M54kfI0AotsjfZEq4e4iGFDPB9xHtVNnX9zv3waAReF80ODoCnCcTNS5KNGlm7nhmNmH/N3T9Zr41aN+kExopEXzXrekdLLS/9LC6VMeM3utUMETXr9Ufuz/8ld55UymBs7PuG7ml5HnaXP2XWkCfGhJyPdH7jHLnWaMbN6S7+1+HBjsyQG/38PMioFREwfFu1rZt0+eXQ5EhEtQStzozazYDbIVhGb3THuAJr3IDVN2f9nbHWkKR+Lb0VV/mjBTzWHWR5yzZ70nUEpGiOW+Wz7BsZgP+6yej8rDjaK6XY4s1X/SHo0mGwCe3iJjtpJHRgbdHies4kRrJ0y6ma0ctOCawQ1s+fnw7xrje+dyXIWGsAzX6tTNMCU7/WgkQm1xaRAa36Okyu+wG0fQNSkfWSYzLQ/iCYbyM7uE3wzGEjqNPtPoUN8l+GS2Aby1a/o/FNBoz6TKsLfYdqWvxZxmiWIsYy3/bvG4caltlJIFvdQAQHvCxueJz5WnxOxs2+rnMEzIDVfEqE5oUNcDJoZCs34Fp1c0am9hEzIjjwh/jFiUbOHAGOYGAro/owlMnRUTNnA38aGkGsfXU2VzK0WNu+2O22aHlzdCj1KipH1a3v1/OCP/OZ0VCeRzo9SikPEYNwgsWHCIPm8SXb5tKiwks0WKK93TsJhfT1xAs8GJIwPZIe/obxS/D7TIKRfyf6EAB3uz4Ro7ShXGKOOF4KSy2ROrNObrPXjyTpBJ1cqxY9L1aTXaCx3EJ2idGJyWtJ1nXoQ1DhTKJmpV4OnsNS2Zuldxw1VUgldd8TOPzE4NtSD6i5IBO65bpCGnyCTOmz0He7YBh6pKIfJgAjDkCIv1Hav85oM/Kd5wlAMSIYMHBPF5G2cBXR7CyPm4nwv21YmPOOhv72OPhOLHOb1ak1cKJ0tpkFVfl1tVzydJGneMqIpuW0yxgcyHG28z/wBZ+iOaWtw89aCPDzyIW+dwvtYhIPW6oHLQcFhpVYemcqb18R8E8ICJshdAXvnncMI8elh9xCXn4+i12iVAdf/n+IO0ECZPpUADYxDIA8NpTf8a+zg1JuxaRBZuDIfILStSSS8wg5izvakLFxEr25abr9M6+QttYw3e2+xDpkwTncpqd6j7wFWw4EMGijS5DVmGiM6tprx6lBVmCmuTsLBldBLMdc9CuP+OWDfcSLIUdYj6qg3H9j+gEC7EX14h98A9iJbhzNGVPIRF/uaj2rJxb3y0af+ZOXmAsElhPiUnCQUHnfebL5ETOYogR4lrbTWwekr91sutyukrinNZFe6UhwGhB67VfmlZDN/puKmfLcN6+9Z0LhQzNqKc0aCvkfVWyHmhwZT8BJPmOmofTSumsO9W4uS+oCtddmiqierydpNTo1hbtsSZ7kYgwlHZEyHXNJS25q9J6yDYyX25hD8qoxuBwtjaY0TtpMsyS2A6iyVm8DXAsVCK3s8sGhFpWrXUMrwNYtZP6MzpDPAjYXn2fYGUvbAwzp8ZBOhFuqJsz/MZhPQgCfpSEZSuCA8Z6ahXVj1BkTqDCORQN26wqoi43q9/zy8qNIV7SE0UQX3d5FxhGFGKTaCiduHnxfmCtNc4X/GeB5MWSUZvc6TaqKp6rYmh643wcIc/TNGKKmIYQeIbnGDEJxQERv72MPFnRYi9pn59fmcO//c3/FFWhV0mRoKnn7hOR3vuPswsW0dKPCZ/tNN63PjcLWZOCzTRkrcJpfmi80wfsD7hzFmFJFq4xf0UqMavM0YZymo+k2AeUjWBiV0ck5fwZR6b2EIuKBEptoNB7xAxzhFHxGpZ2oMzFATeHDG1N4rxEZKEKXrAr6WZ5ORS8NLCEpowlYHqp1DKZCgZYbef6J4n9ZuVxGwZQ40gsAlIvHikm08CjGDmH3Fd0O9yViUJVeBW1iWOlEe7KdYQA/Nsc2Tdr16M7S6Os7Gate7M+IFXOGYI1TXxPOBAj9Rz51eFVASAnLpYI+dZyWkJ1pnf8hhNhmRCdo8QaZQwVnzZ/fM4JXy/wI19qpoVCzgNfAvpFYeCZHjW16XXgvAN2iZJuQE+rxvswyjJLjKtN6UhZ7yo8W+YyA76fpBg8PghJT9aY64gQjh8EcNrYgnnIxPWxdwbAB9QbuPpNkJVzDDScq6CJdAeMwixDc9EyFWZRBO2tPAVLP8+xf880ZUF/qDnXQi+wWEVZNSNc33/LSw+UnQamqxBhQzxix+IkQ2er62eOvvs7OJuIs7+VgJeQKEgriht0+BQGmH4L7yXBEK4f8O5Jqdi/Vr5q2C/h6PNr7wdYSLOCFjKuzXYyUWgx1OItL99Hh8Ey4KKPAEaJ/sZLF7qn0W3d7joOJ5AdqMreSL3n7jGKSC3gnsB0Z3rGPWFvwkGuQJuLRFxgXjWDs4Ci6Acc3aX478gBDc73uGIujCXl7eFN6kqz+YBJD9IcCPB7+hIHxC7NYAyeK5G32S3pv8p+yefCUO9MTX6MohVuZPR/AR1Ah5RydhKdJvFqGxnCqd5j8OFsIA86Lka/6jLZcUwfXiZz7YYg14/zA5ThapYOToJPyEhTaxjMiiWpM1X4nUyDfHN/get1YW3OKtKUlQdWEDsP/AQU2ELnVJbeysKDvkmubm0DshsXM0HtS8D/fLhnFpope3vuxTSHB1KcsLHwTPYyotBSHLcW8KFIe39+Yg1yA8A4d+RLK+y3tnpwRNYzcPo/EltqBT0QTHxcqboIPSlTpCD3NqAfwyXqXW0lGwQxi4AwZF4ELPPCSzM4SaIy7Y+2k9990u0fvhkS14VO+VNGWeQcfprcpUAA=","assets/be291fa115c08a3b1a9.webp":"data:image/webp;base64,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","assets/d008f080b1e15feae22.webp":"data:image/webp;base64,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","assets/1c0a3504a22f0cb3467.webp":"data:image/webp;base64,UklGRnIBAABXRUJQVlA4IGYBAAAwCQCdASpQACQAPxF4tFGsJyUirNK8cYAiCUAYmwQNzYlMp6vMOLkGG/+vwsp0JZjNQv7CLysq7p76Ss/YPWWNi/MsBFfYh3qCamI3KtP6j+SAAP7aVB5GF48uECPYSCWLNfO+Iw1wQoeAzJuEJrrYVHwlJ6NAwMisTRBoJr6Ri5De8PJl1Z+4JHmVEnXipvQxdG+Hjkf9C4JDWqvgl2GDS0dyK9JzrOJg5lkuAPSiBVIIB6QVYzbdS78YPOGCxYSpGcpQDAwd4eQAQGfm6Q34C45WsWS51ziCoS8r0S1yb0KP82g5wf0AtUIf93wlbo3MVdTOEkjUkoiugWGczahKlVdfpRHo+stKNqD0B+blWph1l1tpYSThsmCLFHA1D1YXOK9yPKKIoW+NC+jx7foqem8KVQozKe2Gy7cvxeq17cJC5/e+gZ5RuKfRM/bhlxw0Wc7VaE9ozQwlQm7lXtASlXbUOoAA","assets/5fc1f463cd30a7c5591.webp":"data:image/webp;base64,UklGRkoCAABXRUJQVlA4ID4CAABwDQCdASpQACQAPxFwsFIsJaQirNqriYAiCWwAvkAIxrUVWzzuo3qx7zW+3ifNlCWV9Zmezf2IyJHgLB9L6mxsXGqhtaC5dk9QZqkRZUM0hf1RZhC4kX8zQXAXdtTAUitg5tEuIK59zIdgJEVrR2slOitsAAD+b18sFziyc4lLpZlD1nI9ehFEP/T3xkf1q4E355XtdU+q37H/YPrq3MvR9iy/vBXLasoVpR5v6ByhypTIjNWgQzXGKXWRjzs2CizQ4TNYxGhLD5HOCOde7vEcqUYzmFOfIE83pPo/Rp4tuyYR6eWeoWNVpIcgPeo/pzTY2BiZVUfjoLA8iNyzMyiT2zagdbc1Zeub70HY0EiKHA61IjlcmUyv1e0Gt+PEegf+X0METrvV5U2Ti43RMRQ5Yx+bp1M6Jw5eOeE87O1UqFhSMsUMvgpAKi03vJ8xtRfA7C3tOxxNFPYmxgfoU4U+JyicXa6MnqV7/o6mkKA3OIWnY4ze9bqOoavCKuSApk8b4f7PsnazFLHG/STB/K0jqD0nf9TS2Iv/gu2g2Ca+hQJ7BUrJ7/Co7DfmHeiJj9kQnlpjc+DsNqBOxftggGctRv689f1P33nIrFUt9ks8l8s9Mi9B/B3WFFf9XVa89zvqSS1STUFar41HJwJRg7LQlgYm2W5soILIq33k0ZCJrgwq33WOZVX6t7NFVHeb37RzEDpD69X5t7AY4FesVcRZqsg0RQCtVZwZm5A/N+Fso9hhEPn7ZqQDqA4P4AAA","assets/db668a04e57cb464eec.webp":"data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAACQCQCdASpQACQAPxF6sFQsJ6QjKrM9mYAiCWMAzuwXlzYRlE//pXQM8O4mIhkSzesWD6EU9V7SzwN1FFCwd541to//k9y9c5F4wQQaRseZPcxNCw8AAP7pA424ML0fetJLMjwrItcuFoP8naYPaTvnbPxpKmj/1RtPrx2ZkZ+BBr9YDyAWE5mUSnr0YSLvrX0XKImLpNUGi7/DSks1U0GeUEfOZwDUv++qv+IsEafl0B7MQz148LSqEa/z4oQy8ZS+q3E7WfC7/GYxXgFC4RI4DX+AT51cBB5jPxb57ZEEPJ3jL3WUus/xwFnDAvNheXfgyIRPUNzLzAdpaUDc6TLAt1arZL3WZ8fwHrxc3+4cCoSGY7R11HPdTTn10AYjgr3FD2c9rwJKqqm7ywVp4qGAQNECrcynJ5BdAUYLQ10TR8L09Cy4W2k6GWWSzXovI6qqEdSeM4AD0awA","assets/16363b59237e80eba7f.webp":"data:image/webp;base64,UklGRu4BAABXRUJQVlA4IOIBAADwCgCdASpQACQAPxF6sVGsJ6SiqrzMAYAiCWQAyRHdB4cthYKsXcjBBqjZoZOC2Wxj3iTdPWBlUNlOFW8td35s+6O62dP27d5u2ORWZBQxo/ZTvxsr3RNYJxDcJtRRM1AA/tzbmkqNrfuOnKzKaySv2dMvHxnELpzaJ4GOTo3cikCfvvctUmTbZaKXxOC4ZcQOAsk8zLkMP8gYpl+5U0TQf1xSXNGvobVCJwZtQ6t/ZG3IiXBqoULmyTr8UYgoBcwfRVGOEcjiKKOxl5hKQ+z/QVTLkAQrXINvC7xRPq8rwaKd6TcwAYYO6ALbG9EeQj8D4ud6rrQPQsylPG1Uwq6GbfgQNgABCdbGBcJa1m69RL5jXrBo0p/VqXO5Hth0vsMRv1iuP0DK0ZBszi2lUNs59vL1q5T+tfOOGyV/t/7SW67CsnNYZz9Ww7ARxtM3kww5pUjzDxkwR5ryb3fVdGT8HaZF0oJbALZbPI2s5L7pu36ZdFuABgHKBg9F3+MXxDtwTXXlZ6ZrdtXbjLr+qPYAohCNEPag1kxe8EGWVUfD1M2cYt+aFvb1QC1DkQ0VVmOYSdsDVex95EFxM3g20t3b4wepKtQ7v+yLVBqQyKCaQDPP062/c4W/6jbfDrRYXCyAAA==","assets/803beeec653974dbcb2.webp":"data:image/webp;base64,UklGRmACAABXRUJQVlA4IFQCAACwDgCdASpQACQAPwlspVArpaMisQtpcCEJbAC7M3IKaEyrIbz8zCI9jLUqxDrVWI5M1IHx8haM7O8kqHkHrqMinmP4n++20d5rksKSns+Fc5QdTY17/y7A+cLUN7LpewaNGh/O1D+wF4VOMLWsXd5w02GW0A9/KpzClpGmsWAA/mTjej3TGxTwXERxcO/m8XN7xrX3OLQL+BZosAUte3AjzFDIt+18wGXqJFTOhnygtdlUJLmUETJxYk1i3yAtVnPvEb2umxLqYpQVojCM66rbr5DDhuOYZfQrc244idBzN/FK8aPhOJ6ep/qeJRZoN2B3ZR+Os20FEgsJXtZVm3N3AwgZiUSNps+bq0uzUioQgrrQY9eU4a4N7scYsU/7prnp+jQNt3S7MdqCO/2zfCXzFb19aL1a0VxgNofWiPszN9FIRG3AtkGXwP/XdOZv+iZJNLs/pUYp68wewi9n8RUVDKhh34Z7V2pyzU3XUiM4L9stB1wGf8z8xeylNOXoAs79eATedk3OKACYJc8lOfCQrx3MpiP+FfmTenHY0PMzKmS+IlHHOgeWo0ZPIxPApHu5/h8ISpS+ygFVjWLNGxNfde/ng7Y5s7LLQ05jUt2hWCGPEBSJUvZ43A7+JvpgaQ33ZbO2IGfbGrXM6TrD6HOtZXetHipyOI8ZkcRGpJP1d4goWvGLcpzov85MMvcCCcKEhowloQItZmxF3CnmBY5oNhMkWH7WHlz5Vki2nR5sk8/TXDxp/h2Y5Q/oeUJZyvhCN88VIbR1WzSypq6bleJclNFAAA==","assets/b0740e13c5cc3c680a4.webp":"data:image/webp;base64,UklGRpIEAABXRUJQVlA4IIYEAAAwFgCdASpQAEMAPvlmo1AqpaMitxxskVAfCWwAwn4TWZ60EO/pGZv9b34/OHiRNjn2pC1U10lqGMVzgdUsw8L66o4ojrdjdW9OgNkNooHFT4yYZEMNNURs+XB/dwDEAu2kOfkql1JKf097GkgNTa+GPYyPdSuwtotTcR0Y35sbdLFTAElwAGq18t9oAeCXNKnLAGpf3kfkIcZLoUKfSDKkzwMHBfkLwNyYwMs9eXSxcRKQ/yIN0UH8MIAA+5quU6hBt9WkpU6BGrrp6mPKabVpdXPri5hekNCKhycLBp+mRVCyDuZSpW3KDqOejZSQWyMy6jTeB8ceF6TLKviXdDbg1bl+V7YyHsMyf7gTbDqxZ6Mx0xxRPQP0TcgnsNvMTUp0qWVe12opnRGrwurHxDvSCq3y+xWZShZVTO0HOnC51bDw+3OD0gqf15EYxdyy9QxafeTNpr2BZS7TB8pP5eCbgSRqPdWbuoo0/W5B6FtTng0dO9HyedhMLYqKikPzjItGKysMCdSftpFDdQnKIAfJhhIo7BhOOp/PuwMNC82howvUdaO1cixmTDB70dt2/nF1MxgTJGdFKDzCM1hRfKci07hpvxd0Cga3qaHcI0aUpD09v1OyZ5GBiG2wX8a5bDKl2hpvLLG8ZZWm585JFOsEtZAhYbhrYf1W+y4t+aSaskGklmwCZB/EfjbgriRIVgZodYiqksK3e8tDwpk6711cxazXGJ5s5+bC6TjW1Z7BcgIIxFldPaWZAvtaxZRvgbvFdbNMwhKeqBXw1T/DFFa0EKrDm4xM2kRpaURVX37GqO1XEWhh6lA+Esqsoh4l+JKYxLO5AOryftiP/S91GiwXUYAqGiIJujweHYMwoJoTv4mxke0cm9Xre70H6z/KaHT1kP3TnBxxV08ENutsTA/cRE+IJjQXz/dAvzj7lV0C4m/wyrTRz4mRtJkQHZhhS15kzaDdPgX02NbQBVxvR+AEj7SQq6BK4L508P0tfJnvocRgtN4dNr5QHPF+kHNkZubc4kABVIwxAwdQfdaqwlliHLtRa2JTHKA2mkDBZYAAGeD7do8fJsL4MwundW5f2QchjWRTM+hbR4UerISgCswfulzWhDXQr5WuSYE+ZHVlkstfPWLLevFxIP1n1Vrjzwa8eEgW6on871SX1xYkhbFSa2JyLDa7djaS9zJNuHmEMV0amk4BAwSDqEw/ZTCWcReVYRLfqjPSOm98oEW1udVL7219VBIwGnEVbq2KoYaf20+1MAVrS0yeQz3pM/O74DXORCDDRUxIgs+bX4mANB9Qut/jHrf8n4Rx4HX8TCskdmrRMXO7W3fIogi+QNU5EcQKIX9E767KejFlMOtks/SzwkoijVKlYqNGnU0B/EE4jEL/M7GSM3N20RDGhvictBICzWOwzaAnZAItqLJ5q4ds8C5M/E0ZckcbZxx4kjOFAwUBUtKV6MBwfKZYhCqwOnydCeIzum5g83xizp1kClMWCfvVX8GSpU4IxTewUahg5YvCIDlBRqlhffb/4/sL8+mEVTSYAAA=","assets/33c7b573cc5389fd176.webp":"data:image/webp;base64,UklGRroCAABXRUJQVlA4IK4CAADwEACdASpQAEMAPxF2sFAsJ6Sir1qrEYAiCWxotk7jTZtbVy2p3JbIL0hrNI0sxF1XrTIyM03HagOLUvouaqwmV9uTSUrUGtijqchYPZb7grSLns8aonYkliv3JC9PtZQ7NKhtuPjC3h9mS4g/mH60UfzpyxhII6a2IR3+kuy3TrUy6LT1w07rqob3MU+qLTgA/uw3GpzZWnSsXYzCG4Af2sVPCHTh5ZA+AWD6OmTnDgVS/70ihDfCzOPXvhJgVBwZIP7rFFmIIoyuZ6mirXWb3FuggBKUPDvayD8EeLCMuqYnWoFxTqvkquBWBtLCoRzH8csLtSzEJuL5RQaMnWiTPbGPhcwOJsQcN5ACbazGE+kF1Cd9H0tK0ns1wY7Pw1TWCBPBcsMm1UgC9AuUYTg5HSWEDj4YeTWI66c2jrHumin245b8D197DBGrHDO9E2Bp/5emGmI2kN6p4KH0SEyHQviBM7PHLgPLKX0XPppQ7m3vqpMkXHykBdai3IAFQbHxxmGPoG+RkL2YDK9ez3BM2EvtAgcGyCpAaOaTkfBPpdkfSMB5Fkp4MuJWHTKMBYtbyQnnKvQAiq3aO6hCB5fBb5oY8fnOOFoTi2GIgqKZVJh2xk169RjG0RRgpxm1ihkPgXfIn1jD6NTLMOW7OyIBMBvr8HBvrKkEdwyOxWpzO7ThjNplGciCgarb+evPIR1+43nNf2KRveQjsX0ilN5EPiwKA0Lc+v5qpGR9cHMbrlhxfjYOQMJ3QTC73QamvYNa+oAk6BGgx13Da2OCLZzG5dD0A7GiEEUf8y2LCzJvCA/Au4eM5ho/ydjISetUNRBusg/OwAnc6aiJn4Cm7ImFCqbBkkG2O3u10mNtixj5sTHhUSeNGXK0TUbrTsHXKHu46ZVLrqSxPB/eDHAAAA==","assets/dfd1d98398b4faa940b.webp":"data:image/webp;base64,UklGRoACAABXRUJQVlA4IHQCAADQDwCdASpQAEMAPxFwrFAsJiQjMLnbUYAiCWxrlVBwxSAbYW25gUbeqDDHIFUyBNMMCd0q1OFs6dwYgQTIXvq8lX5taSLLoSPvOYQGBGumOAgNIQKtYA8on/zMQtuI8VAIxzyAgtvFOdGQEFT+XqWGnMM/GIEdv9dchu2MAg1TwUr61zrxhgAA/vEP4cI/SXQajxqSvi7kUHWD23ux8IL59xKq3nUwMC8SdKzPR6yvcs/+271KH9M5vigPOukgxpO+I+TPXCUy2VhpK70ejGBOPkDaGBmroA47kjo+4QvbqUG+wPyB9/TSL9GXHivRT2UAdmqA3xGFDImMRlFG7Q0aWwc4oCe++0S3BfZh0xciCAt4xksEiglB6JvjCD5+Kc2CxCTkfOQYRYcEujnfS19pxWMKcsfumbcv1Fcojo6G8IO8ISZUU1Px96QOfbiH8F6Rfsv63Dsu9gSfBIV2JVnY0MZvyqCIKkWCqHssDztdjmddY4KM8PVtZ4PnPOyYBmUUzynnGBBo5qT+JJEpNmdQmdvbFXIbyy01OuPaRHOfcZJpxpxCor0VVYIEw50OEYpVVTiUwZCre3GxNSMzH04UxBdvIYKaiinfDmPbdvRzc/IPgylT4bRxUIS9MIjTT5r7jEVNQui1VuZRAqj7d8noMIujIdWn4/pms/7v5ytofTe8bniJkHqVD5RwCXafHzaxBnhnsB+XNTl68UsvZSex7HUCZHHqUg2+Q6pnSOkcvXlF1bleBDJaYedCYQZ0Ub7G9S0il6YXOqY8FIWKGTQp5OhqJF3LAHy392/Oo4T3EjwxvcUpRP6AhTYOo4V6QqOzUAAA","assets/2a407c70c0efc1f38eb.webp":"data:image/webp;base64,UklGRuwCAABXRUJQVlA4IOACAABwEQCdASpQAEMAPwlyrFArpyQisfpLoXAhCWwAwjxRUyjc72+lXbs8+YzctioOPqUxOmJRr9hAgUw/PYdLq/+wYE32QO9ywZWu6wMFEd3pPeITSWK5osf3iytzj9RGn9v3fSlmjNP92rMbBtuDLW8JCICgEots52kfsJEj1jIPSu/sXtcr4r6fgds/i0KrJxbErXDUAP7wjW7vc/HwzAjBqxr1JVXZ2fA4eLbDpROHj3sFqsmncSL8RqiDHNUsmAb8gEa7FkJc2F5zm7EcpRdvBkzH2bmrC1ELM1mo28ngo5bOJK4eY8kvI4iWWLzJLHtcg7BfRo4l03pY3X1xRNS1x/tI2SVF4whvIhy/GlWN0VH2gUUidD+xQzPnBswyLIhizmjfU5/mTJBDifTocEt63YJR1W3mq3jPApqg6FNWVI1hmMurbf0ZAzWaLgGSq1i91RkyZtzJB/E0BdtsCXB836404U15nbf3y/FZ0qP+/27KCnwsq6wHP+IXKhy0jyedbK7Rjv5nFrvTd4zbjf5nfgtcm7uGTUbP6u3z2tZbaSiH+mZvFecvUaidjqK2QMTtjGENnqVj1NtF9UfIhGdnNgkUn7TBi5lVnnfw4nU23nOtAZo4PVdokmaCvJSkJN0Kezmt/qxubv+oAdwEAtlB+wlPZSHlwK8F2D1QVYyIvalRl/2V58kKRnzcw4UHhzPTmQNfRfyu2CBtlaxM5SQPBVyBIlQZ5OFN52Rk+sSUP9+KLOlBv5zS5s2wg3JM1AkJKczHLMy7thLoh0wwujeZwVbnaPtFUywNXBOXqLqbBNspjM0xTfQvPn4xlApFw5tbF6DMxZO0Xep+zOPslv65K8wu6F6wT2lqQ10I3dn650eSA/oLqPt2ToBnejMpJbCKz2ICkjwrrkCTG6VmWoQz3UjU/1ua+qdu1MVhu2cKWglvV3bLT7au9BIHy9YW3WKISnx0Ch9Y3mBZU8qgQAAA","assets/9cef274746b243592ef.webp":"data:image/webp;base64,UklGRrwCAABXRUJQVlA4ILACAABQEACdASpQADsAPxF0sVIsJqSirNgMAYAiCWwAshAEAnT5ekfCotMrBfvbjOsbJxYM3gmxjYAm2sKwPO3j0YlN0/F8wu431DnETlkioYjSfLsw+QPSBLOT26HdZ90ReKxqbKcgXZFbpI73AHQW9TMZW9cSswgSWBRpP0/IepLKhSlyyyUd0Va1S/YgAP70TzqGA/k+T6HDGkcQKXNtq7AFHKDXaQH/xOD9rTMdw9TOJrNpCN+Y2UesRynl7rx3Or/5CZ6djjbht8bDgVsQVpBJ/Qj8XTWG4r4D3O1RtA8VWnTTbxfZm5mCW9scQil3oYPG5WVm/BByTLuHkbsVsWh6mcWsWN/zXX4bOlgCTa8Ne+DfcywmPmvSRXUtLgQUQLaF98j56g9gFT83jCZBGnJNOr6YzSqvBaDGbonitI1DD87NGv83U7nk9m6mDkfTfGjqnRvXSR1Q1Dh7KhZ4E49Cwk8OxZhjLWlwV97eLaw3ZbXsMfVYCqHEXXYIDSGrC/zOYp9e3FmJ04SVVM+8DnMUm3+udfjVqcvB/T1AGtAaGBc2PCo3CtL0UBHVjGMgwgdShGvtmEuSpiHarJYlJLcxeo001TQ+JfZzw1HaaK/MkXTafG7oHiFdU9ogEJBUDx5ouAbgPhj8nz6J/BMREtiAvS2dQa9E5nGTWjSFuZQAcKzokBo+QCcyxMjEG7lV5j3UGvfxaRnnvSHbbC4Bsj+uBxlLNrgqvcmuj080iIuZtnAaY+ZD62ZhYDZqnrwmV7+VbsiTayF7PcnbuIJJex5CCIxHJgP+O0CjHWhEFgG5tXUzHjCLoFSSvPQC/eTCq5vOdlX+BrpD4cvjqi8/TsepOsU7woaoQLgT+pcxFJZdWKwKPKx3SnKSOJAtkpCdPS4gYZSH9T+M8+++WAOoIAAA"};
 // Used only when the normal-size scene covers live at external URLs.
 function showMapPreview(tile,src){
  const frame=tile.querySelector('.vista'),img=frame.querySelector('img');
@@ -24,7 +24,7 @@ function showDatePreview(image,src){
  image.style.backgroundImage='url("'+src+'")'
 }
 
-const STAR_BASE="https://zhanghongyi25.github.io/starlit-walk/",THUMBS={"PINES":"assets/9bc47939cc55e33cfbf.webp","VOW":"assets/f38eac2d99fb13267ac.webp","SUPPER":"assets/9b8a55aec5bb6321d53.webp","COURT":"assets/16e45f354393c93a472.webp","ASTRA":"assets/60da03d66cba96c4cc1.webp","BATH":"assets/36be7ddde04d2f18161.webp","ROOM":"assets/f926efdd708920ccf8f.webp","CORRIDOR":"assets/ce988c8fcdb4d102d08.webp","CLINIC":"assets/3c3789100f6196b3c87.webp","MIST":"assets/bb316506333bd8dd0bb.webp","TIDE":"assets/d1d5729c6d0a521f51a.webp","BROOK":"assets/93d4d21279d790bd743.webp","date_frog":"assets/3370594d97fafd298aa.webp","date_hush":"assets/0dd3e879a13506ea1d7.webp","date_laps":"assets/1acda351984fccaea53.webp","date_lastlight":"assets/60bb9d5e86a8f83a9ad.webp","date_window":"assets/f6200fc4d076898017f.webp","date_frost":"assets/378e773b1014c927d0a.webp","date_stone":"assets/8be1bf958d9ba09ac13.webp","date_apple":"assets/be291fa115c08a3b1a9.webp","date_supper":"assets/be86fb06c2a17f4abfb.webp"};
+const STAR_BASE="https://zhanghongyi25.github.io/starlit-walk/",THUMBS={"PINES":"assets/9bc47939cc55e33cfbf.webp","VOW":"assets/f38eac2d99fb13267ac.webp","SUPPER":"assets/93e48985ba4bd120f4b.webp","COURT":"assets/804992833d48fea5ef0.webp","ASTRA":"assets/abba436d089ae6402cf.webp","BATH":"assets/5ce2c3c19850d28de03.webp","ROOM":"assets/65d314d2725c1ff73bd.webp","CORRIDOR":"assets/99d41bf3a68dfcc095c.webp","CLINIC":"assets/701991e246811985a53.webp","MIST":"assets/bb316506333bd8dd0bb.webp","TIDE":"assets/d1d5729c6d0a521f51a.webp","BROOK":"assets/93d4d21279d790bd743.webp","date_frog":"assets/3370594d97fafd298aa.webp","date_hush":"assets/0dd3e879a13506ea1d7.webp","date_laps":"assets/1acda351984fccaea53.webp","date_lastlight":"assets/60bb9d5e86a8f83a9ad.webp","date_window":"assets/eaa0a0a39de87cf4c43.webp","date_frost":"assets/179516760e19c2e9241.webp","date_stone":"assets/8be1bf958d9ba09ac13.webp","date_apple":"assets/be291fa115c08a3b1a9.webp","date_supper":"assets/d008f080b1e15feae22.webp","FORGE":"assets/1c0a3504a22f0cb3467.webp","PARLOR":"assets/5fc1f463cd30a7c5591.webp","CRAFT":"assets/db668a04e57cb464eec.webp","DRILL":"assets/16363b59237e80eba7f.webp","GARDEN":"assets/803beeec653974dbcb2.webp"};
 ;
 const ROAD_FOOD={"香喷肉":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABRUlEQVRIieWVPY7CMBBGfR3KSJyAngaJhhZRUFBRodwiSkWfY+w29DmCKSg4QspBM3jM+GeCYZcKS5+SOOE9xk5sAwDmkzHfKaiMAZl/EVQSeGyDSFEsLQZDBM0Fn+uajsKSP4OHwx6umxUFz9fzNdTbelyQAw+HvT9KqEy/XNARJapAgw8jYIZz1Dnw8IsNc2wDgAbv5jN/P1sBdSKwaeG6W/nAxdKPEMCQXOrpxN9PBGNwcOF/mRPhNQpYUiSg69OPj1aFhHN0gQASFEVNe09UhQbXBQh1FWCzZ0sAL4mqyIElPBFYfINcQ3j/29+/TClxVWjwrMB1+IZghtdu0uIqSuCBgNcQGhZ3nsCfCHIrazBEDGY4DZmbFw72xUM0tmwnH1ossCwRr2oJWF2uk83k9ICjrHSjeXk/qF6AvrWjvZuPC25wiRNmKFBKNwAAAABJRU5ErkJggg==","蜜莓":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABV0lEQVRIic2VPU7EQAyFc4s5AjnDpqJZ0aF0VNtQoK32DBQIKYfIEaih4QZbcKJBL4q9bxw7yf4gUViTSeL3jX/iVDnn6i+t+veAtmnyzQBt02Qx2b/1z7q/CaD/vFdRrNhfBWjp1LCv44NCsGJ/MQCO9b4/2bZTUVlhL++PxSFWAUT89eNnsF33rRARFRCuEZFXjzAdEIoAEBRRALguYYokv3IqAdQmRWIAcJoYwqACgBdCyLbTaGTPhWYIRzNJETvhOt09henSZ6PNRlAUl5wSAbQOoxURjVGFRebiQoiLmgjipYzBLgA3UbS5VCSTjslBIoCILwFq88x22PBulCLb+55jPV7bTtIoHHG3i1hMHIcI+J4pqjcizuqi5BQZoKV/gRsBf/oyZ9rDRkESxRrxSZtacf38D5siFWvFZ4edFc9n/JgWx7WMDJnzl4qHAI7mGnH4/gLDkNlB03UPcgAAAABJRU5ErkJggg==","椒盐肉排":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABMklEQVRIie2VrQ7CMBSF+xgIXgC5hKfAYUl4AiRB4VEoHmHJJBKLRGJxszxGySk55VBu95OBo8lJOzK+7/Zu6Zz33v0y7i/w32xR4ZzXfO0ZFATeTq+U606i/uDbE875uJw1Slpb4RW8WbwF8Hq3bZSYcIwIL5/V3uezDwElyGo6MSUmHAN/0FaoAGteY8a94X4W1ibAjKqCoFyHNlymRQRrIOkk0OqxZm/r3TY+TJUAzGsKwu+JJCtQeC2S/XgUwVxjRnoLGEp4TZjOECGdBNfzNWyZb4fK2A5C2SruolEAsL5FKkmjreIuWFxWUB2qKFDJyoCnz4IDDFNg7SInYr9TeFq9KUAFlmSfaYnC0+qzRwVuzInSQbAFbz3sVGRFwZ0PuyZRlWTw98A6vn/yRRuSB8FbKiO+3snnAAAAAElFTkSuQmCC","黑椒牛排":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABOklEQVRIieWVoQ7CMBCG9x48BA6zoDGYWYJBIwGDRC5BoXEYDHY43oCEx0EsR67Zv9xu19KRTSEuTdr1++7ark2IKBkykv8TZGlKiF4FWQXNZ1MXm0kWJeoELvZbuq2WdatFluwrPJ9NG1BfoDIt6QQvVGuJtaQXeKHaoEDDn6dDo0V/SCyrMOEAMFQHxiyJtRdm5hzvxbqOpyGRMg3HyWoJLqMxvdK5g9L5SnR/uCh3R9fHYwzScHlszU0GnCEMYzhaYgm3VZ8USYmVfUPAkxy0yhrAUgm1RMK9/wEEbmmEgEPuhZTw9xJsZd9aIrn+yPSt4HKM54SyD26yBJdq6awqrOzN/wASKSohwF6Ik4UqfLeq9/bkib5lg4DH+JvQlR31sLxENViiGHj0g5MpSSw8WqArGuTJ/DU+4tIXKexPha0AAAAASUVORK5CYII=","中华肉包":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABbElEQVRIiaVWyW3DMBBUOUkJKiEBUoWeqcA98JUe/NTHgD4C3ILYQb4sIc8NhvBKw6V4JCYwIEVxZzS7a9CDiAy9GAdM/eeBJuFIwLB7LdEqqYS7TB/vMn85+Qnfsq1zXGPGPt4DNbGMWIOUfFvnhBxrFnFvYxJjhY7cPg4gQAECJcesa+xHByL7WmNYKAoouSW2BNs67+RwgGFTxhwqkgnUCKaHI353lrKiQA8Bhp7B4BoVBYK/HoVqEOjQPQZ31ufLa+og3FwEdwQXFi40fZaYY0AMwEUiEEX8dReyYlLBcpkSYjxnApFcAQEjtlymZM3AnuZeyesOCiKhgOcc+LoIO1BHmQMo19IT/uBABbIu2vP5j/QEclDsInWQFM+308OkSnxa5KQGRsxREOOssE930WLyzR9hP+ZcoETuj2cl4xoUHfB9kLXqrd0x9ofH5MUbrdWyzjhg8tMbrXQn9zgAuu7knn8VJdQ4fgH3UxKTNwPAnQAAAABJRU5ErkJggg==","苹果":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABNklEQVRIibWVvQ3CMBCFswcTZAYjgahp0oaGEikt9CyAaGgzQGTRU4WKAWAJBqBygQ6dlUOH5Z9LUIqnKJb9vnvnOM4AIBtT2dCFhVKAGgVQKAXP8xFu23US0qvaotNpPrXm+EwlERm3+cLKlJUVVo/mNK4neRCUNDZlBe/dwequllZU/WO2+Y5zUBRAxriIG+MYbw3Nea32UYgXgJOhbqxMWUUBlJDS4XgQQNXjArhcrUzXdw7h5ihsFQfwFOHqEVA3P0l84uYkEQBT8A0mEL2jMYq+JEolApC5Wxk382kQoO16SqL3wQB+oPqY9wLQF+ICpAlE58DXHs0gIfPoOXBThAA+kK/66L+I91MLAW71UUAqRSswj/6ucTI3CgFi5uL7QHs2lhsPvnBckE+ptSLAPxod8AFZ08dwk76HGQAAAABJRU5ErkJggg==","糖果":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABDklEQVRIidWUyw3CMBBEXQIF0EQkLlypLccoh/SwbVACJYRSBu3iNRt/IicxQliaA4idl52JcQDcN+V+AuicgwotAcF0HN4CDoMW5nLGAfOlE9mzF7I094fOV9H8nD9fjsMuSAJg0/50E9FE8lnkt9oKcTZzNnrcH2Ku2dNEYSPW1rgCgJ+ODdTcdtPzNlFstZAQTwkAA+HtdMvauBYd8DBHUoLQRGLOkm0qIAlAO1iDkOmEZ9YgyT3QmHIAZDrR2EqQZFi74CctDdlOJC6/Ve732eGav4dO4/LSreK5TbcSBYhGqltZyCEATFz29lvIYQBs8SYyjasJAFEn9i1sBkCmk+YAZN7C5gBE+n/AC5jiMWMTmw+TAAAAAElFTkSuQmCC","奶酪":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAAA5UlEQVRIie3UsQ3DIBAFUEbIAGlcuqTzGm69QZQ1rFSM4Dpb0GYMtwxBcRGYiw6MAROniOTiJGSZ/7gTggEA+2WxE4C/GRFnDGgdBnAXOHaNV6VQNnzsGhiul2ghVAXYjVrC/LzDdPNPj2W+vx5DEskCoIRFaJngqW9teBXgNiyAXrrANYIUSCFFACjhr5WwXWBHu4BPOAW0XAHh2LaQPKDI6Su6SI9Gu7DYNwP0rQfEkDyg5XpkkTEVAd71zIxnLghP3iJT3vUk4RTA4F3XNIS4+S0IL334ksAWduhrCl/WCbDciN7LMH4vzeM4TQAAAABJRU5ErkJggg==","什锦百珍锅":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABQklEQVRIie2VoW7DMBCG/QiDo3kEw9FJe4hFGhwKmoqmsSqoKgouTdlgwvIE44Ut3GNc9Z9y1uVqOw0ImLSTftWWku87x6njiMitGfcvoD/7iLxzhNjxYoGP3Iz5oT9wMD7TOYzt9bPw359vjr5ZBNW2YrgIZDwrEIjAJdXrM9GlpYeXR4YX70VYiRYlBQJudxUHQIEPxz3PEQgQCBC/81F4EKjnxmDb9XDcB0EMjmCM1SF6HxiuywoG1bnU5mNDxecXR+DIqa+DREQ3ApTuekgIrMzCJ4L67YnDF0ldWoYWY6cSK7NgzIXHAr0HNxKU6SoXgU/2wL5FYo/KUIDJ7wi1XSf/yZNVqM5qJZ1LViCSrimjS++achE8KYitohvhOcldgpTk1NeL4dnDTr9ZXVMm4bmjetFx7RNZ7YNzb1YXXAEDVyhg8CP5uQAAAABJRU5ErkJggg==","桂花糕":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAAA5UlEQVRIie3UsQ3DIBAFUEbIAGlcuqTzGm69QZQ1rFSM4Dpb0GYMtwxBcRGYiw6MAROniOTiJGSZ/7gTggEA+2WxE4C/GRFnDGgdBnAXOHaNV6VQNnzsGhiul2ghVAXYjVrC/LzDdPNPj2W+vx5DEskCoIRFaJngqW9teBXgNiyAXrrANYIUSCFFACjhr5WwXWBHu4BPOAW0XAHh2LaQPKDI6Su6SI9Gu7DYNwP0rQfEkDyg5XpkkTEVAd71zIxnLghP3iJT3vUk4RTA4F3XNIS4+S0IL334ksAWduhrCl/WCbDciN7LMH4vzeM4TQAAAABJRU5ErkJggg==","蜜饯":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABOUlEQVRIie2VLQ7CQBCFexqCQiABg0AS0mBxJDgcB0CTIJAYPMGhCIfgABU4gsUR1JDX8MgwbAfKn0K8bLPtvG9nZncbiUj0TUV/gPyiRHG1KlofA8QXw8GoJLNV/SoNeWu1nX5BJvNKaooRoNwZxCZ9mEAwt7LmLoCGm15ZkmFN9tPGTSnwjHfLZjFYexeAjxFI4+OidR21Od5DGvQQoM1heFh3U3MNI5DzHiQIoLls23LajdMxZB6CuACuHkE0P+3GaTAysdnA0EJsFncABHH1CGAGEABeBqEsguXhinWJmAEBzIJi058CsNY0hfS8bbLXh2CJtFlijDmX1WS3B1mQo1q1t00f7iK9k/RB2qs6ZzX26XNgIRsF0obaONdJtnfRslm8gVnTl+4i7zaNA/Lic/8P8urrgDP2Ai4SbijtgwAAAABJRU5ErkJggg==","盐烤香鱼":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAABF0lEQVRIia2UMQ6DMAxFOQ534BSZe4JO3AAO0IWpGyyslTqzoG4VZ2DhJq6M+MhNjEhCKllRhfTet03IiCi7UqYoiOvo+WX47f2hV9cdSpIIlnneJbKSCIrHk0H0HcdVwjL85+fJBMsGlvDoDsw2gvzeqanlPqLBZd1SP0xraeAggRFgHgngnFyOI+otMgoYcP41VRUvwBIlnBPzaS8zWAB4LuYt4XyepT8UHMHLut3hPulVgS+88UjvCM7gy/bW+KZXBYDzacND0/8JtAsEeMxoVAEDUVLSD9P6SQiF7wKkx43FRcJYWIJvDldwB0gPAW6p7ILTx3ThjEfCsWTZXfCI7OXacBMBdQQ2PAWYNEFKsLOD1GDUDy3baw4m/oSKAAAAAElFTkSuQmCC","饭团":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsSAAALEgHS3X78AAAAz0lEQVRIie2UwQ3DIAxFfeyxK/TYWzNKr9mka3QH1sgIHiEdxZVRfmQhAqbQWyx9gXJ4T7YjSETon6FTIKNGNBGJzdAdTESyflax5ZW44LxwTFoeiRvOC8cubCfDBfxDF01w3rpA6b1LEN4hK2hZeBU+v+aYdEyQ1LooCjT3520PRBaOHEmKcAUq+Pq47JJ0VF0CBQOOU+EYH+C45yTFEUFgY+FpN24BJJqcIPd36bcmwZEoGIE93TuoicImALT2uroFkoiGvabSmVNAtRF9AbvFdxWC+ZFnAAAAAElFTkSuQmCC"};
 ;
@@ -1163,1126 +1163,1160 @@ function wildScene(m,g,env){
 }
 
 ;
-// North wing. Coordinates below are (transverse u, longitudinal s); eye height is 37.
-// EV006–008 at the end of Map006 lead to Map003. The clinic is entered from the court.
+// Each plan follows map cells, with the exterior threshold at (0,0), +s facing in.
+// The floor, masonry, furniture, interaction points and pathfinder all share this plan.
+function academyPlan(key,meta,X,Z,x0,y0,rows,edge,build){
+ const cells=new Set(),rects=[],solid=[],items=[];
+ const u=x=>(x-x0)*X,s=y=>(y0-y)*Z;
+ const cell=(x,y)=>y*128+x;
+ for(const [top,bottom,a,b] of rows){
+   rects.push([u(a-.5),u(b+.5),Math.max(0,s(bottom+.5)),s(top-.5)]);
+   for(let y=top;y<=bottom;y++)for(let x=a;x<=b;x++)cells.add(cell(x,y));
+ }
+ const occupied=(x,y)=>x>=0&&x<64&&y>=0&&y<40&&cells.has(cell(x,y));
+ const block=(x,z,w,d,r=5.75)=>solid.push([x-w/2-r,x+w/2+r,z-d/2-r,z+d/2+r]);
+ const item=(name,x,z,w,d,...args)=>{items.push([name,x,z,w,d,...args]);if(w&&d)block(x,z,w,d)};
+ build(item,block,u,s);
+ const length=s(Math.min(...rows.map(a=>a[0]))-.5);
+ function inside(x,z){return occupied(Math.floor(x/X+x0+.5),Math.floor(y0-z/Z+.5))}
+ const start=Math.min(0,...rects.map(r=>r[0])),end=Math.max(...rects.map(r=>r[1]));
+ function pass(x,z){
+   if(z<0||z>length-6||x<start||x>end)return false;
+   if(!meta.side&&z<12&&Math.abs(x)>edge+z*.42)return false;
+   if(meta.side&&z<5.6)return false;
+   const b=Math.max(0.001,z-5.6);
+   if(!(inside(x-5.6,b)&&inside(x+5.6,b)&&inside(x-5.6,z+5.6)&&inside(x+5.6,z+5.6)))return false;
+   for(const r of solid)if(x>r[0]&&x<r[1]&&z>r[2]&&z<r[3])return false;
+   return true
+ }
+ function lane(x,z){
+   if(z<5&&!meta.side)return edge+z*.42;
+   let span=0;
+   for(const [a,b,l,r] of rects)if(z>=l&&z<=r)span=Math.max(span,x<0?-a:b);
+   return Math.max(edge,span-5.5)
+ }
+ const plan={key,u,s,X,Z,x0,y0,items,solid,rects,occupied,start,end,edge,rows};
+ return {...meta,plan,pass,lane,length,room:true,campus:true,spawn:meta.view[0]};
+}
+const bathAxis=627;  // (34 - 5.5) * 22, Map009. The water is east of the changing room.
 const homePlaces={
- CORRIDOR:{title:'学院走廊',subtitle:'星廊与中庭',sight:'双灯门',activity:'回自室',exit:'回训练场',
-  seed:26061,length:378,at:281,spawn:40,view:[40,0,0,.06],
-  lane:(u,s)=>s<10?21:s<21?45:s>318?23:s>87&&s<135&&u<0?42:s>20&&s<51?49:53},
- ROOM:{title:'自室',subtitle:'窗边的书桌',sight:'向阳窗',activity:'开窗',exit:'回走廊',
-  seed:23031,length:210,at:170,spawn:49,view:[49,0,-.027,.004],
-  lane:(u,s)=>{
-   if(s<11)return 20;
-   if(s<25)return 55;
-   if(u<0)return s<71?87:s<168?39:s<183?45:34;
-   return s<81?86:s<126?98:s<149?84:s<175?72:40
-  }},
- CLINIC:{title:'医务室',subtitle:'草木与晴光',sight:'星光病房',activity:'去探望',exit:'回训练场',
-  seed:28081,length:251,at:118,spawn:48,view:[48,0,.049,.033],
-  lane:(u,s)=>{
-   if(s<12)return 21;
-   if(s<29)return 70;
-   if(u<0)return s<57?70:s<196?39:s<211?76:40;
-   return s<87?94:s<181?74:s<216?82:36
-  }}
+ CORRIDOR:academyPlan('CORRIDOR',{title:'学院走廊',subtitle:'石廊',sight:'自室楼梯',activity:'回自室',exit:'回训练场',seed:26061,at:406,view:[42,0,0,-.047],level:s=>Math.max(0,Math.min(30,(s-420)*.42))},
+  26,24,15,21,[[1,21,14,16],[4,6,11,19],[5,5,10,20],[13,17,13,17],[14,16,2,28],[15,15,1,29],[17,17,7,7],[17,17,23,23]],25,(prop,block,x,z)=>{
+   for(const d of [-1,1]){
+     for(const y of [13.37,16.72])prop('guard',d*53,z(y),15,15,d);
+     for(const v of [5,11])prop('column',d*x(15+v),z(14.12),19,17);
+     prop('plant',d*x(28),z(14.23),12,11,'a_bloom');
+     prop('plant',d*x(17),z(4.24),13,13,'a_planter');
+     block(d*111,z(5),73,77,3);for(const zz of [z(4),z(6)])block(d*72,zz,24,24,3)
+   }
+  }),
+ ROOM:academyPlan('ROOM',{title:'自室',subtitle:'石砖小屋',sight:'向阳窗',activity:'开窗',exit:'回学院走廊',seed:23031,at:158,view:[60,0,-.018,-.066],level:s=>Math.min(0,(s-48)*.28)},
+  26,24,11,12.5,[[4,10,6,17],[7,10,4,5],[4,7,18,18],[11,13,10,12]],26,(prop,block,x,z)=>{
+   for(const d of [-1,1])prop('plant',d*52,61,13,13,'a_planter');
+   prop('shelf',-117,205,50,19,'a_book');prop('shelf',-65,205,50,19,'a_china');
+   prop('barrel',-29,202,17,17,'a_bucket');
+   prop('sofa',78,202,88,24);prop('round',130,201,16,16);
+   prop('study',-91,153,51,27);
+   for(const d of [-1,1])prop('chair',-91+39*d,154,14,14,d);
+   prop('bed',-164,130,57,30,'low');prop('night',-183,92,20,24);prop('bench',-156,59,28,13);block(-180,65,14,23);
+   prop('desk',156,84,20,65);prop('barrel',182,135,12,11,'a_pitcher')
+  }),
+ CLINIC:academyPlan('CLINIC',{title:'医务室',subtitle:'病房与药房',sight:'病床边',activity:'探望',exit:'回训练场',seed:28081,at:113,view:[108,-158,1.004,-.109]},
+  30,29,15,14,[[5,11,5,9],[6,10,4,10],[10,10,11,18],[10,11,12,18],[12,12,13,17],[13,14,15,15],[7,9,15,15],[4,6,12,17],[5,6,18,18]],9,(prop,block,x,z)=>{
+   for(const y of [5.55,8.55])for(const i of [5,7,9])prop('bed',x(i),z(y),27,53,'plain');
+   for(const y of [6,9])prop('chair',x(4),z(y),15,15,-1);
+   for(const i of [6,8])prop('barrel',x(i),z(5.15),16,17,'a_linen');
+   prop('barrel',x(10),z(6.3),19,20,'a_pail');block(-154,243,20,13);
+   prop('bed',x(18),z(5.53),26,52,'blue');
+   prop('shelf',0,293,50,20,'a_book');prop('shelf',52,293,50,20,'a_china');prop('meds',-61,290,58,24);
+   prop('plant',89,113,13,13,'a_bloom');
+   prop('chair',-70,260,14,14,-1)
+  }),
+ SUPPER:academyPlan('SUPPER',{title:'学院食堂',subtitle:'四张木桌',sight:'食堂长桌',activity:'开饭',exit:'回训练场',seed:1911,at:202,view:[80,0,0,-.086]},
+  24,26,17.5,16,[[4,13,11,24],[5,11,10,25],[14,14,16,19],[15,16,17,18],[5,10,4,7],[6,10,3,3],[11,11,4,6],[8,8,8,9]],18,(prop,block,x,z)=>{
+   for(const d of [-1,1])for(const y of [6.5,9.5]){
+     prop('table',d*84,z(y),73,39,y>8?'a_daisy':'a_vase');
+     for(const i of [-1,1])for(const j of [-1,1])prop('stool',84*d+48*i,z(y)+j*13,14,13)
+   }
+   prop('oven',120,312,56,26);
+   prop('shelf',0,315,46,18,'a_china');prop('shelf',-36,315,23,18,'a_bottles');
+   prop('shelf',-153,315,22,18,'a_silver');prop('shelf',-311,278,24,19,'a_fruit');
+   prop('shelf',-274,278,24,19,'a_bread');prop('kitchen',-288,246,87,21);
+   prop('counter',-252,236,20,27);block(-284,278,92,40);
+   prop('plant',-324,143,13,12,'a_bloom');block(-324,127,18,21);block(-184,288,18,19);block(-150,305,52,25);
+   for(const [i,j,t]of [[10,5.43,'pail'],[10,6.4,'keg'],[10,11,'pot'],[11,12,'sack'],[11,13,'pot'],[12,13,'pot'],[23,13,'pot'],[24,13,'pot'],[24,12,'pot'],[25,11,'barrel'],[25,5.25,'barrel'],[24,4.3,'bucket'],[19,4.17,'barrel'],[11,5.1,'keg'],[6,10.8,'pail'],[5,11,'barrel'],[7,10,'barrel']])prop('barrel',x(i),z(j),18,18,'a_'+t);
+   prop('grain',-96,309,60,26);
+  }),
+ BATH:academyPlan('BATH',{title:'学院浴场',subtitle:'更衣间与浴池',sight:'浴池边',activity:'选浴盐',exit:'回训练场',seed:905,at:145,view:[94,bathAxis,0,-.079]},
+  22,24,5.5,22,[[14,22,5,6],[9,13,3,8],[10,12,2,9],[11,11,10,10],[10,12,11,22],[10,12,23,25],[4,18,25,43],[5,17,24,44],[7,14,23,23]],16,(prop,block,x,z)=>{
+   for(const i of [3,4,7,8])prop('locker',x(i),311,21.8,21,i===4||i===7?'a_b_locker2':'a_b_locker');
+   for(const i of [2,9])prop('locker',x(i),288,21.8,20,i===9?'a_b_locker2':'a_b_locker');
+   prop('towel',0,304,43,20);
+   for(const i of [4,7])prop('barrel',x(i),z(10.45),17,14,'a_b_basket');
+   for(const j of [10.04,11.96])prop('plant',x(11),z(j),10,10,'a_b_petal');
+   for(const i of [25,31,37,43])prop('marble',x(i),425,20,20);
+   for(const i of [27,41])for(const y of [4.9,17.3])prop('pedestal',x(i),z(y),16,16);
+   for(const i of [28,34,40])for(const y of [4.2,17.98])prop('bathseat',x(i)+(i===34&&y>10?56:0),z(y),13,13);
+   for(const y of [6,9,12,15])prop('bathseat',x(44),z(y),14,13);
+   prop('bird',bathAxis,381,23,18);
+   prop('tea',bathAxis-46,140,32,23);
+   block(bathAxis,264,326,147,8.5);block(bathAxis,264,272,188,8.5)
+  })
 };
+// A local, bounded graph, built on demand from the same collision predicates as manual walking.
+function schoolPath(g,clear,x,z,a,b){
+ const src=[x,z],dst=[a,b],cache=g.schoolNav||(g.schoolNav=(()=>{const cells=new Map();
+   for(let s=4;s<g.L-4;s+=9)for(let u=-Math.ceil(Math.abs(g.plan.start)/9)*9;u<g.plan.end;u+=9)
+     if(g.pass(u,s))cells.set(u+s*4096,g.flat(u,s));
+   return cells
+ })());
+ let best=new Map(),parent=new Map(),q=[],goal=-1;
+ for(let [key,p] of cache){
+   const d=Math.hypot(x-p[0],z-p[1]);
+   if(d<25&&clear(x,z,...p)){best.set(key,d);q.push(key)}
+ }
+ while(q.length){
+   let win=0,min=Infinity;
+   for(let i=0;i<q.length;i++){
+     const p=cache.get(q[i]),score=best.get(q[i])+Math.hypot(p[0]-a,p[1]-b);
+     if(score<min){min=score;win=i}
+   }
+   const k=q[win];q[win]=q.at(-1);q.pop();const p=cache.get(k);
+   if(Math.hypot(p[0]-a,p[1]-b)<25&&clear(...p,a,b)){goal=k;break}
+   for(let i of [-9,0,9])for(let j of [-36864,0,36864]){
+     if(!i&&!j)continue;
+     const w=k+i+j,t=cache.get(w);if(!t)continue;
+     let d=best.get(k)+(i&&j?12.727922:9);
+     if(d>=(best.get(w)??Infinity)-.0001||!clear(...p,...t))continue;
+     if(!best.has(w))q.push(w);best.set(w,d);parent.set(w,k)
+   }
+ }
+ if(goal===-1)return [];
+ const raw=[dst];for(let k=goal;k!==undefined;k=parent.get(k))raw.push(cache.get(k));
+ let p=src,out=[];
+ while(raw.length){
+    const i=raw.findIndex(t=>clear(...p,...t));if(i<0)return [];
+    p=raw[i];out.push(p);raw.length=i
+ }
+ return out
+}
+
+// Draw in the same units as the outdoor training yard. Walls only occur at
+// exposed edges of the floor plan. A single top surface owns each floor cell.
 function homeScene(m,g,env){
- const {at,rgb,rand,roll,pick,quad,tri,card,flat,face,cuboid:box,cone,line,beam,halo,lamp,shines,lights}=m;
- const {shade,crowd,fire,grove}=env;
- const {PI,sin,cos,abs,min,max,sqrt,hypot}=Math;
- const tau=2*PI,sides=[-1,1],room=g.key==='ROOM',clinic=g.key==='CLINIC';
- const W=room?117:clinic?128:71,S=room?214:clinic?255:372,H=room?97:clinic?109:128;
- const iron='#342436',ebony='#3d2734',walnut='#79402c',lightOak='#ba6b36',brass='#c17a39',gold='#ffc567',silk='#ffe9bf',indigo='#22324e',aqua='#29787c',wine='#922b38';
- const corridor=!room&&!clinic,paper='#f9e2b2',foam='#a4c9ae',pine='#174053';
- const hearth='#ffb15d',frost='#9bdff0',teal='#3c9088',bay=room?38:47;
- const glimmers=[],wax=[],photos=[],air=[],smoke=[],orbits=[];
- // Most details are indexed into the original tile atlas. Small highlights and inlays
- // have their own raised faces so the joints remain stable at a grazing angle.
- function star(x,y,z,r,c=gold,points=4,k=11,spin=0){
-   const q=(j,d)=>at(x+r*d*cos(j*PI/points+spin),y+r*d*sin(j*PI/points+spin),z);
-   for(let j=0;j<points;j++){
-      const a=q(2*j,1),o=at(x,y,z);
-      tri(a,q(2*j+1,.35),o,c,k);tri(a,o,q(2*j-1,.35),c,k)
+ if(g.openAir)return schoolGarden(m,g,env);
+ const parlor=g.key==='PARLOR',drill=g.key==='DRILL',craft=g.key==='CRAFT',forge=g.key==='FORGE';
+ const {at,quad,flat,face,cuboid:box,card,beam,cone,halo,lights,roll}=m;
+ const {crowd,shade}=env,{X,Z,x0,y0,occupied,rows,u:U,s:S,items}=g.plan;
+ const {min,max,sin,cos,abs,PI,ceil,round}=Math;
+ const bath=g.key==='BATH',room=g.key==='ROOM',clinic=g.key==='CLINIC',hallway=g.key==='CORRIDOR',supper=g.key==='SUPPER';
+ const wall=bath?'a_b_cold':parlor?'a_w_wall':drill?'a_w_beam':'a_wall',base=bath?'a_b_coldFoot':parlor?'a_w_base':drill?'a_w_brick':'a_foot',stone=bath?'a_b_white':'a_counter';
+ const wood='a_grainwood',earth='#513b24',deep='#332b20',shadeWood='#684c2c',oak='#997243',paper='#d5c292',iron='#49463c',sides=[-1,1];
+ const H=bath||drill?98:hallway?102:room?83:parlor?95:craft?94:86;
+ const rad=(x,y,z,r,p,tint='#ffe4b4')=>lights.push([...at(x,y,z),r,p,tint]);
+ const picture=(tex,x,y,z,w,h,v=1,kind=0)=>face(tex,x-w/2,x+w/2,z,y,h,v,0,kind);
+ const turn=(tex,x,y,z,w,h,v=1,kind=0,dir=1)=>face(tex,x,x,z-dir*w*.5,y,h,v,dir*w,kind);
+ const shadow=(x,z,w,d)=>shade(x,z,w*.73+4,d*.72+4,.64);
+ const top=(tex,x,y,z,w,d,v=1)=>flat(tex,x-w*.5,x+w*.5,z-d*.5,z+d*.5,y,v,0);
+ const walls=[],cells=new Set(),insideWidth=g.key==='CORRIDOR'?31:g.key==='CLINIC'||forge?15:20;
+ function floorTile(x,y,a,b,l,r){
+   let c=room?'a_bond':hallway?'a_flag':'a_tan',uv=null;
+   if(room){
+     const i=(x%2)*.5,j=(y%2)*.5;
+     uv=[i+.001,j+.001,i+.499,j+.499]
    }
+   if(bath){
+     const changing=x<10&&y>=9&&y<14;
+     c=changing?'a_b_aqua':x<=22?'a_b_tile':x<=25&&y>=10&&y<=12?'a_b_bridge':x>=26&&x<=42&&y>=6&&y<=17?'a_b_pooldeck':'a_b_white';
+     if(x>=27&&x<=41&&y>=7&&y<=15)return;
+   }
+   if(drill||craft){
+     if(x===x0&&y<(drill?5:6))return;
+     c='a_w_rug';
+     if(drill&&((x>=4&&x<=12||x>=16&&x<=24)&&y>=7&&y<=15||x>=13&&x<=15&&y>=10&&y<=12)){
+       c='a_w_pine';const i=(x%2)*.5,j=(y%2)*.5;
+       uv=[i+.001,j+.001,i+.499,j+.499]
+     }
+   }
+   if(parlor){
+     c='a_w_damask';
+     if(x>=19&&x<=28&&y>=6&&y<=11){
+       c='a_a0_pattern';const i=x-19,j=y-6;
+       uv=[.001+.0998*i,.001+.998*j/6,.001+.0998*(i+1),.001+.998*(j+1)/6]
+     }
+     if(x>=10&&x<=16&&(y===7||y===11)||x>=31&&y>=7&&y<=11)c='a_w_pool';
+     if(x<10&&y>=8&&y<=10){
+       c='a_a0_carpet';const i=Math.max(0,x-2),j=y-8;
+       uv=[.001+.998*i/8,.001+.998*j/3,.001+.998*(i+1)/8,.001+.998*(j+1)/3]
+     }
+   }
+   if(room&&y>=11||hallway&&y<=3)return;
+   const edge=(!occupied(x,y+1)?1:0)+(!occupied(x,y-1)?1:0)+(!occupied(x-1,y)?1:0)+(!occupied(x+1,y)?1:0);
+   // Unpainted stone, slightly darker where daylight cannot get under the sill.
+   const v=(bath?.93:room?1.09:hallway?1.045:1.02)*(1-min(.145,edge*.062))*(.986+roll()*.028);
+   flat(c,a,b,l,r,0,v,0,uv)
  }
- function band(x,y,z,r,d,c,k=0,a=0,b=tau,n=28){
-    const p=(i,w)=>at(x+cos(i)*w,y+sin(i)*w,z);
+ function boundary(x1,x2,z1,z2,i,j,edge){
+   walls.push([x1,x2,z1,z2,i,j,edge])
+ }
+ for(const [a,b,l,r] of rows)for(let y=a;y<=b;y++)for(let x=l;x<=r;x++){
+   let hash=y*128+x;if(cells.has(hash))continue;cells.add(hash);
+   let p=U(x-.5),q=U(x+.5),z=max(0,S(y+.5)),s=S(y-.5);
+   if(s<=.01)continue;
+   floorTile(x,y,p,q,z,s);
+   const high=H+(hallway&&y<=3?30:0);
+   // Keep ceiling grain running in one direction. The small UV inset keeps adjacent tiles out.
+   const ceiling=bath?'a_b_white':hallway?'a_wall':'a_grainwood';
+   flat(ceiling,p,q,z,s,high,bath?.61:hallway?.65:.574,0);
+   if(!occupied(x,y-1))boundary(p,q,s,s,x,y,'N');
+   if(!occupied(x,y+1)||z===0)boundary(q,p,z,z,x,y,'S');
+   if(!occupied(x-1,y))boundary(p,p,z,s,x,y,'W');
+   if(!occupied(x+1,y))boundary(q,q,s,z,x,y,'E');
+ }
+ function masonry(ax,bx,az,bz,y0,y1,tone){
+    const n=ceil((y1-y0)/28);
+    if(y0>0&&n===1){
+      // The window head follows the same top course as the neighbouring masonry.
+      const material=bath?'a_b_coldTop':parlor?'a_w_lip':drill?'a_w_timber':'a_lip';
+      quad(material,at(ax,y1,az),at(bx,y1,bz),at(ax,y0,az),at(bx,y0,bz),tone,0,[.003,.003,.997,min(.997,(y1-y0)/27.6)]);return
+    }
     for(let i=0;i<n;i++){
-     const u=a+(b-a)*i/n,v=a+(b-a)*(i+1)/n;
-     quad(c,p(u,r),p(v,r),p(u,r+d),p(v,r+d),1,k)
+      const l=y0+(y1-y0)*i/n;
+      face(i===0?base:i===n-1?(bath?'a_b_coldTop':parlor?'a_w_lip':drill?'a_w_timber':'a_lip'):wall,ax,bx,az,l,(y1-y0)/n,tone*(i===0?.99:1),bz-az)
     }
  }
- function bolt(x,y,z,r,c=brass){
-   const a=at(x-r,y,z),b=at(x+r,y,z),o=at(x,y,z-.78*r);
+ function lintel(ax,bx,z,h,d,c=wood){
+   box(c,(ax+bx)*.5,h,z,abs(bx-ax),d,3.2,.92)
+ }
+ function door(x,z,w,y,h,dir=1){
+    const za=z-dir*.39;
+    picture(deep,x,y,za,w,h);
+    for(let d of sides){
+      let xx=x+d*w*.236;
+      for(let i=-1;i<=1;i++){
+        const mid=xx+i*w*.149;
+        box(wood,mid,y+.85,za-dir*.58,w*.146,h-2.5,1,.69+(i+1)*.041);
+      }
+      for(let k of [.18,.805])box(iron,xx,y+h*k,za-dir*1.35,w*.445,2.05,.7);
+      box(iron,x+d*4,y+h*.424,za-dir*1.38,3.1,6,.86);
+      box('#ae8a4e',x+d*4,y+h*.45,za-dir*2.44,2.71,2.1,2.15)
+    }
+    for(let d of sides)box(wood,x+d*(w*.5+1.44),y,z,3.6,h+4.6,5,.84);
+    lintel(x-.55*w,x+.55*w,z-dir*1.8,y+h,4);
+    lintel(x-.55*w,x+.55*w,z-dir*2,y+h+3.6,1.2,stone)
+ }
+ for(const [ax,bx,az,bz,i,j,side]of walls){
+    const high=H+(hallway&&j<=3?30:0);
+    const tone=({N:1.16,E:.94,W:1.04,S:.88})[side]*(.978+roll()*.04);
+    if(az===0&&bz===0&&g.threshold){
+      if(min(ax,bx)< -insideWidth)masonry(-insideWidth,min(ax,bx),0,0,0,high,tone);
+      if(max(ax,bx)>insideWidth)masonry(max(ax,bx),insideWidth,0,0,0,high,tone);
+      const left=max(-insideWidth,min(ax,bx)),right=min(insideWidth,max(ax,bx));
+      if(right>left)masonry(left,right,0,0,72,high,tone);
+    }else if(room&&side==='N'&&j===4&&abs(i-11)<=1){
+      masonry(ax,bx,az,bz,0,14,tone);masonry(ax,bx,az,bz,68,H,tone);
+      if(i===10)masonry(ax,-27,az,bz,14,68,tone);
+      if(i===12)masonry(27,bx,az,bz,14,68,tone)
+    }else{
+      masonry(ax,bx,az,bz,room&&j>=11?-14:0,high,tone)
+    }
+    if(!bath&&!(room&&j>=11)){
+       if(ax===bx)box(earth,ax,high-8,(az+bz)*.5,2.2,3.1,abs(az-bz));
+       else box(earth,(ax+bx)*.5,high-8,az,abs(ax-bx),3.1,2.2)
+    }
+ }
+ if(g.threshold){
+    for(const d of sides){
+       box(wood,d*(insideWidth+1.28),0,1.29,2.92,72.4,3.2,.78);
+       box(stone,d*(insideWidth+1.28),0,1.53,4.02,7.25,4.66,.97)
+    }
+    box(wood,0,70.8,1.83,2*insideWidth+7.1,5.2,4.28,.83)
+ }
+ // Low oak beams frame the ceiling. Leave the main axis free above the player.
+ function rafter(x1,x2,z,y=H,h=6){
+    const len=x2-x1;
+    box(wood,(x1+x2)/2,y-h-.32,z,len,h,5.4,.78);
+    for(let i of sides){
+       const x=i<0?x1+1:x2-1;
+       box(earth,x,y-11,z,4.3,8.1,5.88);
+       beam(wood,[x,y-19.1,z],[x-i*15,y-5,z],3.9,.89)
+    }
+ }
+ function stairs(a,b,l,r,y,n,delta){
+    for(let i=0;i<n;i++){
+      const k=l+i*(r-l)/n,q=l+(i+1)*(r-l)/n,top=y+(i+1)*delta;
+      flat('a_counter',a,b,k,q,top,1.12,0);face('a_stepedge',a,b,k,top-delta,delta,1.16);
+      face('#504a3a',a,b,k-.02,top-.61,.61,1.08)
+    }
+ }
+ function smallWindow(x,z,y=27,id='a_sash',w=27,h=45,dir=1){
+   picture(id,x,y,z-dir*.36,w,h,1.16,11);
+   box(stone,x,y+2,z-dir*1.39,w*.92,2,4.86,1.05);
+   rad(x,y+h*.41,z-dir*14,76,.24)
+ }
+ function canopy(){
+   // A view through a real opening. The courtyard, eaves and trees occlude each other as the player moves.
+   const upper=68,lower=14;
    for(const d of sides){
-    const p=at(x,y+d*r,z);
-    tri(a,o,p,c);tri(p,o,b,gold)
+      box(wood,d*26.74,lower-.27,214,3.12,upper-lower+1,6,.92);
+      box('#56422d',d*24.81,lower,214.7,.85,upper-lower,4);
+      box(wood,d*25.46,lower,218.1,2.1,upper-lower,2.2);
    }
- }
- function light(x,y,z,r,v=.58,c=hearth,j=0){
-   const p=at(x,y,z);
-   lights.push([...p,r,v,c]);
-   if(j)glimmers.push([p,c,j])
- }
- function taper(x,y,z,r=.88,c=hearth){
-   cone(brass,x,y,z,4*r,2.9*r,1.7*r,7);
-   cone('#ffe9b9',x,y+1.7*r,z,1.97*r,1.72*r,5.9*r,7,1.1);
-   cone('#ffe484',x,y+7.6*r,z,1.1*r,0,3.7*r,5,1.02,11);
-   wax.push([x,y+9.1*r,z,r,c]);light(x,y+10*r,z,48*r,.66,c)
- }
- function plant(x,y,z,r=1,kind='fern1',col=teal){
-   const h=12*r;
-   cone(col,x,y,z,4.4*r,7.4*r,h,9);
-   cone(gold,x,y+h*.75,z,6.96*r,7.27*r,r,9,1.05);
-   cone('#382e36',x,y+h,z,6.6*r,6.5*r,.36*r,8);
-   card(kind,at(x,y+h*.83,z),24*r,23*r,1.14);
-   card(kind==='flowers'?'leaf':'fern0',at(x-3*r,y+h*.91,z+1*r),16*r,18*r,1.28);
-   if(y<1)shade(x,z,12*r,9*r,.75)
- }
- function pot(x,y,z,r=1,tone='#5a9ca0'){
-   cone(tone,x,y,z,3*r,4*r,5*r,8,1.1);
-   cone(tone,x,y+5*r,z,4*r,1.95*r,2.2*r,8,1.1);
-   cone(tone,x,y+7.2*r,z,1.9*r,2*r,2*r,8,1.1);
-   cone(gold,x,y+9.2*r,z,2.14*r,2.2*r,.85*r,8,1.1)
- }
- function teacup(x,y,z,r=1,c=paper){
-   cone(c,x,y,z,4.55*r,5.14*r,.74*r,10);
-   cone(c,x,y+.75*r,z,2*r,3.19*r,4.5*r,9);
-   cone('#7e2f23',x,y+5.27*r,z,2.79*r,2.76*r,.06*r,9);
-   band(x+3.2*r,y+3.33*r,z,1.17*r,.53*r,c,0,-.66*PI,.66*PI,8);
-   smoke.push([x,y+5.5*r,z,r])
- }
- function chair(x,z,d=1,col=wine){
-   for(let i of sides)for(let j of sides)box(walnut,x+i*6.9,0,z+j*6.8,1.9,j===d?31:14,2);
-   box(walnut,x,12.2,z,17,2.2,16);box(col,x,14.4,z,15,1.9,15);
-   box('plank',x,26,z+d*6.8,16,4.4,2.17,1.02);
-   shade(x,z,14,11)
- }
- function endtable(x,z,w=28,h=24,d=25){
-   for(let i of sides)for(let j of sides)box(ebony,x+i*(w*.5-3),0,z+j*(d*.5-3),3.2,h-1,3.2);
-   box('boards',x,h-10,z,w-3,9,d-3,1.1);
-   box(walnut,x,h-9,z-d*.5+1.18,w-7,7,.9);
-   bolt(x,h-5.5,z-d*.5+.65,1.36);
-   box('plank',x,h-1,z,w,1.22,d,1.24);
-   shade(x,z,w*.69,d*.7,.73)
- }
- function panel(x,h,s,w,d,wall='chalk',under=indigo){
-   const dx=w===0?Math.sign(-x)*.47:0,dz=d===0?Math.sign(S*.5-s)*.47:0;
-   face(wall,x,x+w,s,0,h,wall==='chalk'?[1.01,.917,.898]:1,d);
-   face(under,x+dx,x+w+dx,s+dz,0,22,1.01,d);
-   for(let [y,v,t] of [[1,2.8,ebony],[19,2.65,wall==='chalk'?walnut:indigo],[22,1.55,brass],[h-3,2.6,ebony]])
-    beam(t,[x+2*dx,y,s+2*dz],[x+w+2*dx,y,s+d+2*dz],v,1.12);
- }
- function runner(z0,z1,r,tone=wine,bright='#f9b260'){
-   const hem=ebony;
-   flat(hem,-r-1,r+1,z0-.8,z1+.8,.16,1,0);
-   flat(tone,-r,r,z0,z1,.24,1,0);
-   for(let i of sides){
-    for(let j of [1.54,5.47]){
-      flat(bright,(r-j)*i,(r-j-.78)*i,z0+1.45,z1-1.45,.33,1.05,0);
-      const end=i===-1?z0:z1;
-      flat(bright,-r+j,r-j,end-i*j,end-i*(j+.83),.33,1.05,0)
-    }
-    for(let x=-r+1;x<r;x+=2.8){
-      let y=i===-1?z0:z1;
-      flat(x%2?bright:gold,x,x+1.4,y,y+i*2.7,.31,.82,0)
-    }
-    for(let z=z0+11;z<z1-8;z+=7){
-      let x=i*(r-3.76);
-      quad(bright,at(x-1,.358,z),at(x,.358,z-1.54),at(x,.358,z+1.54),at(x+1,.358,z),.93)
-    }
-   }
- }
- function compass(x,z,r,h,col,gilt,cover){
-   const p=(i,d,j=0)=>at(x+cos(i*PI/8)*r*d,h+j,z+sin(i*PI/8)*r*d);
-   for(let i=0;i<16;i++){
-    quad(gilt,p(i,1),p(i+1,1),p(i,.95),p(i+1,.95));
-    quad(cover,p(i,.947),p(i+1,.947),p(i,.87),p(i+1,.87));
-    quad(gilt,p(i,.858),p(i+1,.858),p(i,.833),p(i+1,.833));
-    if(i%2)continue;
-    const o=at(x,h,z),t=p(i,i%4?.7:.91,.08);
-    tri(t,p(i+1,.29,.08),o,col);tri(t,o,p(i-1,.29,.08),gilt)
-   }
-   for(let i=0;i<4;i++)tri(p(i*4,.14,.2),at(x,h+.21,z),p(i*4+4,.14,.2),cover)
- }
- function door(z,dir,front=false){
-   const d=v=>z+v*dir,trim=front?gold:brass,n=front?27:21;
-   const c=front?'#243052':room?'#673541':clinic?'#286260':'#413852';
-   face(ebony,-n-3,n+3,d(.72),0,65);
-   for(let j=0;j<28;j++){
-    let a=j*PI/28,b=a+PI/28;
-    tri(at(0,61,d(1)),at(cos(a)*n,61+sin(a)*n,d(1)),at(cos(b)*n,61+sin(b)*n,d(1)),c)
-   }
-   for(let [off,w,t,layer]of [[-3,.79,brass,1.64],[.5,4,ebony,1.6],[5,1.45,trim,1.87],[6.65,2.7,'#665041',1.8]])
-     band(0,61,d(layer),n+off,w,t,0,0,PI,32);
-   for(let side of sides){
-    face('boards',.5*side,n*side,d(1.35),0,61,[.82,.73,.71]);
-    face(c,1.24*side,(n-1)*side,d(1.6),5,52,1.12);
-    for(let y of [3,14,57,61])box(y===3||y===57?brass:walnut,n*.5*side,y,d(2.4),n-1.22,1.75,1.21);
-    for(let u of [1.08,n-1.18,n+4.2]){
-     const t=u>n?ebony:trim;
-     box(t,side*u,0,d(2.9),u>n?6:1.2,61,u>n?5:1.38,1.04)
-    }
-    for(let y of [8,55])box(trim,(n+4.1)*side,y,d(3),7.25,2.1,6.18);
-    for(let j of sides)beam(trim,[side*2.41,35,d(2.5)],[side*(n*.52),35+j*15,d(2.5)],.82);
-    for(let j of sides)beam(trim,[side*(n-2.41),35,d(2.5)],[side*(n*.52),35+j*15,d(2.5)],.82);
-    box(gold,side*4.78,29.5,d(3.4),2,4.6,2.3);
-    band(side*4.78,28,d(5),2,.75,gold,11);
-    if(front)for(let i=0;i<4;i++)star(side*(i+1)*5,62+sqrt(n*n-(i+1)*5*(i+1)*5)*.5,d(1.8),1.6)
-   }
-   star(0,front?73:70,d(3.6),front?9.5:6.3,gold,8);
-   light(0,61,d(6),57,.52,'#ffac6d',.4)
- }
- function hanging(x,y,z,length,size,c=hearth){
-   beam(iron,[x,y,z],[x,y-length,z],.88);
-   const a=y-length;
-   for(let j=0;j<4;j++){
-     const t=j*PI/2;
-     beam(ebony,[x+cos(t)*size*5,a+size*6,z+sin(t)*size*5],[x+cos(t)*size*4,a-size*6,z+sin(t)*size*4],.85)
-   }
-   cone(c,x,a-6*size,z,size*3.97,size*5,12*size,6,1.1,11);
-   cone(ebony,x,a+6*size,z,7.2*size,2*size,5*size,6);
-   cone(brass,x,a-7.6*size,z,size*4.7,size*5.7,1.69*size,6);
-   cone(gold,x,a-11.2*size,z,.39*size,size*4.2,size*4.1,6,1,11);
-   light(x,a,z,93*size,.89,c,size)
- }
- function curtain(x,z,y0,y1,w,side,c=wine){
-   const pos=(t,b)=>at(x+side*(b-.5)*w*(.28+2.4*abs(t-.27)**1.35)-side*3.8*t*t,
-     y0+(y1-y0)*t+.93*cos(b*5*PI)*(1-t),z+1.7*cos(b*8*PI)-1.8*t);
-   for(let i=0;i<14;i++){
-     const b=i/14,q=b+1/14;
-     for(let [t,v]of [[0,.27],[.27,.55],[.55,1]]){
-       quad(i===0||i===13?brass:c,pos(v,b),pos(v,q),pos(t,b),pos(t,q),.92+.24*sin((i+.5)/14*PI*8))
-     }
-   }
-   let y=y0+(y1-y0)*.27;
-   box(gold,x,y-1.8,z-.47,w*.35,3.6,4.33,1.02);
-   beam(gold,[x,y,z-3],[x-side*3,y-7,z-3.3],.68);
-   cone(gold,x-side*3,y-13,z-3.4,1.66,.68,6,6,1.09,11)
- }
- function roofframe(x,z,y,n=12){
-   for(let side of sides){
-     beam('wood',[x+side*W,y,z],[x,y+n,z],5.32);
-     beam(brass,[x+side*(W-1),y-3.41,z],[x,y+n-3.4,z],.88,1.08)
-   }
- }
- function blockRoof(peak=27){
-   const height=u=>H+peak*(1-abs(u)/W);
-   for(let side of sides){
-    for(let j=0;j<4;j++){
-     let a=j*W*.25*side,b=(j+1)*W*.25*side;
-     for(let z=0;z<S;z+=30){
-       const end=min(S,z+30);
-       quad('plank',at(a,height(a),z),at(b,height(b),z),at(a,height(a),end),at(b,height(b),end),.82)
-     }
-    }
-    for(let z of [0,S])tri(at(side*W,H,z),at(0,H,z),at(0,H+peak,z),walnut)
-   }
-   for(let z=3;z<S;z+=49)roofframe(0,z,H-3,peak);
-   box(ebony,0,H+peak-6,S*.5,7,7,S)
- }
- // Beyond the mullions there is an actual little courtyard. The sky and the view
- // move with the player; the eye is never constrained to a painted camera.
- function garden(){
-   const far=S+359;
-   for(let i=-4;i<4;i++)for(let n=0;n<5;n++)flat('meadow',i*118,(i+1)*118,S+1+118*n,S+119+118*n,-18,1.03,0);
-   for(let i=0;i<15;i++){
-     let x=-270+36*i;
-     face('wall',x,x+36,far,-22,53,1.08);
-     box('cap',x+18,29,far,36,5,11);
-     quad('tile',at(x,58,far+19),at(x+36,58,far+19),at(x,33,far-20),at(x+36,33,far-20),1);
-     face(i%2?'window2':'#f3b368',x+10,x+26,far-.46,7,15,1,0,i%2?0:11);
-     if(i%2===0){
-       face(ebony,x+17,x+19,far-.89,7,15);
-       face(ebony,x+10,x+26,far-.91,16,1.6);
-       box('plank',x+18,4.5,far-1,20,2.6,3.2,1.2)
-     }
-     if(i%3===0)grove(x,-17,far-20,132,'slim',[.92,1.04,.92]);
-     const d=i%2===0?1:-1;
-     grove(d*rand(105,328),-19,rand(S+97,far-44),rand(107,242),pick(['large','oak','pine']),1.23)
-   }
-   for(let i=0;i<10;i++){
-    flat('dirt',-260+i*52,-208+i*52,S+111,S+163,-16.9,1.16,0);
-    if(i%2)card('shrub',at(-260+i*52,-18,S+166),36,35,1.06)
-   }
-   for(let i of sides){
-     grove(i*86,-17,S+74,i===1?177:135,'round',i===1?[1.27,1.03,.77]:[1.11,1.06,.88]);
-     for(let j=0;j<8;j++)card(pick(['fern0','flowers','blue']),at(i*rand(41,99),-14,S+rand(17,90)),31,38,1.17);
-     for(let j=0;j<2;j++){
-       let x=i*(48+j*88),z=S+228;
-       box('plank',x,-18,z,6,52,7,1.21);cone(brass,x,34,z,4.9,0,13,7);
-       face('woven',x-11,x+11,z,8,25,1.2);
-       light(x,22,z,51,.47,hearth,.61)
-     }
-   }
-   box('plank',0,-16,S+16,bay*2+10,21,29,1.06);
-   flat('boards',-bay-6,bay+6,S+1,S+35,5.24,1.2,0)
- }
- function windowArch(){
-    const c=room?wine:teal,base=room?15:17,y=room?52:56,r=bay;
-    const pale=clinic?'seaMarble':'chalk';
-    for(let i of sides){
-      panel(i*r,H,S,(W-r)*i,0,pale,clinic?pine:walnut);
-      box(ebony,i*r,base,S-1,5.4,y-base+1,6.94);
-      box(brass,i*(r-3.4),base,S-3.4,1.57,y-base+1,2.8);
-      curtain((r+2)*i,S-6,4,H-6,room?20:22,i,c)
-    }
-    face(clinic?'seaMarble':'boards',-r,r,S,0,base,1.04);
-    box('plank',0,base-1.3,S-1,2*r+9,3.41,9.4,1.34);
-    box(gold,0,base-2.85,S-3,2*r+9,1.7,4.8);
-    const curve=(a,R,z)=>at(cos(a)*R,y+sin(a)*R,z);
-    for(let j=0;j<32;j++){
-      const a=j*PI/32,b=(j+1)*PI/32;
-      quad(pale,at(cos(a)*r,H,S),at(cos(b)*r,H,S),curve(a,r,S),curve(b,r,S),1.08);
-      quad(walnut,curve(a,r,S),curve(b,r,S),curve(a,r,S-3.47),curve(b,r,S-3.47));
-      if(j%4===0){
-       const w=(a+b)*.5;
-       bolt(cos(w)*(r+3),y+sin(w)*(r+3),S-4.52,1.67)
+   box(wood,0,upper-1,214.4,58,3.84,5,.91);
+   box(wood,0,lower-1.6,213.4,61,3.47,8.5);
+   box('#ad9261',0,lower+1.81,212.56,62,1.44,10.6);
+   for(let i of [-1,1])box(wood,i*12.1,57.3,215.8,1.08,9.7,1.2,.82);
+   box(wood,0,57.5,215.2,51,1.47,2.6,.96);
+   for(let j=0;j<8;j++)for(let i=-4;i<4;i++)flat('grass',i*52,(i+1)*52,216+j*44,260+j*44,0,1.09,0);
+   for(let j=0;j<6;j++)flat('dirt',-16,16,217+46*j,263+46*j,.17,1.11,0);
+   for(const d of sides){
+      for(let i=0;i<5;i++){
+        const z=292+55*i,x=d*(66+i%2*45);
+        env.grove(x,0,z,105+i%3*19,['oak','elm','pine'][i%3],.97);
+        card('shrub',at(x*.52,0,z-8),44,30,.95)
       }
-    }
-    band(0,y,S-3.59,r-2.83,8.27,ebony,0,0,PI,32);
-    band(0,y,S-3.78,r-4,1.49,gold,11,0,PI,32);
-    band(0,y,S-3.95,r+.23,1.92,brass,0,0,PI,32);
-    for(let i of sides){
-     box('plank',i*(r-12),base,S,1.79,y-base+sqrt(r*r-(r-12)**2),3);
-     box(walnut,i*(r-6),33,S,12,1.43,2.9);
-     beam(brass,[i*(r-12),y,S],[i*(r-2),y+12,S],1.29,1.06);
-     beam(brass,[i*(r-13),y,S],[i*6,y+r-12,S],1.21,1.08);
-     beam(ebony,[i*(r-11),y+6,S+1],[0,y+13,S+1],1.9);
-     plant(i*(r-7),base+2.2,S-2,.47,i>0?'flowers':'whitebell',i>0?teal:brass);
-     light(i*(r-5),32,S-1,91,.68,frost)
-    }
-    const h=y+r-9;
-    beam(gold,[0,h-1.3,S-1],[0,y+r-1,S-1],1.04);
-    band(0,h-9,S-1,8.3,1.28,brass,11);
-    star(0,h-9,S-1.39,8.21,'#aa532e',8,0);
-    star(0,h-9,S-1.61,6.4,clinic?'#ffb654':'#ffd184',8);
-    glimmers.push([at(0,h-9,S-2),frost,.41]);
-    garden()
- }
- function bookTower(x,z,n=2,ward=false){
-   // Shelf mounted against a side wall. The counter's front faces the aisle.
-   const side=Math.sign(x),t=ward?pine:walnut,wide=n*29;
-   box(t,x+6*side,1,z,4,74,wide);
-   for(let i=0;i<=n;i++)box(t,x,1,z-wide/2+i*29,15,72,2.3);
-   for(let o of [0,13,27,42,57,73]){
-    box('plank',x,o,z,17.5,1.85,wide+4,1.16);
-    box(o===73?gold:brass,x-8.91*side,o+1,z,.64,.61,wide+4.1)
+      box('wall',125*d,0,437,117,44,31);
+      box('cap',125*d,43.1,437,118,3.4,34);
    }
-   for(let i=0;i<n;i++){
-    const s=z+(i-(n-1)/2)*29;
-    for(let b=0;b<2;b++){
-     box(t,x-3*side,2+b*12.1,s,9.8,9.96,25,1.37);
-     box(brass,x-8.8*side,5+b*12.1,s,2.1,3.36,4.52,1.18)
-    }
-    for(let j of [29,44,59]){
-      const palette=ward?['#476b68','#985329','#bfd0b8','#764347']:['#993546','#497764','#ab8048','#26435d','#a15539','#54435b'];
-      let q=pick(palette);
-      if((i+j+Math.floor(j/14))%4===1&&!ward){
-       card(j===44?'jar':'basket',at(x-4*side,j,s),15,12,1.15);continue
+   for(let i=-5;i<6;i++)box('wall',i*34,-1,501,34,39,19,.96);
+   rad(0,39,189,126,.32,'#ffeac4')
+ }
+ function cloister(){
+   stairs(-39,39,420,492,0,9,30/9);
+   for(const d of sides){
+      box('a_wall',d*39,100,420,1.2,32,1.1);
+      for(let y of [1,2,3]){
+        const h0=(y-1)*10;
+        box('a_foot',d*37.1,h0,S(4-y),3.7,11,24,.86)
       }
-      if(ward){
-       for(let a of [-8,0,8]){
-        const r=rand(.71,1.12);
-        box(pick(palette),x-4*side,j,s+a,5*r,7*r,5*r);
-        box('#eed79f',x-6.55*side,j+2.3*r,s+a,.5,2.46*r,5*r);
-        box('#9d6634',x-4*side,j+7*r,s+a,3.4*r,1.72*r,3.46*r)
+      for(let i of [4,10,20,26]){
+        // one pass, for both branch ends
+        if(d===1)continue;
+        smallWindow(U(i<15?i-1:i+1),S(13.5),26,'a_arch',26,39)
+      }
+      for(let step of [7,9])picture('a_cell',d*step*26,0,S(13.5)-.32,32,66,1.03);
+      for(let z of [360,384,408]){
+        const left=z===384?60:54,right=z===384?116:91;
+        for(let i=0;i<2;i++)top('a_b_water',d*(left+(right-left)*(i+.5)/2),.048,z,(right-left)/2,24,.76)
+      }
+      for(const z of [360,408]){
+         box('a_counter',d*54,.09,z,3.5,3.1,24,1.05);
+      }
+      box('a_counter',d*60,.14,384,3,3.1,24,1.06);
+      for(const z of [371,397])box('a_counter',d*60,.17,z,14,3.17,2.8);
+      smallWindow(d*78,420,31,'a_sash',33,47);
+      rad(d*47,45,401,119,.29);
+      const end=d*376.6;
+      if(d<0)turn('a_cell',end,0,144,27,64,1,0,-1);
+      else turn('a_cell',end,0,144,27,64,1);
+      top('a_step',d*208,.111,96,26,24);
+      picture('a_cell',d*208,0,84.31,25.8,63,.9)
+   }
+   for(let z of [52,229,319])rafter(-39,39,z);
+   for(const d of sides)for(const x of [95,232,337]){
+       const u=d*x;
+       box(wood,u,H-5.31,144,5,5,72,.77);
+       for(const side of sides){
+         const z=144+35*side;
+         box(earth,u,H-11,z,5.1,8,3.3);
+         beam(wood,[u,H-18,z],[u,H-4.84,z-side*14],3.7,.9)
        }
-      }else{
-       for(let a=-10;a<=10;a+=4){
-        let h=rand(7,12),v=rand(5,6.15);
-        if(roll()>.29)q=pick(palette);
-        box(q,x-3*side,j,s+a,v*1.71,h,3.76,1.07);
-        for(let y of [h-.97,1.12])box('#e6aa60',x-(3+v*.86)*side,j+y,s+a,.25,.58,3.67)
-       }
-      }
-    }
    }
- }
- function bed(x,z){
-   const w=28,l=42;
-   const cover='#2d6074';
-   const border='#375164';
-   const post='#693129';
-   for(let a of sides)for(let b of sides){
-     let X=x+w*a,Z=z+l*b;
-     box(post,X,1,Z,3.2,b>0?38:22,3.2);
-     cone(brass,X,b>0?39:23,Z,2.2,0,4,6)
-   }
-   shade(x,z,w*1.38,l*1.27,.86);
-   box('boards',x,6.5,z,w*2,6,l*2,1.17);
-   box('#ead0a2',x,12.5,z,2*w-1,4,2*l-1);
-   box(post,x,10,z+l,2*w,23,3);
-   box(brass,x,32,z+l,2*w,2,3.3);
-   box(silk,x,16.5,z+l-11,2*w-11,5,15);
-   box('#fff0c9',x,21.51,z+l-11,w*2-15,1.4,11);
-   for(let d of sides)box('#e1b98c',x+d*(w-8),22.89,z+l-11,1.7,.12,9.97);
-   const end=z+l-18;
-   box(cover,x,16.56,z-9,2*w+1.7,3.83,2*l-18);
-   for(let d of sides){
-     box(cover,x+d*(w+.58),9.5,z-9,1.37,7.36,2*l-18);
-     box(border,x+d*(w+.95),8.4,z-9,1.63,1.43,2*l-18);
-     box(gold,x+d*(w+.98),10.5,z-9,1.62,1.07,2*l-18)
-   }
-   box(paper,x,19,end-3,2*w+3,2.3,6.14);
-   flat(border,x-w,x+w,z-l+1.35,z-l+13.46,20.46,1.05,0);
-   for(let p of [4,10])flat(gold,x-w,x+w,z-l+p,z-l+p+1,20.56,1.08,0);
-   for(let d of sides)flat('#cae2d8',x+w*d*.79,x+w*d*.84,z-l+13.68,end-6.4,20.6,1,0);
-   compass(x,z-6,14,20.62,'#bd7135',gold,indigo);
- }
- function writingDesk(){
-   const x=81;
-   for(let i of sides){
-    box('plank',x+i*23,1,194,13,21,21,1.09);
-    for(let j=0;j<3;j++){
-      box(walnut,x+i*23,3+6.45*j,183,11,5.43,1.3);
-      bolt(x+i*23,5.6+6.45*j,182.31,1.39)
-    }
-    box(ebony,x+i*23,.02,194,14,3,22)
-   }
-   box('boards',x,21.82,194,66,3.1,28,1.15);
-   box(brass,x,23.01,179.94,66,.8,.54,1.08);shade(x,192,42,19);
-   chair(89,163,-1,'#295761');
-   // An open letter with a broken seal, a bottle of ink and a quill.
-   for(let i=0;i<3;i++)box(i===2?paper:i===1?teal:'#854757',81,25+i*.86,193-i*.72,17-i*.49,.8,11.5);
-   for(let i=0;i<4;i++)flat('#654034',75.45,86-i*.4,194-i*1.46,194.48-i*1.46,27.63,1,0);
-   cone(wine,85,27.63,188,1.35,1.35,.43,8);
-   pot(66,25.06,197,.65,indigo);
-   beam(paper,[66,30,197],[61,43,199],.46);
-   tri(at(63,37,199),at(66,39.7,199),at(60,45,199),silk);
-   tri(at(63,37,199),at(60,39,199),at(60,45,199),'#f4a958');
-   taper(55,25.03,189,.87);
-   teacup(98,25,189,.89,'#bde1cf');
+   for(let i=0;i<3;i++)face('a_wall',-39+i*26,-13+i*26,420,102,30,.86);
+   door(0,491,62,30,69);
+   flat('a_cross',-65,65,84,204,.13,1.02,0);
+   flat('a_runner',-39,39,.2,14,.1,1.02,0);
    for(let j=0;j<4;j++){
-    box([wine,teal,iron,'#8e5059'][j],103,25+j*1.65,199,12.1+j%2,1.57,8.1);
-    box('#d6b379',103,25.34+j*1.65,194.84,10.4+j%2,.78,.51)
+      const x=j%2?-35:35,z=70+j*92;
+      const y=59;
+      if(j===1)continue;
+      box(wood,x,63,z,3,2,4,.87);beam(iron,[x,64,z],[x,y,z],.58);
+      cone('#b59253',x,y-4,z,2.21,.9,4.1,7);cone(earth,x,y-4.64,z,2.4,2.4,.66,7)
    }
-   // Four real photographs are sampled from the changing right edge of the existing atlas.
-   box(ebony,x,35,212,62,47,3);
-   box('#9b6943',x,36.5,210.28,59,44,1);
-   for(let i=0;i<4;i++){
-     const u=x+(i%2?1:-1)*14.2,y=i<2?69:48.2;
-     const h=18.5;
-     face('#342839',u-13.52,u+13.52,209.52,y-h*.5,h,1);
-     face('#ffedc8',u-13,u+13,209.28,y-h*.5+.58,h-1,1.04);
-     bolt(u,y+8.6,208.51,.95);
-     photos.push([u,y,208.92]);
-   }
-   light(x,60,182,63,.6,'#ffda9f');
-   plant(105,0,143,.82,'whitebell')
+   // The second chime hangs from the vault at the crossing.
+   beam(iron,[-36,H,162],[-36,78,162],.48);
+   cone('#ae8440',-36,73,162,2.7,.91,5,8);cone(earth,-36,72.51,162,2.92,2.92,.61,8);
+   crowd.push([-72,144,114,0])
  }
- function quarters(){
-   for(let j=0;j<8;j++)for(let i=0;i<8;i++){
-     let u=-W+i*W/4,s=j*S/8;
-     flat('boards',u,u+W/4,s,s+S/8,0,[rand(.96,1.12),.84,.78],0)
-   }
-   for(let side of sides){
-     for(let z=0;z<214;z+=53.5){
-       panel(side*W,H,z,0,53.5,'chalk',walnut);
-       if(side!==1||z!==107)box('plank',side*(W-2),0,z+2,7,H,6);
-       beam(walnut,[side*(W-3),H-28,z+2],[side*(W-28),H,z+2],3.8)
-     }
-     box('plank',side*(W-2),0,211,7,H,6);
-     panel(0,H,0,W*side,0,'chalk',walnut)
-   }
-   door(0,1);windowArch();blockRoof();
-   runner(58,172,34,'#5f233d','#d59b57');
-   compass(0,116,27,.47,'#d48f56','#efbd75',indigo);
-   for(let z of [75,155])compass(0,z,7,.47,brass,gold,indigo);
-   // Four timber posts and a loose canopy give the bed its own quiet alcove.
-   bed(-80,123);
-   for(let i of sides){
-     for(let z of [81,165]){
-       const x=-80+i*31;
-       box(walnut,x,0,z,3.8,80,3.8);
-       for(let y of [3,67,78])box(brass,x,y,z,4.78,2,4.78)
-     }
-     beam(walnut,[-80+i*31,76,80],[-80+i*31,76,166],3.8)
-   }
-   for(let z of [81,165]){
-     box(walnut,-80,74,z,67,4,4);
-     for(let i of sides)curtain(-80+i*30.3,z-1,9,75,16,i,'#355679')
-   }
-   flat('nightInlay',-111,-49,80,166,77.3,1.24,0);
-   for(let y of [69,73]){
-     let q=t=>[-80+31*t,y+5*t*t,78];
-     for(let i=-7;i<7;i++)beam(y===69?gold:'#385573',q(i/7),q((i+1)/7),y===69?1.09:6.4)
-   }
-   for(let n of [-2,-1,0,1,2]){
-     const x=-80+n*8.79;
-     star(x,65+n*n*.29,77.6,n===0?3.9:2.2,gold,4);
-     beam(gold,[x,66,77.6],[x,70+n*n*.29,77.6],.67)
-   }
-   endtable(-61,191,42,21,26);
-   box('plank',-79,41,208,51,3.1,9);
-   box('plank',-79,60,208,51,3.1,9);
-   for(let i of sides)box(walnut,-79+i*25,40,209,2.8,38,6);
-   for(let j=0;j<5;j++)box([wine,lightOak,foam,'#406c80',walnut][j],-99+j*3,44.2,208,2.9,12,6);
-   plant(-97,0,191,1.52,'fern1',teal);
-   plant(-99,63.15,207,.45,'flowers',walnut);
-   hanging(-78,99,183,33,.95);
-   // The old save crystal from the west side of Map003.
-   cone(ebony,-58,21.36,189,6.3,4.3,2,8);
-   cone(gold,-58,23.4,189,5.3,5.3,1.6,8);
-   light(-58,33,188,46,.81,frost);
-   taper(-76,21.4,192,.85);
-   writingDesk();
-   bookTower(107,44,2);bookTower(-107,43,2);
-   plant(71,0,14,1.1,'fern0',walnut);plant(-71,0,15,1.23,'fern1',teal);
-   // Side reading nook with a patchwork bench and a hanging tapestry.
-   face('woven',113.4,113.4,77,26,55,1.1,48);
-   beam(gold,[113,81,74],[113,81,129],2.5);
-   face('woven',-113,-113,91,27,42,1.06,36);
-   beam(gold,[-112,69,89],[-112,69,129],2.3);
-   box(walnut,111,1,101,10,10,44);box('#b06342',111,11,101,11,3.7,44);
-   for(let z of [87,115])box(foam,112,14.8,z,8,6.5,10);
-   for(let i of sides){
-    hanging(33*i,106,108,34,.87);
-    hanging(i*42,103,31,46,.68);
-    plant(100*i,75,41,.53,'fern1',wine);
-    light(i*77,58,23,105,.66,'#ff9654')
-   }
-   light(27,43,148,128,.47,'#ffc57f');
-   light(109,48,107,72,.59,'#ffbd61');
-   hanging(106,93,153,44,.66,'#f5ab57');
-   // Brass rails and half-timbered plaster frame the entry and echo the door arch.
-   for(let d of sides){
-    for(let y of [26,79]){
-     beam(brass,[d*39,y,1.6],[d*95,y,1.6],1.12);
-    }
-    for(let x of [40,94]){
-     beam(walnut,[d*x,0,1.7],[d*x,H,1.7],3.8)
-    }
-    for(let j of sides){
-      let x=d*(67+19*j);
-      face(walnut,x-4.7,x+4.7,2.4,41,24,.78);
-      face('nightInlay',x-3.91,x+3.91,2.63,42,22,1.2);
-      star(x,53,2.91,3.68,gold,5)
-    }
-   }
-   // An inset panel over the writing chair, a few folded sheets and a trailing vine.
-   for(let j=0;j<6;j++){
-    let z=174+j*4.77;
-    let h=6+4*cos(j*.72);
-    beam('#677833',[110,79,z],[110,80+h,z],.87);
-    card('fern0',at(112,65+h,z),11,14,1.08);
-    if(j%2===0)card('whitebell',at(112,59+h,z),9,9,1.2)
-   }
-   beam('plank',[112,78,165],[112,78,205],4);
-   for(let i=0;i<3;i++){
-    let s=175+10.8*i,y=[52,39,51][i];
-    face(['#ffe5ab','#e9d6b9','#c5d5b2'][i],114,114,s,y,12.2,1.1,8.9);
-    box(wine,113.82,y+11,s+4.46,.74,1.16,1.27);
-    for(let j=0;j<4;j++)face('#795d51',113.8,113.8,s+1.1,y+j*1.74+2.3,.44,1,6.06-.64*j)
-   }
-   for(let i=0;i<8;i++){
-    let a=i/8*tau,p=[-80+cos(a)*15.3,20.91,117+sin(a)*15.3];
-    flat('#e8c485',p[0]-.83,p[0]+.83,p[2]-.83,p[2]+.83,p[1],1.13,0)
-   }
-   for(let i=0;i<18;i++)air.push([rand(-39,35),rand(18,74),rand(80,208),rand(.21,.46),rand(0,tau)])
+ function chamber(){
+   stairs(-39,39,0,48,-13.44,5,13.44/5);
+   door(0,1,56,-13.36,68,-1);
+   canopy();smallWindow(156,216,30,'a_window',31,35);
+   smallWindow(-178,144,30,'a_window',30,35);
+   for(const z of [63,135,199])rafter(z>144?-143:-195,z>119?195:169,z,H,4.86);
+   top('a_matroom',0,.13,72,78,48);
+   top('a_hide',76,.128,151,67,56,1.15);
+   rad(-85,46,150,108,.142)
  }
  function ward(){
-    // The west beds, dispensary, and named visitor come from Map008.
-    // Medicine is scenery only. A prism and a pair of paper stars form the visit.
-    const n=10;
-    for(let i=0;i<n;i++)for(let j=0;j<n;j++){
-      let x=W*(i*2/n-1),s=S*j/n;
-      const k=i===1||i===8||j===1||j===8,b=i>=4&&i<6;
-      flat(k?'seaMarble':'chalk',x,x+2*W/n,s,s+S/n,.01,(i+j)%2===0?1.14:.98,0);
-      if(!b&&i>1&&i<8&&j>1&&j<8){
-       quad(teal,at(x, .12,s-1.62),at(x+1.79,.12,s),at(x-1.79,.12,s),at(x,.12,s+1.62))
-      }
-    }
-    for(let side of sides){
-      for(let i=0;i<5;i++){
-       let z=i*S/5;
-       panel(side*W,H,z,0,S/5,'seaMarble',pine);
-       box('chalk',side*(W-2.6),0,z+2.9,7,H,7,1.04);
-       for(let y of [2,19,79,95])box(brass,side*(W-2.6),y,z+2.9,8.48,2.1,8.52);
-       beam(teal,[side*(W-3.2),82,z+3],[side*(W-29),H,z+3],3.8,1.1)
-      }
-      box('chalk',side*(W-3),0,S-3,7,H,7);
-      panel(0,H,0,side*W,0,'seaMarble',pine);
-      for(let i=0;i<4;i++){
-       let x=(W*(.67+.082*i))*side;
-       beam(teal,[x,0,0],[x,0,S],1.35)
-      }
-      hanging(side*53,H+12,41,50,.94);
-      hanging(side*47,H+12,149,40,.87,'#f6de8f');
-      plant(side*103,0,18,1.4,'fern1');
-      for(let x of [40,74])face('woven',side*(x-9),side*(x+9),1.4,29,43,1.06)
-    }
-    door(0,1);windowArch();blockRoof(29);
-    // Greenhouse transom with hanging garlands.
-    for(let z of [36,147,234]){
-     const atH=(x,h)=>[x,h+92+.00177*x*x,z];
-     for(let j=0;j<28;j++){
-       let a=-119+j*8.5,b=a+8.5;
-       beam('#4f6632',atH(a,0),atH(b,0),1.09);
-       if(j%2===0&&abs(a)>10){
-         let p=atH(a,0),q=rand(8,21);
-         quad(j%6?'fern1':'fern0',at(a-q*.58,p[1]-q,z),at(a+q*.58,p[1]-q,z),at(a-q*.58,p[1]+1.1,z),at(a+q*.58,p[1]+1.1,z),[.96,1.19,.94]);
-         if(j%4===0)card('whitebell',at(a+2,p[1]-q-3,z-.6),12,11,1.17)
-       }
-     }
-    }
-    runner(53,203,22,'#23696f','#caad64');
-    for(let z of [79,126,176])compass(0,z,13.8,.47,'#f9e4b5',gold,pine);
-    // Two beds face the common aisle. Curtains stay out of the playable strip.
-    for(let [i,z]of [88,164].entries()){
-      const x=-88,V=i?z+22:z-22;
-      for(let d of sides)for(let k of sides){
-       const l=z+k*23;
-       box(walnut,x+d*27,1,l,2.8,18,2.8)
-      }
-      shade(x,z,44,37);
-      box('boards',x,6,z,62,6.3,49,1.08);
-      box(paper,x,12.25,z,61,4.1,47);
-      box(foam,x+8,16.36,z,47,3,47);
-      box(teal,x+8,17.98,z,46,1.83,46);
-      box(paper,x-12,18.32,z,5.6,2.41,46);
-      for(let s of [z-23,z+23]){
-        box(teal,x+8,12.55,s,47,6.58,1.45);
-        box(foam,x+8,13.11,s,47,1.63,1.55)
-      }
-      for(let q of [19,23])flat('#d5e6cc',x+q,x+q+1,z-23,z+23,19.94,1.08,0);
-      box('chalk',x-22,16.53,z,13,4.46,38,1.27);
-      box('#f8ebce',x-22,21.1,z,10,1.5,35);
-      box('plank',x-30,9,z,3.1,22,51);
-      box(brass,x-30,29,z,3.74,2.1,52,1.1);
-      box(ebony,x+31,8,z,2.26,8.9,50);
-      for(let s of [z-23,z+23]){
-       box(brass,x+31,9,s,2.73,14,2.8);
-       cone(brass,x+31,23,s,1.9,0,3.4,6)
-      }
-      beam(brass,[x+31,20,z-24],[x+31,20,z+24],1.61);
-      light(x,53,V,87,.71,'#ffb677');
-      face('rosette',-122,-122,z-13,41,26,1.1,26);
-      if(i===0)plant(-89,0,42,.85,'flowers',foam);
-      if(i===1)endtable(-100,207,33,20,24);
-    }
-    box(pine,-116,1,126,4,83,5);beam(pine,[-116,83,126],[-54,83,126],2.4);
-    for(let d of sides)curtain(d>0?-64:-106,126,15,84,24,d,'#acd7c9');
-    box(walnut,-52,0,126,4,83,5);box(gold,-52,79,126,5.5,3.42,6.5);
-    // A glass roof inset above the beds. The faceted constellations are revealed later.
-    for(let z of [93,167]){
-      for(let d of sides){
-       const P=(x,s)=>at(d*x,132.3-x*.226,z+s);
-       quad('nightInlay',P(9,25),P(93,25),P(9,-25),P(93,-25),1.25);
-       for(let i of sides)line(gold,P(9,25*i),P(93,25*i),1.71,1);
-       for(let i of [9,93])line(brass,P(i,25),P(i,-25),1.59)
-      }
-    }
-    pot(-99,20.4,211,1.07);teacup(-109,20.4,202,.92);
-    plant(-91,0,235,1.08,'whitebell',foam);
-    chair(-73,221,1,teal);chair(-53,221,1,foam);
-    plant(-103,0,233,1.16,'fern1',teal);
-    // East dispensary. The lantern's glass prism is a visible item on the worktop.
-    bookTower(115,82,2,true);bookTower(115,159,3,true);
-    for(let z of [65,105,150,182]){
-      plant(114,74.9,z,.63,z===65?'flowers':'fern1',wine);
-      pot(111,74.92,z-10,.95,'#ffa05c')
-    }
-    box('boards',99,0,135,27,22,75,1.07);
-    box(teal,85,0,135,1.17,20.2,73);
-    for(let z of [101,124,147,170])box(brass,84.03,1.3,z,1.3,18.9,1.03);
-    box('plank',99,21.75,135,32,3.7,78,1.2);
-    teacup(99,25.84,111);plant(94,25.64,165,.87,'fern0',pine);
-    for(let n=0;n<4;n++)pot(101,25.58,125+n*8,rand(.63,.86),[wine,'#767cac',teal,brass][n]);
-    shade(99,135,26,53);
-    endtable(82,231,70,26,22);
-    for(let j=0;j<6;j++){
-      let x=58+j*9.4;
-      if(j%3===0)taper(x,26.3,230,.95);
-      else pot(x,26.4,233,1,[foam,'#98444d',indigo][j%3])
-    }
-    light(54,39,213,103,.38,frost);
-    hanging(89,107,119,48,.81,'#ffb66b');
-    plant(103,0,209,.95,'whitebell',brass);
-    cone(brass,89,25.55,136,5.81,3.36,3.8,8);
-    band(89,36,136,7.93,1.16,gold,11);
-    light(89,37,136,65,.72,'#7bcddd');
-    plant(-59,0,230,.98,'flowers',pine);taper(-92,20.38,201,.98);
-    light(-57,34,179,113,.57,'#ffeecc');
-    for(let i=0;i<29;i++)air.push([rand(-80,80),rand(10,74),rand(45,253),rand(.26,.51),rand(0,tau)])
+   top('a_rugmed',-11,.14,246,58,50,1.06);
+   top('a_runner',0,.165,8,29,15);
+   for(const z of [134,225])rafter(-345,-135,z);
+   rafter(-105,75,270);rafter(-105,105,91);
+   smallWindow(-60,304.5,38,'a_arch',31,43);
+   for(let x of [-270,-210]){
+     picture('a_window',x,40,275.13,27,29,1.05,11);rad(x,56,249,90,.28)
+   }
+   rad(-24,41,268,111,.21);rad(-175,51,153,143,.18);
  }
- function wardLife(t,ctx){
-    const f=ctx.memo.flags,stage=f.homePrism||0;
+ function canteen(){
+   for(const z of [83,195,289])rafter(-168,168,z);
+   rafter(-360,-240,184);
+   top('a_runner',0,.13,10,48,19);
+   picture('a_produce',-248,47,297.91,66,27,1.16);
+   picture('a_meal',-301,39,298.34,33,29,1.06);
+   picture('a_rack',-251,20,298.12,26,25);
+   picture('a_cloth',66,9,324.51,45,46);
+   for(let x of [19,137,-126])rad(x,59,149,173,.116);
+   for(let i of [-1,1]){
+     const x=154*i;
+     picture('a_lamp',x,5,324.6,29,72,1.062);
+     rad(x,60,288,124,.29)
+   }
+   crowd.push([-16,190,88,0],[30,213,97,0])
+ }
+ if(room)chamber();
+ if(hallway)cloister();
+ if(clinic)ward();
+ if(supper)canteen();
+ if(bath)academyBath(m,g,env);
+ if(forge||g.side)wingArt(m,g,env,{top,smallWindow,table,door,turn,stairs,picture,rad,rafter,shadow,prop,cup,H});
 
-    // Keep both friends present for the visit, respecting the selected walking party.
-    ctx.locals(m,g,-42,171,113,0,t);
-    ctx.locals(m,g,49,180,119,0,t);
-    if(stage<=1){
-      crystal(89,36,136,3.37,t*.73,'#71ecfa');
-      if(stage===1){
-        halo(at(89,36,136),17,17,'#63ceff',.73);
-        for(let j=0;j<6;j++){
-         let v=(t*.54+j/6)%1;
-         halo(at(89+sin(j+t)*4,40+21*v,136+cos(j+t)*5),1.35,1.35,'#ffffd1',.94*(1-v))
-        }
-      }
-    }
-    if(stage>=2){
-      crystal(0,32,S-6,4,t*.74,'#78dffa');
-      if(stage===2)halo(at(0,31,S-6),21,21,'#b9d9ff',.63)
-    }
-    if(stage>=3){
-      const c=[gold,'#89f5ff','#ff927c','#aff4bb'];
-      let prev;
-      const age=ctx.reduced||!Number.isFinite(m.homeLight)?99:max(0,t-m.homeLight);
-      for(let i=0;i<12&&i<age*7;i++){
-        let v=i/11,x=-18-33*v+7*sin(i*2.6),y=70+22*sin(v*PI)+sin(t*.98+i)*1.6,z=244-120*v;
-        let p=at(x,y,z);
-        if(prev)line('#94bac4',p,prev,.31,1.11,11);
-        star(x,y,z,1.58+.96*sin(i+t),c[i%4],5);
-        halo(p,5.22,5.22,c[i%4],.71);
-        prev=p
-      }
-      for(let i=0;i<34&&i<max(0,(age-.82)*34);i++){
-       let v=(i/34+t*.18)%1,p=at(-55+29*sin(i*5.33+v),100-v*70,145+sin(i*13)*49);
-       let c0=c[i%4];
-       halo(p,1.6,1.6,c0,.96*(1-v));halo(p,6,6,c0,.39*(1-v))
-      }
+ // Volumetric furniture uses the original illustrated faces and the wood or
+ // fabric from the same tiles. Narrow edges and feet stay solid from the side.
+ function legs(x,z,w,d,H,t=3){
+    for(let a of sides)for(let b of sides){
+       const xx=x+a*(w/2-t*.78),zz=z+b*(d/2-t*.78);
+       box(shadeWood,xx,0,zz,t,H,t);box(earth,xx,.05,zz,t+.5,2,t+.5)
     }
  }
- function gallery(){
-    // A long playable instrument. The four bays sound as the runner is crossed.
-    const stations=[7,67,127,187,247,307,367],r=63;
-    for(let n=0;n<6;n++){
-      let z=n*S/6;
-      for(let j=0;j<6;j++){
-        let x=j*W/3-W;
-        for(let k=0;k<2;k++){
-          let a=z+k*S/12;
-          flat(j===1||j===4?'onyx':'chalk',x,x+W/3,a,a+S/12,0,.99+(n%2)*.06,0)
-        }
-      }
-    }
-    runner(8,363,26,'#833340','#efaf55');
-    for(let j=0;j<6;j++){
-     let z=37+j*60;
-     compass(0,z,j===0||j===5?11:16,.5,'#d6905c','#ffd995','#28465c');
-     for(let side of sides){
-      let x=side*W,l=z-30;
-      flat('ribbon',side*41,side*53,l,l+60,.18,1.1,0);
-      face('onyx',x,x,l,0,17,1.17,60);
-      box('chalk',side*(W-1),16,z,6.7,3.81,60,1.04);
-      box(gold,side*(W-1.2),19.6,z,7,1.26,60,.99);
-      // Tall arches open onto two gardens; every shaft actually meets its capital.
-      const archTop=a=>at(x,80+32*sin(a),z+29*cos(a));
-      for(let k=0;k<12;k++){
-         let a=k*PI/12,b=a+PI/12;
-         quad('onyx',at(x,133,z+30*cos(a)),at(x,133,z+30*cos(b)),archTop(a),archTop(b),1.05);
-         line(brass,archTop(a),archTop(b),3.1,1.21)
-      }
-      for(let i of sides){
-        beam(pine,[x,77,z+i*28],[x,93,z+i*6],1.2);
-        beam(brass,[x,77,z+i*28],[x,100,z+i*6],1.46)
-      }
-      face('rosette',side*(W-.75),side*(W-.75),z-7,89,14,1.2,14,11);
-      // A curtain of small hanging leaves at each open arch.
-      for(let k=0;k<6;k++){
-         const q=k<3?-1:1;
-         const h=rand(13,32);
-         card(k%2?'fern0':'leaf',at(x+side*5,95-h,z+q*(17+rand(-1,9))),19,h,1.17)
-      }
-      if(j===0||j===4)plant(side*66,20.9,z,.69,j?'flowers':'whitebell',teal)
-     }
-    }
-    for(let i=0;i<stations.length;i++){
-      const z=stations[i];
-      for(let side of sides){
-        let x=66*side;
-        box(pine,x,0,z,12,120,10,1.19);
-        box('chalk',x,17,z,9,67,12,1.04);
-        box('onyx',side*61,22,z,2.52,59,8,1.34);
-        for(let y of [5,19,80,89,108])box(y===89?'chalk':brass,x,y,z,15.34,3.24,15.24,1.04);
-        box('chalk',x,84,z,14.2,4.7,14,1.15);
-        if(i%2>0){
-          let p=side*52;
-          beam(iron,[x,93,z],[p,84,z],1.8);
-          hanging(p,85,z,25,.92,'#ffae4c');
-        }else{
-          face('woven',x-side*2,x-side*18,z-.4,61,33,1.12);
-          beam(gold,[x,94,z-.4],[x-side*21,94,z-.4],1.88,1,11)
-        }
-      }
-      const P=(a,w)=>at(cos(a)*w,103+sin(a)*w,z);
-      for(let j=0;j<20;j++){
-         let a=j*PI/20,b=a+PI/20;
-         line('chalk',P(a,64),P(b,64),6.76,1.1);
-         line(gold,P(a,60.48),P(b,60.48),1.54,1.1);
-         if(i!==6){
-           let A=P(a,68),B=P(b,68);
-           quad('nightInlay',A,B,[A[0],A[1],A[2]-60],[B[0],B[1],B[2]-60],1);
-           if(j%4===2)beam(brass,[cos(a)*67,103+sin(a)*67,z],[cos(a)*67,103+sin(a)*67,z+60],1.8)
-         }
-      }
-      if(i>=1&&i<=4){
-        const x=i%2?-10:10,y=84+i%2*6;
-        beam(ebony,[x,168,z],[x,y,z],1.36);
-        band(x,y,z,11,1.37,gold,11);
-        band(x,y,z,14,1.04,brass);
-        star(x,y,z,8.36,'#dcac63',4+i,11);
-        for(let j of [-1,1]){
-          const u=x+j*9,k=y-18-j*3;
-          beam(gold,[u,y-10,z],[u,k,z],.57);
-          cone(gold,u,k-4,z,2.4,1.07,5.2,8,1.14,11);
-          cone('#a45f3a',u,k-4.8,z,2.71,2.72,1.08,8)
-        }
-        orbits.push([x,y,z])
-      }
-    }
-    // Reach past the entrance and the last rib to close both roof seams.
-    for(let side of sides){
-      flat('nightInlay',side*59,side*W,0,S,110,.88,0);
-      for(let z of [0,S]){
-        panel(0,179,z,side*W,0,'onyx',pine);
-        face('woven',side*41,side*58,z===0?1.4:S-1.4,39,63,1.09);
-        box(brass,side*49.5,101,z===0?2:S-2,20,2.6,3)
-      }
-      for(let d=0;d<2;d++){
-       let z=d*366;
-       flat('nightInlay',0,side*W,z,z+8,172,1.06,0);
-      }
-      face('onyx',side*W,side*W,0,0,H,1,8);
-      face('onyx',side*W,side*W,S-6,0,H,1,6);
-      // Original EV004/005 lamps either side of the private door.
-      let x=side*45;
-      box('chalk',x,0,346,17,6,17);
-      cone('onyx',x,6,346,8.4,5.2,23,10);
-      cone(brass,x,29,346,6.2,13,7,10);
-      cone(gold,x,36,346,13.4,13.4,2.15,10,1,11);
-      cone('#ff7f2b',x,38.2,346,11,9,1.32,10,1,11);
-      fire.push(at(x,40,346));light(x,48,346,93,1.08,'#ff8c4d',.81);
-      shade(x,346,17,13,.7);plant(side*58,0,32,.98,'whitebell')
-    }
-    door(0,1);door(S,-1,true);
-    band(0,119,S-2,15,2.6,gold,11);star(0,119,S-2.4,12.2,frost,8);
-    for(let i of sides){
-      for(let j=0;j<6;j++){
-        const z=j*60;
-        flat('meadow',W*i,i*739,z*3-320,z*3-140,-14,1.08,0);
-        for(let k=0;k<3;k++)grove(i*rand(153,370),-16,rand(-161,534),rand(116,238),pick(['large','oak','slim','pine']),1.12);
-        for(let k=0;k<8;k++)card(pick(['shrub','fern0','flowers','whitebell']),at(i*rand(91,166),-13,z+k*8),36,36,1.18)
-      }
-    }
-    endtable(-57,109,16,26,35);teacup(-57,26.4,114,.82);plant(-57,26.38,102,.57,'flowers',lightOak);
-    crowd.push([-37,145,114,0]);
-    light(-47,42,104,111,.61,'#ffe2b2');
-    light(0,27,264,99,.63,'#95cbe5');
-    for(let i=0;i<41;i++)air.push([rand(-57,57),rand(13,77),rand(44,337),rand(.24,.66),rand(0,tau)])
- }
- function galleryLife(t,ctx){
-   const along=g.local(ctx.cam.x,ctx.cam.z)[1];
-   let n=0;
-   for(let [x,y,z]of orbits){
-    let f=max(0,1-abs(z-along)/64);
-    const r=3.6+.74*sin(1.3*t+n);
-    const c=['#ffc66a','#acdada','#eca4af','#ffd17d'][n++];
-    halo(at(x,y,z),r*6,r*6,c,.33+f*.57);
-    halo(at(x,y,z),r*1.3,r*1.3,c,.73);
-    if(f>0&&!ctx.reduced){
-     for(let j=0;j<9;j++){
-       let v=(j/9+t*.43)%1,a=v*tau+t*.7+j*.4;
-       halo(at(x+(3+v*15)*cos(a),y-18-v*59,z+17*sin(a)),1.7,1.67,c,f*(1-v))
-     }
-    }
-   }
- }
- // The five colours follow the peach, herb, lemon, butterfly-pea and apple
- // teas at the bath. A real five-sided drum encloses the existing bedside flame.
- const teaGlass=['#ffa1b4','#a5eedc','#ffd37d','#cfb2ff','#ffeab4'];
- // Filter the emitting panes independently of the candle's baked warm light.
- const teaPane=teaGlass.map(c=>rgb(c).map(v=>v*v*.87));
- function lantern(t,ctx){
-    const x=-76,y=21.4,z=192,phase=t*tau/60;
-    const rim=(a,r,h)=>at(x+r*cos(a),y+h,z+r*sin(a));
-    for(let i=0;i<5;i++){
-      const a=phase+i*tau/5,b=a+tau/5;
-      const ca=cos(a),sa=sin(a),cb=cos(b),sb=sin(b);
-      const p=(u,h,r=5.74)=>at(x+r*(ca*(1-u)+cb*u),y+h,z+r*(sa*(1-u)+sb*u));
-      // Carved case, glass panel and a small glint cut into its centre.
-      quad(ebony,p(0,12),p(1,12),p(0,.15),p(1,.15),1.42);
-      const c=teaGlass[i],ink=teaPane[i];
-      quad('white',p(.08,10.97,5.88),p(.92,10.97,5.88),p(.08,1.8,5.88),p(.92,1.8,5.88),ink,12);
-      for(const side of [-1,1]){
-         tri(p(.5,10.42,6),p(.5,2.3,6),p(.5+.14*side,6.59,6),'#fff6dd',11);
-         tri(p(.5,7.34,6.09),p(.5,5.91,6.09),p(.5+.38*side,6.59,6.09),'#fff6dd',11)
-      }
-      quad(brass,p(0,1.22,6),p(1,1.22,6),p(0,.62,6),p(1,.62,6),1.12);
-      quad(gold,p(0,12.19,6.38),p(1,12.19,6.38),p(0,11.38,6.38),p(1,11.38,6.38),1.04,11);
-      tri(rim(a,6.38,12.19),rim(b,6.38,12.19),at(x,y+15.83,z),i%2?pine:indigo);
-      // Each glass facet casts a reflected pool of colour on the tabletop.
-      const s=(a+b)*.5;
-      halo(rim(s,6.09,6.27),5.9,7.4,c,.15);
-      halo(rim(s,6.94,.35),5.12,1.36,c,.47)
-    }
-    cone(gold,x,y+14.83,z,1.36,.17,2.83,5,1.06,11);
-    // Soft reflected colours also catch the lower left of the bay, clear of visitors.
-    if(!m.roomVisit){
-      for(let j=0;j<5;j++){
-        const s=phase+j*tau/5,v=.5+.5*cos(s);
-        halo(at(-32.4+2.07*sin(s),23.6+4.43*v,205),6.4,8.1,teaGlass[j],.25*v*v);
-        halo(at(-28.3+4.86*sin(s),18.7+.8*v,205.6),3.1,1.07,teaGlass[j],.4*v)
-      }
-    }
- }
- function teaToken(x,y,z,i){
-   const c=teaGlass[i];
-   if(i===0){
-      quad('#fdeabe',at(x-.84,y+9.68,z),at(x+3.97,y+9.68,z),at(x-3.52,y,z),at(x+1.29,y,z),.79,12);
-      star(x+.3,y+5.53,z-.4,2.18,c,5,12);
-      beam(wine,[x+1.52,y+9.68,z-.16],[x+3.2,y+11.76,z-.47],.64)
-   }else if(i===1||i===4){
-      band(x,y+3.88,z,3.24,.94,i===1?'#66b99e':brass,12,0,tau,12);
-      for(let j=0;j<5;j++){
-        const a=j*tau/5+.27;
-        star(x+3.15*cos(a),y+3.88+3.15*sin(a),z-.36,i===1?1.26:1.73,c,i===1?4:5,12)
-      }
-   }else if(i===2){
-      const p=a=>at(x+3.28*cos(a),y+4.1+3.28*sin(a),z);
-      band(x,y+4.1,z,3.69,.83,'#f6a43d',12,0,tau,12);
-      for(let j=0;j<6;j++)tri(p(j*tau/6),p((j+1)*tau/6),at(x,y+4.1,z-.52),j%2?c:paper,12)
-   }else{
-      pot(x,y,z,.87,c);halo(at(x,y+4,z-.76),4.3,4.3,'#977bfe',.57)
-   }
- }
- // Tint the fixed masonry once on capture. Vertex shading gives wall/floor joints a
- // little depth without an extra pass or a per-pixel light on mobile devices.
- function creases(){
-   const a=m.capture('pending');
-   for(let i=0;i<a.length;i+=12){
-     if(a[i+11]!==0)continue;
-     const [x,s]=g.local(a[i],a[i+2]),y=a[i+1]-g.y;
-     if(s>S+.3||abs(x)>W+.3)continue;
-     const edge=min(W-abs(x),s,S-s);
-     const base=max(0,1-y/32)*max(0,1-edge/23);
-     const corner=min(max(0,(abs(x)-W+33)/33),max(0,(abs(s-S*.5)-S*.5+34)/34));
-     const high=max(0,min(1,(y-H+13)/28));
-     const factor=1-.23*base-.21*corner-.13*high;
-     a[i+5]*=factor;a[i+6]*=factor;a[i+7]*=factor+(1-factor)*.24
-   }
- }
- function afternoon(t,ctx){
-   // Actual light projected on the carpet from the bay window. The opening has a
-   // different spill in the rain; curtains, people and furniture still mask it.
-   if(ctx.wet)return;
-   const dusk=ctx.lightStage===1,night=ctx.lightStage===2;
-   const tint=night?[.19,.45,.85]:dusk?[1,.5,.18]:[1,.81,.45];
-   const e=night?.087:dusk?.15:.098;
-   m.run(m.fx,()=>{
-     const cast=(x,s)=>at(x+(dusk?.19:-.23)*(S-s),.89,s);
-     const end=room?92:128;
-     for(let [a,b] of [[-bay+4,-bay+12],[-bay+14,bay-14],[bay-12,bay-4]]){
-       const glow=(a,b,j,k)=>quad('white',cast(a,j),cast(b,j),cast(a,k),cast(b,k),tint,12,null,e);
-       glow(a,b,S-14,S-27);
-       glow(a,b,S-31,end);
-       quad('orb',cast(a,end+4),cast(b,end+4),cast(a,end-22),cast(b,end-22),tint,12,[.29,.5,.71,.96],e)
-     }
-   })
- }
- function printCard(x,y,z,i){
-   const water=[pine,'#276758','#4d3b68','#785572'][i];
-   face(['#233d63','#849ea2','#94496c','#d67b64'][i],x-11.48,x+11.48,z,y-7.47,15.12);
-   const sunX=i===1?x-5:x+5.5;
-   band(sunX,y+3.52,z-.12,.01,i===3?2.63:1.65,i===0?'#defff6':silk,11,0,tau,12);
-   for(let j=0;j<3;j++){
-     const a=x-11.46+j*5.9,b=min(x+11.46,a+11.39);
-     tri(at(a,y-1.72,z-.2-j*.09),at((a+b)/2,y+(j%2===i%2?2:4.2),z-.2-j*.09),at(b,y-1.72,z-.2-j*.09),j%2?water:indigo)
-   }
-   face(water,x-11.48,x+11.48,z-.49,y-7.48,5.95);
-   for(let j=0;j<3;j++){
-     const q=j*.36+1;
-     face(j===1?'#ebae79':'#f4da8a',sunX-q,sunX+q,z-.61,y-3-j*1.2,.42,1,0,11)
-   }
-   if(i===0||i===2){
-     star(x-7,y+4.6,z-.41,1.47);star(x-4.32,y+5.4,z-.4,.8)
-   }
- }
- function storyBoat(t,kind){
-   const s=kind===2?194:208,x=kind===2?67:-19,h=kind===2?25.1:18.53;
-   const P=(dx,dy,dz)=>at(x+dx,h+dy,s+dz);
-   quad('#edcf92',P(-5.5,3,0),P(5.5,3,0),P(-3.2,0,.7),P(3.2,0,.7));
-   tri(P(-3,3,0),P(0,7.4,1),P(3,3,0),silk);
-   for(let k of sides){
-     if(kind===1){
-       let q=6.18+.93*k*sin(t*3);
-       tri(P(0,2,-.2),P(k*5.8,3,-.1),P(k*8,q,.8),'#fffce0',11)
-     }else{
-       band(x+.4,h+1.5,s-.23,.77,.36,pine);
-       beam(pine,[x+.4,h+1.4,s-.23],[x+2.16*k,h+2.23,s-.23],.38)
-     }
-   }
- }
- function glassBells(t,ctx){
-   // The four visible clappers remember the shell colours in the player's score.
-   const song=/^[012]{4}$/.test(ctx.memo.flags.wildSong||'')?String(ctx.memo.flags.wildSong):'';
-   const colors=['#ffac77','#ffe595','#8ff7ef'],music=m.homeMusic;
-   const age=music?(performance.now()-music.at)*.001:99;
-   beam(walnut,[9.7,86,208],[26.8,86,208],1.17);
-   for(let i=0;i<4;i++){
-     const x=10.35+4.1*i,d=music?age-i*music.beat:99;
-     const hit=d>=0&&d<1.12?(1-d/1.12)**2:0;
-     const pulse=ctx.reduced?0:hit*sin(12*d);
-     const y=70-12*sin(i*1.13)-.53*cos(i+t)+.72*pulse,w=x+.51*cos(t*2.1+i)+1.13*pulse;
-     const c=song?colors[song[i]]:i%2?gold:'#88efec';
-     beam(brass,[x,86,208],[w,y,209],.39);
-     cone(brass,w,y+.27,209,.78,.58,.93,6);
-     cone(c,w,y-3.6,209,1.81,.47,4.2,6,1.02,11);
-     cone(brass,w,y-3.7,209,1.91,1.91,.45,6);
-     const clapper=w+.22*cos(t*2.1+i)+.41*pulse;
-     beam(brass,[w,y-3,209],[clapper,y-5.31,209],.38);
-     star(clapper,y-6.06,209,song?1.34:.82,c,song&&song[i]==='1'?5:4);
-     halo(at(w,y-2,209),4.6,4.6,c,.42);
-     if(hit>0){
-        halo(at(w,y-2,209),8,9,c,hit*.82);
-        halo(at(w,y-4,209),2.2,2.5,'#fff7d9',hit*.81)
-     }
-   }
- }
- // One silhouette per keepsake reads much better than a shelf full of identical icons.
- // The six latest pieces live on the two real shelves; the cabinet remembers the rest.
- function keepsake(x,y,z,k,j){
-   const p=at(x,y,z);
-   const leaf=c=>{
-      const a=at(x-2,y+1,z),b=at(x+2,y+9,z),o=at(x,y+5,z-.81);
-      for(const d of sides){
-        const edge=at(x+3.72*d,y+5-d,z);
-        tri(a,o,edge,c);tri(o,edge,b,d>0?c:gold)
-      }
-      beam(gold,[x-2,y+.6,z-.83],[x+2,y+9,z-.83],.24)
-   };
-   if(/^petal[0-4]$/.test(k))teaToken(x,y,z,+k[5]);
-   else if(k==='wildChime'){
-      cone(brass,x,y,z,3.1,2.4,1.5,6);
-      for(let i=-3;i<=3;i++)beam(i%2?'#f9ddbb':'#f4a583',[x,y+1,z],[x+sin(i*.46)*3.63,y+3.4+cos(i*.46)*3.73,z],1.58)
-   }else if(k==='lap'){
-      band(x,y+4.3,z,3.12,.96,wine,0,0,tau,12);
-      beam(wine,[x+1.11,y+1,z],[x+3.25,y+.24,z],1);
-      beam(gold,[x+2.85,y+.28,z],[x+3.66,y+.1,z],1.07)
-   }else if(k==='drop'||k==='sunSand'){
-      pot(x,y,z,.79,k==='drop'?'#82c9d8':'#ffb441');
-      halo(at(x,y+3.4,z),4.1,4.1,k==='drop'?frost:gold,.36)
-   }else if(k==='chopsticks'||k==='tea'){
-      cone('#e6c896',x,y,z,2.22,2.56,4.32,6);
-      for(let i=0;i<(k==='tea'?1:4);i++){
-        const lean=k==='tea'?2:i-1.5;
-        beam('#965629',[x+lean*.37,y+4,z],[x+lean*1.64,y+11-i*.49,z],.87);
-      }
-      if(k==='tea')cone(walnut,x+3.08,y+10,z,1.21,1.57,2.3,6)
-   }else if(k==='berry'||k==='petal'){
-      cone(brass,x,y,z,3.13,3.91,1.66,8);
-      card(k==='berry'?'berry':'flowers',at(x,y+.61,z),9,10,1.27)
-   }
-   else if(k==='appleSeed'){
-      cone('#cb6f43',x,y,z,2.4,3.41,4.01,6);
-      card('fern0',at(x,y+3.82,z),8,7,1.31)
-   }else if(k==='wildLeaf'||k==='hush'||k==='leafFrog'||k==='rainLeaf')leaf(k==='wildLeaf'?'#ce5227':'#5eba73');
-   else if(k==='wildFawn'){
-      for(let d of sides){
-       tri(p,at(x+3.83*d,y+8,z),at(x+d,y+10,z),silk,11);
-       tri(p,at(x+3.4*d,y+1,z),at(x,y+4,z),frost,11)
-      }
-   }else if(k==='budFirst'){
-      for(let d of sides)beam('#ca9654',[x-2+d*.75,y+.3,z],[x+2+d*.61,y+8.3,z],1.17);
-      bolt(x,y+4,z-.68,1.08)
-   }else{
-      const c=k==='homeGlass'?frost:[gold,frost,'#f9b4a1'][j%3];
-      star(x,y+5.2,z,3.93,c,5,11,PI*.5);halo(at(x,y+5.2,z),8,8,c,.44)
-   }
- }
- function runnerOutside(t,ctx){
-   if(ctx.lightStage===2||ctx.wet||m.roomVisit)return;
-   const am=ctx.lightStage===0;
-   const path=am?[92,49,115,25]:[88,97,114,115];
-   const walkers=path.filter(id=>!ctx.pals?.includes(id)).slice(0,am?1:2);
-   const i=abs(t*(am?35:18)+83)%506,back=i>253;
-   const x=back?379.5-i:i-126.5;
-   for(let j=0;j<walkers.length;j++){
-     const who=STAR_BOOK.roster.find(p=>p.id===walkers[j]),look=who?.looks[who.default];
-     if(!look)continue;
-     const angle=back?2:6,step=[1,0,1,2][Math.floor(t*(am?7:4)+j)%4];
-     const rect=STAR_BOOK.tex[look.key],h=rect[3]/8,w=rect[2]/3;
-     const atX=x-j*32,atS=S+131+j*13;
-     card(look.key,at(atX,-16.7,atS),w,h,1.04,2,[(step+.01)/3,(angle+.01)/8,(step+.99)/3,(angle+.99)/8],-look.feet[angle*3+step]);
-     if(!am&&j===1)halo(at(atX-12,.5,atS-6),11,11,'#ffb65f',.44)
-   }
- }
- function glitter(t,shadeCandle){
-   for(let [p,c,r]of glimmers){
-     let f=.46+.042*sin(p[1]+t*2.3)+.035*cos(t*3.1+p[0]);
-     halo(p,25*r,27*r,c,f);halo(p,9*r,9*r,'#fff2c7',.74)
-   }
-   for(let [x,y,s,r,c]of wax){
-     if(shadeCandle&&x===-76&&s===192)continue;
-     let p=at(x+.28*sin(6*t+s),y+.32*cos(9*t+x),s);
-     halo(p,13*r,16*r,c,.54+.05*sin(8*t+s));halo(p,4*r,6*r,'#fff6bd',.57)
-   }
-   for(const [x,y,z,r]of smoke)for(let j=0;j<8;j++){
-     const v=(j/8+t*.32)%1;
-     halo(at(x+v*2.3*sin(j+t*2.7+v*13),y+r*v*14,z+.68*cos(v*5)),r*(.87+v),r*(1.12+v),'#dff4f2',.29*(1-v))
-   }
-   for(let [x,y,s,r,phi]of air){
-     const a=at(x+8*cos(phi+t*.71),y+6*sin(phi+t*.62),s+4*sin(phi-t*.27));
-     halo(a,6*r,6*r,'#ffd892',.13);
-     halo(a,1.7*r,1.7*r,'#ffe4bf',.38+.37*sin(phi+1.44*t))
-   }
- }
- function pathWeather(t,rain){
-    if(rain<.08)return;
-    // Rain is outdoors. Close drops bead against the pane instead of crossing the room.
-    const streaks=corridor?139:76;
-    m.run(m.fx,()=>{
-      for(let i=0;i<streaks;i++){
-        const x=corridor?(i%2?1:-1)*(W+17+(i*37)%135):sin(81*i+1)*71;
-        const z=corridor?i*79%424-25:S+10+(79*i)%101;
-        const y=123-((t*(137+(i%5)*11)+i*33)%143);
-        quad('#88abc3',at(x,y,z),at(x+.43,y,z),at(x+.71,y-7,z),at(x+1.14,y-7,z),1.04,12,null,.43*rain)
-      }
-    });
-    if(!corridor)for(let i=0;i<38;i++){
-      const x=sin(71.4*i+3)*bay*.91,v=(t*(.09+(i%7)*.043)+i*.651)%1;
-      const z=S-.41,y=57-38*v;
-      const p=at(x,y,z);
-      const w=.38+.19*sin(i*73);
-      halo(p,w,w*1.21,'#b7dcfc',rain*.77);
-      halo(at(x,y+1.2,z),w*.35,w*4.4,'#96cddc',rain*.5);
-      if(v>.932)halo(at(x,18.4,S-2.54),1.91,.54,'#9cd4ee',rain*.55)
-    }
- }
- function crystal(x,y,z,r,t,c=frost){
-   for(let j=0;j<6;j++){
-     let q=i=>at(x+r*cos(i*PI/3+t),y,z+r*sin(i*PI/3+t));
-     tri(q(j),q(j+1),at(x,y+2.02*r,z),j%2?c:'#f4ffe6',11);
-     tri(q(j),q(j+1),at(x,y-1.62*r,z),j%2?'#4cabca':c,11)
-   }
-   halo(at(x,y,z),2.8*r,3*r,c,.38)
- }
- function homeLife(t,ctx){
-    const list=ctx.photos||[];
+ function table(x,z,w,d,h){
+    legs(x,z,w-3,d-3,h-1.7);
+    box(earth,x,h-6,z,w-2.7,3.6,d-2.6);
+    box(wood,x,h-2.8,z,w,2.63,d,.92);
     for(let i=0;i<4;i++){
-      const [x,y,z]=photos[i];
-      if(list[i])face('homePhoto'+i,x-11.52,x+11.52,z,y-7.55,15.36,[.97,.88,.75][ctx.lightStage]||.9,0,11);
-      else printCard(x,y,z,i)
+      const v=z-d/2+d/8+d*i/4;
+      box(wood,x,h-.28,v,w+.15,1.07,d/4-.088,.87+.04*(i%3))
     }
-    crystal(-58,33.2+.8*sin(t*1.64),189,3.04,.62*t);
-    const gifts=Object.keys(ctx.memo.gifts||{}).filter(k=>k!=='homeBell'&&k!=='tealight').slice(-6);
-    for(let j=0;j<gifts.length;j++)keepsake(-79+j%3*9,j<3?44.3:63.2,206,gifts[j],j);
-    if(ctx.memo.flags.homeBell)glassBells(t,ctx);
-    if(ctx.memo.flags.homeBoat)storyBoat(t,ctx.memo.flags.homeBoat);
-    runnerOutside(t,ctx)
  }
- if(room)quarters();else if(clinic)ward();else gallery();
- creases();
+ function cylinder(x,z,y,r,h,c){
+   cone(c,x,y,z,r,r,h,12);cone(earth,x,y+h-.16,z,r+.33,r+.33,1.05,12)
+ }
+ function crockery(x,z,h,y=1){
+   cone('#887259',x,h,z,4.2*y,6.34*y,1.04*y,12);
+   cone('#ddd1b8',x,h+1.04*y,z,6.49*y,6.87*y,.57*y,12);
+   cone('#b8ad95',x,h+1.66*y,z,4.98*y,4.8*y,.1,12)
+ }
+ function cup(x,y,z,ink='#dfd6b7'){
+   cone(ink,x,y,z,2.07,2.86,4.51,10);
+   cone('#864922',x,y+4.54,z,2.44,2.44,.035,10)
+ }
+ function prop([name,x,z,w,d,k]){
+   const front=z-d/2;
+   if(name!=='bed')shadow(x,z,w,d);
+   switch(name){
+    case 'shelf':{
+       const low=k==='a_china'||k==='a_bottles'||k==='a_bread'||k==='a_fruit';
+       const h=low?47:57;
+       box(wood,x,0,z+2,w-2,h-4,d-5,.74);
+       box(earth,x,1,z-d*.5+1.11,w-3,h-3,1.6);
+       picture(k,x,.42,front-.23,w,h+(low?10:1),1.13);
+       for(let dir of sides)box(wood,x+dir*(w/2-1),0,z,2.14,h-3,d-.4,.85);
+       box(wood,x,h-3,z,w+.6,2.6,d+.41,.82);
+       box(earth,x,h-3.57,front+.14,w,.88,1.06);
+       break
+    }
+    case 'study':case 'meds':{
+       table(x,z,w,d,22);
+       if(name==='study'){
+         top('#bba275',x,22.84,z,30,13,.89);
+         cone('#70552f',x-12,22.92,z,2.73,3.24,4.07,8);
+         cone('#7bada6',x-12,27,z,2.13,2.31,4.2,5);cone('#a8c7bb',x-12,31.2,z,2.31,0,3.47,5);
+         top('#eadbb4',x+3,22.94,z-1,10,7);cup(x+13,22.87,z+4)
+       }else{
+         card('a_b_bluebottle',at(x-12,17,z+6),19,26,1.14);
+         picture('a_b_bottle',x+13,19,z+5,17,18);
+         top(paper,x+1,22.91,z-2,13,7);
+         box('#614a28',x+5,22.94,z-5,10,1.44,5)
+       }
+       break
+    }
+    case 'chair':{
+       legs(x,z,w,d,13,2.33);box(wood,x,12,z,w,2.68,d);
+       for(let a of sides)box(earth,x+k*6.21,14,z+5.92*a,2.3,14.7,2.1);
+       for(let y of [19,24])box(wood,x+k*6.21,y,z,2.39,3.02,d-.5,.79);
+       break
+    }
+    case 'sofa':{
+       legs(x,z,w-3,d-2,5,3.6);
+       box('#482c1e',x,3.7,z+.58,w-2,7.28,d-2.36);
+       box('#5c351e',x,10.74,z+9.2,w-1.9,20.34,6.12);
+       face('a_leather',x-w*.5+2,x+w*.5-2,z+5.81,14,16.49,1.03);
+       for(let i=0;i<4;i++){
+          const xx=x-w/2+6+(i+.5)*(w-12)/4;
+          box('a_fabric',xx,10.2,z-2.98,(w-12)/4-.5,4.87,d-6.23,.96)
+       }
+       for(let a of sides){
+         const xx=x+a*(w/2-2.98);
+         box('#623921',xx,6.4,z-.29,6.7,13.4,d-.6);
+         box('a_fabric',xx,19,z-.61,6.9,2,d-.34,.85)
+       }
+       break
+    }
+    case 'round':case 'stool':case 'bathseat':{
+       if(name==='round'){
+         cylinder(x,z,0,6,1,shadeWood);cylinder(x,z,1,2.5,15,earth);
+       }else legs(x,z,w*.81,d*.81,11,2.4);
+       const y=name==='round'?16:10;
+       cone(earth,x,y,z,w*.41,w*.53,2.45,10);
+       cone(name==='bathseat'?'#c3955e':'#9c7d4f',x,y+2.46,z,w*.5,w*.51,.81,10);
+       cone('#b29363',x,y+3.28,z,w*.37,w*.37,.17,10);
+       break
+    }
+    case 'bench':table(x,z,w,d,14);break;
+    case 'bed':{
+       const side=k==='low',blue=k==='blue';
+       const cloth=side?'a_cover':blue?'a_navy':'a_sheet';
+       shadow(x,z,w,d);
+       legs(x,z,w,d,12,3.67);
+       box(earth,x,7,z,w,4,d);
+       box('#e0d6b6',x,11,z,w-1.66,4.33,d-1.57);
+       if(side){
+         box(wood,x-27,5,z,3.18,17,d+.2);
+         box('a_cover',x+6,13.5,z,w-18,3.52,d+.4,1.07);
+         box('#e1d9bd',x-15.86,15.4,z,13,3.3,22);
+         box(wood,x+27,6,z,2.36,12.46,d);
+         for(let dir of sides)box(earth,x-27,5,z+dir*14,3.24,18,3.43)
+       }else{
+         box(wood,x,6,z+d*.5-1, w+.31,17,3.38,.82);
+         const c=blue?'#374e6c':'#bc955d';
+         box(c,x,13.91,z-7.01,w+.41,2.19,d-14.3);
+         top(cloth,x,16.16,z-7,w+.5,d-14.6,1.035);
+         box('#ded5b8',x,16.17,z+10.66,w+.61,.99,3);
+         box('#efe6ce',x,15.37,z+17.39,w-6,3.47,10);
+         box(wood,x,6,front+.12,w,10,2.61,.89);
+         for(let dir of sides)box(wood,x+dir*(w*.5-1.26),1,front,2.96,17.6,2.94);
+       }
+       break
+    }
+    case 'desk':case 'night':{
+       const night=name==='night';
+       box(wood,x,1,z,w-1,22,d-1,.77);
+       for(let i of [0,1,2]){
+          const xx=x+(night?1:-1)*w*.49;
+          box(wood,xx,2.5+i*6,z,1.88,5.5,d-2.56,.84+i*.044);
+          box('#ad8b51',xx+(night?1:-1)*1.38,4+i*6,z,1.6,1.71,3.04)
+       }
+       box(wood,x,22,z,w+1.5,2.1,d+1);
+       if(night){
+          card('a_vase',at(x,21,z-6),15,22,.99);
+          for(let y of [37,55])box(wood,-190.1,y,88,9.5,1.56,42,.85);
+          rad(-171,32,91,74,.22)
+       }else{
+          for(let i=0;i<3;i++)box(i%2?earth:'#715337',x,24.13+i*1.8,z+20,12,1.73,15);
+          top('#e7d6b3',x,29.65,z+20,10,13);
+          top('#ecdcab',x-1,24.22,z-.7,13.6,18);
+          for(let j=0;j<5;j++)top('#907549',x-4+j*1.92,24.28,z, .42,6+j%3*2);
+          box('#312c26',x+1,24.19,z-15,4.7,5,4.7);
+          beam(paper,[x+1,28,z-15],[x-4,39,z-16],.83);
+          rad(146,35,82,96,.2)
+       }
+       break
+    }
+    case 'guard':{
+       box('a_counter',x,0,z,18,4.71,18,.82);
+       card(k===-1?'a_knight':'a_guard',at(x,4.42,z),24,61,1.102);
+       break
+    }
+    case 'column':case 'marble':{
+       const white=name==='marble',h=H;
+       for(let [y,r,R,d,k,v]of [[0,12,12,4,stone,.87],[4,11.2,9,5,stone,.91],[9,9,9,h-18,wall,1],[h-9,9,11,4,stone,.94],[h-5,12,12,5,stone,.87]]){
+         if(d>20){
+           // A continuous shaft with stone courses, no overlapping caps.
+           const point=(j,h)=>at(x+cos(j*PI/6)*r,h,z+sin(j*PI/6)*r);
+           for(let j=0;j<12;j++)for(let section=0;section<4;section++){
+              const y0=y+d*section/4,y1=y0+d/4,l=.003+(j%4)*.248;
+              quad(white?'a_b_white':'a_counter',point(j,y1),point(j+1,y1),point(j,y0),point(j+1,y0),v*(.85+.153*sin(.79+j*PI/6)),0,[l,.003,l+.248,.997])
+           }
+           if(white)for(let j=0;j<12;j++){
+              const a=j*PI/6;
+              box('#a3a5a6',x+8.99*cos(a),y,z+8.99*sin(a),1,d,1)
+           }
+         }else cone(k,x,y,z,r,R,d,12,v)
+       }
+       break
+    }
+    case 'plant':card(k,at(x,.23,z),23,k==='a_planter'?49:k==='a_b_petal'?17:35,1.09);break;
+    case 'barrel':{
+       const h=k==='a_b_basket'?21:k==='a_pitcher'?22:26;
+       card(k,at(x,.24,z),w*1.42,h,1.11);break
+    }
+    case 'table':{
+       table(x,z,w,d,25);
+       card(k,at(x,24.29,z),19,21,1.15);
+       for(let a of sides){
+         crockery(x+23*a,z+3,25.88,.93);cup(x+19*a,25.93,z+13);
+         if(a<0||x<0)card('a_meal',at(x+a*25,21,z+4),12.9,13.21)
+       }
+       break
+    }
+    case 'oven':{
+       const left=x-w/2;
+       box('a_wall',x,0,z+5,w,78,d-9,.78);
+       picture('a_fireside',x,0,front-.25,w,54,1.09);
+       box('a_counter',x,53,front+6,w+4,3.3,17,.92);
+       box('a_foot',x,0,front-3,w-6,3,9,.87);
+       rad(x,21,front-15,138,.63,'#ffa964');break
+    }
+    case 'grain':card('a_grain',at(x,0,z),w,40,1.08);break;
+    case 'counter':case 'kitchen':{
+       box('a_foot',x,.1,z,w,23,d,.95);box('a_counter',x,23,z,w+1.3,2.77,d+1.1);
+       if(name==='kitchen'){card('a_pitcher',at(x-20,22,z),15,18,1.18);cup(x,25.85,z-4)}
+       break
+    }
+    case 'locker':{
+       box(wood,x,0,z,w-1.1,50,d-1.2,.78);
+       picture(k,x,.22,front-.14,w+.08,51,1.02);
+       break
+    }
+    case 'towel':{
+       table(x,z,w,d,19);
+       picture('a_b_towel',x,0,front-.51,44,41,.96);
+       break
+    }
+    case 'pedestal':{
+       box('a_b_cold',x,0,z,14.5,5,14.5,.9);
+       box('#969996',x,5,z,11,25,11);
+       for(let i of [-4,0,4])box('#6b6e70',x+i,6,z-5.58,1.34,23,1.03);
+       box('a_b_white',x,30,z,16.5,5,16.5);
+       if(z>260)card('a_b_salts',at(x,32,z),14,14);
+       break
+    }
+    case 'bird':card('a_b_bird',at(x,0,z),31,62,1.08);break;
+    case 'tea':table(x,140,w,23,18.2);break
+   }
+ }
+ for(const item of items)prop(item);
+ // Ambient occlusion is baked once per room. A sill facing the sun stays
+ // bright, a corner where two stone walls meet keeps a shadow along its foot.
+ const verts=m.active,nearCache=new Map();
+ function shelter(u,s){
+    const key=round(2*u)+8192*round(2*s);
+    let cached=nearCache.get(key);if(cached!==undefined)return cached;
+    const closed=(x,z)=>z<=0&&g.threshold&&abs(x)<insideWidth?false:!occupied(Math.floor(x/X+x0+.5),Math.floor(y0-z/Z+.5));
+    let value=0;
+    for(const d of [-1,1]){
+      value+=(closed(u+d*6,s)+closed(u,s+d*6))*.65;
+      value+=(closed(u+d*20,s)+closed(u,s+d*20))*.35
+    }
+    value=min(2.44,value);nearCache.set(key,value);return value
+ }
+ for(let i=0;i<verts.length;i+=12){
+    if(verts[i+11]!==0)continue;
+    const x=verts[i]-g.x,z=g.z-verts[i+2],y=verts[i+1]-g.y;
+    if(z>g.L+1||y<-.21)continue;
+    const amount=shelter(x,z),skirt=max(0,1-y/23),high=max(0,min(1,(y-H+24)/21));
+    const tone=1-.027*amount-skirt*(.07*amount+.018)-high*(.1+.046*amount);
+    for(let j=5;j<=7;j++)verts[i+j]*=tone
+ }
+
+ function roomObjects(ctx,t){
+   const memo=ctx.memo,flags=memo.flags;
+   // Empty frames only appear when a photograph has actually been hung up.
+   const prints=ctx.photos.slice(0,4);
+   if(!prints.length){
+     turn('a_b_pic',168,46,87,45,24,1,0,-1);
+   }
+   for(let i=0;i<prints.length;i++){
+      const x=167.64,y=prints.length<=2?54:i<2?63:43,z=prints.length===1?87:87+(i%2?14:-14);
+      box(earth,x+.55,y-8.94,z,1.31,17.88,25.9);
+      turn('homePhoto'+i,x-.33,y-7.52,z,22.8,15.04,.996,11,-1)
+   }
+   const gifts=Object.keys(memo.gifts||{}).filter(k=>k!=='homeBell'&&k!=='tealight').slice(-6);
+   const inks=['#bd795a','#678f77','#bba153','#81759c','#b2944c'];
+   for(let [j,k] of gifts.entries()){
+     const z=88+(j%3-1)*13,y=(j<3?37:55)+1.63;
+     if(k.startsWith('petal')){
+       cone(inks[Number(k.slice(-1))%5]||oak,-188,y,z,3.55,2.69,5.61,8);
+       cone(earth,-188,y+5.62,z,2,2,1.25,8)
+     }else if(k==='homeGlass'){
+       cone('#799cab',-188,y,z,0,3.3,4,5);cone('#d6e9e6',-188,y+4,z,3.3,0,4,5)
+     }else card(['a_vase','a_b_salts','a_b_basket','a_daisy','a_meal','a_pitcher'][j],at(-187.1,y-1,z),10,11,1.12)
+   }
+   const lit=!!memo.gifts?.tealight;
+   cone('#705532',-179,24.12,97,4.48,3.41,1.55,9);cone('#e9d08d',-179,25.68,97,1.77,1.73,5.21,7);
+   if(lit){
+      for(let i=0;i<5;i++){
+       const a=i*PI*.4+t*.10472,b=a+.4*PI;
+       const pane=(v,h)=>at(-179+cos(v)*4.1,h,97+sin(v)*4.1);
+       quad(inks[i],pane(a,34),pane(b,34),pane(a,25.74),pane(b,25.74),1.24,11);
+       m.line(earth,pane(a,25.73),pane(a,34),.49)
+      }
+      cone('#584632',-179,34,97,5,1.3,2.76,10)
+   }else cone('#f7d083',-179,30.9,97,1.1,0,3.76,6,1.14,11);
+   halo(at(-179,31.8,97),12,13,'#ffb459',lit?.115:.09+.025*sin(t*3.47));
+   if(flags.homeBell){
+      let tones=['#ae884e','#c4a25e','#9b7546','#b6925c'];
+      const tune=flags.wildSong||'';
+      for(let i=0;i<4;i++){
+        const x=12+i*2.92,dim=2.6+1.4*(i%3),z=207.22;
+        const now=m.homeMusic?(performance.now()-m.homeMusic.at)*.001-i*m.homeMusic.beat:0;
+        const sway=!ctx.reduced&&now>0&&now<.89?sin(now*13)*2.3*(1-now/.89):0;
+        const v=x+sway+.48*sin(t*1.4+i*.35);
+        beam(earth,[x,66,z],[v,62-dim,z],.29);
+        cone(tune?['#ac856f','#b99c61','#62959a'][+tune[i]]||oak:tones[i],v,59-dim,z,1.61,.48,3.41,7,1.07)
+      }
+   }
+   if(flags.homeBoat){
+     const x=flags.homeBoat===1?-16:157,z=x<0?211:97,y=x<0?16.5:24.36;
+     foldedNote(m,at(x,y,z),t,.61,'#956644',.15,true)
+   }
+   if(ctx.wet&&!ctx.reduced)for(let i=0;i<21;i++){
+      const x=(i*17.44)%44-22,y=57-43*((i*2.64+t*.32*(1.+i%3*.4))%1);
+      beam('#a3b6bc',[x,y,218.8],[x,y+1.77,218.8],.27,1,11)
+   }
+ }
+ function infirmary(ctx,t){
+   const stage=ctx.memo.flags.homePrism||0;
+   if(!ctx.pals.includes(119))ctx.locals(m,g,-210,177,119,0,t);
+   if(!ctx.pals.includes(113))ctx.locals(m,g,-274,199,113,0,t);
+   if(stage<2||stage===4){
+     cone('#73899b',-56,24.67,285,0,2.85,3.17,5);
+     cone('#b8d4cd',-56,27.86,285,2.85,0,3.42,5,1.09,11)
+   }
+   if(stage===2||stage===3){
+     const x=-60,y=61,s=303;
+     for(const a of [0,PI*.5]){
+       const d=3.31+.27*sin(t*1.74);
+       beam('#f1da91',[x-d*cos(a),y-d*sin(a),s],[x+d*cos(a),y+d*sin(a),s],1.18,1.17,11)
+     }
+     halo(at(x,y,s),9.32,9.32,'#ffe4a3',.29)
+   }
+   if(stage===3&&Number.isFinite(m.homeLight)&&!ctx.reduced){
+     const a=t-m.homeLight;
+     for(let j=0;j<3;j++){
+       const k=a-j*.52;
+       if(k<0||k>2.2)continue;
+       const v=k/2.2;
+       halo(at(-262+v*52,69-v*27,208+12*j),2.2,2.4,'#ffe3a0',.55*sin(PI*v))
+     }
+   }
+ }
  m.dawnDraw=ctx=>{
-   const t=ctx.reduced?4.61:ctx.t;
-   const lit=room&&!!ctx.memo.gifts?.tealight;
-   glitter(t,lit);
-   if(lit)lantern(t,ctx);
-   pathWeather(t,ctx.rain);if(!corridor)afternoon(t,ctx)
-   if(room)homeLife(t,ctx);else if(clinic)wardLife(t,ctx);else galleryLife(t,ctx)
+    if(!ctx.active)return;
+    const t=ctx.reduced?1:ctx.t;
+    if(m.wingMotion)m.wingMotion(ctx,t);
+    if(room)roomObjects(ctx,t);
+    if(clinic)infirmary(ctx,t);
+    if(supper){
+      const h=sin(t*4.17);
+      halo(at(120,18,296),21+h,16+h*1.52,'#ffa95d',.133+.033*h);
+      for(let j=-1;j<=1;j++)halo(at(120+j*6,13,297),4.51,6+sin(t*4+j)*2,'#f99a44',.21)
+    }
  }
+}
+
+;
+// The four lateral exits of Map006. An entry, a return and a saved viewpoint
+// are different things. Keep the same compass on both sides of each door.
+// Each position is [north, east, yaw, pitch], in its own floor plan.
+const schoolWings={
+ GARDEN:{map:10,door:[144,-365,Math.PI/2],land:[253,296,Math.PI/2,-.026],back:[253,316,-Math.PI/2],returnAt:[144,-338,-Math.PI/2,-.018],name:'学院农场',direction:'西廊尽头'},
+ PARLOR:{map:13,door:[144,365,-Math.PI/2],land:[103.5,23,-Math.PI/2,-.021],back:[103.5,1,Math.PI/2],returnAt:[144,338,Math.PI/2,-.018],name:'会客室',direction:'东廊尽头'},
+ CRAFT:{map:110,door:[96,-208,Math.PI],land:[241,0,Math.PI,-.074],back:[285,0,0],returnAt:[144,-208,0,.006],name:'生产间',direction:'西廊南侧楼梯'},
+ DRILL:{map:109,door:[96,208,Math.PI],land:[297,0,Math.PI,-.067],back:[361,0,0],returnAt:[144,208,0,.006],name:'强化训练间',direction:'东廊南侧楼梯'}
+};
+function wingPlan(key,meta,...args){
+ const side=schoolWings[key];
+ return academyPlan(key,{side,title:side.name,seed:side.map*100+4,exit:'回学院走廊',at:meta.view[0],...meta},...args)
+}
+Object.assign(homePlaces,{
+ FORGE:academyPlan('FORGE',{title:'锻造间',subtitle:'广场东侧',sight:'炉台',activity:'到炉边看看',exit:'回训练场',seed:1505,at:191,view:[96,-35,-.43,-.107]},
+  29,25,11,14.5,[[5,11,4,18],[4,12,5,7],[4,12,15,17],[12,14,11,11]],9,(prop,block,x,z)=>{
+   for(const i of [5,17]){
+      prop('barrel',x(i),z(12),19,18,i===5?'a_keg':'a_jar');
+      prop('barrel',x(i-1),z(5),17,18,'a_w_crate')
+   }
+   for(const [u,v,id] of [[7,9,'w_logs'],[6,10,'bucket'],[7,11,'pail'],[4,10,'keg'],[4,11,'keg'],[18,11,'jar'],[5,4,'w_crate'],[6,4,'box']])prop('barrel',x(u),z(v),16,15,'a_'+id);
+   for(const v of [5.69,8.3])block(x(5),z(v),16,14);
+   prop('stool',x(17),z(7),14,14);prop('stool',x(5),z(11),14,14);
+   for(const i of [8.5,13.5])block(x(i),z(10.6),46,30);
+   block(x(16.49),z(4.78),52,36);
+   block(x(15.49),z(7),31,17);
+   block(x(15.6),z(11.48),40,23);block(x(15.84),z(12),55,20);
+   block(x(6.5),z(12),43,21)
+  }),
+ PARLOR:wingPlan('PARLOR',{subtitle:'红毯与长椅',sight:'会客厅',activity:'穿过石柱长廊',view:[112,374,-1.34,-.088]},
+  21,23,1,13.5,[[5,13,17,30],[6,12,16,16],[6,12,31,31],[6,7,32,32],[10,12,32,32],[7,11,3,4],[7,11,10,16],[8,10,2,9],[9,9,1,1]],9,(prop,block,x,z)=>{
+   for(let v of [7,11]){
+      block(x(3.5),z(v),35,17);
+      block(x(13),z(v),143,21);
+   }
+   for(let v of [5,13]){
+      for(let i of [17,30])block(x(i),z(v),17,18);
+      for(let i of [18,29])prop('plant',x(i),z(v),11,10,'a_daisy');
+      for(let i of [22,25])block(x(i),z(v),19,14)
+   }
+   for(let i of [20,27]){
+      prop('sofa',x(i),z(5.16),59,16);
+      block(x(i),z(12.91),59,16)
+   }
+   for(let i of [21,26]){
+      for(let j of [7,10])prop('plant',x(i),z(j),12,11,'a_w_roses');
+      block(x(i),z(8.5),14,41)
+   }
+   for(let i of [22,25])prop('stool',x(i),z(7),13,13);
+   for(let i of [6.1,11.9])prop('plant',x(31),z(i),10,13,'a_planter');
+   block(x(31.84),z(9),28,155);block(x(23.5),z(13),72,16);
+  }),
+ DRILL:wingPlan('DRILL',{subtitle:'两侧训练区',sight:'训练台',activity:'和伙伴合练',view:[302,0,Math.PI,-.112],level:s=>Math.max(0,(s-308)*.36)},
+  21,22,14,18.5,[[5,17,2,26],[2,4,14,14]],8,(prop,block,x,z)=>{
+    for(let v of [5,17])for(let i of [4,8,12,16,20,24])block(x(i),z(v),15,14);
+    for(const i of [2,26])for(let v of [8,14])prop('chair',x(i),z(v),14,14,i<12?-1:1);
+    for(let i of [13,15])block(x(i),z(11),16,16);
+  }),
+ CRAFT:wingPlan('CRAFT',{subtitle:'四张工作台',sight:'工作台',activity:'去看看进度',view:[241,14,3.27,-.106],level:s=>Math.max(0,(s-253)*.39)},
+  24,23,11,16.5,[[6,15,3,19],[5,16,3,5],[5,16,17,19],[4,5,11,11]],8,(prop,block,x,z)=>{
+    for(let i of [7,15])for(let v of [9.5,12.5])block(x(i),z(v),61,36);
+    for(const d of [-1,1]){
+       block(d*192,138,23,275);
+       block(d*151,12,47,21);
+       block(d*151,263,46,20);
+       block(d*131,220,33,19);
+    }
+    prop('barrel',0,z(14),13,13,'a_bucket')
+  }),
+ GARDEN:wingPlan('GARDEN',{subtitle:'菜圃与牧栏',sight:'北菜圃',activity:'走到田埂旁',openAir:true,view:[253,237,1.52,-.093]},
+  22,23,9.5,22.5,[[2,8,2,17],[9,14,9,10],[10,13,2,17],[11,12,18,24],[15,21,2,17]],14,(prop,block,x,z)=>{
+    for(let y of [4.5,18.5]){
+      block(0,z(y),125,86,4);block(x(2.5),z(y),39,37);
+    }
+    for(const [i,j]of [[3,3],[16,3],[3,20],[16,20],[5,2],[14,2],[5,21],[14,21]])block(x(i),z(j),9,10,4)
+  })
+});
+
+// Discrete furniture placed from the events and tile coordinates in Map013/015/109/110.
+function wingArt(m,g,env,kit){
+ const {at,quad,card,beam,cuboid:box,cone,face,halo}=m;
+ const {top,smallWindow,table,door,turn,stairs,picture,rad,rafter,shadow,prop,cup,H}=kit;
+ const {u:X,s:Z,X:W,Z:D}=g.plan,{PI,sin,cos}=Math;
+ const timber='a_grainwood',bronze='#906238',deep='#453122',stone='a_counter';
+ function stand(tex,x,z,w,h,y=0,light=1.07){
+    if(y<1)shadow(x,z,w*.72,10);
+    card(tex,at(x,y,z),w,h,light)
+ }
+ function stack(x,z,w,d,h,k='a_w_crate'){
+    box(timber,x,.26,z,w,h,d,.77);
+    picture(k,x,.41,z-d*.5-.22,w,h,1.12);
+    for(let y of [.81,h-1.5])box(deep,x,y,z,w+1.05,1.1,d+.88,.97);
+    shadow(x,z,w,d)
+ }
+ function desk(x,z,w,d,h=21){
+    shadow(x,z,w,d);table(x,z,w,d,h);
+ }
+ function anglePost(x,z,t=0){
+    for(let a of [-1,1])for(let b of [-1,1])box(timber,x+6*a,.1,z+6*b,2.4,31,2.4,.83);
+    box(timber,x,29.8,z,17,3.2,17,1.06);
+    top(t?'#966645':'#dfc493',x,33.22,z,12,11);
+    for(let a of [-3,-.4,1.6])top('#65472a',x,33.29,z+a,7,.49)
+ }
+ if(g.key==='FORGE'){
+    for(let z of [90,167,227])rafter(-217.5,217.5,z,H,5.2);
+    top('a_runner',0,.132,12,28,23);
+    smallWindow(X(6),275,38,'a_window',25,32);
+    for(let i of [5,7])picture(i===5?'a_w_curtainL':'a_w_curtainR',X(i),26,274.61,28,53,1.07);
+    for(let i of [8.5,13.5]){
+      const x=X(i);
+      picture('a_w_cloth',x,12,249.49,53,45,1.08);
+      desk(x,Z(10.5),51,22,20);
+      for(const d of [-1,1])stack(x+d*13,Z(11.27),22,13,16);
+      stand('a_w_bench',x,Z(10.67),38,17,19.6,1.14);
+      stand('a_w_posts',x-14,Z(10.41),18,18,20.21)
+    }
+    picture('a_w_rack',X(11),36,249.54,133,37,1.1);
+    picture('a_w_plan',X(11),0,249.23,30,44);
+    top('a_w_whitehide',X(9.5),.15,Z(7.5),53,49,1.14);
+    top('a_w_whitehide',X(12.5),.152,Z(7.5),53,49,1.14);
+    top('a_hide',X(16.5),.151,Z(9.5),55,47,1.08);
+    for(let v of [5.69,8.3])stand('a_w_plate',X(5),Z(v),31,57);
+    stand('a_grain',X(15.6),Z(11.61),47,37);
+    stack(X(15.78),Z(12.07),46,17,18);
+    stack(X(6.5),Z(12),43,19,18);picture('a_w_chest',X(6.5),1,Z(12)+10,44,20,1.08);
+    const x=X(16.5),z=Z(4.92);
+    box('a_w_wall',x,0,z,53,H,42,.81);box('#31241a',x,6,z-21.33,37,29,1.6);
+    picture('a_w_forge',x,0,z-22.33,56,46,1.15);
+    picture('a_w_hood',x,44,z-22.35,57,44,.96);
+    for(let a of [-1,1])box(stone,x+26*a,0,z-9,4.03,44,28,.93);
+    box(stone,x,0,z-22.86,52,5.37,8,.96);
+    picture('a_w_ash',X(15),29,274.63,28,54,1.09);
+    box('#46423c',X(15.5),0,Z(7),16,15,11);
+    box('#5b5650',X(15.5),14,Z(7),29,5.75,14);
+    for(const dir of [-1,1])box('#71695a',X(15.5)+dir*9.1,16.32,Z(7),7.32,5.28,15.53);
+    box('#393932',X(15.5),.27,Z(7),25,3.5,16.5);
+    stand('a_w_smith',X(16),Z(6.07),31,46);
+    rad(x,26,z-32,117,.59,'#ffb46e');rad(X(9),45,Z(9),162,.23);
+    m.wingMotion=(ctx,t)=>{
+       const r=.9+.06*sin(t*4.2)+.045*sin(t*7.41);
+       halo(at(x,28,z-23.5),17,12,'#ff8c38',.31*r);
+       for(const n of [-1,0,1])halo(at(x+n*7,26,z-23.76),3.8,5.21+sin(t*4+n),'#ffb737',.34*r)
+    };
+    return
+ }
+ if(g.key==='PARLOR'){
+    // The entrance is in the west wall. The two ends of the room face each other.
+    turn('a_cell',-10.21,0,Z(9),22,67,1,0,1);
+    for(let v of [7,11]){
+       const z=Z(v);
+       box(stone,X(3.5),0,z,39,7.22,17);
+       stand('a_w_lion',X(3.5),z,41,33,6.6,1.14);
+       for(let i of [11,13,15]){
+         const x=X(i);
+         box(stone,x,0,z,16,5.2,16,.81);
+         cone('a_w_wall',x,5,z,7.6,6.63,7.4,10);
+         cone('a_counter',x,12.38,z,6.6,6.5,H-23,10,1.04);
+         box(stone,x,H-10.71,z,15.5,10.7,15.5,1.07)
+       }
+       for(let i of [10,12,14,16])box(stone,X(i),0,z,20.92,3.1,13,.94)
+    }
+    for(let i of [6,8])picture('a_w_flag',X(i),13,Z(7.5)-.34,26,58,1.07);
+    picture('a_w_drape',X(7),20,Z(7.5)-.41,26,52,1.12,11);
+    for(let i of [12,14])picture('a_w_flag',X(i),17,Z(6.5)-.41,26,56,1.05);
+    for(let i of [18,29])smallWindow(X(i),207,40,'a_w_brass',23,43);
+    for(let v of [5,13]){
+      for(let i of [17,30])stand('a_w_silver',X(i),Z(v),26,64);
+      for(let i of [22,25])stand('a_w_crown',X(i),Z(v),23,53);
+    }
+    for(let i of [20,27]){
+      picture('a_w_sconce',X(i),44,206.53,25,27,1.11);
+      const x=X(i),z=Z(12.91);
+      box('#512d1c',x,5,z,59,9,17);box('#66391f',x,11,z-6,58,20,5);
+      face('a_leather',x+28,x-28,z-3.23,14,16,1.12);box('a_fabric',x,12,z+2.64,57,3.71,11,.92);
+      for(let a of [-1,1])box('#623823',x+27*a,5,z,5.7,15,18.2);
+      shadow(x,z,59,18)
+    }
+    picture('a_w_mural',X(23.5),35,206.4,46,39,1.11);
+    desk(X(23.5),Z(13),74,16);top('a_grainwood',X(23.5),21.89,Z(13),73,15,.91);
+    for(let i of [21,26]){
+       const x=X(i);
+       box('a_grainwood',x,3,Z(8.5),14.7,10,40);
+       box('#cab182',x,12,Z(8.5),15,4,41);
+       box('#855c34',x+(i===21?-6.4:6.4),12,Z(8.5),3,11,40.6);
+       for(let a of [-1,1])turn('a_leather',x+(i===21?-6.4:6.4)+a*1.58,13.2,Z(8.5),40.21,9,1.09,0,a);
+       top('a_w_shade',x,16.17,Z(8.5),13,39,1.12);shadow(x,Z(8.5),19,40)
+    }
+    top('a_w_whitehide',X(23.5),.145,Z(8.5),47,44,1.14);
+    for(let i of [20,27])for(let v of [6,11]){
+       const x=X(i),z=Z(v);
+       cone(bronze,x,0,z,4.2,1.53,5,8);cone('#836239',x,5,z,1.5,1.19,26,8);
+       cone(bronze,x,31,z,3,4,3,8);cone('#ead4a4',x,34,z,1.54,1.48,5.3,7);
+       cone('#ffe19b',x,39.3,z,1.14,.07,3.9,6,1.14,11);
+       rad(x,40,z,93,.28)
+    }
+    stand('a_w_host',X(25),Z(8),31,46);
+    for(let i of [15,73,131,188])rafter(X(16.5),X(30.5),i,H,4.6);
+    rad(X(23),45,Z(8),202,.235);rad(X(7),40,Z(9),129,.26);
+    return
+ }
+ if(g.key==='DRILL'){
+    stairs(-W*.5,W*.5,308,374,0,9,66*.36/9);
+    door(0,373.7,W-3,23.4,62);
+    for(let z of [64,164,264])rafter(-262.5,262.5,z,H,5.56);
+    for(let v of [5,17]){
+       for(let i of [4,8,12,16,20,24])stand('a_w_silver',X(i),Z(v),26,66);
+       for(let i of [3,9,19,25]){
+         const z=Z(v)+(v===5?8.84:-8.84);
+         picture('a_w_fruit',X(i),12,z,35,19,1.12);
+         box(timber,X(i),10,z,36,2,4);
+         smallWindow(X(i),v===5?308:22,46,'a_sash',23,36,v===5?1:-1);
+         rad(X(i),36,z,123,.155)
+       }
+    }
+    for(const i of [13,15])anglePost(X(i),Z(11),i===13);
+    // Map109 event coordinates. All use companion cards. Only supplied pages show the full-page action.
+    const lineup=[[5,10,12],[5,8,25],[7,8,27],[7,12,16],[9,8,58],[9,10,44],[9,14,75],[19,8,52],[19,10,26],[19,12,99],[19,14,31],[21,8,78],[21,10,30],[21,12,23],[21,14,112],[11,8,85],[23,12,72]];
+    for(const [x,y,id]of lineup)env.crowd.push([X(x),Z(y),id,0]);
+    return
+ }
+ // Map110, tables and materials on the same four work surfaces.
+ stairs(-W*.5,W*.5,253,299,0,7,46*.39/7);
+ door(0,298.61,20,17.6,59);
+ for(const z of [67,145,220])rafter(-204,204,z,H,4.95);
+ for(let i of [7,15])for(let v of [9.5,12.5]){
+     const x=X(i),z=Z(v);
+     desk(x,z,64,37,20.6);
+     top('#9a7446',x,21.53,z,38,23);
+     top('#d4b47c',x+6,21.58,z,16,12,1.09);
+     stand('a_w_sack',x-12,z+3,20,21,21.45);
+     stand(i===7?'a_w_ingot':'a_w_posts',x+14,z-6,16,16,21.45);
+     cup(x-2,21.47,z-6);rad(x,41,z,116,.18)
+ }
+ for(let a of [-1,1]){
+    for(let k=0;k<6;k++){
+       let z=37+38*k,x=192*a;
+       box(timber,x,0,z,21,48,37.5,.78);
+       turn(['a_cabinet','a_frame','a_w_stand2','a_book','a_china','a_cabinet'][k],x-a*10.82,0,z,36.7,50,1.08,0,-a);
+       box(timber,x,47.5,z,22,2.9,37.52)
+    }
+    for(let i=0;i<3;i++)stack(a*(145+24*i),Z(16),22,20,17+i%2*6);
+    stand('a_grain',a*131,220,43,36);
+    stand('a_sack',a*152,263,24,29);
+    stand('a_pot',a*192,263,24,31);
+    smallWindow(X(a<0?6:16),253,36,'a_window',22,31);
+    for(let i of [0,1])picture(a<0?'a_w_curtainL':'a_w_curtainR',a*(154+23*i),33,275.58,23,50,1.1)
+ }
+ stand('a_w_smith',X(11),Z(13),31,46);
+ stand('a_w_chief',X(11)+19,Z(15),31,46)
+}
+
+// Map010 is the school farm. It is not Map045, the separate country estate.
+function schoolGarden(m,g,env){
+ const {at,card,flat,face,beam,cuboid:box,roll}=m,{grove,shade}=env;
+ const {u:X,s:Z,X:W,Z:D}=g.plan;
+ const wood='a_grainwood';
+ // A continuous field around the paths; the fence is the walking boundary.
+ for(let j=-6;j<=30;j++)for(let i=-8;i<=31;i++){
+    const x=X(i),z=Z(j);
+    const track=(j===11||j===12||i>=9&&i<=10&&j>6&&j<17||i>6&&i<13&&(j===7||j===16))&&i<25;
+    const v=.91+.12*roll();
+    flat(track?'dirt':'grass',x-W*.5,x+W*.5,z-D*.5,z+D*.5,0,track?1.09:v,3);
+    if(!track&&i>=2&&i<=17&&j>=2&&j<=21&&roll()>.79){
+      if(i>=6&&i<=13)continue;
+      card(roll()>.44?'a_w_pot':'a_w_stone',at(x+roll()*12-6,.28,z+roll()*7),14,13,1.1)
+    }
+ }
+ const post=new Set();
+ function fence(i,j,a,b){
+    const steps=Math.ceil(Math.hypot(i-a,j-b)*1.07);
+    for(let n=0;n<=steps;n++){
+       const x=X(i+(a-i)*n/steps),z=Z(j+(b-j)*n/steps),k=Math.round(x)*1000+Math.round(z);
+       if(post.has(k))continue;post.add(k);
+       box(wood,x,0,z,5.6,21.3,5.6,.97);box('plank',x,20.6,z,5.8,1.7,5.8,.92);
+       shade(x,z,7.6,5.7,.38)
+    }
+    for(let y of [6,15])beam(wood,[X(i),y,Z(j)],[X(a),y,Z(b)],3.4,.87)
+ }
+ for(let d of [-1,1]){
+   const f=(a,b,c,e)=>fence(a,11.5+d*b,c,11.5+d*e);
+   f(1.5,10,17.5,10);f(1.5,3,1.5,10);f(17.5,10,17.5,3);
+   f(1.5,3,8.5,3);f(10.5,3,17.5,3);
+   f(1.5,2,8.5,2);f(10.5,2,17.5,2);f(17.5,2,17.5,1);
+   f(8.5,2,8.5,3);f(10.5,2,10.5,3);f(17.5,1,24.5,1);
+   for(let x of [3,16])for(let j of [3,4]){
+     let u=X(x),z=Z(11.5+d*(11.5-j));
+     card('a_w_tree',at(u,0,z),39,77,1.01);shade(u,z,19,13,.47)
+   }
+   for(let x of [5,14]){
+      const u=X(x),z=Z(11.5+d*9.5);
+      card('a_w_tree',at(u,0,z),38,76,1.04);shade(u,z,19,13,.48)
+   }
+   const z=Z(11.5+d*7);
+   box('dirt',0,-.9,z,130,2.4,90);
+   flat('a_a0_crop',-63,63,z-43,z+43,1.58,1.01,3);
+   for(let j=0;j<4;j++)for(let i=0;i<6;i++){
+      const u=X(7+i),s=z+21.4*(1.5-j),t=['a_w_beans','a_w_lettuce','a_w_sprout','a_w_onion'][(i+j*3)%4];
+      card(t,at(u,1.74,s),18,11+4*roll(),.964+.109*roll())
+   }
+   const u=X(2.5);
+   box(wood,u,0,z,39,26,32,.82);
+   for(let t of [-1,1])face(d===-1?'a_w_stand':'a_w_stand2',u+19.8*t,u-19.8*t,z+16.22*t,0,34,1.08);
+   shade(u,z,32,26,.48);
+   for(let x of [7,12])card('a_w_cart',at(X(x),.2,Z(11.5+d*3.5)),21,22,1.17);
+ }
+ fence(1.5,9.5,1.5,13.5);
+ for(const a of [-1,1]){
+    const u=X(24.5),z=Z(11.5+a);
+    box('wall',u+6,0,z,17,67,19,.92);box('cap',u+6,65,z,22,4,22);
+    for(let i=0;i<18;i++){
+       const h=78+roll()*95,k=roll()>.4?'oak':'pine',x=-309+i*37;
+       grove(x,0,253+a*(278+51*roll()),h,k,.86+.15*roll());
+       const r=roll();
+       if(a>0&&Math.abs(i-8)<2)continue;
+       grove(a>0?396+r*79:-210-r*68,0,-43+i*37,h*.91,k,.96)
+    }
+ }
+ box('wall',354,-9,253,31,72,571,.94);
+ box('cap',354,62,253,35,4,572,1.03);
+ face('a_cell',337.99,337.99,233,0,59,1.01,40);
+ const cast=[['animalA',4,17,19],['animalA',15,4,18],['animalB',14,16,22],['animalC',2.62,10.7,20],['animalA',5,5,18]];
+ const farmer=at(X(9),.27,Z(7));card('a_w_farmer',farmer,31,46,1.08);shade(X(9),Z(7),14,7,.5);
+ m.dawnDraw=({active,reduced,t})=>{
+    if(!active)return;
+    for(let [i,[id,x,y,w]]of cast.entries()){
+       const s=reduced?0:t,u=X(x)+4.8*Math.sin(i*2+s*.49),z=Z(y)+3*Math.cos(i+s*.34);
+       m.ao(at(u,0,z),8,4.24,.49);
+       card('a_w_'+id,at(u,.23+.3*Math.abs(Math.sin(3.1*s)),z),w,w,1.09)
+    }
+ }
+}
+
+;
+// Map009. The locker wall, east gallery and stone bath occupy one walkable room.
+function academyBath(m,g,env){
+ const {at,box:unused,cuboid:box,card,face,beam,flat,lights,roll}=m;
+ const {u:X,s:Z}=g.plan,B=bathAxis;
+ const x0=X(22.5),x1=X(25.5);
+ for(const y of [228,300]){
+   for(const x of [x0+1,(x0+x1)/2,x1-1]){
+     box('a_grainwood',x,0,y,3.8,24,3.8,.84);
+     box('#52371f',x,22.8,y,4.6,1.72,4.6)
+   }
+   for(const h of [10,19])box('a_grainwood',.5*(x0+x1),h,y,x1-x0,3.1,2.9,.97)
+ }
+ for(const x of [13,16,19]){
+   for(const dir of [1,-1]){
+     const z=264+dir*35.67;
+     face('a_b_tall',X(x)-12,X(x)+12,z,21,52,1.14);
+     box('a_b_white',X(x),20,z,26,2,4);
+     lights.push([...at(X(x),44,z-dir*12),72,.13,'#cce8ff'])
+   }
+ }
+ face('a_b_pic',-24,24,323,54,24,1.07);
+ flat('a_b_threshold',-21.71,21.71,0,14,.11,.94,0);
+ for(const x of [28,34,40])for(const d of [-1,1]){
+   const z=d>0?443.75:84.23;
+   const Xc=X(x);
+   face('a_b_tall',Xc-13,Xc+13,z,27,57,1.28);
+   box('a_b_white',Xc,26,z-d*2,31,2.1,6,.91);
+   for(let a of [-1,1]){
+     let p=Xc+a*22;
+     face(a*d<0?'a_b_bottle':'a_b_bluebottle',p-10,p+10,z-d*.27,22,22,1.02);
+     box('a_b_white',p,21.3,z-d*2.38,21,1.1,5.3);
+     const r=Xc+a*42;
+     face('a_b_drape',r-11,r+11,z-d*.44,20,63,.95);
+   }
+   lights.push([...at(Xc,47,z-23*d),124,.29,'#c7e3fa'])
+ }
+ for(const x of [25,31,37,43])face('a_b_pale',X(x)-14,X(x)+14,85,0,94,.951);
+ for(let x of [x0+1,x1-1,110,330]){
+    for(let a of [-1,1])box('a_b_cold',x,0,264+35*a,5.1,90,4.1);
+ }
+ // A slightly recessed pool with a stepped rim. No deck polygons under the water.
+ const tile=(key,l,r,a,b,h=0,v=.93)=>flat(key,B+l,B+r,a,b,h,v,0);
+ tile('a_b_pooldeck',-165,165,156,170);
+ tile('a_b_pooldeck',-165,165,358,372);
+ for(const [l,r]of [[-165,-136],[136,165]]){
+    tile('a_b_pooldeck',l,r,170,191);tile('a_b_pooldeck',l,r,337,358)
+ }
+ const points=[[-136,170],[136,170],[136,191],[165,191],[165,337],[136,337],[136,358],[-136,358],[-136,337],[-165,337],[-165,191],[-136,191]];
+ for(let i=0;i<points.length;i++){
+   const [x,z]=points[i],[a,b]=points[(i+1)%points.length];
+   const p=B+(x+a)/2,q=(z+b)/2,w=Math.abs(a-x),d=Math.abs(z-b);
+   const n=Math.max(1,Math.round((w+d)/26));
+   for(let j=0;j<n;j++){
+     const v=(j+.5)/n;
+     const ux=B+x+(a-x)*v,uz=z+(b-z)*v;
+     box('a_b_cold',ux,-5,uz,w?w/n:5.1,5.48,d?d/n:5.1,.9);
+     box('a_b_white',ux,.5,uz,w?w/n-.14:5.7,.92,d?d/n-.14:5.7,.88)
+   }
+ }
+ for(const [left,right,near,far]of [[-136,136,170,191],[-165,165,191,337],[-136,136,337,358]]){
+   const n=Math.ceil((right-left)/32),p=Math.ceil((far-near)/32);
+   for(let j=0;j<p;j++)for(let i=0;i<n;i++){
+     flat('a_b_water',B+left+i*(right-left)/n,B+left+(i+1)*(right-left)/n,near+j*(far-near)/p,near+(j+1)*(far-near)/p,-3,1,7)
+   }
+ }
+ m.vapor=Array.from({length:21},()=>[B-123+roll()*246,185+155*roll(),roll(),12+roll()*14,.75+roll()*.46]);
+ m.pollen=Array.from({length:43},()=>[B-127+roll()*254,180+roll()*161,roll()*6.28,.7+roll()*.74,.57+roll()*.64])
 }
 
 ;
@@ -2588,26 +2622,33 @@ const WALKWAYS={
   ends:[['FARM','pasture',560,786,0,1,-48,45,'南牧场'],['INN','fork',914,320,1,0,0,27,'东边岔路']]},
  VOW:{title:'朝圣者之道',subtitle:'云海上的风铃',length:1360,sight:'祈风台',activity:'和鸣',spawn:466,at:626,seed:7261,
   ends:[['LAKE','east',1740,1344,1,0,0,29,'东岸长桥'],['EDGE','west',57,272,-1,0,0,44,'村西门']]},
- SUPPER:{room:true,title:'学院食堂',subtitle:'炉边的小宴',length:396,sight:'长桌与壁炉',activity:'开饭',spawn:128,at:218,seed:1911,
-  ends:[['HALL','dining',880,206,0,-1,0,18,'食堂门前']]},
- BATH:{title:'学院浴场',room:true,subtitle:'月窗下的花汤',length:421,sight:'月泉池畔',activity:'选浴盐',spawn:82,at:222,seed:905,
-  ends:[['HALL','baths',432,206,0,-1,0,18,'浴场门前']]},
- COURT:{title:'月桂回廊',subtitle:'城南的灯市',length:1020,sight:'流光灯市',activity:'放天灯',spawn:340,at:502,seed:247,
-  ends:[['HALL','cloister',656,716,0,1,0,35,'学院南门'],['INN','south',443,697,0,1,0,51,'南边小径']]},
- ASTRA:{title:'观星长阶',subtitle:'星月与山风',length:1170,sight:'观星台',activity:'望星',spawn:410,at:582,seed:527,
-  ends:[['HALL','stars',656,206,0,-1,0,26,'学院正门'],['LAKE','north',976,58,0,-1,0,47,'北岸小径']]}
+ COURT:{vistaOnly:true,title:'月桂回廊',subtitle:'独立漫游 · 灯市',length:1020,sight:'流光灯市',activity:'放天灯',spawn:340,at:502,seed:247,
+  ends:scenicOrigins('visitCourt',-3560,35,-1600)},
+ ASTRA:{vistaOnly:true,title:'观星长阶',subtitle:'独立观景',length:1170,sight:'观星台',activity:'望星',spawn:410,at:582,seed:527,
+  ends:scenicOrigins('visitSky',-2110,26)}
 };
-// Each destination has its own local frame. Slots never overlap the old maps
-// and are stable across saves and rebuilds, including standalone file URLs.
-for(const [ix,key]of ['MIST','TIDE','BROOK','CORRIDOR','ROOM','CLINIC'].entries()){
- const room=ix>2,def=room?(typeof homePlaces!=='undefined'&&homePlaces[key]):(typeof wildPlaces!=='undefined'&&wildPlaces[key]);
- if(def)WALKWAYS[key]={...def,dawn:true,room,ends:[[room?'HALL':'FARM','visit'+key,2400+1190*(ix%3),-1600,0,-1,0,18,def.exit]]}
+// A view is local to the map that opened it. These origins are never roads.
+function scenicOrigins(label,x,w,z=-1900){
+ return ['HALL','FARM','INN','EDGE','LAKE'].map(k=>[k,label,x,z,0,-1,0,w,'结束漫步'])
+}
+// Detached walks cannot register as an exit at another map's door.
+for(const [ix,key]of ['MIST','TIDE','BROOK'].entries()){
+ const def=typeof wildPlaces!=='undefined'&&wildPlaces[key];
+ if(def)WALKWAYS[key]={...def,dawn:true,room:false,ends:[['FARM','visit'+key,2400+1190*ix,-1600,0,-1,0,18,def.exit]]}
+}
+const schoolDoors={CORRIDOR:['hallway',656,'学院正门'],CLINIC:['clinic',304,'医务室门前'],BATH:['baths',432,'浴场门前'],SUPPER:['dining',880,'食堂门前'],FORGE:['smith',1008,'锻造间门前']};
+if(typeof homePlaces!=='undefined')for(const [key,def] of Object.entries(homePlaces)){
+ const gate=schoolDoors[key],dawn=key!=='SUPPER'&&key!=='BATH';
+ const idx=def.side?Object.keys(schoolWings).indexOf(key):-1;
+ const end=gate?[gate[0],gate[1],206,def.plan.edge,gate[2]]:['visit'+key,idx>=0?520+idx*1080:3590,idx>=0?-3200:-1600,def.plan.edge,'学院走廊'];
+ WALKWAYS[key]={...def,dawn,threshold:!!gate,ends:[['HALL',end[0],end[1],end[2],0,-1,0,end[3],end[4]]]}
 }
 function walkingGates(id){
  const {cos,sin,abs,min,max,PI,atan2,hypot}=Math,cap=t=>min(1,max(0,t)),
    smooth=(a,b,v)=>{const t=cap((v-a)/(b-a));return t*t*(3-2*t)};
  const list=[];
  for(let [key,def] of Object.entries(WALKWAYS)){
+  if(def.vistaOnly)def={...def,ends:def.ends.filter(e=>e[0]===id)};
   const idx=def.ends.findIndex(e=>e[0]===id);
   if(idx<0)continue;
   const [,road,x,z,dx,dz,y,width,gateName]=def.ends[idx],sign=idx?-1:1,L=def.length,
@@ -2618,9 +2659,7 @@ function walkingGates(id){
   const flat=(u,s)=>{let [a,b,c]=point(u,s);return[a,c]};
   const along=(s,u=0)=>flat(sign*u,idx?L-s:s);
   const lane=def.lane||((u,s)=>{
-    if(key==='BATH')return s<60?17.6:s<65?17.6+26*(s-60):147.6;
-    if(key==='SUPPER')return s<43?17.6:s<78?18+(s-43)*3.74:148;
-    const d=min(s,L-s),w=def.ends[s>L*.5?1:0][7];
+    const d=min(s,L-s),w=def.ends[next&&s>L*.5?1:0][7];
     let span=w+(60-w)*smooth(6,105,d);
     if(key==='PINES'){
        span+=66*smooth(130,230,d);
@@ -2644,22 +2683,9 @@ function walkingGates(id){
    return rise
   });
   const pass=(u,s)=>{
+    if(def.campus)return def.pass(u,s);
     if(def.dawn)return s>=0&&s<=L-8&&abs(u)<=lane(u,s)&&(!def.pass||def.pass(u,s));
-    if(s>L-(next?0:16)||abs(u)>lane(u,s))return false;
-    if(key==='BATH'){
-      // The coping, not an invisible plane, defines the path around the pool.
-      if((u+46)**2+(s-144)**2<22**2)return false;
-      if(s>175&&s<372&&abs(u)<117&&(abs(u)+abs(s-273.5)<190))return false;
-      if(s>381&&abs(u)<12&&s>393)return false;
-      for(let a of [99,180,273,365])if((abs(u)-145)**2+(s-a)**2<16**2)return false;
-      if(abs(u)>129&&(s<90||s>388))return false;
-      if(abs(u)>79&&abs(u)<116&&abs(s-168)<13)return false
-    }
-    if(key==='SUPPER'){
-     if(s>315&&abs(u)>64)return false;
-     if(s>333&&abs(u)<85)return false;
-     if(s>100&&s<286&&abs(u)>37&&abs(u)<117)return false;
-    }
+    if(def.vistaOnly&&s<0||s>L-(next?0:16)||abs(u)>lane(u,s))return false;
     if(key==='PINES'&&s>410&&s<634&&u< -60)return false;
     if(key==='COURT'&&s>238&&s<L-238&&abs(u)>71)return false;
     return true
@@ -2668,7 +2694,7 @@ function walkingGates(id){
   // bollard on one side, and the tavern path is narrower than its arch.
   // Both room entrances have staggered practice posts. The two rows are
   // mirrored, so the closest post is on the outside of each doorway.
-  const apron=def.dawn?null:def.room?(d,v)=>{
+  const apron=def.dawn||def.vistaOnly?null:def.room?(d,v)=>{
       if(v===(key==='BATH'?-1:1)){
         if(d>74&&d<123)return 17.5;
         if(d>=123&&d<157)return 42
@@ -2678,9 +2704,8 @@ function walkingGates(id){
       road==='west'?(d,v)=>d<104?29:Infinity:
       road==='east'?(d,v)=>d<214?(v>0&&d>23&&d<59?4.1:17):Infinity:
       road==='north'?(d,v)=>d<144?Infinity:d<181?73:d<214?44:Infinity:
-      road==='pasture'?(d,v)=>d>=91&&d<=182?13.5:Infinity:
-      road==='cloister'?(d,v)=>d<27?29:Infinity:null;
-  const leadOut=road==='pasture'||road==='east'||road==='north'||road==='stars'?214:143;
+      road==='pasture'?(d,v)=>d>=91&&d<=182?13.5:Infinity:null;
+  const leadOut=road==='pasture'||road==='east'||road==='north'||road==='hallway'?214:143;
   const g={...def,apron,leadOut,key,idx,sign,x,z,y,width,L,dx,dz,gateName,road,next,angle,heading,forward,point,along,flat,local,lane,level,pass,smooth};
   list.push(g)
  }
@@ -2688,11 +2713,17 @@ function walkingGates(id){
 }
 function roadGrid(old,gates){
  const {hypot,abs,sin,cos,max,min}=Math;
+ // The north-wing rooms have a shared courtyard plane. Keep collision and
+ // picking in the entered room until the camera crosses back over its own sill.
+ let room=null;
+ const lock=g=>{room=g?.threshold?g:null};
  function gateAt(x,z,margin=0){
+  if(room&&room.forward(x,z)>=0&&z>-1200)return room;
   let candidate=null,gap=Infinity;
   for(const g of gates){
    const d=g.forward(x,z);
-   if(d< -margin||d>g.L+1)continue;
+   if(d< -margin||d>g.L+1||g.vistaOnly&&d<0)continue;
+   if(g.threshold&&d>=0&&room&&room!==g)continue;
    const [u,t]=g.local(x,z),w=d<0?g.width:g.lane(u,t);
    // An adjoining room's outside margin must never mask a walkable corridor.
    if(abs(u)<=w&&(d<0||g.pass(u,t)))return g;
@@ -2711,7 +2742,7 @@ function roadGrid(old,gates){
    const b=branch(x,z);
    if(!b)return old.walk(x,z);
    const {g,u,s}=b;
-   return g.forward(x,z)<0?!g.dawn:g.pass(u,s)
+   return g.forward(x,z)<0?(!g.dawn||g.threshold)&&!g.vistaOnly:g.pass(u,s)
  }
  function stepLevel(x,z){
     const b=branch(x,z);
@@ -2735,29 +2766,19 @@ function roadGrid(old,gates){
  function lanePath(g,x,z,a,b){
    if(clear(x,z,a,b))return[[a,b]];
    let [u,s]=g.local(x,z),[U,S]=g.local(a,b);
-   if(g.key==='BATH'){
-      // A single walkable loop links the two galleries and the vestibule.
-      const nodes=[[x,z],[a,b],...[ [0,30],[0,82],[0,151],[-46,111],[-46,169],[-74,144],[67,148],
-       [-124,142],[124,142],[-123,241],[123,241],[-123,337],[123,337],[-121,382],[121,382],[0,385]
-      ].map(v=>g.flat(...v))],len=nodes.map(()=>Infinity),parent=[],todo=new Set(nodes.keys());
-      len[0]=0;
-      while(todo.size){
-        let i=-1;for(let k of todo)if(i<0||len[k]<len[i])i=k;
-        if(!Number.isFinite(len[i]))break;
-        if(i===1){let out=[];for(let j=i;j>0;j=parent[j])out.unshift(nodes[j]);return out}
-        todo.delete(i);let [x1,z1]=nodes[i];
-        for(let j of todo){
-          let [x2,z2]=nodes[j],d=len[i]+hypot(x1-x2,z1-z2);
-          if(d<len[j]&&clear(x1,z1,x2,z2)){len[j]=d;parent[j]=i}
-        }
-      }
-      return []
+   if(g.campus){
+     if(s<0||S<0){
+       const to=s<0,land=to?[x,z]:[a,b],inner=to?[a,b]:[x,z],door=g.flat(0,9),apron=g.flat(0,-33);
+       const path=old.path(...land,...apron);
+       if((!path.length&&hypot(land[0]-apron[0],land[1]-apron[1])>2)||!clear(...apron,...door))return [];
+       const steps=clear(...door,...inner)?[inner]:schoolPath(g,clear,...door,...inner);
+       if(!steps.length)return [];
+       const v=[land,...path,door,...steps];
+       return (to?v:v.reverse()).slice(1)
+     }
+     return schoolPath(g,clear,x,z,a,b)
    }
    let candidates=[g.flat(0,s),g.flat(0,S),[a,b]];
-   if(g.key==='SUPPER'){
-    if(abs(u)>98&&s>=96&&s<289)candidates.unshift(g.flat(u,91),g.flat(0,91));
-    if(abs(U)>98&&S>=96&&S<289)candidates.splice(-1,0,g.flat(0,91),g.flat(U,91));
-   }
    let path=[];
    for(let p of candidates){
     if(!clear(x,z,...p))return [];
@@ -2780,7 +2801,7 @@ function roadGrid(old,gates){
    if(!middle.length&&hypot(out[0]-inn[0],out[1]-inn[1])>2)return [];
    return [...start,...middle,...finish]
  }
- return {walk,clear,nearest,stepLevel,path,gateAt,old}
+ return {walk,clear,nearest,stepLevel,path,gateAt,old,lock,get room(){return room}}
 }
 
 ;
@@ -2912,7 +2933,7 @@ function scenery(book,g){
  const m=starMesh(book,g),{at,rgb,rand,roll,pick,quad,tri,card,flat,face,cuboid:box,cone,line,beam,halo,lamp,shines,lights}=m;
  const {max,min,floor,sin,cos,abs,PI,sqrt,hypot}=Math,T=PI*2,L=g.L,h=g.level,center=g.at;
  const wood='wood',trim='#c58c44',dark='#432831',ink='#273847',gold='#ffd58a',jade='#54fbea',rose='#fe8472';
- const pines=g.key==='PINES',vow=g.key==='VOW',court=g.key==='COURT',dining=g.key==='SUPPER',astra=g.key==='ASTRA',air=vow||astra;
+ const pines=g.key==='PINES',vow=g.key==='VOW',court=g.key==='COURT',astra=g.key==='ASTRA',air=vow||astra;
  const lum=vow?jade:astra?'#ffe5aa':court?'#ff8047':'#ffbc63';
  const stars=[],moons=[],petals=[],fire=[],skyLamps=[],aoList=[],crowd=[],meals=[];
  function shade(u,s,w=25,d=14,a=.42){aoList.push([at(u,h(s),s),w,d,a])}
@@ -2975,107 +2996,6 @@ function scenery(book,g){
      }else beam(lift===8?style:trim,[u,y+lift,s],[u1,h(next)+lift,next],lift===8?7:4)
     }
    }
- }
- function table(u,y,s,len=107){
-    for(let side of [-1,1])for(let a of [-1,1]){
-      const t=s+side*(len*.5-6);
-      box(wood,u+a*14,y,t,5,24,5,1.11);
-      box(wood,u+a*29,y,t,4,13,4);
-    }
-    for(let a of [-1,1])box('plank',u+a*29,y+12,s,11,3,len-5,1.31);
-    box(wood,u,y+21,s,40,4,len,1.11);
-    for(let b=-2;b<=2;b++)box('boards',u+b*7.95,y+25,s,7.91,1.2,len,1.2);
-    box('#99312f',u,y+26.28,s,13,.3,len,1.25);
-    for(let n=-1;n<=1;n++){
-     const z=s+n*len*.318;
-     for(let a of [-1,1]){
-      cone('#ffeece',u+a*12,y+26.3,z,4.8,6.2,1.3);
-      cone('#c37a32',u+a*12,y+27.65,z,3.6,3.1,1.4);
-      cone('#f5bd65',u+a*12,y+29,z,3.6,1.1,1.5);
-      cone('#f7ead8',u+a*9,y+26.4,z+9,1.96,2.61,5);
-      cone('#8d3320',u+a*9,y+31.5,z+9,1.81,1.9,.4);
-     }
-     if(n)card(n>0?'pumpkin':'basket',at(u,y+26.5,z),16,16,1.1,0+1)
-    }
-    for(let a of [-1,1]){let z=s+12*a;
-     cone('#eacb96',u,y+26.5,z,2,1.65,8,7,1.26);
-     cone('#ffbf45',u,y+34.6,z,1.7,0,5.2,6,1.5,11);fire.push(at(u,y+37,z));lights.push([...at(u,y+34,z),52,.55,'#ff8c31'])
-    }
- }
- function diner(){
-   // A short vestibule conceals the depth of the original academy facade.
-   for(let s=0;s<65;s+=13){
-    path('boards',-21,21,s,s+13,.24,1.23);
-    for(let u of [-21,21])face('wall',u,u,s,0,74,.86,13);
-   }
-   path('boards',-21,21,65,67,.11,1.12);flat('wood',-21,21,0,67,73.1,.74,0);
-   for(let s=67;s<=390;s+=32)for(let u=-164;u<164;u+=32){
-     flat('boards',u,u+32,s,s+32,0,1.27);
-     if(u>=-36&&u<28&&s<315)flat('#822f33',u,u+32,s,s+32,.18,1.04);if(u===-36||u===-4){const a=u===-36?-33:24;flat(trim,a,a+1.2,s,s+32,.25,1.04)}
-   }
-   for(let d of [-1,1]){
-    for(let u=0;u<166;u+=32){
-      if(u>0)face('wall',u*d,(u+32)*d,67,0,124,1.09);
-      face('wall',u*d,(u+32)*d,373,0,150,1);
-    }
-    face('wall',d*20,d*32,67,0,124);
-    for(let z=67;z<372;z+=51){
-      face('wall',d*164,d*164,z,0,136,1,51);
-      box(wood,d*163,0,z,10,124,9,1.2);
-      box(wood,d*163,23,z+25,6,4,51);
-      box('#f79543',d*161,29,z+25,2,57,32,1.19,11);
-      for(let s of [z+12,z+25,z+38])box(wood,d*159,27,s,3,61,2,1.06);
-      for(let y of [28,53,85])box(wood,d*159,y,z+25,3.5,3.3,36,1.21);
-      for(let side of [-1,1]){
-       let p=z+25+side*18;
-       box('#752731',d*157,16,p,4,79,7,1.06);box(trim,d*157,44,p,5,3,8)
-      }
-      lights.push([...at(143*d,54,z+25),100,.71,'#ff9828'])
-    }
-    for(let z=69;z<376;z+=27){
-      quad('plank',at(d*168,112,z),at(0,158,z),at(d*168,112,z+27),at(0,158,z+27),.73);
-    }
-    for(let z of [78,164,249,336]){
-      box(wood,d*137,0,z,10,117,10);
-      box('cap',d*137,0,z,17,11,17);
-      box(trim,d*137,23,z,11,4,11,1.12);
-      beam(wood,[d*165,109,z],[0,155,z],8);
-      beam(wood,[d*137,74,z],[d*105,108,z],7);
-      box(wood,d*80,104,z,165,9,9,1.13);
-      lamp(d*42,82,z,.95,'#ffb951',true);box('#45231b',d*42,94,z,1.6,13,1.6);
-    }
-    table(79*d,0,191,160);
-    for(let k of [0,1]){
-      let u=d*(94+k*35);box(wood,u,0,351,34,66,22);
-      for(let y of [1,19,38,57]){
-       box('plank',u,y,336,36,2,10,1.31);
-       for(let j of [-10,0,10])card(pick(['jar','bucket','berry','pumpkin','vase']),at(u+j,y+2,334),13,14,1.04,1);
-      }
-    }
-    box('wall',d*41,0,357,18,107,26);
-    banner(d*61,51,340,32,'#84282b');
-    box(wood,d*60,0,326,18,29,18);
-    cone('#e8b447',d*60,26,326,12,8,12,10,1.06);
-    card('flowers',at(d*60,35,326),29,26,1.44);
-   }
-   box('wall',0,61,357,99,93,36,.96);box('cap',0,55,350,111,11,34,1.2);
-   box('#271921',0,0,365,70,65,5);box('wall',0,.1,351,84,8,45);
-   for(let i=-4;i<=4;i++)beam('logs',[i*6-7,10,342],[i*6+7,14,353],7);
-   lights.push([...at(0,26,339),184,1.2,'#ff7132']);
-   for(let j=0;j<6;j++)fire.push(at(-22+j*9,17,341));
-   for(let j of [0,1,2,3]){
-    beam(trim,[0,106,353],[26*cos(j*PI*.5),93+26*sin(j*PI*.5),353],3);
-   }
-   banner(0,73,336,37,'#215050');
-   for(let j=0;j<10;j++){
-     let a=j*T/10;
-     let u=55*cos(a),s=213+55*sin(a);
-     beam('#d5994d',[u,90,s],[55*cos(a+T/10),90,213+55*sin(a+T/10)],3);
-     beam(ink,[0,132,213],[u,90,s],1.29);
-     lamp(u,77,s,.48,'#ffcf79',true)
-   }
-   for(let i=0;i<6;i++)crowd.push([i%2?127:-127,124+floor(i/2)*66,[88,68,111,97,63,42][i],(i%2?2:6)]);
-   for(let i=0;i<60;i++)stars.push([rand(-140,140),rand(10,104),rand(76,346),rand(.5,1.4),rand(0,7)])
  }
  function wheelHouse(){
    // A timber mill at the bend. The race runs under the footbridge.
@@ -3208,20 +3128,65 @@ function scenery(book,g){
    for(let j=0;j<44;j++)moons.push([rand(170,219),rand(0,18),rand(692,845),rand(5,22),rand(0,7)]);
    crowd.push([41,311,201,2],[-39,563,68,6],[56,975,88,1])
  }
+ // A quiet, optional terrace. Use the normal night sky, oak silhouettes and stonework.
+ function overlook(){
+   const terrace='a_counter',flag='a_flag',stone='a_w_wall';
+   const width=s=>g.lane(0,s)+7;
+   for(let s=0;s<L;s+=15){
+      const t=min(s+15,L),a=width(s),b=width(t),n=Math.ceil(max(a,b)/28);
+      const high=h(s)+.21,top=h(t)+.21;
+      for(let i=-n;i<n;i++){
+         const m=i/n,k=(i+1)/n;
+         quad(flag,at(m*b,top,t),at(k*b,top,t),at(m*a,high,s),at(k*a,high,s),rand(.99,1.073),3)
+      }
+      for(let d of [-1,1]){
+         quad(stone,at(d*a,high,s),at(d*b,top,t),at(d*a,-21,s),at(d*b,-21,t),.96);
+         const edge=(u,y,z)=>at(d*u,y,z);
+         quad(stone,edge(a,high+14,s),edge(b,top+14,t),edge(a,high,s),edge(b,top,t),1.01);
+         beam(terrace,[d*a,high+14.4,s],[d*b,top+14.4,t],4.02,1.06);
+         if(s%60===0){
+            box(terrace,d*a,high-3,s,9,23,9,1.06);
+            box('cap',d*a,high+19.87,s,11,2.99,11)
+         }
+         if(s%240===180){
+            box('wood',d*a,high+22,s,4.52,18,4.52,.87);
+            box('a_w_brass',d*a,high+39.1,s,10,17,10,1.12,11);
+            box('cap',d*a,high+55.48,s,11.56,2.36,11.56);
+            lights.push([...at(d*a,high+46,s),115,.54,'#ffca84'])
+         }
+      }
+   }
+   for(let d of [-1,1])for(let j=-3;j<24;j++){
+      const s=j*58+rand(-10,10),x=d*(max(width(s),95)+rand(39,95));
+      const y=rand(-9,14);
+      grove(x,y-29,s,rand(107,176),pick(['oak','pine','elm']),1);
+      grove(x+111*d,y-28,s-17,rand(125,193),pick(['pine','oak']),.83)
+   }
+   flat('grass',-440,440,-340,L+320,-23,.79,3);
+   // A small brass telescope rests on a wooden tripod at the lookout.
+   const z=624,u=-59,y=h(z);
+   for(let j=0;j<3;j++){
+     let a=j*T/3;
+     beam('wood',[u+13*cos(a),y,z+13*sin(a)],[u,y+37,z],2.45);
+   }
+   cone('a_counter',u,y+35.4,z,4.63,3.54,6.51,9);
+   const along=d=>[u-d*.797,y+41+d*.44,z+d*.47];
+   for(let [a,b,w,c]of [[-14,17,5.02,'#8a7244'],[-17,-14,3.3,'#382f24'],[15.8,20,7.63,'#a9874c'],[19.92,20.4,6.31,'#313c46']])beam(c,along(a),along(b),w,1.1);
+   shade(u,z,16,9,.39);crowd.push([34,center+12,120,0])
+ }
  function floating(){
    // A causeway high above layered islands. The central platform is octagonal.
-   const mid=astra?585:644;
+   const mid=644;
    for(let s=0;s<L;){
-     let t=min(L,s+(astra?9:16));
+     let t=min(L,s+16);
      let w1=g.lane(0,s)+7,w2=g.lane(0,t)+7,n=Math.ceil(max(w1,w2)/28);
      for(let j=-n;j<n;j++){
       let l=j/n,r=(j+1)/n;
-      quad(astra?'slab':'cap',at(l*w2,h(t)+.26,t),at(r*w2,h(t)+.26,t),at(l*w1,h(s)+.26,s),at(r*w1,h(s)+.26,s),rand(.92,1.1),3)
+      quad('cap',at(l*w2,h(t)+.26,t),at(r*w2,h(t)+.26,t),at(l*w1,h(s)+.26,s),at(r*w1,h(s)+.26,s),rand(.92,1.1),3)
      }
      for(let d of [-1,1]){
       const a=w1*d,b=w2*d;
       quad('wall',at(a,h(s)+.3,s),at(b,h(t)+.3,t),at(a,h(s)-28,s),at(b,h(t)-28,t),.81);
-      if(astra&&min(t,L-s)>70&&min(s,L-t)<458)path('#b48a45',-22,22,s,s+.9,.49,1.3,11);
       const c=abs(s-mid)>180?26:24;
       path('#facc81',d*(c-.65),d*(c+.65),s,t,.42,.95,11)
      }
@@ -3252,18 +3217,6 @@ function scenery(book,g){
      }
     }
     crowd.push([-39,center-16,112,0],[46,center+60,63,2]);
-   }else{
-    for(let d of [-1,1])for(let j of [-1,1]){
-     let u=d*81,s=mid+64*j;
-     cone('wall',u,h(s)-4,s,17,13,17);
-     cone(ink,u,h(s)+13,s,13,10,75);cone(trim,u,h(s)+88,s,13,3,25,7,1.31,11);
-     run(trim,u,h(s)+79,s,24,3,24)
-    }
-    for(let q=0;q<2;q++)for(let j=0;j<32;j++){
-      let a=j*T/32,b=(j+1)*T/32,R=50+q*8;
-      beam('#ebbd63',[cos(a)*R,h(mid)+.77,mid+sin(a)*R],[cos(b)*R,h(mid)+.77,mid+sin(b)*R],1.05,1,11)
-    }
-    crowd.push([41,center+6,120,1])
    }
    for(let i=0;i<81;i++){
     const sign=pick([-1,1]),u=sign*rand(162,915),z=rand(-145,L+167),y=rand(-171,44),w=rand(30,147);
@@ -3323,302 +3276,54 @@ function scenery(book,g){
     for(let z of [115,L-117])arch(z,63);
     for(let j=0;j<10;j++)crowd.push([(j%2?1:-1)*rand(33,53),201+j*67,book.roster[~~rand(0,73)].id,~~rand(0,8)]);
  }
-  // Under the academy's north-west door. All dimensions share the courtyard's scale.
- function thermae(){
-  const brass='#c38844',gilt='#fac574',sky='#65edff',wax='#ffc461',sides=[-1,1],depth=273.5;
-  const flint='chalk',jade='onyx',blue='nightInlay';
-  const brassLine=(a,b,r=1,c=gilt,glow=0)=>beam(c,a,b,r,1,glow);
-  function votive(x,y,z,r=1,col=wax){
-    const p=at(x,y+4*r,z);
-    cone(brass,x,y,z,4*r,6*r,2*r,8,1.07);
-    cone('#ffe398',x,y+2*r,z,2.4*r,1.8*r,2.7*r,8,1,11);
-    cone('#fff9b8',x,y+4*r,z,1.6*r,0,4.4*r,6,1.04,11);
-    shines.push([p,.31*r,col]);lights.push([...p,66*r,.76,col])
-  }
-  function fluted(x,z,h,r=1){
-    const layers=[
-      [flint,0,4,13,13,1.04],[jade,4,5,11,10,.92],[brass,9,2,10,10,1.24],[flint,11,9,9.7,7.7,1.11],
-      [gilt,20,1.7,8.2,8.2,1.1],[jade,21.7,5,7.8,7.8,1.15],[brass,26.7,1.8,8.4,8.4,1.19],
-      [flint,28.5,h-47,7.2,6.55,1.13],[gilt,h-18.5,2,7.2,7.2,1.05],[jade,h-16.5,3.4,7,7.9,1.25],
-      [gilt,h-13.1,1.3,8.1,8.1,1.06],[flint,h-11.8,6.8,7.6,11.4,1.13],[brass,h-5,1.55,11.4,11.4,1.16],
-      [jade,h-3.45,3.45,12,12,1.04]];
-    for(let [k,y,H,b,a,l]of layers)cone(k,x,y,z,b*r,a*r,H,12,l);
-    for(let j=0;j<8;j++){
-     let a=j*T/8,X=x+cos(a)*7*r,Z=z+sin(a)*7*r;
-     beam('#a89e84',[X,30,Z],[x+cos(a)*6.4*r,h-20,z+sin(a)*6.4*r],.74*r,.87)
-    }
-    shade(x,z,20*r,18*r,.82)
-  }
-  function urn(x,y,z,r,k='onyx'){
-   cone(brass,x,y,z,r*.58,r*.58,r*.24,10);
-   cone(k,x,y+r*.24,z,r*.63,r,r,10,1.23);cone(k,x,y+r*1.24,z,r,r*.74,r*.46,10,1.17);
-   cone(gilt,x,y+r*1.7,z,r*.76,r*.76,r*.17,10,1.08);
-   cone('#192535',x,y+r*1.89,z,r*.65,r*.64,.02,10)
-  }
-  function pot(x,z,n=1,key='fern1'){
-    urn(x,0,z,n*8);
-    for(let i=0;i<4;i++)card(i%2?key:'fern0',at(x+rand(-6,6),n*12,z+rand(-6,6)),n*rand(21,33),n*rand(18,34),1.31);
-    shade(x,z,16*n,14*n,.64)
-  }
-  function scallop(X,Y,Z,R,w,hue,D=0,start=0,end=T,n=48,kind=0){
-    const point=(a,r,off=0)=>at(X+r*cos(a),Y+r*sin(a),Z+off);
-    for(let j=0;j<n;j++){
-     let a=start+(end-start)*j/n,b=start+(end-start)*(j+1)/n;
-     const l=hue===gilt?1.01:.93+.09*cos(a*19);
-     quad(hue,point(a,R+w),point(b,R+w),point(a,R),point(b,R),l,kind);
-     if(D)quad(hue,point(a,R),point(b,R),point(a,R,D),point(b,R,D),.73,kind);
-    }
-  }
-  function crown(x,y,z,R,offset){
-    for(let j=0;j<8;j++){
-     let a=j*T/8+offset,pt=(off,r)=>at(x+cos(a+off)*r,y+sin(a+off)*r,z);
-     let l=pt(0,j%2?R*.63:R),u=pt(PI*.245,.21*R),v=pt(-PI*.245,.21*R),o=pt(0,0);
-     tri(u,l,o,gilt,11);tri(o,l,v,brass)
-    }
-  }
-  // A covered vestibule aligns exactly with the original map's 13th column.
-  for(let j=0;j<3;j++){
-    let z=20*j;
-    flat(j===1?'rosette':'tessera',-20,20,z,z+20,.095,1.11);
-    for(let d of sides)face(j===1?'ribbon':jade,d*20,d*20,z,0,74,1.02,20);
-    flat(j===1?'rosette':blue,-21,21,z,z+20,74,.72,0)
-  }
-  for(let d of sides){
-    let x=d*19.5;
-    for(let y of [2,14,65])beam(brass,[x,y,0],[x,y,61],2.4,1.17);
-    for(let s of [4,55]){
-     box(jade,x,0,s,3,73,5);
-     box(brass,x,14,s,4,2,6,1.21);
-     box(gilt,x,62,s,4,2,6,1.17)
-    }
-    const hot=at(d*16,45,28);lights.push([...hot,45,.23,wax]);
-    lamp(d*17,47,28,.393,wax,true)
-  }
-  // Main floor, separate tiles leave an actual void for the reflecting water.
-  for(let j=0;j<14;j++){
-    let z=60+26*j;
-    for(let i=-7;i<7;i++){
-      let x=i*26;
-      if(i>=-4&&i<4&&j>=5&&j<12)continue;
-      let aisle=i>=-2&&i<2&&j<5;
-      const key=j===4||j===12||i===-5||i===4?'ribbon':aisle&&j===2?'rosette':'tessera';
-      flat(key,x,x+26,z,z+26,0,(aisle?1.12:.957)*rand(.97,1.03))
-    }
-  }
-  for(let d of sides){
-    flat(brass,d*52,d*53,60,164,.17,1.3);
-    flat(jade,d*53,d*59,60,164,.12);
-    flat(gilt,d*59,d*60,60,164,.17,1.2);
-    for(let j=0;j<4;j++)flat('ribbon',d*69,d*60,60+j*26,86+j*26,.14);
-  }
-  // The high barrel vault has continuous ribs, small brass star inlays and a clerestory.
-  const roof=(a,z,r=1)=>at(164*cos(a)*r,119+103*sin(a)*r,z);
-  for(let j=0;j<18;j++){
-    let a=j*PI/18,b=(j+1)*PI/18;
-    for(let n=0;n<12;n++){
-      let z=60+n*30;
-      quad(j===8||j===9?'rosette':blue,roof(a,z),roof(b,z),roof(a,z+30),roof(b,z+30),1.22);
-    }
-    for(let z of [60,99,180,273,365,417]){
-      line(jade,roof(a,z,.975),roof(b,z,.975),8.1,1.12);
-      for(let d of sides)line(gilt,roof(a,z+4.17*d,.958),roof(b,z+4.17*d,.958),1.52,1,11);
-    }
-    if(j%3===0)line(brass,roof(a,60,.993),roof(a,417,.993),2.7,1.24)
-  }
-  for(let d of sides){
-   // Polychrome long galleries with repeated glazed niches.
-   for(let j=0;j<4;j++){
-    let z=60+90*j,x=164*d;
-    face('poolTile',x,x,z,0,124,1.04,90);
-    const panel=(k,start,end,off,y,H,v=1,kind=0)=>face(k,x-off*d,x-off*d,start,y,H,v,end-start,kind);
-    panel(jade,z,z+90,.35,0,21,1.07);panel('ribbon',z,z+90,.7,17,6,1.1);
-    panel('seaMarble',z+8,z+82,1.1,32,73,.89);
-    panel('rosette',z+12,z+78,1.7,35,66,1.45);
-    for(let y of [3,27,110,118])box(y===27||y===110?brass:jade,d*162,y,z+45,5,3.3,90,1.2);
-    for(let a of [-1,1]){
-     let s=z+45+a*34;
-     box(flint,d*159,13,s,6,101,6);
-     box(brass,d*159,30,s,7,3,7,1.37);
-     box(brass,d*159,103,s,7,3,7,1.28);
-     if(j===0||j===3){box(jade,d*151,0,s,18,17,20);votive(150*d,17,s,.96)}
-    }
-    if(j===3||j===0)pot(d*151,z+48,1.05,j===3?'flowers':'fern1')
-   }
-   for(let z of [99,180,273,365]){
-     fluted(145*d,z,122);
-     beam(jade,[d*145,121,z-46],[d*145,121,z+47],9,1.12);
-     beam(brass,[d*140.1,120,z-46],[d*140.1,120,z+47],1.8,1.25);
-     const x=130*d;beam(brass,[x,70,z],[x,178,z],.8,1.2);
-     lamp(x,68,z,.86,'#ffb05f',true);
-     // Hanging herbs, lilac flower sprays and the small candles below.
-     for(let j=0;j<17;j++){
-       const U=d*rand(125,161),Z=z+rand(-20,20),H=rand(13,42);
-       card(j%3===0?'fern1':'fern0',at(U,124-H,Z),rand(21,39),H,1.08);
-       if(j%2===0){
-         for(let n=0;n<4;n++)card(n%2?'#bc87cb':'#d8aae8',at(U+sin(n*2+j),125-H-3*n,Z+cos(j)),rand(1.9,5),4.6,1,1)
+
+ // Carry the approach beyond the playable end. A bend between hedges hides the seam.
+ function gardenPath(){
+   for(const dir of [-1,1]){
+     const z=d=>(dir===1?L:0)+dir*d, width=court?47:33, base=court?.09:.19;
+     const bend=i=>dir*max(0,i-1)**2*1.62;
+     const flank=i=>width-.99*i;
+     // The narrow pavers meet the edge of the existing walk at the same height.
+     if(court)flat('grass',-345,345,min(z(0),z(540)),max(z(0),z(540)),-2.82,.85);
+     for(let i=0;i<10;i++){
+       for(let j=-1;j<1;j++){
+          const P=(k,s)=>at(bend(k)+s*flank(k),base-k*.14,z(k*23));
+          quad(court?'cap':'a_flag',P(i+1,j),P(i+1,j+1),P(i,j),P(i,j+1),.95-.018*i,3)
+       }
+       for(let d of [-1,1]){
+         const x=bend(i)+d*(flank(i)+3),y=base-i*.14;
+         if(i<5){
+           const n=bend(i+1)+d*(flank(i+1)+3);
+           quad('a_w_wall',at(x,y+15,z(23*i)),at(n,y+14.86,z(23*i+23)),at(x,-24,z(23*i)),at(n,-24,z(23*i+23)),.88);
+           beam('a_counter',[x,y+15,z(23*i)],[n,y+14.86,z(23*i+23)],4,.87)
+         }
+         if(i%2===0){
+           grove(x+d*47,y-15,z(i*23+18),113+i*6,i%4?'pine':'oak',.8);
+           grove(x+d*104,y-22,z(i*23+29),145+i*4,i%4?'large':'elm',.74)
+         }
        }
      }
+     // Low, warm gate lights. No particle layer.
+     for(let d of [-1,1]){
+       const u=d*(width+3);
+       box('a_counter',u,-2,z(13),10,27,10,.98);
+       box('cap',u,25,z(13),13,3,13,1.09);
+       box('wood',u,28,z(13),5,14,5,.88);
+       box('a_w_brass',u,42,z(13),10,15,10,1,11);
+       box('cap',u,57,z(13),13,3,13,1.01);
+       lights.push([...at(u,48,z(13)),95,.45,'#ffd6a3'])
+     }
+     for(let i=-5;i<=5;i++){
+       grove(i*51,-9,z(246+abs(i)*9),126+(i*i%4)*17,i%2?'oak':'pine',.69)
+     }
    }
-   // The return portal is visible from every point along the far gallery.
-   for(let j=0;j<4;j++){
-    let x=d*(20+36*j);face(j===1?'rosette':'seaMarble',x,x+36*d,60,0,81,1);
-    face(jade,x,x+36*d,60,81,81,1.17);
-    face('ribbon',x,x+36*d,60.35,9,9)
-   }
-   face(blue,0,d*164,60,127,99);
-   face('woven',58*d,96*d,62,44,81,1.19);
-   box(brass,77*d,125,63,42,2,2);
-   box(jade,d*24,0,64,7,80,9,1.24);
-   box(gilt,d*21,0,69,1.7,71,1.8);
-   pot(d*38,74,1.17,'whitebell');
-   face(flint,0,20*d,60,72,55);
-   lamp(31*d,44,77,.68,wax,true);brassLine([31*d,58,77],[31*d,114,77],1);
-   if(d===1)for(let y of [73,88,101])box(y===88?jade:brass,0,y,64,48,4,7,1.03)
-  }
-  crown(0,89,69,12,0);
-  // Moon window. The curved opening, trim and brass shutter form concentric rings.
-  const Y=103,Z=416;
-  face(blue,-165,165,419,0,225,1.1);
-  for(let j=0;j<64;j++){
-    let a=j*T/64,b=(j+1)*T/64,w=(t,r)=>at(cos(t)*r,Y+sin(t)*r,Z);
-    tri(at(0,Y,Z),w(a,81),w(b,81),'#5899bf',19);
-  }
-  scallop(0,Y,412,80,2.8,gilt,5,0,T,64,11);
-  scallop(0,Y,407,82.8,6.7,jade,6,0,T,64);
-  scallop(0,Y,405.5,89.5,1.9,gilt,3,0,T,64);
-  scallop(0,Y,404,91.4,9.1,flint,5,0,T,64);
-  scallop(0,Y,402.5,100.5,1.6,brass,7,0,T,64,11);
-  for(let j=0;j<40;j++){
-    let a=j*T/40,x=cos(a)*95.6,y=Y+sin(a)*95.6;
-    crown(x,y,402.6,j%5?3.4:6.6,a)
-  }
-  for(let d of sides){
-    for(let i=0;i<2;i++){
-      let x=d*(102+31*i);
-      face('seaMarble',x,x+31*d,413,0,129,1.09);
-      face('woven',x+d*6,x+d*25,411,51,70,1.02);
-      face('rosette',x,x+31*d,412,9,31,1.2)
-    }
-    fluted(d*99,413,142,1.03);
-    for(let j=0;j<6;j++){
-     let x=d*(97+j*10);
-     box(jade,x,0,412,10,16,12);
-     if(j%2===0)votive(x,16,412,.91);
-    }
-    pot(d*102,398,1.45,'fern1');
-    // Two tall spray spouts sit on the far corners, leaving a clear sightline across the water.
-    let X=83*d;
-    box('ribbon',X,0,376,28,16,16,1.14);
-    box(flint,X,16,376,31,3,19,1.23);
-    box(jade,X,19,376,23,26,15,1.24);
-    box(gilt,X,44,376,26,2.4,16,1.18);
-    urn(X,46.4,376,7.1,'seaMarble');
-    card('flowers',at(X,56,376),28,36,1.27);
-    box(brass,X,26.4,368,17,6,20,1.25);
-    box('#23364b',X,30,367,14,3,18);
-    // The streams widen at the brass lip, then gather into falling strands.
-    for(let i=0;i<13;i++){
-      let jet=(r,t)=>at(X+r*(4.38+1.68*(1-t)**3),32-35.1*t*t,358.4-16.3*t);
-      quad('#81dce6',jet(-1,i/13),jet(1,i/13),jet(-1,(i+1)/13),jet(1,(i+1)/13),1,17)
-    }
-    lights.push([...at(X,9,342),90,.92,'#59dfea']);
-    // Low, shallow niches hold linked clay lamps.
-    for(let j=0;j<7;j++){
-      let s=194+j*28;
-      box(jade,108.5*d,-4,s,9,9,27.94,1.26);
-      box(flint,108.5*d,4.9,s,10,2.9,27.94,1.23);
-      box(gilt,103.25*d,6.7,s,.65,.7,27.98,1.24);
-      if(j%2===1)votive(108*d,7.8,s,.82)
-    }
-    for(let z of [186,367]){
-      for(let j=0;j<8;j++){
-       let x=-91+j*26;
-       if(d===1){
-        box(jade,x,-6,z,26,8,8,1.3);
-        box(flint,x,2,z,26,3.45,8.4,1.19);
-        box(brass,x,5.39,z,26,.34,1.1,1.24)
-       }
-      }
-    }
-    // The twin fire bowls reference the two original map braziers.
-    let x=98*d,z=170;
-    shade(x,z,18,15,.83);
-    cone('onyx',x,0,z,13,10,10,12,1.08);cone(gilt,x,10,z,11,11,2.1,12,1.12);
-    cone('ribbon',x,12.1,z,8,6,12.9,10,1.21);
-    cone(brass,x,25,z,6,14,6,12,1.15);cone(gilt,x,31,z,14,14,1.3,12,1,11);
-    cone('#ff751c',x,32.4,z,11,9,2.2,12,1.24,11);
-    fire.push(at(x,34.6,z));lights.push([...at(x,40,z),126,1.43,'#ff8e2b']);
-    shines.push([at(x,44,z),1.02,'#ff8535']);
-    // Small taper lights throw elongated reflections into the pool.
-    for(let j=0;j<3;j++){
-     const u=d*(49+j*18);
-     votive(u,5.5,367,.92); if(j===2)votive(u,5.5,186,.73);
-    }
-    for(let j=0;j<3;j++){
-      const x=d*(104+14*j),z=217+j*29,H=103-15*j;
-      brassLine([x,H,z],[x,198,z],.85);
-      lamp(x,H-12,z,.58+j*.13,'#ffb25c',true)
-    }
-  }
-  // A low tea table on the dry side of the bath. The cups are animated separately.
-  {
-   const x=-46,z=144;
-   shade(x,z,24,18,.68);
-   cone(jade,x,.28,z,12,12,2,12,1.1);
-   cone(brass,x,2.28,z,10,9,1.2,12);
-   cone(wood,x,3.48,z,9,4.7,5,12);
-   cone(wood,x,8.48,z,4.7,8,5.7,12);
-   cone(brass,x,14.18,z,13,17,1.6,16);
-   cone(wood,x,15.78,z,18.25,19.2,2.25,16,1.14);
-   cone(gilt,x,18.03,z,19.4,19.4,.39,16);
-   cone(jade,x,18.42,z,18.9,18.9,.43,16,1.35);
-   flat('woven',x-9,x+9,z-12.7,z+12.7,18.94,1.2);
-   cone('seaMarble',x-10,18.93,z+6,3.63,5.8,5.13,12,.82);
-   cone('seaMarble',x-10,24.06,z+6,5.8,3.86,2.55,12,.86);
-   cone(gilt,x-10,26.61,z+6,4.03,2.7,.69,12,1.28);
-   cone('#273c4b',x-10,27.3,z+6,2.7,.91,1.06,12);
-   cone(gilt,x-10,28.36,z+6,1.14,.87,1.36,8);
-   beam('seaMarble',[x-7,21.3,z+6],[x-3,26,z+6],2.74,.93);
-   beam(gilt,[x-3,26,z+6],[x-1.3,26.54,z+6],2.8,.85);
-   for(let j=0;j<12;j++){
-    const knot=t=>[x-14+4.2*cos(t*PI/12+PI/2),23.3+3.25*sin(t*PI/12+PI/2),z+6];
-    beam(brass,knot(j),knot(j+1),.79)
-   }
-   cone(gilt,x+11,18.88,z+5,2.47,2.8,1.15,10);
-   cone('#f7c885',x+11,20.03,z+5,1.96,1.93,4.23,10);
-   cone('#fff3ba',x+11,24.26,z+5,1.18,0,3.42,6,1.06,11);
-   shines.push([at(x+11,25.27,z+5),.24,wax]);lights.push([...at(x+11,30,z+5),44,.47,wax])
-  }
-  // A sunken floor is never drawn under the dry mosaics.
-  flat('poolTile',-104,104,190,363,-3,1.21,7);
-  flat('chalk',-104,104,363,372,0,.92);
-  for(let j=0;j<8;j++){
-    const x=j*26-104;
-    face('ribbon',x,x+26,190.27,-3,6,1.2)
-  }
-  // Suspended celestial dial. The moon, mountains and constellations are procedural.
-  const y=158,z=265;
-  for(let i=0;i<30;i++){
-   let a=i*T/30,b=(i+1)*T/30,L=(a,r,h)=>[r*cos(a),h,z+r*sin(a)];
-   brassLine(L(a,80,y),L(b,80,y),2.1,gilt,11);
-   brassLine(L(a,74,y+4),L(b,74,y+4),2.3,brass);
-   if(i%3===0){
-    let p=L(a,80,y),H=13+12*abs(cos(a*2));
-    brassLine(p,L(a,80,y-H),.61);
-    let [x,_,s]=p;
-    cone('#efbc63',x,y-H-5,s,1.2,3.1,5,6,1.13,11);
-    cone('#ffeb9f',x,y-H,s,3.1,0,5,6,1.15,11);
-    shines.push([at(x,y-H,s),.47,'#ffc46b']);
-    if(i%6===0)brassLine(p,L(a,80,209),.74)
-   }
-  }
-  m.vapor=Array.from({length:77},(_,k)=>[rand(-98,98),rand(200,352),rand(0,8),rand(10,32),rand(.63,1.32)]);
-  m.pollen=Array.from({length:106},(_,k)=>[rand(-97,97),rand(195,355),rand(0,T),rand(.46,1.21),rand(.31,1.33)]);
-  m.bench=depth;
  }
-
- if(g.dawn)(g.room?homeScene:wildScene)(m,g,{stars,moons,petals,fire,skyLamps,aoList,crowd,grove,shade,path,row,arch});
- else if(g.key==='BATH')thermae();else if(dining)diner();else if(pines)valley();else if(air)floating();else arcade();
+ if(g.campus||g.dawn)(g.campus?homeScene:wildScene)(m,g,{stars,moons,petals,fire,skyLamps,aoList,crowd,grove,shade,path,row,arch});
+ else if(pines)valley();else if(astra)overlook();else if(vow)floating();else arcade();
+ if(g.vistaOnly)gardenPath();
+ // Keep the generation sequence stable for NPCs. The sky opens up only after ringing the chimes.
+ if(vow){petals.length=Math.min(48,petals.length);skyLamps.length=Math.min(21,skyLamps.length)}
+ if(court)skyLamps.length=Math.min(36,skyLamps.length);
  m.capture('static');
  return Object.assign(m,{g,stars,petals,skyLamps,moons,fire,aoList,crowd})
 }
@@ -3762,19 +3467,6 @@ function moveScenery(m,time,pose,visitors,show,reduced,opening=false){
      halo(at(-72+8*cos(k),-11+12*sin(PI*a),496-a*37+sin(k)*7),2,3,'#aeffff',.74*(1-a))
    }
  }
- if(g.key==='ASTRA'){
-   // Armillary sphere on a granite plinth.
-   const x=-25,z=g.at+56,y=P(z);
-   cone('wall',x,y,z,19,12,25,12);cone('#a86e38',x,y+25,z,18,22,5,12);
-   for(let i=0;i<3;i++){
-     let n=i+1,r=24+4*i,shift=t*(.18+.04*i)+i*2;
-     const q=a=>[x+r*(cos(a)*cos(shift)+sin(a)*sin(shift)*.34),y+62+r*sin(a)*.93,z+r*(cos(a)*sin(shift)-.34*sin(a)*cos(shift))];
-     for(let j=0;j<26;j++)beam(i===1?'#acfdf7':'#ffc86d',q(j*T/26),q((j+1)*T/26),1.33,1,11);
-     const p=at(...q(t*.64+i));
-     halo(p,5,5,'#fffcaf',1);halo(p,12,12,'#6fffe8',.71)
-   }
-   halo(at(x,y+62,z),18,18,'#ffe695',.96);halo(at(x,y+62,z),8,8,'#fff6ce',1.12)
- }
  if(g.key==='VOW')starWhale(m,g,opening?16.28+1.18*Math.sin((time-16.28)*.39):time,Math.cos(pose.yaw-g.heading)>0?1:-1,age,reduced);
  if(age&&g.key==='VOW'){
   for(let j=0;j<3;j++){
@@ -3810,7 +3502,7 @@ function moveScenery(m,time,pose,visitors,show,reduced,opening=false){
 
 ;
 // A folded note has an actual hull. The lake and the spring use the same paper model.
-function foldedNote(m,p,t,f,ink='#ab4940',yaw=.21){
+function foldedNote(m,p,t,f,ink='#ab4940',yaw=.21,quiet=false){
  const {tri,quad,halo}=m,{cos,sin}=Math;
  const [X,Y,Z]=p;
  const ang=yaw+.062*sin(t*.369),rock=.069*sin(t*1.33+1.7),c=cos(ang),s=sin(ang);
@@ -3826,6 +3518,7 @@ function foldedNote(m,p,t,f,ink='#ab4940',yaw=.21){
    tri(w(.67,4.74,.23*i),w(-.61,5.91,.23*i),w(1.82,5.91,.23*i),ink,11);
    quad('#c47546',w(-5.6,1.3,2.43*i),w(5.6,1.3,2.43*i),w(-5.3,1.,2.4*i),w(5.3,1.,2.4*i),1,11)
  }
+ if(quiet)return;
  const core=w(0,4.8,0);
  halo(core,17*f,14*f,'#ffa348',.51);
  for(let j=0;j<7;j++){
@@ -3834,62 +3527,29 @@ function foldedNote(m,p,t,f,ink='#ab4940',yaw=.21){
  }
 }
 function springWater(m,time,pose,state,reduced){
- const {halo,at,tri,beam,quad}=m,{sin,cos,PI,min,max,abs,sqrt,hypot}=Math,T=PI*2;
- const t=reduced?16.4:time,[kind,age,boat]=state;
- const hue=['#8cfcf5','#ffa8bc','#8efddd','#ffe97e','#c3a0ff','#ffe797'][kind];
+ const {halo,at,tri}=m,{sin,cos,PI,hypot}=Math;
+ const [kind,age,boat]=state,t=reduced?2.1:time;
+ const hue=['#cbdce4','#db939e','#88b995','#dfc17c','#aaa0cc','#e8d494'][kind];
  for(const [x,z,life,size,r] of m.vapor){
-    let f=(life+t*.148*r)%1;
-    let p=at(x+sin(life*4+t*.36)*7,1+f*29*r,z+5*cos(t*.4+life));
-    let s=size*(.9+f*.77);
-    halo(p,s,s*(.73+f*.76),kind?hue:'#c3fdff',sin(f*PI)*.072*r)
+    const f=(life+t*.093*r)%1;
+    const p=at(x+sin(life*4+t*.24)*4,1+f*18*r,z+3*cos(t*.33+life));
+    halo(p,size*(1+f*.65),size*(.75+f*.4),'#e2e6e7',sin(f*PI)*.038*r)
  }
- for(let j=0;j<m.pollen.length;j++){
-    const [x,z,a,w,r]=m.pollen[j],u=x+4*sin(a+t*.178*r),s=z+4*cos(a+t*.113*r);
-    const r0=hypot(u,s-243);
-    if(kind&&r0<age*65&&j<90){
-      let y=-2.31+.26*sin(r*t*1.1+a),phase=a+sin(r*t*.19)*.32;
-      const pt=(a,d,h=0)=>at(u+w*d*cos(a),y+h,s+w*d*sin(a));
-      if(kind===5||kind===1){
-        for(let k=0;k<(kind===5?6:3);k++){
-          let b=phase+T*k/(kind===5?6:3);
-          tri(at(u,y,s),pt(b-.47,1.97,.34),pt(b+.44,1.96,.4),kind===5?'#fffbdb':hue,11)
-        }
-        tri(pt(0,.73,.33),pt(2,.7,.32),pt(4,.73,.35),'#ffb93a',11)
-      }else{
-        let b=phase,d=kind===2?4.67:2.1;
-        tri(pt(b,d,.27),pt(b+1.45,.88),pt(b+3.07,1.5,.09),hue,11);
-        tri(pt(b,d,.27),pt(b-1.48,.89),pt(b+3.07,1.5,.09),kind===2?'#54b389':'#fff9c9',11)
-      }
-      if(j%5===0)halo(at(u,y+1.85,s),3.3,2.37,hue,.59)
+ if(kind)for(const [x,z,a,w,r] of m.pollen){
+    const u=x+3*sin(a+t*.178*r),s=z+3*cos(a+t*.113*r);
+    if(hypot(u-bathAxis,s-260)>age*66)continue;
+    const y=-2.42+.13*sin(r*t+a),phase=a+sin(r*t*.15)*.28;
+    const pt=(b,d,h=0)=>at(u+w*d*cos(b),y+h,s+w*d*sin(b));
+    const n=kind===5?5:kind===1?3:1;
+    for(let i=0;i<n;i++){
+       const b=phase+2*PI*i/n;
+       tri(pt(b,kind===2?3.14:1.7,.1),pt(b+1.66,.81),pt(b-1.62,.81),kind===5?'#f2edd7':hue,11)
     }
-    let v=(a*3.89+t*r*.061)%1;
-    const p=at(u+6*cos(a+t*.32),12+(kind?99:71)*v,s);
-    halo(p,1.68*w,1.93*w,hue,.78*sin(v*PI));
-    if(kind&&age<3.1&&!reduced){
-      let k=age-a*.088;
-      if(k>0&&k<2.55){
-       const b=2.44*j,G=10+18*w,span=k*G;
-       let pos=at(span*cos(b),-1.8+sin(k*PI/2.55)*(18+24*r),243+span*sin(b));
-       halo(pos,2.76,3.14,hue,1.01);halo(pos,7.13,6.67,hue,.27)
-      }
-    }
- }
- for(let side of [-1,1]){
-    for(let i=0;i<28;i++){
-      const a=i*2.337+t*.24,r=.35+(i*47%31)/24;
-      const q=((t*.8+i*.173)%1);
-      halo(at(83*side+cos(a)*8*r,1+10*q*(1-q)*r,342+4*sin(a)*r),3,2.1,'#b3ffff',.79*sin(PI*q))
-    }
-    for(let j=0;j<11;j++){
-      let a=j*T/11+t*.37,h=6+3.8*sin(t*3+j)+3.6*cos(j*6.7+t*4.3);
-      let p=at(98*side+cos(a)*6,37+abs(h)*.58,170+sin(a)*6);
-      halo(p,5,h+14,'#ff842a',.87);halo(p,3,8,'#ffee75',.85)
-    }
+    if(kind===5)tri(pt(0,.54,.21),pt(2,.52,.21),pt(4,.52,.21),'#c9a148',11)
  }
  if(boat>=0){
-    const f=max(0,min(1,boat/12)),q=f*f*(3-2*f);
-    const x=-9+26*q+6*sin(PI*q),z=207+140*q;
-    foldedNote(m,at(x,-2.3,z),t,1.15,hue,.11+q*1.13)
+    const f=Math.max(0,Math.min(1,boat/12)),q=f*f*(3-2*f);
+    foldedNote(m,at(bathAxis-9+26*q+6*sin(PI*q),-2.4,194+144*q),t,1.13,hue,.11+q*.86,true)
  }
 }
 
@@ -3899,13 +3559,16 @@ function springWater(m,time,pose,state,reduced){
 function localRoads(id){
  const paths={
   // Map002 EV017 → 公共事件 121，马车落在 Map045 南端。
+  // Map002 EV005 → 006, EV013 → 008, EV026 → 009, EV014 → 012.
   HALL:[
     ['academy','东南马车站',1024,626,85,1051,681,.44,['FARM'],'车','学院马车'],
     ['clinic','医务室门前',304,207,48,304,240,0,['CLINIC'],'步','去探望朋友'],
-    ['baths','浴场门前',432,207,49,432,243,0,['BATH'],'步','去月泉池畔选浴盐'],
+    ['baths','浴场门前',432,207,49,432,243,0,['BATH'],'步','经更衣间到浴池'],
     ['dining','食堂门前',880,207,49,880,243,0,['SUPPER'],'步','跟伙伴一起吃饭'],
-    ['stars','学院正门',656,204,53,656,242,0,['LAKE','CORRIDOR'],'步','长阶与学院走廊'],
-    ['cloister','学院南门',656,711,48,656,687,Math.PI,['INN','MIST'],'步','月桂回廊与泉水营地']
+    ['smith','锻造间门前',1008,207,48,1008,241,0,['FORGE'],'步','去东侧炉台'],
+    ['hallway','学院正门',656,206,53,656,242,0,['CORRIDOR'],'步','穿过学院走廊回自室'],
+    // Map002 EV007–009 are an outing menu, not a path to Map097.
+    ['out','学院南门',656,711,48,656,687,Math.PI,['OUT'],'步','外出']
   ],
   // Map045 EV019 与 EV004–006 → 050 → 049 → 052 → 059 → 097。
   FARM:[
@@ -3916,7 +3579,7 @@ function localRoads(id){
   INN:[
     ['tavern','门廊东侧马车站',652,316,74,697,365,.742,['FARM','HALL'],'车','酒馆马车'],
     ['kook','林东路口',741,257,69,715,313,-.435,['EDGE'],'车','搭库克的车'],
-    ['south','南边小径',443,700,65,443,648,3.13,['HALL'],'步','沿月桂回廊回学院'],
+    ['south','南边小径',443,700,65,443,648,3.13,['HALL'],'步','返回学院南门'],
     ['fork','东边岔路',910,319,67,860,320,-1.57,['FARM'],'步','经磐林间道']
   ],
   // Map101 西门 EV006/013/014 → Map104 东西两端 → Map111 东桥。
@@ -3927,7 +3590,7 @@ function localRoads(id){
   // Map111 EV002/003、EV011–013。篝火边的木牌保留为全图入口。
   LAKE:[
     ['east','东岸长桥',1732,1344,77,1690,1344,-1.57,['EDGE'],'步','经朝圣者之道'],
-    ['north','北岸小径',976,39,83,976,86,0,['HALL'],'步','沿观星长阶回学院']
+    ['north','北岸小径',976,39,83,976,86,0,['HALL'],'步','返回学院南门']
   ]
  };
  return paths[id].map(([key,title,x,z,r,ax,az,angle,to,type,via])=>({key,title,x,z,r,ax,az,angle,to,type,via}));
@@ -3935,7 +3598,7 @@ function localRoads(id){
 // 不开放的中途地图只在过场中标明。到达后朝向场景内部，先让开车站和门槛。
 function roadLanding(id,from,key){
  const points={
-  HALL:[656,685,0,.027,'学院南门'],
+  HALL:[656,676,0,.027,'学院南门'],
   FARM:[560,727,0,.114,'南牧场'],
   INN:key==='pasture'?[895,320,1.54,.04,'东边岔路']:[705,432,1.097,.126,'酒馆马车站'],
   EDGE:key==='east'?[67,273,-Math.PI/2,-.014,'村西门']:[336,213,-2.47,-.018,'杂货铺前'],
@@ -4134,12 +3797,12 @@ function localPassage(venue,stops,markup,noise){
  const mapStops=find('routeList'),campus=find('academyPlaces'),rooms=find('insidePlaces'),lands=find('furtherPlaces'),lanes=find('alltrails');
  const legends={
    HALL:'训练场',FARM:'欧卡涅的庄园',INN:'林间酒馆',EDGE:'边境村落',LAKE:'木莲湖',
-   BATH:'浴场',SUPPER:'食堂',ROOM:'自室',CLINIC:'医务室',CORRIDOR:'学院走廊'
+   BATH:'浴场',SUPPER:'食堂',ROOM:'自室',CLINIC:'医务室',CORRIDOR:'学院走廊',FORGE:'锻造间',PARLOR:'会客室',CRAFT:'生产间',DRILL:'强化训练间',GARDEN:'学院农场'
  };
- const details={HALL:'广场 · 全员名册',FARM:'石阶与牧场',INN:'炉火与热茶',EDGE:'村巷与集市',LAKE:'莲灯 · 画烟花',SUPPER:'炉边点餐',BATH:'浴盐 · 纸舟',ROOM:'窗前来信 · 照片墙',CLINIC:'床边探望',CORRIDOR:'穿过中庭回家'};
+ const details={HALL:'广场 · 全员名册',FARM:'石阶与牧场',INN:'炉火与热茶',EDGE:'村巷与集市',LAKE:'莲灯 · 画烟花',SUPPER:'广场东侧 · 木桌',BATH:'广场西侧 · 更衣间',ROOM:'走廊尽头上楼',CLINIC:'广场西侧 · 病房',CORRIDOR:'广场正门',FORGE:'广场东侧 · 炉台',PARLOR:'东廊尽头',GARDEN:'西廊尽头 · 菜圃',DRILL:'东廊南侧楼梯',CRAFT:'西廊南侧楼梯'};
  const connections={
    MIST:'从泉水营地出发',TIDE:'沿海拾贝',BROOK:'磐林间道的岔路',PINES:'庄园 ↔ 酒馆',VOW:'村落 ↔ 木莲湖',
-   COURT:'训练场 ↔ 酒馆',ASTRA:'训练场 ↔ 木莲湖'
+   COURT:'独立漫步 · 灯市',ASTRA:'独立观景 · 望星'
  };
  function viewTile(key,title,caption,src,kind){
    const b=document.createElement('button');b.type='button';b.className='wayTile '+kind;
@@ -4153,7 +3816,7 @@ function localPassage(venue,stops,markup,noise){
     b.onclick=()=>{if(here){close();if(street.active)street.jump(0,true);else street.enter(0)}else travel(key)};
     (key==='HALL'?campus:lands).append(b)
  }
- for(const key of ['ROOM','CORRIDOR','CLINIC','BATH','SUPPER','MIST','TIDE','BROOK','COURT','PINES','VOW','ASTRA']){
+ for(const key of ['CORRIDOR','ROOM','CLINIC','BATH','SUPPER','FORGE','GARDEN','CRAFT','DRILL','PARLOR','MIST','TIDE','BROOK','COURT','PINES','VOW','ASTRA']){
    if(!WALKWAYS[key])continue;
    const g=WALKWAYS[key],b=viewTile(key,legends[key]||g.title,g.room?details[key]:connections[key],THUMBS[key],g.room?'annex':'trailTile');
    b.dataset.lane=key;b.onclick=()=>{
@@ -4171,14 +3834,14 @@ function localPassage(venue,stops,markup,noise){
     const delta=mapStops.scrollHeight-mapStops.clientHeight;
     flipMap.hidden=mapStops.clientHeight<5||delta<6;
     if(flipMap.hidden)return;
-    const back=mapStops.scrollTop>Math.min(delta*.75,find('beyond').offsetTop-54);
+    const back=mapStops.scrollTop>Math.min(delta*.75,find('country').offsetTop-54);
     flipMap.classList.toggle('turned',back);
-    flipMap.firstElementChild.textContent=back?'回到训练场':'林海与沿途';
-    flipMap.setAttribute('aria-label',back?'回到训练场分类':'查看林间海岸与沿途风景')
+    flipMap.firstElementChild.textContent=back?'回到训练场':'去校外';
+    flipMap.setAttribute('aria-label',back?'回到训练场分类':'查看校外地点和沿途风景')
  };
  flipMap.onclick=()=>{
    const back=flipMap.classList.contains('turned');
-   mapStops.scrollTo({top:back?0:find('beyond').offsetTop,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+   mapStops.scrollTo({top:back?0:find('country').offsetTop,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
  };
  mapStops.addEventListener('scroll',atlasBounds,{passive:true});
  if(window.ResizeObserver){const meter=new ResizeObserver(atlasBounds);meter.observe(mapStops)}
@@ -4219,7 +3882,7 @@ function localPassage(venue,stops,markup,noise){
    expanded=true;syncMap();document.body.classList.add('travelling');
    travel(k,false,entry)
  }
- const street=makeStroll(venue,{names:stops,leave,visit:(to,lane,plan)=>{expanded=true;travel(to,false,null,lane,plan)},skyLetter:v=>{expanded=true;travel('LAKE',false,null,'skyink',v)},bathe:()=>{expanded=true;travel('HALL',false,null,'BATH')},travel:k=>{expanded=true;travel(k)},readMail:s=>travel('LAKE',false,null,'mail',s),finale:()=>travel('LAKE',false,null,'finale'),openLane:(key,who)=>key==='BATH'&&who&&venue!=='HALL'?travel('HALL',false,null,key,who):root.querySelector('[data-lane="'+key+'"]')?.click(),name:station.name,find,onward,sync:syncMap,map:()=>show(),busy:()=>expanded||opening||leaving},streetPack());
+ const street=makeStroll(venue,{names:stops,leave,visit:(to,lane,plan)=>{expanded=true;travel(to,false,null,lane,plan)},skyLetter:v=>{expanded=true;travel('LAKE',false,null,'skyink',v)},bathe:()=>{expanded=true;travel('HALL',false,null,'BATH')},travel:k=>{expanded=true;travel(k)},readMail:s=>travel('LAKE',false,null,'mail',s),finale:()=>travel('LAKE',false,null,'finale'),openLane:(key,who)=>key==='BATH'&&who&&venue!=='HALL'?travel('HALL',false,null,key,who):root.querySelector('[data-lane="'+key+'"]')?.click(),name:station.name,find,onward,sync:syncMap,map:outside=>{if(show()&&outside)requestAnimationFrame(()=>{mapStops.scrollTop=find('country').offsetTop;atlasBounds()})},busy:()=>expanded||opening||leaving},streetPack());
   // Synchronize with the active shell. Opaque file:// documents use a local deck.
  const walkMusic=(()=>{
    let mixer=null,shared=false,ago='',last=0,started=false;
@@ -4240,9 +3903,11 @@ function localPassage(venue,stops,markup,noise){
      let Rain=env.Rain??(.211*wetness),River=env.River||0,Fire=env.Fire||0;
      const [song,air]=loc.levels,lev=song/66,amb=air/76,soft=extra&&band.only;
      if(!extra){music*=lev;Rain*=amb;River*=amb;Fire*=amb}
-     if(['ROOM','CLINIC','CORRIDOR'].includes(loc.lane)){
-       zone=loc.lane==='ROOM'?'SUPPER':loc.lane==='CLINIC'?'HALL':'GLOW';
-       music=.236*lev;Rain=.148*amb*wetness;River=0;Fire=0
+     if(['ROOM','CLINIC','CORRIDOR','PARLOR','CRAFT','FORGE','DRILL'].includes(loc.lane)){
+       zone=['ROOM','PARLOR'].includes(loc.lane)?'SUPPER':['CLINIC','DRILL','FORGE'].includes(loc.lane)?'HALL':'GLOW';
+       music=.236*lev;Rain=.148*amb*wetness;River=0;Fire=loc.lane==='FORGE'?.136*amb:0
+     }else if(loc.lane==='GARDEN'){
+       zone='FARM';music=.224*lev;Rain=.205*wetness*amb;River=0;Fire=0
      }else if(['MIST','TIDE','BROOK'].includes(loc.lane)){
        zone=loc.lane;music=(zone==='TIDE'?.224:zone==='BROOK'?.249:.207)*lev;
        Rain=(zone==='MIST'?.285:.198)*wetness*amb;
@@ -4431,9 +4096,9 @@ function footView(target,name,code,dome,extraAtlas){
  }
  function draw(cam,ambientTime,evening,nightfall,journey=null){
   const art=journey?.art,gate=art?.g,j=journey,walk=journey?.mesh;
-  const d0=gate?gate.forward(cam.x,cam.z):-900,bath=gate?.key==='BATH',inside=gate?.room&&(gate.dawn||d0>23);
+  const d0=gate?gate.forward(cam.x,cam.z):-900,bath=gate?.key==='BATH',inside=gate?.room&&!gate.openAir&&(!gate.threshold||d0>2);
   const roadGate=gate?[gate.x,gate.z,gate.dx,gate.dz]:[0,0,0,0];
-  const roadState=gate?[gate.width,1+['PINES','VOW','SUPPER','COURT','ASTRA','BATH','MIST','TIDE','BROOK','CORRIDOR','ROOM','CLINIC'].indexOf(gate.key),d0,gate.y]:[0,0,-300,0];
+  const roadState=gate?[gate.width,1+['PINES','VOW','SUPPER','COURT','ASTRA','BATH','MIST','TIDE','BROOK','CORRIDOR','ROOM','CLINIC','FORGE','PARLOR','DRILL','CRAFT','GARDEN'].indexOf(gate.key),d0,gate.y]:[0,0,-300,0];
   if(gate!==lastRoad){lastRoad=gate;send(trail,art?.land||[],g.STATIC_DRAW)}
   if(walk){
    send(people,walk.active);if(j.nearProps?.length)send(foreground,j.nearProps);send(steps,walk.marks);send(glints,walk.fx);
@@ -4447,11 +4112,8 @@ function footView(target,name,code,dome,extraAtlas){
   let lens=[f*h/w,f,(far+near)/(far-near),2*near*far/(far-near)];
   let level=[0,1.1,0,0,-10][number],eye=[cam.x,cam.y,cam.z,cam.y>level+1?level:-48];
   if(gate&&d0>-25)eye[3]=gate.y+(gate.key==='PINES'?-12:bath?-3:0);
-  const fade=gate?.dawn?1:gate?gate.smooth(0,212,d0):0;
+  const fade=gate?.dawn&&!gate.threshold?1:gate?gate.smooth(0,212,d0):0;
   let t=ambientTime,d=evening,n=nightfall,a=1-d-n,r=rain*(inside?0:1);
-  if(gate?.room&&!gate.dawn){
-    const f=gate.smooth(-3,62,d0);n+=((bath?.84:.73)-n)*f;d+=((bath?.16:.27)-d)*f;a=1-n-d
-  }
   if(gate&&(gate.key==='PINES'||gate.key==='COURT')){
     // Both sides see the same sky as they walk toward the tavern, even at noon.
     const station=gate.local(cam.x,cam.z)[1],f=gate.smooth(gate.L*.765,gate.L*.995,station);
@@ -4459,7 +4121,7 @@ function footView(target,name,code,dome,extraAtlas){
     a=day*(1-f);d=even*(1-f);n=1-a-d
   }
   const shift=gate?gate.heading*fade:0;
-  const baseAngle=[.42,-.49,-.49,.55,-.65][number],trailAngle=gate?({PINES:-.86,VOW:-.91,SUPPER:.42,COURT:.49,ASTRA:-.44,BATH:0,MIST:.14,TIDE:-.14,BROOK:-.38,CORRIDOR:.25,ROOM:0,CLINIC:-.3})[gate.key]:baseAngle;
+  const baseAngle=[.42,-.49,-.49,.55,-.65][number],trailAngle=gate?({PINES:-.86,VOW:-.91,SUPPER:.42,COURT:.49,ASTRA:-.44,BATH:0,MIST:.14,TIDE:-.14,BROOK:-.38,CORRIDOR:.25,ROOM:0,CLINIC:-.3,GARDEN:.49})[gate.key]??baseAngle:baseAngle;
   const delta=trailAngle+(gate?.heading||0)-baseAngle;
   const angle=baseAngle+Math.atan2(Math.sin(delta),Math.cos(delta))*fade,alt=.29*n+.185*d+(j?.dawn?.219:.688)*a;
   sun.set([-Math.sin(angle)*Math.cos(alt),Math.sin(alt),-Math.cos(angle)*Math.cos(alt),shift-angle]);
@@ -4479,7 +4141,7 @@ function footView(target,name,code,dome,extraAtlas){
     g.disable(g.DEPTH_TEST);set(skyProg,i);fullScreen();
     g.enable(g.DEPTH_TEST);g.depthFunc(g.LEQUAL);set(main,i);
     g.uniform4fv(main.fire,spot);g.uniform3fv(main.glow,lit);
-    const baseVisible=!gate||!gate.dawn&&d0<(inside?(bath?196:104):345);
+    const baseVisible=!gate||!gate.vistaOnly&&(gate.threshold?(d0<49||Math.cos(cam.yaw)<.48):!gate.dawn&&d0<345);
     if(baseVisible){drawObj(shelter?room:land);drawObj(act)}
     const second=on=>{
       bind(0,on?hiking:maps[0]);g.uniform1i(main.album,on?1:0);
@@ -4502,7 +4164,7 @@ function footView(target,name,code,dome,extraAtlas){
     g.disable(g.BLEND);g.depthMask(true);
     g.bindFramebuffer(g.FRAMEBUFFER,null);bind(o.i,o.t);g.generateMipmap(g.TEXTURE_2D);
   }
-  if(bath&&d0>-23||!shelter&&!inside&&(r>.001||((lake||number===1)&&d0<342)||gate?.key==='PINES'||gate?.dawn))render(R,1);
+  if(bath&&d0>6||!shelter&&!inside&&(r>.001||((lake||number===1)&&d0<342)||gate?.key==='PINES'||gate?.dawn))render(R,1);
   render(F,0);g.viewport(0,0,w,h);g.disable(g.DEPTH_TEST);set(post,0);fullScreen()
  }
  return{draw,resize,photoStrip(pic){
@@ -4521,28 +4183,8 @@ function softFoot(canvas,id,sky,wayBook){
  dummy.getContext('2d').drawImage(wayBook,0,0);
  const more=[dummy.width,dummy.height,dummy.getContext('2d').getImageData(0,0,dummy.width,dummy.height).data];
  dummy.width=dummy.height=1;let extension=false,gate=null;
- let area=0,depthIn=0,portalX=0,portalZ=0,gateDX=0,gateDZ=0,clearance=0,facet=false,lunar=false,springColor=0;
- const saltPalette=[[23,178,192],[253,107,97],[91,198,137],[255,189,67],[164,114,244],[248,219,111]];
- // Software devices use the same round window, salt colours and portal opening.
- // Cache the little painted sky once. Reflection and parallax use world coordinates.
- let moonWindow=null;
- function makeLunette(){
-   const buf=new Uint8ClampedArray(256*256*4);
-   for(let j=0;j<256;j++)for(let i=0;i<256;i++){
-     const x=(i-128)/128,y=(j-128)/128,d=hypot(x,y-.123),u=y+.132*sin(2.9*x+.65)+.076*sin(6.61*x-.131);
-     const mist=exp(-abs(u+.21)*5.7),l=exp(-d*2.7),a=exp(-abs(d-.54)*170)+exp(-abs(d-.503)*170);
-     const seed=abs(sin(i*843.118+j*15.12));
-     const h=max(0,min(1,.595-y*.697)),s=seed>.999956?156:0;
-     let R=14+135*h+7*mist+79*l+56*a+s,G=35+104*h+89*mist+134*l+69*a+s,B=87+90*h+67*mist+155*l+55*a+s;
-     if(d<.33){R=252-12*seed;G=231-8*seed;B=183+26*seed}
-     for(let n=0;n<3;n++){
-       let rim=-.474-.139*n+.275*abs(x)+.136*sin(x*4+71*n)+.062*sin(x*10+34*n)+.034*sin(x*51+14*n)+.022*seed;
-       if(y<rim){R=64-22*n;G=122-34*n;B=147-35*n}
-     }
-     let o=4*(i+256*j);buf[o]=R;buf[o+1]=G;buf[o+2]=B
-   }
-   return buf
- }
+ let area=0,depthIn=0,portalX=0,portalZ=0,gateDX=0,gateDZ=0,clearance=0,facet=false,atBath=false,springColor=0;
+ const saltPalette=[[80,126,152],[172,123,127],[107,166,144],[186,160,109],[145,127,175],[201,184,139]];
  const tmp=document.createElement('canvas');tmp.width=1088;tmp.height=2176;
  let g=tmp.getContext('2d',{willReadFrequently:true});g.drawImage(sky,0,0);
  const horizon=g.getImageData(0,0,1088,2176).data;
@@ -4654,12 +4296,11 @@ function softFoot(canvas,id,sky,wayBook){
   const X=near[a],Y=near[a+1],u=near[b]-X,v=near[b+1]-Y,r=near[c]-X,s=near[c+1]-Y;
   const l=max(0,ceil(X+min(0,u,r))),h=min(W-1,floor(X+max(0,u,r))),top=max(0,ceil(Y+min(0,v,s))),end=min(H-1,floor(Y+max(0,v,s)));
   if(l>h||top>end)return;
-  const area=u*s-r*v;if(abs(area)<.009)return;
-  const du=s/area,dv=-v/area,dy=-r/area,dz=u/area;
+  const det=u*s-r*v;if(abs(det)<.009)return;
+  const du=s/det,dv=-v/det,dy=-r/det,dz=u/det;
   const f=near[a+2],df=near[b+2]-f,dg=near[c+2]-f;
   let tx=near[a+3],ty=near[a+4],dx=near[b+3]-tx,jx=near[c+3]-tx,dy1=near[b+4]-ty,jy=near[c+4]-ty;
-  const opening=extension&&lunar&&vb===19,jet=extension&&lunar&&vb===17;
-  const portal=facet,room=area===3||area===6;
+  const portal=facet,room=!!gate?.threshold;
   const light=vb===4,print=vb===5||vb===10||vb===12,water=vb===7;
   const horizontal=vb===3||vb===14;
   const high=vb===11||vb===6||vb===13||vb===15;
@@ -4672,27 +4313,25 @@ function softFoot(canvas,id,sky,wayBook){
       if(z<=depth[o])continue;
       const d=1/z,ix=((tx+dx*n+jx*m)*d)|0,iy=((ty+dy1*n+jy*m)*d)|0;
       let i=4*(ix+iy*taw),k=o*4,A=book[i+3];
-      if(portal||opening){
+      if(portal){
         const hd=(x+.5-W*.5)/focus,up=(H*.5-y-.5)/focus,v=d*(yc-up*ys);
         const wx=cx+d*xc*hd-xs*v,wz=cz-d*xs*hd-xc*v,wy=cy+d*(ys+yc*up),py=back?2*base-wy:wy;
-        if(portal){
+        {
           const dx=wx-portalX,dz=wz-portalZ,dp=dx*gateDX+dz*gateDZ;
           if(!extension){
-            const inside=room||area===5&&id==='HALL';
-            const gap=abs(dz*gateDX-dx*gateDZ),w=inside?(room?19.9:31):clearance+7+max(dp,0)*.74;
-            if((area===6&&dp>59.94)||(dp>=-.03&&(gap<w&&(!inside||py<73||dp>64)||dp>22&&depthIn>23&&(!inside||dp>63))))continue;
+            const inside=room;
+            const gap=abs(dz*gateDX-dx*gateDZ),w=inside?(area===10?31:area>=12?15:20):clearance+7+max(dp,0)*.74;
+            if(room&&dp>=-.03){
+               const t=min(1,max(0,-depthIn/max(.01,cz-wz)));
+               if(depthIn>-.01||abs(cx+t*(wx-cx)-portalX)<w&&cy+t*(py-cy)<72.2)continue
+            }else if(!room&&dp>=-.03&&(gap<w||dp>22&&depthIn>23))continue;
           }else{
             if(dp<-.3&&depthIn<57)continue;
             if(room&&depthIn<-.1){
               let t=-depthIn/max(.01,cz-wz);
-              if(abs(cx+t*(wx-cx)-portalX)>20.2||cy+t*(py-cy)>72.3)continue
+              if(abs(cx+t*(wx-cx)-portalX)>(area===10?31.2:area>=12?15.2:20.2)||cy+t*(py-cy)>72.3)continue
             }
           }
-        }
-        if(opening){
-          let a=min(255,max(0,floor(128+(wx-432)*1.58))),b=min(255,max(0,floor(128+(py-103)*1.58)));
-          let start=4*(a+256*b);
-          color[k]=moonWindow[start];color[k+1]=moonWindow[start+1];color[k+2]=moonWindow[start+2];depth[o]=z;continue
         }
       }
       if(light){
@@ -4715,17 +4354,13 @@ function softFoot(canvas,id,sky,wayBook){
       let R=book[i]*scaleR*(red*(1-br)+br+power*.74)+power*34;
       let G=book[i+1]*scaleG*(green*(1-br)+br+power*.39)+power*17;
       let B=book[i+2]*scaleB*(blue*(1-br)+br+power*.143)+power*4;
-      if(jet){
-        let glimmer=19*sin(y*.22-x*.35-fx*4.5);
-        R=134+glimmer;G=215+glimmer;B=242+glimmer
-      }
       if(!back&&(water||rain>.1&&horizontal&&!room)){
         let p=floor(3.2*sin(y*.45+fx*1.6+sin(x*.08+fx))+.74*sin(x*.15+y*.76+fx*.5));
         let u=4*(max(0,min(H-1,y+p))*W+x),wet=water?.72:rain*.22;
         R=R*(1-wet)+mirror[u]*wet;G=G*(1-wet)+mirror[u+1]*wet;B=B*(1-wet)+mirror[u+2]*wet
       }
-      if(water&&lunar){
-         let shade=.365+.072*sin(x*.102+y*.243+fx*1.06)+.055*sin(x*.21-y*.26-fx*1.23);
+      if(water&&atBath){
+         let shade=.291+.031*sin(x*.102+y*.243+fx*1.06)+.015*sin(x*.21-y*.26-fx*.82);
          R=R*.68+springColor[0]*shade;G=G*.63+springColor[1]*shade;B=B*.73+springColor[2]*shade
       }
       let mist=min(.76,max(0,d-120)*(.00052+rain*.00029));
@@ -4746,13 +4381,18 @@ function softFoot(canvas,id,sky,wayBook){
      if(gate&&!(extension&&(vb===2||vb===4||vb===5||vb===10||vb===15))){
        const plane=(ox-portalX)*gateDX+(oz-portalZ)*gateDZ;
        if(actor){
-          if(!extension&&plane>=0&&(abs((oz-portalZ)*gateDX-(ox-portalX)*gateDZ)<gate.width+7+plane*.74||plane>22&&depthIn>23&&!gate.room||plane>59&&gate.room))continue;
+          if(!extension&&plane>=0){
+            if(gate.threshold){
+              const t=min(1,max(0,-depthIn/max(.01,cz-oz)));
+              if(depthIn>-.01||abs(cx+t*(ox-cx)-portalX)<(area===10?31:area>=12?15:20))continue
+            }else if(abs((oz-portalZ)*gateDX-(ox-portalX)*gateDZ)<gate.width+7+plane*.74||plane>22&&depthIn>23)continue
+          }
           if(extension&&plane<0&&depthIn<57)continue
        }else{
          const p1=(mesh[i+12]-portalX)*gateDX+(mesh[i+14]-portalZ)*gateDZ,p2=(mesh[i+24]-portalX)*gateDX+(mesh[i+26]-portalZ)*gateDZ;
          if(extension){
            if(max(plane,p1,p2)<-.3&&depthIn<57)continue;
-           facet=!gate.dawn&&(depthIn<-.1&&gate.room||min(plane,p1,p2)<-.3&&depthIn<57)
+           facet=(!gate.dawn||gate.threshold)&&(depthIn<-.1&&gate.room||min(plane,p1,p2)<-.3&&depthIn<57)
          }else facet=max(plane,p1,p2)>=-.03
        }
      }
@@ -4809,22 +4449,21 @@ function softFoot(canvas,id,sky,wayBook){
     n=a+(1-a)*(wood?+(j.time===2):n)
   }
   at=cam;tw=e;nt=n;fx=t;cx=cam.x;cy=cam.y;cz=cam.z;xs=sin(cam.yaw);xc=cos(cam.yaw);ys=sin(cam.pitch);yc=cos(cam.pitch);
-  area=gate?1+['PINES','VOW','SUPPER','COURT','ASTRA','BATH','MIST','TIDE','BROOK','CORRIDOR','ROOM','CLINIC'].indexOf(gate.key):0;
-  depthIn=gate?gate.forward(cx,cz):0;lunar=area===6;
+  area=gate?1+['PINES','VOW','SUPPER','COURT','ASTRA','BATH','MIST','TIDE','BROOK','CORRIDOR','ROOM','CLINIC','FORGE','PARLOR','DRILL','CRAFT','GARDEN'].indexOf(gate.key):0;
+  depthIn=gate?gate.forward(cx,cz):0;atBath=area===6;
   if(gate){portalX=gate.x;portalZ=gate.z;gateDX=gate.dx;gateDZ=gate.dz;clearance=gate.width}
-  if(lunar){if(!moonWindow)moonWindow=makeLunette();springColor=saltPalette[j.spring[0]]||saltPalette[0]}
-  focus=H/(2*Math.tan(cam.fov*.5));base=lunar?-3:area===1?gate.y-12:lake?-10:0;
+  if(atBath){springColor=saltPalette[j.spring[0]]||saltPalette[0]}
+  focus=H/(2*Math.tan(cam.fov*.5));base=atBath?-3:area===1?gate.y-12:lake?-10:0;
   const cabinLight=wood&&!valley;
   silver=cabinLight?.37:.1+.23*e+.69*n;
   red=cabinLight?.84:1.033-n*.667;green=cabinLight?.86:1-.5*n-.206*e;blue=cabinLight?.89:.953-.219*n-.309*e;
   if(rain>.2){red*=.83;green*=.94}
-  if(area===3&&depthIn>20){red=1.04;green=.876;blue=.718}
   if(wood&&loft.on){red=1.04;green=.918;blue=.827}
   function pass(reflect){
    color=reflect?mirror:img.data;back=reflect;
    new Uint32Array(color.buffer).fill(0xff402819);depth.fill(0);
    dome(back);
-   if(!gate||!gate.dawn&&gate.forward(cam.x,cam.z)<(gate.room?162:196)){
+   if(!gate||!gate.vistaOnly&&(gate.threshold?(depthIn<49||Math.cos(cam.yaw)<.48):!gate.dawn&&depthIn<196)){
     group(wood&&loft.on?loft.mesh():opaque);group(dynamic);
     if(!wood&&!back){group(ambient);group(marks)}
     group(halo)
@@ -4832,8 +4471,7 @@ function softFoot(canvas,id,sky,wayBook){
    if(j?.mesh){
      [taw,tah,book]=more;extension=true;
      let keepR=red,keepG=green,keepB=blue;
-     if(lunar){red=.712;green=.875;blue=1.098}
-     if(area===3){red=1.04;green=.876;blue=.718}
+     if(gate?.campus&&!gate?.openAir){red=1.-.20*n;green=.99-.25*n-.09*e;blue=.98-.27*n-.12*e;if(atBath){red-=.09;green-=.035;blue+=.05}}
      if(j.art)group(j.art.land);group(j.mesh.active);
      if(j.nearProps?.length){
        const entrance=gate;gate=null;group(j.nearProps);gate=entrance
@@ -4842,9 +4480,9 @@ function softFoot(canvas,id,sky,wayBook){
      [taw,tah,book]=oldBook;extension=false;red=keepR;green=keepG;blue=keepB;
    }
   }
-  if(gate?.key==='PINES'||gate?.key==='BATH'||!(gate?.room&&gate.forward(cx,cz)>36)&&(lake||rain>.1||id==='FARM'))pass(true);pass(false);
+  if(gate?.key==='PINES'||gate?.key==='BATH'||!(gate?.room&&!gate.openAir&&gate.forward(cx,cz)>36)&&(lake||rain>.1||id==='FARM'))pass(true);pass(false);
   ctx.putImageData(img,0,0);
-  if(rain>.03&&!(wood&&loft.on)&&!(gate?.room&&gate.forward(cx,cz)>23)){
+  if(rain>.03&&!(wood&&loft.on)&&!(gate?.room&&!gate.openAir&&gate.forward(cx,cz)>23)){
     ctx.strokeStyle='rgba(198,220,255,'+rain*.4+')';ctx.beginPath();
     for(let i=0;i<251;i++){
       let x=(i*215.3717)%W,y=(i*i*11.8+fx*(343+i*.37))%H;
@@ -5187,7 +4825,7 @@ function makeStroll(id,ui,pack){
  btnClick('meet',openFromFeet);btnClick('unfocus',()=>{clearFocus();notice()});
 
   const roads=localRoads(id),navigatorList=sel('waypoints'),way=sel('way'),signpost=sel('nearby');
- const roadName=code=>ui.names[code]?.name||WALKWAYS[code]?.title||'';
+ const roadName=code=>code==='OUT'?'查看校外地图':ui.names[code]?.name||WALKWAYS[code]?.title||'';
  let heading=null,nearRoad=null,hiddenRoad=null,lastLeft=-1,arrivedFrom=false,reentry=null;
  const bySign=roads.find(o=>['academy','estate','tavern','village'].includes(o.key));
  const roadArrow='<svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
@@ -5208,7 +4846,7 @@ function makeStroll(id,ui,pack){
    }
    for(let o of roads){
      let b=document.createElement('button');b.type='button';b.dataset.road=o.key;
-     const g=gates.find(p=>p.road===o.key),label=g?g.title+(o.key==='stars'?' · 走廊':o.key==='cloister'?' · 森林':''):o.to.map(roadName).join('、');
+     const g=gates.find(p=>p.road===o.key),label=g?g.title+(o.key==='hallway'?' · 自室':''):o.to.map(roadName).join('、');
      b.innerHTML=(o.type==='车'?roadCoach:roadWalk)+'<span><strong>'+label+'</strong><small>'+o.title+' · '+(g?.next?'通往'+roadName(g.next[0]):o.via)+'</small></span>'+roadArrow;
      b.setAttribute('aria-label','带路到'+o.title+'，可去'+label);
      b.onclick=()=>lead(o);navigatorList.append(b)
@@ -5236,7 +4874,7 @@ function makeStroll(id,ui,pack){
    const o=heading;if(!o)return;
    stopGuide();wander=false;
    if(o.pathAction){
-     let f=o.pathAction;
+     let f=o.pathAction;if(f==='stairs'){o.finish?.();return}
      if(f==='start'){beginPass(o.trail);return}
      if(f==='sight'&&district){aim.yaw=cam.yaw+radians(o.angle,cam.yaw);aim.pitch=o.pitch??0;notice();silence();return}
      if(f==='end'){notice();silence();return}
@@ -5244,7 +4882,7 @@ function makeStroll(id,ui,pack){
    }
    const g=gates.find(p=>p.road===o.key);
    if(g){beginPass(g);return}
-   if(o.key==='clinic'){dawnVisit('CLINIC');return}
+
    aim.yaw=cam.yaw+radians(o.angle,cam.yaw);aim.pitch=o.type==='步'?-.035:-.175;
    notice();silence();nearRoad=null;showRoad(o)
  }
@@ -5256,7 +4894,7 @@ function makeStroll(id,ui,pack){
    const opts=sel('options');opts.replaceChildren();
    for(let [i,k]of o.to.entries()){
      const b=document.createElement('button');b.type='button';b.dataset.go=k;
-     b.innerHTML='<span>'+(g&&!i?g.title:k==='CORRIDOR'?'走廊 · 自室':k==='MIST'?'雾雨之森':'去'+roadName(k))+'</span>'+(i===0&&!coarse?'<kbd>E</kbd>':roadArrow);
+     b.innerHTML='<span>'+(g&&!i?g.title:k==='OUT'?roadName(k):k==='MIST'?'雾雨之森':'去'+roadName(k))+'</span>'+(i===0&&!coarse?'<kbd>E</kbd>':roadArrow);
      b.onclick=()=>depart(o,k);opts.append(b)
    }
    how.classList.add('hide');sel('cue').hidden=true;notice()
@@ -5265,7 +4903,8 @@ function makeStroll(id,ui,pack){
    if(!active||paused()||!o||!o.to.includes(k)||signpost.hidden||clean())return;
    clearKeys();halt();silence();
    const g=gates.find(g=>g.road===o.key);
-   if(WALKWAYS[k]?.dawn){dawnVisit(k);return}
+   if(k==='OUT'){dismissRoad();ui.map(true);return}
+   if(WALKWAYS[k]?.dawn&&!g){dawnVisit(k);return}
    if(g){beginPass(g);return}
    ui.leave(k,o)
  }
@@ -5294,6 +4933,13 @@ function makeStroll(id,ui,pack){
       if(g&&g.forward(cam.x,cam.z)<-6&&cos(cam.yaw-g.angle)<-.25)continue;
       const score=d/o.r-(o===nearRoad?.14:0);
       if(score<best){best=score;next=o}
+   }
+   if(next&&walkLevel>.08&&cos(cam.yaw)<-.46){
+     if(hall&&next.key==='out'&&cam.z>697){showRoad(next);depart(next,'OUT');return}
+     if(inn&&next.key==='south'&&cam.z>686){showRoad(next);depart(next,'HALL');return}
+   }
+   if(next&&lake&&next.key==='north'&&cam.z<64&&walkLevel>.08&&cos(cam.yaw)>.45){
+     showRoad(next);depart(next,'HALL');return
    }
    if(next)showRoad(next);
    else{nearRoad=null;signpost.hidden=true}
@@ -5368,11 +5014,12 @@ function makeStroll(id,ui,pack){
  }
  function selectGate(){
    if(!active||!grid||boat()||upstairs()||welcome||scenic)return null;
+   if(grid.room&&grid.room.forward(cam.x,cam.z)>=0&&cam.z>-1200)return grid.room;
    let found=null,best=Infinity;
    for(const g of gates){
      const [a,s]=g.local(cam.x,cam.z),d=g.forward(cam.x,cam.z);
-     if(g.dawn&&d<0)continue;
-     if(d>=0&&abs(a)<g.lane(a,s)+8&&d<g.L+1)return g;
+     if((g.dawn&&!g.threshold||g.vistaOnly)&&d<0)continue;
+     if(d>=0&&abs(a)<g.lane(a,s)+8&&d<g.L+1&&(!g.campus||g.pass(a,s)))return g;
      if(d< -416||d>0||abs(a)>g.width+max(36,-d*.72))continue;
      const q=-d+abs(a)*1.6-(g===region?26:0);
      if(q<best){best=q;found=g}
@@ -5382,19 +5029,24 @@ function makeStroll(id,ui,pack){
  function place(){
    if(!district)return '';
    const g=district,[u,s]=g.local(cam.x,cam.z);
-   if(g.key==='ROOM'&&s>102&&u>32)return '书桌与照片墙';
-   if(g.key==='ROOM'&&s>102&&u< -20)return '床边';
+   if(g.campus)return schoolLabel(g,u,s);
    if(g.dawn)return s<36?g.exit:abs(s-g.at)<96?g.sight:g.subtitle;
-   if(g.key==='BATH')return s<66?'浴场门厅':s>369?'望月台':Math.abs(u)>110?'回水长廊':'月泉池畔';
+   if(g.vistaOnly)return g.sight;
    if(abs(s-g.at)<147)return g.sight;
-   if(g.key==='SUPPER')return s<100?'食堂门厅':'炉边长桌';
    if(s<162)return g.ends[0][8];
    if(s>g.L-162)return g.ends[1][8];
    if(g.key==='PINES'&&s>633&&s<936)return '溪上吊桥';
    return g.subtitle
  }
  function placeAt(g,t,lateral=0,yaw=null,pitch=.012,field=null){
-   t=clamp(t,g.dawn?8:0,g.L-(g.next?0:g.dawn?8:24));lateral=clamp(lateral,-g.lane(0,t)+1,g.lane(0,t)-1);
+   grid.lock(g);
+   t=clamp(t,g.dawn?8:0,g.L-(g.next?0:g.dawn?8:24));
+   if(!g.campus)lateral=clamp(lateral,-g.lane(0,t)+1,g.lane(0,t)-1);
+   if(g.campus&&!g.pass(lateral,t)){
+      const adjusted=grid.nearest(...g.flat(lateral,t),36);
+      if(adjusted)[lateral,t]=g.local(...adjusted);
+      if(!g.pass(lateral,t))[t,lateral]=g.view
+   }
    if(!g.pass(lateral,t)){lateral=0;if(!g.pass(0,t))t=g.spawn}
    const [x,z]=g.flat(lateral,t);
    lift=targetHeight=37;let y=grid.stepLevel(x,z)+lift;
@@ -5408,6 +5060,12 @@ function makeStroll(id,ui,pack){
  function launchWay(key,loc){
    if(!active)return false;
    let g=gates.find(g=>g.key===key);if(!g)return false;
+   if(g.vistaOnly&&!district?.vistaOnly){
+      if(district){
+        const [u,s]=district.local(cam.x,cam.z);
+        beforeVista={key:district.key,name:district.title,loc:[s,u,cam.yaw,cam.pitch,cam.fov]}
+      }else beforeVista=boat()||upstairs()?null:{name:roadName(id),cam:{...cam},lift:targetHeight}
+   }else if(!g.vistaOnly)beforeVista=null;
    if(welcome)welcome.end();if(scenic)cancelTour();clearKeys();halt();clearFocus();dismissRoad();silence();showWays(false);
    if(story)tales.hidePop();
    partyClose();menu.hidden=learn.hidden=true;notice();
@@ -5416,14 +5074,12 @@ function makeStroll(id,ui,pack){
    placeAt(g,...(loc||viewFor(g)));render(0);canvas.focus({preventScroll:true});return true
  }
  function viewFor(g){
-   if(g.dawn)return [...g.view,small()?1.24:1.092];
+   if(g.dawn||g.campus)return [...g.view,small()?1.24:1.092];
    let q={
     PINES:[389,14,.55,-.047],
     VOW:[431,1,.032,.173],
-    BATH:[82,0,0,.026],
-    SUPPER:[111,0,0,.016],
     COURT:[366,0,.115,.196],
-    ASTRA:[438,0,.112,.158]
+    ASTRA:[489,0,.027,.064]
    }[g.key];
    return [q[0],q[1],g.heading+q[2],q[3],small()?1.264:1.112]
  }
@@ -5440,7 +5096,8 @@ function makeStroll(id,ui,pack){
  function loadArea(force=false){
    region=selectGate();
    const d=region?.forward(cam.x,cam.z)??-500;
-   let area=region?.dawn||d>(region===district?1:6)?region:null;
+   let area=region?.threshold?(d>0?region:null):region?.dawn||region?.vistaOnly||d>(region===district?1:6)?region:null;
+   grid?.lock(area);
    if(!force&&district===area&&previousArea===(area?.key||''))return;
    if(previousArea!==(area?.key||''))releaseWarm();
    const old=district;district=area;previousArea=area?.key||'';
@@ -5469,12 +5126,13 @@ function makeStroll(id,ui,pack){
    return h+bottom
  }
  function locals(m,g,x,s,actor,angle,t){
+   if(g.key==='SUPPER'&&(meetCurrent?.key==='supper'||mini?.g===g))return;
    if(g.key==='COURT'&&marketMoment&&(s>397&&s<607||marketMoment.seats.includes(actor)))return;
    let r=travelers.get(actor);if(invitation||poseForPhoto||lightShow?.key==='VOW'||!r||together(actor))return;
    let p=g.point(x,s,g.level(s)+.6),dx=p[0]-cam.x,dz=p[2]-cam.z,d=hypot(dx,dz);
    if(d>550||d<17)return;
    const yaw=atan2(-dx,-dz)-g.heading;
-   let facing=d<102?0:round(yaw*4/PI)+angle;
+   let facing=d<102?0:g.key==='DRILL'?round(sin(yaw)*.78):round(yaw*4/PI)+angle;
    let h=pixel(m,p,r,facing,1,.29*sin(t*2.9+actor),1.06);
    if(d<210)wayNpcs.push({x:p[0],y:p[1],z:p[2],r,h})
  }
@@ -5501,8 +5159,8 @@ function makeStroll(id,ui,pack){
    let lights=[];
    if(art)lights=art.lights.filter(p=>abs(p[0]-cam.x)<300&&abs(p[2]-cam.z)<300).sort((a,b)=>((a[0]-cam.x)**2+(a[2]-cam.z)**2)/a[3]-((b[0]-cam.x)**2+(b[2]-cam.z)**2)/b[3]);
    if(!art&&!mesh.active.length&&!mesh.fx.length)return null;
-   const festival=district&&['VOW','ASTRA'].includes(district.key);
-   return {art,mesh,lights,nearProps,dawn:morningLight(),lightning:dawnFlash,spring:region?.key==='BATH'?spaLight():null,time:worldHour(),curtain:festival&&!lightShow||lakeConcert>=0,showtime:festival?lightShow?.age??tick:lakeConcert>=0?lakeConcert:null}
+   const festival=district?.key==='VOW';
+   return {art,mesh,lights,nearProps,dawn:morningLight(),lightning:dawnFlash,spring:region?.key==='BATH'?spaLight():null,time:worldHour(),curtain:lakeConcert>=0,showtime:festival?lightShow?.age??100:lakeConcert>=0?lakeConcert:null}
  }
  function buildItinerary(){
    if(!grid||!active)return;
@@ -5510,14 +5168,16 @@ function makeStroll(id,ui,pack){
    const g=district;
    if(menu.dataset.road===g.key)return;
    menu.dataset.road=g.key;menu.replaceChildren();
+   if(g.campus)return schoolMenu(g);
+   if(g.vistaOnly)return skyViewMenu(g);
    if(g.dawn)return dawnMenu(g);
    const stops=[[g.ends[0][8],64,g.ends[0][0]], [g.sight,g.spawn,null]];
    if(g.key==='PINES')stops.push(['溪上吊桥',756,null]);
-   stops.push(g.next?[g.ends[1][8],g.L-76,g.ends[1][0]]:g.key==='BATH'?['望月台',387,null]:['炉火旁',273,null]);
+   if(g.next)stops.push([g.ends[1][8],g.L-76,g.ends[1][0]]);
    for(let [i,[text,z,k]]of stops.entries()){
     let b=document.createElement('button');
     b.type='button';b.innerHTML='<span>'+text+'</span><small>'+(k?'通往'+roadName(k):i===1?g.activity:'停下歇一会儿')+'</small>';
-    b.onclick=()=>{menu.hidden=true;launchWay(g.key,i===1?null:[z,0,g.heading+(i===0||g.key==='BATH'&&i===2?PI:0),.022])};
+    b.onclick=()=>{menu.hidden=true;launchWay(g.key,i===1?null:[z,0,g.heading+(i===0?PI:0),.022])};
     menu.append(b)
    }
  }
@@ -5706,7 +5366,7 @@ function makeStroll(id,ui,pack){
       '88_97':{BATH:['那包山野甘菊是咱们俩的，对不对？','对！你拿一头，俺拿一头，一起撒。'],PINES:['你看，那点光像不像蜜莓？','哈唔！不能吃？那就去找香喷肉！'],SUPPER:['今天我请客！钱包嘛……','俺带了两只碗！'],VOW:['你得把我举高一点儿，我才够得着风铃！','上来。俺站得稳！']},
       '50_98':{BATH:['别再添火了，水正好。','那就说定了。你也别往里丢冰块。'],SUPPER:['不许把糖烤化了。','也不许把我的冻成一坨。'],VOW:['云里有火。','仔细看。那是它背上的星光。']},
       '113_119':{ASTRA:['我看到流星了，算我赢。','明明是我先指给你看的。']},
-      '63_112':{BATH:['对着月窗画个圆，很容易的。','我画的会动！在水里呢！'],VOW:['小泽，往后站半步。','是它回来了！你们快看！']},
+      '63_112':{BATH:['对着池边的窗画个圆，很容易的。','我画的会动！在水里呢！'],VOW:['小泽，往后站半步。','是它回来了！你们快看！']},
       '201_202':{BATH:['我能带两颗种子回去吗？','向阳的那块地给你留着。'],PINES:['这里的水车，转起来可真省力。','回庄园画给我看，我们也搭一架。']}
     }[duo]?.[g];
     let list=team;
@@ -5737,9 +5397,9 @@ function makeStroll(id,ui,pack){
    if(count===1&&(poseForPhoto||mini))offset=0;
    if(count===1&&!poseForPhoto&&!mini)offset=Math.min(57,horizontal*.64);
    if(invitation)offset=count===1?0:mobile?18:24;
-   if(g?.key==='BATH'&&abs(cam.yaw-g.heading)<.11&&g.forward(cam.x,cam.z)<116&&g.forward(cam.x,cam.z)>65){
-     const d=169-g.forward(cam.x,cam.z),w=min(51,d*tan(cam.fov*.5)*narrow*(small()?.521:.611));
-     if(d>44)return g.flat((i?1:-1)*w,169)
+   if(g?.key==='BATH'&&abs(cam.x-g.x-bathAxis)<45&&abs(cam.yaw-g.heading)<.11&&g.forward(cam.x,cam.z)<116&&g.forward(cam.x,cam.z)>65){
+     const d=159-g.forward(cam.x,cam.z),w=min(i?47:22,d*tan(cam.fov*.5)*narrow*(small()?.481:.53));
+     if(d>44)return g.flat(bathAxis+(i?1:-1)*w,159)
    }
    if(g&&g.key==='SUPPER')offset=min(offset,26);
    let row=dist*(i?1.025:1);
@@ -6361,9 +6021,9 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  function easeThrough(dx,dz){
     if(!grid||(!dx&&!dz)||boat()||upstairs())return [dx,dz];
     const length=hypot(dx,dz);
-    if(district?.dawn&&district.room&&typeof homeDoorStep==='function')return homeDoorStep(dx,dz,district,...district.local(cam.x,cam.z))||[dx,dz];
+    if(district?.campus&&typeof homeDoorStep==='function')return homeDoorStep(dx,dz,district,...district.local(cam.x,cam.z))||[dx,dz];
     for(const g of gates){
-     if(g.dawn&&(district!==g||g.room))continue;
+     if(g.vistaOnly||g.dawn&&!g.threshold&&(district!==g||g.room))continue;
      const d=g.forward(cam.x,cam.z),[u,s]=g.local(cam.x,cam.z);
      if(d<(g.room?-228:-(g.leadOut||143))||d>g.L||d>=0&&(abs(u)>g.lane(u,s)+3||district&&district!==g))continue;
      const ahead=dx*g.dx+dz*g.dz,lateral=-dx*g.dz+dz*g.dx,straight=abs(ahead)/length;
@@ -6371,16 +6031,16 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
      // the entrance. Sideways motion stays independent of the guide.
      const aimed=g.room&&d*ahead<0&&straight>.75&&abs(u)<114&&abs(u-d*lateral*g.sign/ahead)<g.width+15;
      const leavingNorth=g.road==='north'&&d<0&&ahead<0&&straight>.73&&abs(u-d*lateral*g.sign/ahead)<g.width+12;
-     if(straight<.51||d<0&&!aimed&&!leavingNorth&&(d< -(ahead<0?g.leadOut||143:143)||ahead<0&&(!g.apron&&g.road!=='stars'||abs(u)>g.width+4)||abs(u)>g.width+min(48,10-d*.60)))continue;
+     if(straight<.51||d<0&&!aimed&&!leavingNorth&&(d< -(ahead<0?g.leadOut||143:143)||ahead<0&&(!g.apron&&g.road!=='hallway'||abs(u)>g.width+4)||abs(u)>g.width+min(48,10-d*.60)))continue;
      // Sample the visible edges ahead. Begin easing toward a narrowing bridge
      // before the character reaches a rail, cliff or door jamb.
      const dir=Math.sign(ahead)*g.sign,side=Math.sign(u||lateral*g.sign)*g.sign;
      // Preserve speed along the tea table and the round obstacle in the practice yard.
      // A deliberate side step stays manual. Don't pull people in from another path.
-     const roundHall=g.road==='stars'&&d< -116&&ahead<0;
-     if((roundHall||g.key==='BATH'&&abs(u+46)<73)&&straight>.61){
-       const across=roundHall?u:u+46,radius=roundHall?30.35:24.55;
-       const toCentre=((roundHall?-194:144)-s)*Math.sign(ahead);
+     const roundHall=g.road==='hallway'&&d< -116&&ahead<0;
+     if(roundHall&&straight>.61){
+       const across=u,radius=30.35;
+       const toCentre=(-194-s)*Math.sign(ahead);
        if(toCentre<76&&toCentre> -radius){
          const out=Math.sign(across||-lateral||1);
          const slope=lateral*out/abs(ahead);
@@ -6398,13 +6058,9 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
          }
        }
      }
-     if(g.key==='BATH'&&s>98&&ahead>0||g.key==='BATH'&&s>179&&abs(u)>76)continue;
-     if(g.key==='SUPPER'&&abs(u)>117&&s>96&&s<290)continue;
+
+
      let slope=lateral*side/abs(ahead),limit=slope;
-     if(aimed&&d>0){
-       const until=d-(g.key==='BATH'?60:43);
-       if(until>0&&until<72)limit=min(limit,(14.5+max(0,until-30)*.24-abs(u))/max(until*.94,abs(ahead)))
-     }
      for(let reach of [3,7,12,19,28,39,53,69,87,108,130,153,179]){
        const t=s+dir*reach,z=max(0,min(g.L,t));
        const plane=d+Math.sign(ahead)*reach;
@@ -6412,7 +6068,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
        let width=plane<0?g.apron(-plane,side):g.lane(u,z);
        if(g.key==='PINES'&&z>=406&&z<640&&u<0)width=min(width,60);
        if(g.key==='COURT'&&z>=235&&z<g.L-235)width=min(width,71);
-       if(g.key==='SUPPER'&&z>=97&&z<287&&abs(u)<117)width=min(width,37);
+       if(g.threshold&&plane>=0)width=g.width+Math.min(39,max(0,plane-6)*.62);
        const margin=min(6.6,width*.22);
        const edge=width-margin;
        const bias=reach<29?0:(reach-29)*.27;
@@ -6432,6 +6088,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  }
  function trailOptions(holder){
     const g=district;
+    if(g.campus||g.vistaOnly)return schoolWays(g,holder);
     const options=[['home',g.dawn?g.exit:roadName(id),g.dawn?'从来时的门出去':'从'+g.gateName+'回去',()=>walkBeyond(g,true)],
       ['sight',g.sight,'一起'+g.activity,()=>beginPass(g,true)]];
     if(g.next)options.push(['through',roadName(g.next[0]),'从'+g.next[8]+'进去',()=>walkBeyond(g,false)]);
@@ -6461,6 +6118,8 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
     updateRoad();canvas.focus({preventScroll:true});return true
  }
  function beginPass(g,newHeading=false){
+    if(g.campus)return schoolLead(g,g.view,g.title);
+    if(g.vistaOnly)return launchWay(g.key);
     if(g.dawn){
       const end=g.key==='CORRIDOR'?g.L-22:g.at;
       if(!guideAlong(g,end,g.sight,'sight',g.heading,g.view[3]))launchWay(g.key,[end,0,g.heading,g.view[3]]);
@@ -6473,6 +6132,8 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  }
  function walkBeyond(g,back,slow=0){
     showWays(false);clearFocus();halt();clearKeys();silence();notice();
+    if(g.vistaOnly){if(back)finishVista();else launchWay(g.key);return}
+    if(g.campus)return schoolWalk(g,back);
     if(g.dawn){if(back)return dawnLeave(g);guideAlong(g,g.forward(cam.x,cam.z)>g.at+40?g.L-30:g.at,g.sight,'sight',g.heading,g.view[3]);return}
     if(!g.next&&!back){if(g.forward(cam.x,cam.z)<118){beginPass(g);return}back=true}
     const end=back?-69:g.L-8;
@@ -6842,10 +6503,10 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  function springGuests(mesh){
    if(mini.table)return seatedVisitor(mesh);
    const k=mini.visitor,other=activeParty.find(v=>v!==k),castHere=other?[k,other]:[k];
-   const h=169,dist=h-mini.g.forward(cam.x,cam.z),x=min(53,dist*tan(cam.fov*.5)*(innerWidth/innerHeight)*(small()?.528:.627));
+   const h=158,dist=h-mini.g.forward(cam.x,cam.z),x=min(53,dist*tan(cam.fov*.5)*(innerWidth/innerHeight)*(small()?.528:.627));
    for(let i=0;i<castHere.length;i++){
      const r=travelers.get(castHere[i]),move=mini.start==null?9:tick-mini.start;
-     const p=mini.g.point(i?x:-x,h-3,.43);
+     const p=mini.g.point(bathAxis+(i?x:-x),h-3,.43);
      const raise=!i&&!reduced&&move<.7?abs(sin(PI*move/.7))*4.7:0;
      let height=pixel(mesh,p,r,0,1,raise+.35*sin(tick*2.23+i),1.01);
      if(!i&&mini.correct&&move>0&&move<2.45){
@@ -6857,7 +6518,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  function openSpring(g,guest){
    const k=travelers.has(guest)?guest:activeParty[0]||lastVisitor||88,who=travelers.get(k);
    const match=scentOf(k);
-   placeAt(g,72,0,g.heading,-.122,small()?1.294:1.119);
+   placeAt(g,93,bathAxis,g.heading,-.122,small()?1.294:1.119);
    signals.clear();cinema=lightShow=null;mini={g,spa:true,visitor:k,count:0,index:match?match.n-35:0,part:'select'};
    lastVisitor=k;
    el.classList.add('inGame');zone.classList.add('inGame');spaPanel.hidden=false;
@@ -7024,7 +6685,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  function leaveTable(){
    if(!mini?.table)return;
    mini.table=false;mini.sip=null;
-   placeAt(mini.g,72,0,mini.g.heading,-.122,small()?1.294:1.119);
+   placeAt(mini.g,93,bathAxis,mini.g.heading,-.122,small()?1.294:1.119);
    render(0)
  }
  function springRest(i,k){
@@ -7032,10 +6693,10 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
    mini.table=true;mini.part='table';mini.sip=null;mini.index=i;mini.visitor=k;
    mini.correct=scentOf(k)===bathSalts[i];mini.start=tick;
    const g=mini.g,t=teaFlights[i],short=innerHeight<480,slim=innerWidth<innerHeight;
-   placeAt(g,slim?81:short?85:89,-51,g.heading-.076,slim?-.107:short?-.226:-.135,slim?1.39:short?1.21:1.06);
+   placeAt(g,slim?90:short?91:92,bathAxis-51,g.heading-.076,slim?-.107:short?-.226:-.135,slim?1.39:short?1.21:1.06);
    cam.y=targetHeight=lift=35;Object.assign(aim,cam);
    springHead();spaPanel.style.setProperty('--salt',tint[i]);
-   sel('springMark').textContent='月泉茶座　·　'+t[0];
+   sel('springMark').textContent='池边茶座　·　'+t[0];
    const tasted=dawnBook.flags['spa'+i]===k;
    saySpa.textContent=tasted?'还是上次那一壶。今天换我来替你倒，好吗？':t[1];
    spaButton('回池畔',()=>{leaveTable();resetSalt()});
@@ -7053,7 +6714,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
    const n=teaFlights.filter((_,j)=>flag['spa'+j]).length;
    flag.spaCup=n;
    const secret=n===5&&dawnGift('tealight','五色走马灯','五杯茶，五扇有颜色的小窗。坐在灯下，喝过的茶又香了一遍。',k);
-   const remark=tableLines[k]||[replies[i],t[3],'这顿茶慢慢喝。你看，月窗那儿又亮起一盏灯。'][(k+i)%3];
+   const remark=tableLines[k]||[replies[i],t[3],'这顿茶慢慢喝。你看，池边的窗那儿又亮起一盏灯。'][(k+i)%3];
    const summary='和'+displayName(who)+'碰了杯。'+(mini.correct?'记住了对方喜欢的'+bathSalts[i].label+'。':'')+t[3];
    meetRecord('teatable'+i+'p'+k,summary,t[0],k);
    sel('springMark').textContent=secret?'收到了五色走马灯':(fresh?'收下'+t[2]:t[0])+'　·　花茶 '+n+'/5';
@@ -7068,7 +6729,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
    const g=district;if(g?.key!=='BATH')return;
    const who=displayName(travelers.get(k));
    dawnShade(()=>{
-      placeAt(g,86,-3,g.heading+.019,.223,small()?1.236:1.075);
+      placeAt(g,91,bathAxis-3,g.heading+.019,.223,small()?1.236:1.075);
       const key=meetKey[k];
       const options=[];
       if(key)options.push(['一起去赴约',()=>meetBegin(key)]);
@@ -7083,22 +6744,22 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
  }
  function seatedVisitor(m){
    const k=mini.visitor,g=mini.g,t=reduced?0:tick,age=mini.sip==null?99:tick-mini.sip;
-   const p=g.point(-46,170,.3),r=travelers.get(k),bounce=!reduced&&age<.91?2.3*sin(age/.91*PI):0;
+   const p=g.point(bathAxis-46,161,.3),r=travelers.get(k),bounce=!reduced&&age<.91?2.3*sin(age/.91*PI):0;
    const h=pixel(m,p,r,0,1,bounce+.25*sin(t*2.3),1.092);
    if(typeof buddyBlink==='function')buddyBlink(m,p,h,k,1.092,1,true);
    if(mini.correct&&age<2.66&&!reduced){
      const r=8*min(1,age*3.6,(2.66-age)*2);
-     m.card('heart',g.point(-43,170,h+3+age*3.3),r,r,1.18,1)
+     m.card('heart',g.point(bathAxis-43,161,h+3+age*3.3),r,r,1.18,1)
    }
  }
  function afterCups(m){
-   if(hypot(cam.x-m.g.x,cam.z-m.g.z)>352)return;
+   if(hypot(cam.x-m.g.x-bathAxis,cam.z-m.g.z)>352)return;
    const {at,cone,halo}=m,t=reduced?0:tick,b=mini?.table,age=!b||mini.sip==null?6:tick-mini.sip;
    const r=reduced?0:sin(clamp(age/1.28)*PI),clink=reduced?0:sin(clamp(age/.995)*PI);
    const swatch=mini?.index??Math.max(0,springPool.salt-1),ink=tint[swatch];
    for(const side of [-1,1]){
-     const x=-46+side*(8.42-5.18*clink),s=139.8+side*2.23*(1-clink),y=19.45+8.2*r;
-     cone('#f1c675',-46+side*8.42,19.02,139.8+side*2.23,4,4.93,.35,12,1.07);
+     const x=bathAxis-46+side*(8.42-5.18*clink),s=139.8+side*2.23*(1-clink),y=19.45+8.2*r;
+     cone('#f1c675',bathAxis-46+side*8.42,19.02,139.8+side*2.23,4,4.93,.35,12,1.07);
      cone('#ecdac1',x,y,s,2.35,3.24,4.32,12,1.1);
      cone('#b47837',x,y+4.32,s,3.25,3.27,.42,12);
      cone(b||springPool.salt?ink:'#ffad61',x,y+4.74,s,2.84,2.84,.075,12,1.05,11);
@@ -7110,7 +6771,7 @@ copyInvite.onclick=openInvite;inviteField.onclick=()=>inviteField.select();
    if(b&&age<4.8&&!reduced){
      for(let j=0;j<15;j++){
        const u=j*.78+t*.84,v=(age*.48+j*.067)%1;
-       halo(at(-46+sin(u)*(v*31+4),26+v*37,153+cos(u)*11),1.14,.95,tint[dawnBook.gifts.tealight?j%5:swatch],.81*sin(v*PI)*clamp((4.8-age)*1.9))
+       halo(at(bathAxis-46+sin(u)*(v*31+4),26+v*37,153+cos(u)*11),1.14,.95,tint[dawnBook.gifts.tealight?j%5:swatch],.81*sin(v*PI)*clamp((4.8-age)*1.9))
      }
    }
  }
@@ -7383,7 +7044,7 @@ function letterCopy(letter){
      if(lines[j])type(lines[j],118,1048+j*94,52,ink,550);
      rect(112,1097+j*94,978,1.25,'#89652948')
    }
-   type('月泉池畔　·　'+bathSalts[v.salt].label,113,1454,30,tint,550);
+   type('学院浴场　·　'+bathSalts[v.salt].label,113,1454,30,tint,550);
    type(who.name,959,1447,53,ink,650,'right');
    ctx.save();ctx.translate(1033,1442);ctx.rotate(-.09);ctx.lineWidth=4.5;ctx.strokeStyle=terra;ctx.strokeRect(-42,-42,84,84);
    type('笺',0,1,54,terra,650,'center');ctx.restore();
@@ -7416,7 +7077,8 @@ function letterCopy(letter){
    if(lake)world.lotus=lakeWorld.serial();
    if(story)world.walk=tales.serialize();
    if(farm)Object.assign(world,{tea:farmState.tea||'',cup:farmState.cup||'',reply:+!!farmState.reply,visits:farmState.teaGiven||0,pose:['rest','nap'].includes(farmState.pose)?farmState.pose:''});
-   const snapshot={id,area,eye,pals,world,time,sky:+wet,morning:morningLight()||inn&&dawnMorning&&innHour===0,meet:meetCurrent&&!meetCurrent.done?meetCurrent.key:''};
+   const snapshot={id,area,eye,pals,world,time,campusVersion:2,sky:+wet,morning:morningLight()||inn&&dawnMorning&&innHour===0,meet:meetCurrent&&!meetCurrent.done?meetCurrent.key:''};
+   if(district?.vistaOnly&&beforeVista)snapshot.viewFrom=vistaBookmark();
    const sig=JSON.stringify(snapshot);
    if(lastPlace===sig)return;
    lastPlace=sig;storeLocal(stepKey,{...snapshot,when:Date.now()})
@@ -7429,6 +7091,15 @@ function letterCopy(letter){
    if(a.length!==8||!a.every(n=>Number.isFinite(n)&&abs(n)<6000))return false;
    const [x,z,yaw,pitch,fov,h,spot,salt]=a;
    const g=key&&gates.find(t=>t.key===key);
+   grid.lock(g);
+   if(g?.vistaOnly)restoreVista(q.get('viewFrom'));
+   if(g?.campus||g?.vistaOnly){
+     if(g.key==='BATH'&&Number.isInteger(salt)&&salt>=0&&salt<=5)springPool={salt,since:tick-20,sent:-1};
+     const [u,s]=g.local(x,z);
+     if(q.get('campus')==='legacy'||!g.pass(u,s)||s<0||s>g.L){
+       bootArrived=true;placeAt(g,...viewFor(g));tell('接着走吧　·　'+stepNames[key],2400);return true
+     }
+   }
    if((key&&!g)||!grid.walk(x,z)||!key&&!grid.old.walk(x,z))return false;
    if(g){let [u,s]=g.local(x,z);if(!g.pass(u,s)||s<0||s>g.L)return false;bootArrived=true}
    if(inn)loft.check(!g&&loft.valid(x,z));
@@ -7466,7 +7137,7 @@ function letterCopy(letter){
    }
    spring.querySelector('b').textContent=letter?'去收信':'去浴场';
    spring.hidden=!letter&&saved?.area==='BATH';
-   spring.title=letter?'去木莲湖收'+addressOf(letter)+'的回信':'去训练场的月泉浴场，和旅伴放一只纸舟';
+   spring.title=letter?'去木莲湖收'+addressOf(letter)+'的回信':'去训练场的浴场，和旅伴放一只纸舟';
    spring.classList.toggle('hasLetter',!!letter);
    spring.onclick=()=>{
      if(!invitation||rejoining)return;
@@ -8325,19 +7996,21 @@ function buddyAnchor(i,k,state,old,plan,other){
     let p=spots.find(([a,b])=>hypot(a-x,b-z)>32&&fits(a,b));
     if(p)return p
   }
-  if(district?.dawn&&district.room){
+  if(district?.dawn&&['CORRIDOR','ROOM','CLINIC'].includes(district.key)){
     const g=district,[u,s]=g.local(x,z);
     // Leave the writing desk, beds and visiting characters accessible.
     // Everyone has a place here, even with the viewer facing a wall.
     if(g.key==='CORRIDOR'){
-      const along=cos(dir-g.heading)<0?-1:1,S=clamp(s+(i?-94:88)*along,40,296);
-      const shoulder=i?-37+27*g.smooth(48,24,abs(S-145)):37;
+      const along=cos(dir-g.heading)<0?-1:1,S=clamp(s+(i?-86:86)*along,34,412);
+      const shoulder=i?-23:24;
       const seat=g.flat(shoulder,S);
       if(fits(...seat))return seat
     }else{
       const spots=g.key==='ROOM'?
         (i?[[59,136],[66,58],[52,140],[30,158]]:[[-34,128],[-56,56],[-33,93],[-26,162]]):
-        (i?[[-58,46],[-35,103],[-33,126],[-31,75]]:[[59,138],[66,108],[72,62],[31,105]]);
+        u< -126?(i?[[-270,116],[-224,202],[-153,134]]:[[-201,106],[-236,197],[-146,193]]):
+        s>160?(i?[[-40,235],[-16,263],[-41,207]]:[[58,234],[62,201],[19,264]]):
+        (i?[[-53,98],[-35,103],[-33,126],[-31,75]]:[[59,131],[66,108],[54,76],[31,105]]);
       const p=spots.map(v=>g.flat(...v)).find(v=>hypot(v[0]-x,v[1]-z)>23&&fits(...v));
       if(p)return p
     }
@@ -8357,8 +8030,7 @@ function buddyAnchor(i,k,state,old,plan,other){
   if(district?.key==='BATH'&&cos(dir-district.heading)<-.88){
     const g=district,[u,s]=g.local(x,z);
     if(abs(u)<35&&s<=166){
-      // The pool begins immediately behind the vestibule. On the return
-      // trip let one friend take the aisle, the other wait beside the rim.
+      // At the outer changing-room door put companions in single file.
       const p=i?g.flat(clamp(u*.3-clamp((s-45)*.73,0,24),-23,25),min(169,s+89)):g.flat(clamp(u*.33,-5,5),s-97);
       if(fits(...p))return p
     }
@@ -8374,14 +8046,15 @@ function buddyAnchor(i,k,state,old,plan,other){
   const half=tan(cam.fov*.5)*innerWidth/innerHeight;
   if(district?.key==='BATH'||district?.key==='SUPPER'){
     const g=district,[u,s]=g.local(x,z);
-    if(cos(dir-g.heading)>.88&&abs(u)<29&&s>68&&s<(g.key==='BATH'?175:246)){
-      const bath=g.key==='BATH',end=bath?169:min(s+83,310);
-      const span=bath?clamp((end-s)*half*.52,23,i?48:24):min(26,(end-s)*half*.52);
-      const p=g.flat(sign*span,end);
+    const bath=g.key==='BATH',axis=bath?bathAxis:0;
+    if(cos(dir-g.heading)>.88&&abs(u-axis)<29&&s>68&&s<(bath?175:246)){
+      const end=bath?159:min(s+88,300);
+      const span=bath?clamp((end-s)*half*.49,14,i?43:21):min(17,(end-s)*half*.41);
+      const p=g.flat(axis+sign*span,end);
       if(fits(...p))return p
       if(bath&&s>110){
-        for(const v of [[sign*71,164],[sign*58,96],[sign*30,78],[sign*63,113]]){
-          const side=g.flat(...v);if(fits(...side))return side
+        for(const [w,z] of [[sign*71,157],[sign*58,96],[sign*30,101],[sign*63,113]]){
+          const side=g.flat(axis+w,z);if(fits(...side))return side
         }
       }
     }
@@ -8653,7 +8326,7 @@ function buddySmalltalk(place){
   if(!duo.length)return null;
   const active=activeParty[0];
   const custom={
-    ROOM:'窗台这里空着。要不要给照片留个位置？',CORRIDOR:'听，木地板把脚步声放得好轻。',CLINIC:'我们小声一点。有位朋友刚睡着。',
+    ROOM:'窗台这里空着。要不要给照片留个位置？',CORRIDOR:'听，石廊里还有脚步的回声。',CLINIC:'我们小声一点。有位朋友刚睡着。',
     MIST:'叶尖上的水珠，刚刚滚到你的肩膀上了。',TIDE:'等这一道浪退下去，再往前走两步。',BROOK:'水底有一块石头，圆得像被人磨过。'
   };
   const voice=upstairs()?'靠窗的座位给你留着。一起听听风铃？':boat()?'坐稳了。水里的灯，正从旁边慢慢过去。':custom[place];
@@ -8799,7 +8472,7 @@ const wishScenes={
   BOAT:['湖上','带我坐一次船，在船上拍一张。','有灯慢慢漂过去。就是这一瞬间。'],
   LOFT:['阁楼','上酒馆阁楼吧，在那里给我拍一张。','楼下那么热闹，到了这里就只剩风声。'],
   SUPPER:['食堂','去食堂拍一张吧，趁晚饭还没凉。','怎么回事，光看着这张就有点饿了。'],
-  BATH:['月泉','在月泉那边，帮我拍一张。','你看，水雾都被染成了暖色。'],
+  BATH:['浴场','在浴池边，帮我拍一张。','你看，水雾都被染成了暖色。'],
   ROOM:['自室','回自室拍一张好不好？','想把这张挂在窗边，第一缕光刚好照到。'],
   FARM:['庄园','在庄园里替我留张相吧。','这青草的颜色，泡在茶里也一定很好看。'],
   MIST:['雾雨之森','去雾雨之森看看？在林子里帮我拍。','这张好像能听见叶子上的水。'],
@@ -9054,11 +8727,12 @@ sel('changePose').onclick=()=>{
    else if(Object.hasOwn(ui.names,target))ui.visit(target,WALKWAYS[key]?key:null)
  }
  function dawnLeave(g){
-   if(g.key==='ROOM')return dawnVisit('CORRIDOR',[Math.max(52,WALKWAYS.CORRIDOR.length-64),0,PI,.01]);
+   if(g.side)return wingCross(g,g.key);
+   if(g.key==='ROOM')return dawnVisit('CORRIDOR',[406,0,PI,-.034]);
+   if(g.threshold)return dawnReturnAt(g.x,246,PI);
    if(g.key==='BROOK')return dawnVisit('PINES',[982,-2,0,-.018]);
    if(g.key==='MIST')return dawnVisit('HALL');
    if(g.key==='TIDE')return dawnReturnAt(555,575,PI);
-   if(g.key==='CLINIC')return dawnReturnAt(304,246,PI);
    dawnReturnAt(656,256,PI)
  }
  function dawnMenu(g){
@@ -9083,10 +8757,11 @@ sel('changePose').onclick=()=>{
    if(k==='ROOM'&&!meetCurrent&&dawnBook.flags.frostTrace)frostPaint(m,g,dawnBook.flags.frostTrace,reduced?1:clamp(dawnAge*.53));
    if(!sel('dawnCue').hidden)sel('dawnCue').classList.toggle('whileSpeaking',!speech.hidden);
    if(m.dawnDraw)m.dawnDraw({t:tick,cam,dt,pals:activeParty,locals,lightStage:worldHour(),wet,rain,reduced,active:g===m.g,memo:dawnBook,photos:k==='ROOM'?dawnPhotos:[]});
-   if(allowed&&!g&&hall&&cam.z<218&&abs(cam.x-304)<19&&walkLevel>.08&&dawnAge>.41){dawnVisit('CLINIC');return}
-   if(g?.key==='BATH'&&allowed&&springPool.salt){
-     const [u,s]=g.local(cam.x,cam.z);
-     if(hypot(u+46,s-144)<54)dawnOffer('afterCup','在池边喝茶',()=>{const i=springPool.salt-1,k=lastVisitor||activeParty[0]||88;openSpring(g,k);springRest(i,k)},15)
+   if(g?.key==='BATH'&&allowed&&!heading)schoolBathCue(g);
+   if(g?.vistaOnly&&allowed){
+     const [,s]=g.local(cam.x,cam.z);
+     if((s<68||s>g.L-75)&&dawnAge>.4)dawnOffer('endView',vistaEnd(g),finishVista,21);
+     if((s<5||s>g.L-21)&&dawnAge>.5&&walkLevel>.08){finishVista();return}
    }
    if(g?.key==='PINES'&&allowed){
     const [u,s]=g.local(cam.x,cam.z);
@@ -9099,8 +8774,8 @@ sel('changePose').onclick=()=>{
    }
    if(g?.dawn&&allowed){
       let [u,s]=g.local(cam.x,cam.z);
-      if(s<=(g.room?36:68))dawnOffer('back',g.exit,()=>dawnLeave(g),8);
-      if(s<5&&dawnAge>.38&&dt&&performance.now()-dawnArrive>460&&abs(u)<g.lane(u,s)+1){dawnLeave(g);return}
+      if(!g.side&&s<=(g.room?36:68))dawnOffer('back',g.exit,()=>dawnLeave(g),8);
+      if(!g.side&&!g.threshold&&!heading&&s<9&&dawnAge>.38&&dt&&performance.now()-dawnArrive>460&&abs(u)<g.lane(u,s)+1){if(g.key==='ROOM')schoolStairs(g);else dawnLeave(g);return}
       if(g.room&&typeof homeFrame==='function')homeFrame(m,g,u,s,dt);
       if(!g.room&&typeof wildFrame==='function')wildFrame(m,g,u,s,dt)
    }
@@ -9147,7 +8822,7 @@ sel('changePose').onclick=()=>{
     if(!active)return;
     const pos=grid.old.nearest(x,z,68);
     if(!pos){jump(0,true);return}
-    signals.clear();lift=targetHeight=37;
+    grid.lock(null);signals.clear();lift=targetHeight=37;
     Object.assign(cam,{x:pos[0],z:pos[1],yaw:dir,y:grid.old.stepLevel(...pos)+37,pitch:-.018,fov:small()?1.28:1.12});
     Object.assign(aim,cam);nearRoad=null;hiddenRoad=null;reentry=null;
     loadArea(true);findPlace(...pos);labels();render(0)
@@ -9167,7 +8842,7 @@ let dawnFlash=0,dawnQuiet=1,dawnMorning=q.get('morning')==='1';
    laps:{p:[92],area:'HALL',time:0,title:'早课前十分钟',how:'一起走过操场',line:'「我想带你去看看还没被脚印踩乱的操场。」',after:'他站在那条脚印的起点，等你先挑方向。'},
    window:{p:[88,97],area:'ROOM',time:0,title:'留给他的第三下',how:'去自室听敲窗声',line:'「听见两声就开窗，第三声得留着敲醒还在睡懒觉的戮路库。」',after:'两只手，一颗蜜莓。今天你想猜哪边？'},
    hush:{p:[58],area:'PINES',time:2,rain:1,view:[391,-14,-.339,-.124,1.17],title:'那道雷响之前',how:'陪雷多看萤火',line:'雨这么大，水车旁的萤火虫还出来吗？雷多说，带你去看看。',after:'他把手举到你耳边，等一阵远雷。'},
-   supper:{p:[97],area:'SUPPER',time:1,view:[126,0,-.37,-.11],title:'盘里最后一片',how:'去食堂找座位',line:'戮路库已经连吃了三碗，还在数盘里的肉。你拉开了他身边的椅子。',after:'又多了一副餐具。上次是谁偷偷把盘子推过来的？'},
+   supper:{p:[97],area:'SUPPER',time:1,view:[121,0,-.739,-.116],title:'盘里最后一片',how:'去食堂找座位',line:'戮路库已经连吃了三碗，还在数盘里的肉。你拉开了他身边的椅子。',after:'又多了一副餐具。上次是谁偷偷把盘子推过来的？'},
    frost:{p:[98],area:'ROOM',time:0,title:'一朵会消失的花',how:'去看窗玻璃',line:'「晨光照进窗子的时候，我会在玻璃上留一朵霜花给你认路。」',after:'窗上留了一小块空白，像是在等你也画一笔。'},
    apple:{p:[42,201],area:'FARM',time:0,title:'两颗苹果籽',how:'去庄园找农夫',line:'摩摩奇带了小铲子，农夫恰好留了一块向阳的地。种下去，还要一起回来看。',after:'果树还在牧场。它记得你们种下的那一天。'},
    stone:{p:[68],area:'BROOK',time:1,view:[275,0,-.301,-.105,1.17],title:'正好坐两个人',how:'去溪边找块平石',line:'「我在桥边找了块平石头，把上面的青苔拂干净了。正好坐得下两个人。」',after:'雨已经停了。有一片叶子，还在替你们把雨声留住。'},
@@ -9512,7 +9187,7 @@ function iceTrack(c,m,g){
    }else if(k==='frost'){
      buddyCue(98,{hide:true,quiet:true});dawnCaption('第一缕日光照到了窗户上。')
    }else if(k==='supper'){
-     buddyCue(97,{...storyPoint(g,26,220),face:'camera',quiet:true,snap:true});
+     buddyCue(97,{...storyPoint(g,53,208),face:'camera',quiet:true,snap:true});
      speak(97,'俺吃饱啦！真的。',3700)
    }else if(k==='apple'){
      treeStage(c)
@@ -9732,7 +9407,7 @@ function iceTrack(c,m,g){
        m.halo(g.point(5,204,38),(age*8+12),(age*8+12),'#ffc770',.95*(1-age))
      }
      if(c.two)dawnOffer('openWindow','推开窗',()=>{
-       c.phase=1;c.open=c.age;placeAt(g,137,1,-.02,.015,small()?1.23:1.039);
+       c.phase=1;c.open=c.age;placeAt(g,137,1,-.02,-.114,small()?1.23:1.039);
        speak(88,'嘘——第三下先留着。',2700);
        playNote(494,.59,0,.05);playNote(740,.6,.13,.042)
      },64);
@@ -9744,8 +9419,8 @@ function iceTrack(c,m,g){
    guestSprite(m,g.point(-10,231,6-40*(1-lift)),travelers.get(88),0,1,bob,1.035);
    if(c.age-c.open>2.4){
      const d=c.age-c.open-2.4;
-     guestSprite(m,g.point(18,242,3-52*(1-clamp(d*1.77))),travelers.get(97),0,1,-bob,1.018);
-     if(c.phase===1){
+     guestSprite(m,g.point(18,245,6-52*(1-(reduced?1:clamp(d*1.92)))),travelers.get(97),0,1,-bob,1.018);
+     if(c.phase===1&&(reduced||d>.56)){
        c.phase=2;speak(97,'……俺醒了。你俩隔着窗子说话，俺全听见了。',3770);
        playNote(247,.32,0,.048)
      }
@@ -9793,11 +9468,11 @@ function iceTrack(c,m,g){
    dawnTalk(0,'推开窗',wetLine+'窗沿上有个浅紫色的小点，好像是谁落下的果汁。',options)
  }
  function supperAction(c,m,g){
-   const e=clamp((c.age-1.6)*.65),z=197-28*e;
-   m.cone('#f7e9c4',47,32.35,z,7.2,9,1.35,14,1.1);
-   m.cone('#9e452d',47,33.7,z,5.8,4.9,3.3,10,1.25);
-   for(let j=-2;j<=2;j++)m.beam(j===0?'#ffbb79':'#753227',[45,37.1,z+j*1.6],[49,37.1,z+j*1.6],.42);
-   m.beam('#ffebba',[47,35,z],[47,35,z-9],1.7);
+   const e=clamp((c.age-1.6)*.65),z=180-18*e;
+   m.cone('#f7e9c4',61,25.94,z,7.2,9,1.35,14,1.1);
+   m.cone('#9e452d',61,27.29,z,5.8,4.9,3.3,10,1.25);
+   for(let j=-2;j<=2;j++)m.beam(j===0?'#ffbb79':'#753227',[59,30.69,z+j*1.6],[63,30.69,z+j*1.6],.42);
+   m.beam('#ffebba',[61,28.59,z],[61,28.59,z-9],1.7);
    if(c.done)return;
    if(c.age>1.95&&!c.phase){c.phase=1;dawnCaption('盘子往你这边挪了一点。')}
    if(c.phase)dawnOffer('meat','看看盘子',()=>{
@@ -10318,23 +9993,21 @@ function rememberedLine(k,watching=false){
 
 // Local props and small discoveries. No character page or RPG save is touched.
 const homeView={
- desk:[139,43,-.62,-.19],prints:[147,59,-.35,.32],sleep:[113,-7,1.55,-.21],
- shelf:[164,-21,.89,.192],chime:[156,11,-.108,.465],book:[64,30,-1.91,.015],guide:[89,8,.56,-.074],
- prism:[120,19,-1.32,-.056],glass:[166,2,.02,.215],stars:[48,3,.032,.159]
+ desk:[90,92,-1.58,-.179],prints:[88,83,-1.56,.263],sleep:[125,-89,1.58,-.225],
+ shelf:[91,-119,1.52,-.136],chime:[161,3,-.22,.432],book:[170,-26,1.23,.015],guide:[90,-3,.855,-.053],
+ prism:[235,-14,.734,-.08],glass:[228,-25,.443,.285],stars:[113,-199,.495,-.122]
 };
 function homeStops(g){
  const to=(k,name,text)=>[name,()=>{
-   // In portrait mode, step back far enough to keep both columns of the wall in frame.
    const portrait=k==='prints'&&innerWidth<innerHeight*.84;
-   const teaLamp=k==='shelf'&&dawnBook.gifts?.tealight;
-   launchWay(g.key,portrait?[107,64,-.148,.201]:teaLamp?[164,-21,.89,.085,1.24]:homeView[k])
+   launchWay(g.key,portrait?[88,43,-1.56,.159,1.24]:homeView[k])
  },text];
  if(g.key==='ROOM')return [
    to('desk','书桌','看信与赴约'),to('prints','照片墙','收藏的合影'),
    to('sleep','床边','休息或听雨'),to('shelf','床头柜','旅途的纪念物'),to('book','书架','没写完的故事'),
    ...(dawnBook.flags.homeBell?[to('chime','窗铃',wildSongOf(dawnBook.flags)?'海边带回来的曲子':'尼德霍格的四音铃')]:[])];
- if(g.key==='CORRIDOR')return [to('guide','廊下听歌','尼德霍格在等你'),['医务室',()=>dawnVisit('CLINIC'),'取道训练广场']];
- if(g.key==='CLINIC')return [to('prism','配药台','棱镜藏在铜环里'),to('glass','窗台','让星光穿过玻璃'),to('stars','靠窗的床','去看看波吕克斯')];
+ if(g.key==='CORRIDOR')return [to('guide','廊下听歌','尼德霍格在等你')];
+ if(g.key==='CLINIC')return [to('prism','配药台','找棱镜'),to('glass','窗台','让星光穿过玻璃'),to('stars','靠窗的床','去看看波吕克斯')];
  return []
 }
 function homeBooks(){
@@ -10370,16 +10043,16 @@ function homeCorner(m,g,u,s){
     if(value>best){best=value;match={key,label,fn}}
  };
  const rest=()=>dawnRest(),desk=()=>dawnDesk(),glass=()=>dawnWindow();
- prop('homeSleep','在床边歇一会儿',rest,-74,122,20,113);
- prop('homeDesk','翻开信笺',desk,78,195,26,148);
- prop('homePhotos','看照片墙',openPhotoWall,81,211,59,156);
- prop('homeGifts','打开床头柜',dawnGifts,-62,189,36,143);
- prop('homeWindow','推开窗',glass,0,216,39,149);
- if(dawnBook.flags.homeBell&&cam.pitch>.23)prop('homeChime','拨一下窗铃',()=>homeChimes(m),18,208,63,98);
- for(const side of [-1,1])prop('homeBooks','翻翻旧书',homeBooks,side*105,45,42,104);
+ prop('homeSleep','在床边歇一会儿',rest,-157,130,19,105);
+ prop('homeDesk','翻开信笺',desk,149,86,24,127);
+ prop('homePhotos','看照片墙',openPhotoWall,168,87,59,142);
+ prop('homeGifts','打开床头柜',dawnGifts,-180,92,26,103);
+ prop('homeWindow','推开窗',glass,0,216,38,139);
+ if(dawnBook.flags.homeBell&&cam.pitch>.23)prop('homeChime','拨一下窗铃',()=>homeChimes(m),17,211,62,99);
+ prop('homeBooks','翻翻旧书',homeBooks,-104,194,39,121);
  if(match)dawnOffer(match.key,match.label,match.fn,13);
  else if(s>=38&&s<80)dawnOffer('homeArrive','环顾自室',()=>{
-   dawnTalk(0,'回来了','窗外有风。书桌上压着没写完的信，床头的水晶还散着一点蓝光。',[
+   dawnTalk(0,'回来了','窗外有风。书桌上压着没写完的信，床边还放着你带回来的东西。',[
      ['到书桌前',()=>dawnVisit('ROOM',homeView.desk)],['看看窗外',()=>dawnVisit('ROOM',[167,0,0,.08])],
      ['去床边',()=>dawnVisit('ROOM',homeView.sleep)],['自己走走']])
  },7)
@@ -10433,7 +10106,7 @@ function homeCorridor(m,g,u,s,dt){
  // A real crossing sounds one bell. Looking around or jumping from the menu is silent.
  if(dt&&s!==bar.s){
     for(let j=0;j<4;j++){
-      let z=67+j*60;
+      let z=70+j*92;
       if(s<z||bar.s>=z)continue;
       const now=performance.now();
       if(now-bar.last<310)continue;
@@ -10450,17 +10123,17 @@ function homeCorridor(m,g,u,s,dt){
     }
  }
  bar.age=dawnAge;bar.s=s;
- if(s>359&&bar.inward&&walkLevel>.08&&dt&&dawnAge>.43&&performance.now()-dawnArrive>530){dawnVisit('ROOM');return}
+ if(s>466&&!heading&&bar.inward&&walkLevel>.08&&dt&&dawnAge>.43&&performance.now()-dawnArrive>530){schoolStairs(g);return}
  if(clean())return;
- if(s>=277){
+ if(s>=352&&abs(u)<64){
     dawnOffer('homeRoom','回自室',()=>dawnVisit('ROOM'),23);
- }else if(s>37&&s<211&&u<45){
+ }else if(s>37&&s<180&&abs(u)<78){
     dawnOffer('homeSong',f.homeBell?'再哼一遍':'听尼德霍格哼歌',()=>{
-      dawnTalk(114,'尼德霍格',f.homeBell?'我把那句收尾留给你了。等风从窗外吹过，你就能听见。':'从入口到双灯门，正好四架铃。你替我走一段，我就知道这首曲子怎么收尾了。',[
+      dawnTalk(114,'尼德霍格',f.homeBell?'我把那句收尾留给你了。等风从窗外吹过，你就能听见。':'从入口到楼梯，正好四架铃。你替我走一段，我就知道这首曲子怎么收尾了。',[
        ['听一遍',()=>{
           homeTune.forEach((v,j)=>playNote(v,1.11,j*.41,.062));
           if(f.homeBell){playNote(523,.81,1.66,.056);playNote(392,1.2,2.11,.058)}
-          dawnCaption(f.homeBell?'最后一个音，在梁上多停了一会儿。':'沿红毯走过四架铃。第一架就在入口前方。')
+          dawnCaption(f.homeBell?'最后一个音，在梁上多停了一会儿。':'顺着石廊一直往里走。第一架就在入口前方。')
         }],
        ['从入口出发',()=>dawnVisit('CORRIDOR',[41,0,0,.12])],['待会儿见']])
     },17)
@@ -10470,13 +10143,13 @@ function homePrismStep(m,g,u,s){
  const f=dawnBook.flags,j=Number(f.homePrism)||0;
  const go=(view)=>()=>dawnVisit('CLINIC',homeView[view]);
  const start=()=>{
-   dawnTalk(119,'波吕克斯','卡斯托尔练得肩膀都抬不起来了，还想跑去看流星。帮我把右边配药台上那块小棱镜拿来？',[
-     ['我来想办法',()=>{f.homePrism=1;dawnSave();dawnCaption('右手边的配药台上，一点蓝光在铜环里转。',4.6)}],
+   dawnTalk(119,'波吕克斯','卡斯托尔练得肩膀都抬不起来了，还想跑去看流星。帮我把配药间桌上那块小棱镜拿来？',[
+     ['我来想办法',()=>{f.homePrism=1;dawnSave();dawnCaption('从病房出去，向左走到配药间。棱镜就在桌上。',4.6)}],
      ['陪他坐会儿',()=>{playNote(330,1.35);dawnCaption('你把椅子挪到床边。窗外有只鸟，断断续续唱了好久。',4.8)}]])
  };
  const lift=()=>{
    f.homePrism=2;dawnSave();playNote(784,.74);
-   dawnCaption('棱镜里映出一扇拱窗。到窗前，抬头找那颗金星。',4.9)
+   dawnCaption('棱镜里映出一扇小窗。到窗前，抬头找那颗金星。',4.9)
  };
  const shine=assist=>{
    f.homePrism=3;dawnSave();m.homeLight=tick;
@@ -10498,12 +10171,12 @@ function homePrismStep(m,g,u,s){
  if(!j){
     dawnOffer('homeVisit','探望波吕克斯',start,14);
  }else if(j===1){
-    if(hypot(u-89,s-136)<79)dawnOffer('homeLift','拿起小棱镜',lift,21);
+    if(hypot(u+58,s-285)<91)dawnOffer('homeLift','拿起小棱镜',lift,21);
     else dawnOffer('homeFindPrism','去配药台',go('prism'),13)
  }else if(j===2){
-    if(s<158||abs(u)>43){dawnOffer('homeGlass','找到拱窗',go('glass'),13);return}
-    const y=85+g.y-cam.y,dz=254-s;
-    const want=Math.atan2(u,dz),pitch=Math.atan2(y,hypot(u,dz));
+    if(s<202||u< -85||u>40){dawnOffer('homeGlass','找到药房的窗',go('glass'),13);return}
+    const y=61+g.y-cam.y,dz=303-s;
+    const want=Math.atan2(u+60,dz),pitch=Math.atan2(y,hypot(u+60,dz));
     const delta=cam.yaw-g.heading-want;
     const onStar=cos(delta)>.948&&abs(cam.pitch-pitch)<.205;
     if(onStar)dawnOffer('homeShine','接住星光',()=>shine(false),22);
@@ -10512,13 +10185,14 @@ function homePrismStep(m,g,u,s){
        ['我来试试'],['请他帮忙',()=>shine(true)]])
     },12)
  }else if(j===3){
-    if((s<=141&&u<=19)||(s<=196&&u< -19))dawnOffer('homeStar','一起看流星',stageTalk,22);
+    if(u< -165&&s>69)dawnOffer('homeStar','一起看流星',stageTalk,22);
     else dawnOffer('homeTurn','回到床边',go('stars'),12)
  }else dawnOffer('homeRemember','坐到床边',next,13)
 }
 function homeFrame(m,g,u,s,dt){
  if(g.key==='ROOM'){m.roomVisit=!!meetCurrent;homeNotes(m)}
  if(focused||!menu.hidden||!navigatorList.hidden)return;
+ if(g.key==='CORRIDOR'||g.side)wingAction(g,u,s,dt);
  if(g.key==='CORRIDOR')return homeCorridor(m,g,u,s,dt);
  if(clean())return;
  if(g.key==='CLINIC')homePrismStep(m,g,u,s);
@@ -10527,21 +10201,262 @@ function homeFrame(m,g,u,s,dt){
 // Move relative to the doorway, not the camera. Backpedalling, forward travel
 // and diagonal gamepad input all follow the same gentle bevel at the threshold.
 function homeDoorStep(dx,dz,g,u,s){
+ if(g.side||g.key==='CORRIDOR'){
+   const aligned=wingAlignment(g,u,s,dx,dz);if(aligned||g.side)return aligned
+ }
  const speed=hypot(dx,dz),forward=dx*g.dx+dz*g.dz,cross=dz*g.dx-dx*g.dz;
  const inside=forward>0;
  if(!speed||abs(forward)<.52*speed||inside&&g.key!=='CORRIDOR')return null;
- const gap=inside?318-s:s-(g.key==='CLINIC'?12:g.key==='ROOM'?11:10);
- if(gap>(inside?58:65))return null;
+ const gap=inside?420-s:s-(g.key==='ROOM'?48:g.key==='SUPPER'?32:g.key==='CLINIC'?40:10);
+ if(gap>57||abs(u)>(g.key==='CLINIC'?35:54))return null;
  const run=abs(forward),aim=u+cross*max(0,gap)/run;
- // A turn toward the shelves or a flower pot is deliberate. Preserve the
- // entire sideways channel unless the walker is in the aisle or aims at it.
- if(!inside&&abs(u)>53&&abs(aim)>37&&cross*u>=0)return null;
- const side=Math.sign(u+cross)||1;
- const goal=(inside?18:15)+max(0,gap-22)*.54;
+ if(abs(aim)>g.plan.edge+22&&cross*u>=0)return null;
+ const side=Math.sign(u+cross)||1,goal=(inside?24:g.plan.edge-2)+max(0,gap-20)*.53;
  const slope=side*cross/run,limit=(goal-side*u)/max(4,run,gap);
- if(slope<=limit||abs(u)<8&&abs(aim)<15)return null;
- const q=max(-2.6,limit),f=(inside?1:-1)*speed/Math.sqrt(1+q*q),r=side*q*abs(f);
+ if(slope<=limit||abs(u)<8&&abs(aim)<goal)return null;
+ const q=max(-2.1,limit),f=(inside?1:-1)*speed/Math.sqrt(1+q*q),r=side*q*abs(f);
  return [f*g.dx-r*g.dz,f*g.dz+r*g.dx]
+}
+
+// The hall is the only physical connection between separate school buildings.
+function schoolLabel(g,u,s){
+ if(g.side||g.key==='CORRIDOR'){
+    const gate=wingNear(g,u,s,25);
+    if(gate)return gate.exit?'通往学院走廊':gate.link.name+'门前'
+ }
+ switch(g.key){
+   case 'GARDEN':return s>318?'北菜圃':s<190?'南菜圃':'东西小径';
+   case 'DRILL':return s>306?'上楼 · 学院走廊':u>46?'东侧训练区':u< -46?'西侧训练区':'强化训练间';
+   case 'CRAFT':return s>248?'上楼 · 学院走廊':Math.abs(u)>143?'材料架':'生产间';
+   case 'PARLOR':return u<332?'红毯长廊':'会客室';
+   case 'FORGE':return s<73?'锻造间门口':u>94&&s>111?'炉台':'锻造间';
+   case 'ROOM':return s<42?'下楼 · 学院走廊':u>101&&s<137?'书桌与照片墙':u< -119&&s<149?'床边':s>164&&u< -44?'书柜':s>162?'向阳窗':'自室';
+   case 'CLINIC':return u< -130?'病房':s>169?'配药间':s<40?'医务室门口':'医务室';
+   case 'CORRIDOR':return s>416?'上楼 · 自室':s>339?'水池旁':Math.abs(u)>95?u<0?'西廊':'东廊':s>=74&&s<203?'十字厅':'学院走廊';
+   case 'SUPPER':return u< -201?'厨房':s<58?'食堂门口':u>59&&s>240?'炉火旁':'食堂长桌';
+   case 'BATH':return u<106?s<196?'浴场入口':'更衣间':u<380?'通往浴池的长廊':u<458?'木桥':s>357?'石像旁':'浴池边';
+ }
+ return g.title
+}
+function schoolStops(g){
+ const go=(label,t,desc)=>[label,()=>launchWay(g.key,t),desc];
+ if(g.side||g.key==='FORGE')return wingStops(g,go);
+ if(g.key==='BATH')return [
+   go('更衣间',[214,0,0,-.052],'柜子与衣篮'),go('浴池边',g.view,'选浴盐 · 纸舟'),
+   go('长廊',[252,141,-PI/2,-.047],'穿过木桥'),go('池边小桌',[89,bathAxis-49,0,-.145],'坐下喝茶'),
+   go('石像旁',[393,bathAxis+51,2.88,-.068],'回望浴池')];
+ if(g.key==='SUPPER')return [
+    go('食堂长桌',g.view,'和同伴开饭'),go('厨房',[187,-293,.05,-.078],'从左边穿过侧门'),go('炉火旁',[212,118,0,-.064],'靠近壁炉')];
+ if(g.key==='CORRIDOR')return [
+    go('十字厅',[97,0,0,-.04],'东廊与西廊'),...homeStops(g),
+    go('楼梯前',[351,0,0,.088],'上楼回自室'),
+    ...Object.entries(schoolWings).map(([key,v])=>[v.name,()=>wingWalk(g,key),v.direction])];
+ if(g.key==='CLINIC')return [
+    go('病房',[114,-197,1.07,-.135],'六张病床'),...homeStops(g)];
+ return [
+    go('自室',g.view,'进门处'),go('向阳窗',[156,0,0,.098],'开窗'),
+    ...(pendingVisit()?[['门口的脚步声',()=>unfoldGuest(visitRoom(g)),'谁来看你了']]:[]),...homeStops(g)]
+}
+function indoorButtons(list){
+ for(const [label,fn,desc]of list){
+   const b=element('button');b.type='button';b.append(element('span',label),element('small',desc));
+   b.onclick=()=>{menu.hidden=true;fn()};menu.append(b)
+ }
+}
+let beforeVista=null;
+function vistaEnd(g){return g.key==='ASTRA'?'结束观星':'离开灯市'}
+function vistaBackLabel(){return beforeVista?.name||roadName(id)}
+function vistaBookmark(){
+ const p=beforeVista;
+ if(!p||!district?.vistaOnly)return '';
+ const a=p.key?p.loc:[p.cam.x,p.cam.z,p.cam.yaw,p.cam.pitch,p.cam.fov,p.lift];
+ return [p.key||id,...a.map(v=>+v.toFixed(4))].join(',')
+}
+function restoreVista(value){
+ if(!value||value.length>140)return;
+ const [k,...data]=value.split(','),nums=data.map(Number);
+ if(!nums.every(v=>Number.isFinite(v)&&abs(v)<6000))return;
+ const [x,z,yaw,pitch,fov,h]=nums;
+ if(abs(pitch)>1.27||fov<.48||fov>1.76)return;
+ if(k===id&&nums.length===6&&h>=18&&h<=86&&grid.old.walk(x,z)){
+   beforeVista={name:roadName(id),cam:{x,z,y:grid.old.stepLevel(x,z)+h,yaw,pitch,fov},lift:h}
+ }else if(nums.length===5){
+   const g=gates.find(t=>t.key===k&&!t.vistaOnly);
+   if(g&&x>=0&&x<=g.L&&g.pass(z,x))beforeVista={name:g.title,key:k,loc:nums}
+ }
+}
+function finishVista(){
+ const saved=beforeVista;beforeVista=null;
+ if(!saved){jump(0,true);return}
+ if(saved.key)return launchWay(saved.key,saved.loc);
+ halt();clearKeys();clearFocus();silence();menu.hidden=true;showWays(false);grid.lock(null);
+ if(!grid.old.walk(saved.cam.x,saved.cam.z)){jump(0,true);return}
+ Object.assign(cam,saved.cam);Object.assign(aim,cam);lift=targetHeight=saved.lift;
+ loadArea(true);findPlace(cam.x,cam.z);labels();render(0);canvas.focus({preventScroll:true})
+}
+function skyViewMenu(g){
+ indoorButtons([[vistaEnd(g),finishVista,'回到'+vistaBackLabel()],[g.sight,()=>launchWay(g.key),g.activity]])
+}
+function schoolMenu(g){
+ indoorButtons([
+   [g.exit,()=>dawnLeave(g),g.key==='ROOM'?'沿原路下楼':g.side?g.side.direction:'回到'+g.gateName],
+   ...(g.key==='CORRIDOR'?[['回自室',()=>dawnVisit('ROOM'),'上楼']]:[]),
+   ...schoolStops(g),
+   ...(g.key==='ROOM'?[['去训练广场',()=>dawnReturnAt(656,244,PI),'直接前往'],['去学院农场',()=>dawnVisit('GARDEN',schoolWings.GARDEN.land),'直接前往'],['去会客室',()=>dawnVisit('PARLOR',schoolWings.PARLOR.land),'直接前往']]:[])
+ ])
+}
+function schoolWays(g,holder){
+ const room=g.key==='ROOM',corridor=g.key==='CORRIDOR';
+ const stops=g.vistaOnly?[['home',vistaEnd(g),'返回'+vistaBackLabel(),finishVista],['sight',g.sight,g.activity,()=>launchWay(g.key)]]:[
+   ['home',g.exit,room?'从楼梯下去':g.side?'沿来路回到'+g.side.direction:'从'+g.gateName+'出去',()=>schoolWalk(g,true)],
+   ['sight',corridor?'回自室':g.sight,corridor?'穿过十字厅，上楼':g.activity,()=>schoolWalk(g,false)]
+ ];
+ if(corridor)for(const [key,v] of Object.entries(schoolWings))stops.push([key,v.name,v.direction,()=>wingWalk(g,key)]);
+ if(g.key==='BATH')stops.push(['change','更衣间','沿原路回到衣柜前',()=>schoolLead(g,[251,0,0,-.05],'更衣间')]);
+ if(g.key==='SUPPER')stops.push(['kitchen','厨房','走左手边的侧门',()=>schoolLead(g,[195,-290,0,-.07],'厨房')]);
+ if(g.key==='CLINIC')stops.push(['meds','配药间','沿着窄廊往里走',()=>schoolLead(g,homeView.prism,'配药间')]);
+ for(let [k,label,desc,fn] of stops){
+   const button=element('button');button.type='button';button.dataset.road=k;
+   button.innerHTML=roadWalk+'<span><strong>'+label+'</strong><small>'+desc+'</small></span>'+roadArrow;
+   button.onclick=()=>{showWays(false);clearKeys();clearFocus();halt();silence();fn()};holder.append(button)
+ }
+}
+function schoolLead(g,view,title,finish){
+ const [s,u,yaw,pitch]=view;
+ const entrance=!district&&g.threshold;
+ const previous=grid.room;
+ grid.lock(g);
+ let ok=false;
+ try{
+   const target=g.flat(u,s);
+   if(entrance){
+     // Walk the real apron, then the centre of the threshold. Do not cut diagonally through a wall.
+     const step=g.flat(0,-32),door=g.flat(0,10);
+     const prefix=grid.old.clear(cam.x,cam.z,...step)?[step]:grid.old.path(cam.x,cam.z,...step);
+     const inside=grid.path(...door,...target);
+     if(prefix.length&&inside.length&&grid.clear(...step,...door)){
+        queue=[...prefix,door,...inside];wander=true;targetHeight=37;ok=true
+     }
+   }else ok=moveTo(...target,true);
+ }finally{grid.lock(previous)}
+ if(!ok){tell('往过道中间走一步，再试试。');return false}
+ heading={key:g.road,title,pathAction:finish?'stairs':'sight',angle:yaw,pitch,trail:g,finish};
+ way.dataset.leading='1';sel('walkTo').textContent='去'+title;sel('progress').hidden=false;
+ lastLeft=-1;nearRoad=null;signpost.hidden=true;aim.pitch=0;aim.fov=small()?1.26:1.11;
+ updateRoad();canvas.focus({preventScroll:true});return true
+}
+function schoolWalk(g,back){
+ if(g.side&&back)return wingWalk(g,g.key);
+ if(!back&&(g.side||g.key==='FORGE')){
+    const views={GARDEN:[291,0,0,-.19],PARLOR:g.view,DRILL:[219,0,PI,-.121],CRAFT:[127,0,1.22,-.157],FORGE:[135,96,-.52,-.091]};
+    return schoolLead(g,views[g.key],g.sight)
+ }
+ if(g.key==='ROOM'&&back)return schoolLead(g,[14,0,PI,-.08],'学院走廊',()=>schoolStairs(g));
+ if(g.key==='CORRIDOR'&&!back)return schoolLead(g,[466,0,0,.06],'自室',()=>schoolStairs(g));
+ if(back){
+   const dest=g.flat(0,11);
+   let ok=moveTo(...dest,true);
+   if(!ok){tell('往过道中间走一步，再试试。');return}
+   const outside=g.flat(0,-43);
+   if(grid.clear(...dest,...outside))queue.push(outside);
+   heading={key:g.road,title:'训练场',pathAction:'end',angle:PI,trail:g};way.dataset.leading='1';
+   sel('walkTo').textContent='回训练场';sel('progress').hidden=false;lastLeft=-1;
+   updateRoad();canvas.focus({preventScroll:true});return
+ }
+ return schoolLead(g,g.key==='ROOM'?[155,0,0,.05]:g.view,g.sight)
+}
+function schoolStairs(g){
+ if(dawnBusy||!active||g!==district)return;
+ const up=g.key==='CORRIDOR',next=gates.find(v=>v.key===(up?'ROOM':'CORRIDOR'));
+ const [u]=g.local(cam.x,cam.z);
+ const forwardView=up?0:PI;
+ const facing=moveInput()||cos(cam.yaw-forwardView)>.35?cam.yaw:forwardView;
+ // Preserve a held joystick or key through the stair landing. Released controls stay released.
+ halt();clearFocus();wander=false;silence();
+ dawnShade(()=>{
+    if(!active||district!==g)return;
+    placeAt(next,up?26:414,clamp(u,-18,18),facing,clamp(cam.pitch,-.21,.22),cam.fov);
+    render(0)
+ })
+}
+function schoolBathCue(g){
+ const [u,s]=g.local(cam.x,cam.z);
+ if(u<395){
+   const label=u<89&&s<170?'去更衣间':u<89?'向右去浴池':'沿长廊去浴池';
+   const first=u<89&&s<170;
+   dawnOffer('bathWalk',label,()=>schoolLead(g,first?[249,0,-1.48,-.035]:g.view,first?'更衣间':'浴池边'),18)
+ }else if(springPool.salt&&hypot(u-bathAxis+46,s-135)<54){
+   dawnOffer('afterCup','在池边喝茶',()=>{const i=springPool.salt-1,k=lastVisitor||activeParty[0]||88;openSpring(g,k);springRest(i,k)},15)
+ }
+}
+
+// Both manual and guided walking use the same door plane. The corridor return
+// lands one cell inside, keeping the compass direction and any held movement key.
+function wingNear(g,u,s,range=48){
+ const exit=!!g.side;
+ if(!exit&&g.key!=='CORRIDOR')return null;
+ const choices=exit?[[g.key,g.side]]:Object.entries(schoolWings);
+ for(const [key,link] of choices){
+   const [z,x,a]=exit?link.back:link.door;
+   const du=u-x,ds=s-z,gap=sin(a)*du-cos(a)*ds,side=cos(a)*du+sin(a)*ds;
+   if(gap< -19||gap>range||abs(side)>(exit&&g.openAir?25:27))continue;
+   return {key,link,exit,gap,side,a}
+ }
+ return null
+}
+function wingCross(g,key,manual=false){
+ if(!active||dawnBusy||g!==district)return;
+ const link=schoolWings[key],exit=!!g.side;
+ const next=gates.find(v=>v.key===(exit?'CORRIDOR':key));
+ if(!link||!next)return;
+ const [s,u,a,p]=exit?link.returnAt:link.land;
+ const yaw=manual?cam.yaw:a,pitch=manual?clamp(cam.pitch,-.25,.23):p;
+ halt();clearFocus();silence();wander=false;
+ if(!manual)clearKeys();
+ dawnShade(()=>{
+    if(!active||district!==g)return;
+    placeAt(next,s,u,yaw,pitch,cam.fov);
+    render(0)
+ })
+}
+function wingAction(g,u,s,dt){
+ if(heading||clean())return;
+ const gate=wingNear(g,u,s);
+ if(!gate)return;
+ const {key,link,exit,a,gap,side}=gate;
+ if(gap<4.5&&abs(side)<(g.openAir?20:9)&&dt&&dawnAge>.3&&walkLevel>.08){
+   wingCross(g,key,true);return
+ }
+ if(gap<12||cos(cam.yaw-a)>.28){
+    const title=exit?'回学院走廊':'去'+link.name;
+    dawnOffer('door'+key,title,()=>wingCross(g,key),32)
+ }
+}
+function wingAlignment(g,u,s,dx,dz){
+ const gate=wingNear(g,u,s,60);if(!gate)return null;
+ const {a,gap,side}=gate,forward=-sin(a)*dx-cos(a)*dz,drift=cos(a)*dx-sin(a)*dz,l=hypot(dx,dz);
+ if(gap< -2||forward<.61*l||abs(side+drift*gap/forward)>27)return null;
+ const tolerance=g.openAir?16:4.3;
+ const slope=drift/forward,dir=Math.sign(side+drift)||1;
+ const change=dir*min(slope*dir,max(-1.65,(tolerance-dir*side)/max(5,gap-18)));
+ if(abs(slope-change)<.001)return null;
+ const k=l/Math.sqrt(1+change*change);
+ return [k*(change*cos(a)-sin(a)),-k*(cos(a)+change*sin(a))]
+}
+function wingWalk(g,key){
+ const door=schoolWings[key];
+ const [s,u,yaw]=g.side?door.back:door.door;
+ return schoolLead(g,[s,u,yaw,-.03],g.side?'学院走廊':door.name,()=>wingCross(g,key))
+}
+function wingStops(g,go){
+ switch(g.key){
+  case 'FORGE':return [go('锻造间',g.view,'从正门看进去'),go('炉台',[135,76,-.575,-.073],'炉火与风箱'),go('护甲架',[123,-65,.889,-.07],'靠窗的陈列架')];
+  case 'GARDEN':return [go('东西小径',g.view,'通往学院走廊'),go('北菜圃',[291,0,0,-.19],'木栅栏中间的小路'),go('南菜圃',[222,0,Math.PI,-.152],'沿田埂向南走')];
+  case 'PARLOR':return [go('红毯长廊',[103.5,54,-PI/2,-.038],'西门与石柱'),go('会客厅',g.view,'长椅和壁画'),go('窗下长椅',[68,392,.048,-.06],'靠北窗坐坐')];
+  case 'CRAFT':return [go('生产间',g.view,'从楼梯往里看'),go('工作台',[127,0,1.22,-.157],'左边的两张木桌'),go('材料架',[127,103,-PI/2,-.032],'窗边陈列架')];
+  case 'DRILL':return [go('强化训练间',g.view,'两边的同伴'),go('西侧训练区',[199,-15,1.24,-.074],'找优利和雷多'),go('东侧训练区',[201,13,-1.34,-.092],'找苍岚和白小泽')];
+ }
+ return []
 }
 
 // Each place keeps just discoveries and a four-note phrase. Movement, showers,
@@ -10947,6 +10862,7 @@ function wildLunch(g,state,f,u,s,k,dt){
    if(pos){
      valid(obj(pos)&&text(pos.id,12)&&Object.hasOwn(ui.names,pos.id)&&team(pos.pals)&&date(pos.when)&&obj(pos.world));
      valid(list(pos.eye,8)&&pos.eye.length===8&&pos.eye.every(v=>Number.isFinite(v)&&abs(v)<6000));
+     if(pos.viewFrom!=null)valid(text(pos.viewFrom,140)&&/^[A-Z]+,[0-9.,-]+$/.test(pos.viewFrom));
      valid(pos.area===''||place(pos.area)&&WALKWAYS[pos.area]?.ends?.some(e=>e[0]===pos.id));
      valid([0,1,2].includes(pos.time)&&[0,1].includes(pos.sky)&&(!pos.meet||Object.hasOwn(meetTable,pos.meet)));
      for(const [k,v]of Object.entries(pos.world))valid(persistedKeys.includes(k)&&(Number.isFinite(v)||text(v,4000)))
@@ -10995,6 +10911,9 @@ function wildLunch(g,state,f,u,s,k,dt){
    rejoining=true;
    const qs=new URLSearchParams({eye:'1',pals:filterParty(s.pals).join(','),footmark:s.eye.join(','),time:String(clamp(+s.time||0,0,2)),music:+sound(),sky:s.sky?1:0});
    qs.set('mix',dials.join('-'));if(hosted)qs.set('shell','1');if(s.area)qs.set('trail',s.area);
+   // Old room coordinates can be legal in an entirely different part of the new plan.
+   if(s.area&&s.campusVersion!==2&&(WALKWAYS[s.area]?.campus||WALKWAYS[s.area]?.vistaOnly))qs.set('campus','legacy');
+   if(WALKWAYS[s.area]?.vistaOnly&&typeof s.viewFrom==='string'&&s.viewFrom.length<=140)qs.set('viewFrom',s.viewFrom);
    if(s.morning)qs.set('morning','1');if(s.meet&&Object.hasOwn(meetTable,s.meet))qs.set('meet',s.meet);
    for(const k of persistedKeys)if(s.world?.[k]!=null&&String(s.world[k]).length<4000)qs.set(k,s.world[k]);
    const dest=new URL(ui.names[s.id].file,location.href);dest.hash=qs.toString();
@@ -11133,7 +11052,7 @@ function wildLunch(g,state,f,u,s,k,dt){
    sel('stairs').hidden=!inn||(!upstairs()&&current>1&&current!==3);
    sel('stairs').lastElementChild.textContent=upstairs()?'下楼':'去阁楼';
    sel('stairs').firstElementChild.style.transform=upstairs()?'rotate(180deg)':'';
-   sel('clock').hidden=inn&&!district||district?.room&&!district?.dawn;sel('levels').hidden=false;sel('lotus').hidden=sel('boat').hidden=!lake||!!district;
+   sel('clock').hidden=inn&&!district;sel('levels').hidden=false;sel('lotus').hidden=sel('boat').hidden=!lake||!!district;
    if(district)sel('stairs').hidden=true;
    sel('cruise').hidden=aboard;sel('cruise').lastElementChild.textContent=district?'散步':auto?'停步':'慢游';
    sel('boat').lastElementChild.textContent=aboard?'靠岸':'乘船';el.classList.toggle('at-sea',!!aboard);
@@ -11181,7 +11100,7 @@ function wildLunch(g,state,f,u,s,k,dt){
    setTimeout(()=>{if(n===flash&&active)fn()},ms*.42)
  }
  function mark(i){
-   current=(i+stops.length)%stops.length;
+   grid.lock(null);current=(i+stops.length)%stops.length;
    let v=stops[current];if(inn)loft.check(loft.valid(v.x,v.z));lift=targetHeight=v.height;
    Object.assign(cam,{x:v.x,z:v.z,y:grid.stepLevel(v.x,v.z)+lift,yaw:v.yaw,pitch:v.pitch,fov:v.fov});
    Object.assign(aim,cam);walkLevel=0;carry=0;
@@ -11525,7 +11444,7 @@ function wildLunch(g,state,f,u,s,k,dt){
    if(!sound())tracks.forEach(a=>a.pause());tuneChimes();sync();labels();window.updateWalkAudio?.()
  }
  function toggleTime(){
-  if(inn&&!district||district?.room&&!district?.dawn)return;
+  if(inn&&!district)return;
   const hour=worldHour(),morning=morningLight();
   if(meetCurrent)encounterEnd();
   if(hour===0&&morning)dawnMorning=false;
@@ -12136,6 +12055,6 @@ function startPrelude(){
 }
 
 ;
-function streetPack(){return {"markup":"<style>:host{all:initial;font:14px/1.5 \"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",system-ui,sans-serif;--paper:#fff5dd;--sun:#ffda93;--near:max(23px,max(env(safe-area-inset-left),var(--outer-left,0px)));--far:max(23px,max(env(safe-area-inset-right),var(--outer-right,0px)));--base:max(23px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));--top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));--title:\"Songti SC\",STSong,\"Noto Serif CJK SC\",serif;display:block;position:fixed;inset:0;z-index:10;background:#0d1d27;overflow:hidden;color:var(--paper);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}\n*{box-sizing:border-box}:host([hidden]),[hidden]{display:none!important}\nbutton{font:inherit;letter-spacing:.065em;border:0;padding:0;background:none;color:inherit;display:flex;align-items:center;justify-content:center;outline:none;cursor:pointer;gap:6px;transition:background-color .22s,color .22s,opacity .22s,transform .16s;flex:none;touch-action:manipulation}\nbutton:active{transform:scale(.953)}\nbutton:focus-visible{outline:2px solid var(--sun);outline-offset:3px}\nbutton>*{pointer-events:none}\nsvg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}\np,h2,h3,hr{margin:0}\n#pan,#shutter,.trim{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:none}\n#pan{cursor:grab}\n#pan:active{cursor:grabbing}\n#shutter{background:#0e1a22;z-index:2;pointer-events:none;opacity:0}\n.trim{pointer-events:none;transition:opacity .54s;background:linear-gradient(180deg,#000c162e,transparent 18%,transparent 78%,#000a1426)}\n.trim>*{position:absolute}\nnav,#list,#stick{pointer-events:auto}\n:host(.bare) .trim{opacity:0}\n:host(.bare) .trim *{pointer-events:none}\n.trim header{left:calc(var(--near) + 4px);top:var(--top);text-shadow:0 1px 6px #111821b5,0 1px 11px #001017a3,0 1px 2px #0809158c}\nheader h2{font:600 25px/1.48 var(--title);letter-spacing:.145em}\nheader p{display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.145em;color:#ffebb7}\nheader p i{width:20px;height:1px;background:#ecc67b}header p b{transform:rotate(45deg);width:4px;height:4px;background:#f7cb7d}\n.glass,#cue,#whose{border:1px solid #ffe7af47;background:linear-gradient(145deg,#213432de,#101c20dc);color:var(--paper);-webkit-backdrop-filter:blur(17px);backdrop-filter:blur(17px);box-shadow:0 3px 20px #09191c35,inset 0 0 0 1px #ffffff04;text-shadow:0 1px 4px #0309138a}\n#walknav,#optics,#actions{display:flex;align-items:center;white-space:nowrap;bottom:var(--base);border-radius:30px;padding:4px;gap:1px;font-size:13px}\n#walknav{left:var(--near)}\n#optics{right:var(--far)}\nnav button,#ok{height:37px;min-width:37px;border-radius:24px}\nnav hr{width:1px;height:17px;background:#ffefc534;border:0;margin:0 4px}\nnav button[aria-pressed=true],nav button[aria-expanded=true]{background:#e0cc881a;color:var(--sun)}\n#here{padding:0 8px;font-size:13px}\n#here strong{font-weight:550;letter-spacing:.125em}\n#here .compass{stroke-width:1.5;color:var(--sun);width:21px;height:21px}\n#bearing{transform-origin:12px 12px}\n#here .caret{width:12px;opacity:.81;margin:0 1px}\n#cruise{padding:0 11px 0 8px}\n#cruise svg{width:18px}\n#list{left:var(--near);bottom:calc(var(--base) + 59px);border-radius:19px;width:248px;padding:7px;max-height:calc(100dvh - 156px);overflow:auto;scrollbar-width:thin}\n#list button{padding:0 12px;justify-content:space-between;width:100%;height:42px;border-radius:12px;font-size:14px}\n#list small{font-size:11px;letter-spacing:.045em;color:#f6e5c0bd}\n#list button[aria-current=true]{color:var(--sun);background:#ffc9701c}\n#actions{left:50%;transform:translateX(-50%);gap:10px;padding:0}\n#actions button{height:46px;padding:0 19px;font-weight:530;letter-spacing:.12em}\n#actions button svg{width:19px;height:19px}\n.special{box-shadow:0 2px 16px #00151a42,inset 0 1px #fff6bcad;background:linear-gradient(123deg,#ffebbc,#f0bb70);color:#422d1d;text-shadow:none}\n#lotus i{display:flex;align-items:center;gap:4px;margin:0 1px 0 3px}\n#lotus em{width:6px;height:6px;transform:rotate(45deg);border:1px solid #73512998;border-radius:1px}\n#lotus .on{background:#69411d;box-shadow:0 0 4px #ffdb88}\n#how,#cue,#whose{font-size:12px;letter-spacing:.083em;white-space:nowrap;line-height:1.65;pointer-events:none;border-radius:14px}\n#how,#cue{max-width:85vw;width:max-content;white-space:normal;bottom:calc(var(--base) + 62px);left:50%;transform:translateX(-50%);padding:6px 15px;text-align:center;transition:opacity .63s}\n#whose{padding:6px 12px}#how.hide{opacity:0}\n#learn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:23px;background:linear-gradient(141deg,#203b36f5,#112224fa);width:min(367px,90vw);max-height:85dvh;padding:23px 27px 24px;overflow:auto}\n#learn h3{font:600 23px/1.4 var(--title);letter-spacing:.11em}#learn p{color:#f6d49d;font-size:13px;line-height:1.9;margin:9px 0 11px}#learn div{display:flex;justify-content:space-between;line-height:2.58;border-bottom:1px solid #faedd519;font-size:12px}#learn div span{color:#efe6cb}#learn small{display:block;text-align:center;margin-top:15px;font-size:12px;color:#fbe0ac}#ok{position:absolute;top:17px;right:16px}\n#stick{display:none;width:85px;height:85px;bottom:calc(var(--base) + 65px);left:var(--near);background:#13212152;border-radius:50%;border:1px solid #fff0ba62;touch-action:none;box-shadow:inset 0 0 16px #0210153d}\n#stick b{position:absolute;width:32px;height:32px;border:1px solid #fff1b782;background:#fff5db57;box-shadow:0 3px 11px #07171540;border-radius:50%}\n#stick i{position:absolute;top:9px;width:8px;height:8px;transform:rotate(45deg);border-top:2px solid #fff1bc8c;border-left:2px solid #fff1bc8c}\n:host(.at-sea) #stick{display:none}\n:host(.faint) .trim header,:host(.faint) .trim nav:not(:hover){opacity:.45}\n.trim header,.trim nav{transition:opacity .63s}\n@media(hover:hover){\n nav button:hover,#ok:hover,#list button:hover{background-color:#ead5a222;color:#ffdfa3}\n nav button.special:hover{color:#3f2811;background:#ffe8b1}\n nav button.glass:hover{border-color:#ffe3a081}\n}\n@media(pointer:coarse){#stick{display:flex}}\n@media(max-width:970px){\n :host{--near:max(15px,max(env(safe-area-inset-left),var(--outer-left,0px)));--far:max(15px,max(env(safe-area-inset-right),var(--outer-right,0px)));--base:max(15px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n #actions{bottom:calc(var(--base) + 58px)}\n #actions button{height:40px;font-size:12px;padding:0 15px}\n #how,#cue{bottom:calc(var(--base) + 110px)}\n}\n@media(max-width:625px){\n :host{--top:max(16px,max(env(safe-area-inset-top),var(--outer-top,0px)));--base:max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n header h2{font-size:19px}header p{font-size:10.5px;gap:6px;letter-spacing:.065em}header p i{width:12px}\n #optics,#walknav{padding:3px;gap:0}\n #optics{right:50%;transform:translateX(50%)}\n #walknav{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 51px)}\n #actions{bottom:calc(var(--base) + 105px)}\n #actions button{height:40px}\n #how,#cue{bottom:auto;top:calc(var(--top) + 62px);font-size:11px;letter-spacing:.04em;max-width:92vw;padding:6px 13px}\n #stick{bottom:calc(var(--base) + 152px);width:76px;height:76px}\n #list{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 107px);max-height:calc(100dvh - 217px);z-index:2}\n #list button{height:39px}\n}\n@media(max-height:550px){\n :host{--top:max(11px,max(env(safe-area-inset-top),var(--outer-top,0px)));--base:max(10px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n header h2{font-size:18px}header p{font-size:10px}nav button{height:32px;min-width:32px}#walknav,#optics{gap:0;padding:3px}\n #actions{bottom:calc(var(--base) + 48px)}#actions button{height:35px;padding:0 13px}\n #how,#cue{font-size:11px;bottom:auto;top:13px;max-width:48vw}\n #stick{width:71px;height:71px;bottom:calc(var(--base) + 53px)}\n #list{bottom:calc(var(--base) + 46px);max-height:calc(100dvh - 124px)}\n}\n@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}\n\n:host(.at-sea) #walknav hr{display:none}\n#how.hide{visibility:hidden;transition:opacity .3s,visibility 0s .32s}\n#pan:focus{outline:0}\n#list{z-index:3;overscroll-behavior:contain}\n@media(min-width:971px) and (max-width:1040px){\n #actions{gap:7px}#actions button{padding-inline:14px}#optics button{min-width:35px}\n}\n@media(max-width:625px){\n #actions{gap:7px}\n #actions button{padding:0 12px}\n #actions:has(#encounter:not([hidden])):has(#lotus:not([hidden])) button{padding:0 10px}\n}\n@media(max-width:375px){\n #actions:has(#encounter:not([hidden])):has(#lotus:not([hidden])){gap:5px}\n #actions button{gap:4px;letter-spacing:.066em}\n #actions #encounter svg{display:none}\n #actions #lotus i{gap:3px}\n #lotus em{width:5px;height:5px}\n #walknav{padding:2px}\n}\n@media(max-width:343px){\n #actions #boat svg{display:none}\n}\n@media(max-width:625px) and (max-height:550px){\n #actions{bottom:calc(var(--base) + 93px)}#stick{bottom:calc(var(--base) + 137px);width:61px;height:61px}\n #list{bottom:calc(var(--base) + 89px);max-height:calc(100dvh - 159px)}\n #how,#cue{top:calc(var(--top) + 50px);max-width:84vw}\n}\n\n#reel{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,#07101b2b 0%,transparent 17%,transparent 77%,#030a172e 100%)}\n#reelnav{position:absolute;right:var(--far);bottom:var(--base);border-radius:24px;pointer-events:auto;display:flex;padding:4px;align-items:center;transition:opacity .66s}\n#reelnav button{height:36px;min-width:39px;border-radius:22px;font-size:12px;letter-spacing:.1em}\n#reelnav button:hover{background:#e6cb8d29;color:#ffdda1}#reelnav #free{color:#ffdfa6;padding:0 12px}\n#reelnav #free:before{content:\"\";height:13px;width:1px;background:#eddec451;position:relative;left:-10px}\n#reelnav svg{width:17px;height:17px}\n#slug{position:absolute;bottom:calc(var(--base) + 15px);left:calc(var(--near) + 16px);opacity:0;text-shadow:0 1px 12px #120e18,0 1px 3px #100e12;transition:opacity .9s,transform 1.95s;transform:translateY(8px)}\n#slug div{display:flex;gap:10px;align-items:center;font-weight:500;color:#ffdb96;letter-spacing:.19em;font-size:12px}\n#slug i{width:22px;height:1px;background:linear-gradient(90deg,transparent,#e6b75d)}\n#slug i:last-child{transform:rotate(180deg)}\n#slug b{width:5px;height:5px;transform:rotate(45deg);background:#ffce79}\n#slug h3{font:600 clamp(28px,3vw,42px)/1.42 var(--title);letter-spacing:.194em;margin-top:5px}\n#reel.asleep #reelnav:not(:hover){opacity:.16}\n#reel.asleep #running{opacity:.39}\n#running{position:absolute;bottom:max(7px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));left:var(--near);right:var(--far);height:2px;background:#f6e4ba22;transition:opacity 1.2s}\n#running i{display:block;height:100%;background:#ffdb8cd4;width:100%;transform-origin:0 0;transform:scaleX(0)}\n#pitchmark{position:absolute;top:var(--top);left:50%;transform:translateX(-50%);padding:7px 18px;border-radius:22px;font-size:12px;background:#0c1f28b5;letter-spacing:.06em;max-width:86vw;width:max-content;text-align:center;color:#ffeac4}\n#reel.hush{opacity:0}#reel.hush *{pointer-events:none}\n#slug.appear{opacity:1;transform:translateY(0)}\n@media(max-width:665px){\n #reelnav{right:50%;transform:translateX(50%);bottom:calc(var(--base) + 9px)}\n #slug{bottom:calc(var(--base) + 87px);left:26px}\n #slug div{font-size:10px}\n}\n@media(max-height:400px){#reelnav button{height:31px;min-width:32px}#slug h3{font-size:24px}#slug div{font-size:9px}}\n\n/* A single, local prompt at the edge of the view. */\n#way{padding:0 11px 0 7px;color:#ffe3a6}\n#way svg{width:17px}\n#way[data-leading]{background:#ffde962c}\n#waypoints,#nearby,#companion,#progress{pointer-events:auto;box-shadow:0 8px 26px #030d1f42,inset 0 0 0 1px #fff1bc0b}\n#waypoints{bottom:calc(var(--base) + 58px);left:var(--near);width:min(305px,92vw);max-height:calc(100dvh - 154px);overflow:auto;overscroll-behavior:contain;padding:10px;border-radius:20px;z-index:4}\n#waypoints p{font:600 17px/1.5 var(--title);letter-spacing:.1em;color:#ffe6ad;padding:5px 10px 9px;margin-bottom:3px;border-bottom:1px solid #ffe5b128}\n#waypoints button{width:100%;padding:10px 8px;border-radius:13px;text-align:left;gap:11px;justify-content:flex-start}\n#waypoints button span{display:grid;gap:4px}\n#waypoints svg,#via svg{color:#ffd48c}\n#waypoints button svg:last-child{margin-left:auto;width:16px}\n#waypoints strong{font:550 14px/1.5 \"PingFang SC\",sans-serif}\n#waypoints small,#remains,#whoJob{color:#eadfc9cc;font-size:11px;letter-spacing:.06em}\n#companion,#nearby,#progress{display:flex;align-items:center;justify-content:center;left:50%;transform:translateX(-50%);gap:11px;border-radius:26px;white-space:nowrap;max-width:calc(100vw - 22px);width:max-content;letter-spacing:.075em}\n#nearby,#progress{bottom:calc(var(--base) + 63px);padding:5px 6px 5px 16px}\n#nearby{animation:signIn .24s ease-out both}\n@keyframes signIn{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}\n#via,#options{display:flex;align-items:center;justify-content:center;gap:7px}\n#via{font-size:12px;color:#ffe7b4}\n#via svg{width:17px}\n#options button,#stopWay,#meet{height:36px;border-radius:21px;padding:0 13px;font-size:13px;font-weight:530;color:#ffe0a8;border:1px solid #f7cf8452;background:#f8c26514}\n#options svg,#meet svg{width:15px}\n#options button:first-child,#meet{color:#402c19;background:linear-gradient(128deg,#fff0bf,#f1bf71);text-shadow:none;box-shadow:inset 0 1px #ffe5a7}\nkbd{font:600 11px/17px system-ui;border:1px solid #784b2680;border-radius:5px;width:18px}\n#roadDismiss,#unfocus{width:32px;height:34px;border-radius:18px;color:#ffe9bf}\n#progress{padding-left:19px;font-size:13px}\n#progress i{width:7px;height:7px;transform:rotate(45deg);background:#ffd68e;box-shadow:0 0 11px #ffda9e}\n#companion{bottom:calc(var(--base) + 68px);padding:9px 9px 9px 22px;gap:14px;border-radius:21px;min-height:66px}\n#companion>div{display:grid;gap:1px;min-width:78px;white-space:normal;overflow-wrap:anywhere}\n#whoName{font:600 19px/1.35 var(--title);letter-spacing:.12em}\n#whoJob:empty{display:none}\n#meet{height:39px;font-size:14px;padding-left:18px}\n:host(.meeting) #actions,:host(.meeting) #how,:host(.meeting) #cue,.trim:has(#waypoints:not([hidden])) :is(#actions,#how,#stick),.trim:has(#list:not([hidden])) :is(#actions,#stick,#companion),.trim:has(#progress:not([hidden])) :is(#encounter,#how),.trim:has(#nearby:not([hidden])) :is(#how,#cue){display:none}\n#waypoints button:hover,#roadDismiss:hover,#unfocus:hover,#stopWay:hover{background:#f8cf8526}\n#options button:hover,#meet:hover{filter:brightness(1.11)}\n@media(max-width:1150px){\n #actions{bottom:calc(var(--base) + 58px)}\n #nearby,#progress,#how,#cue{bottom:calc(var(--base) + 113px)}\n #companion{bottom:calc(var(--base) + 60px)}\n}\n@media(max-width:690px){\n #waypoints{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 109px);max-height:calc(100dvh - 209px)}\n #way{padding:0 9px 0 6px}\n #walknav{white-space:nowrap;font-size:12px}\n #here{padding:0 5px;font-size:12px}\n #cruise{padding:0 7px}\n #walknav button{gap:4px;min-width:31px}\n #optics{right:50%;transform:translateX(50%)}\n #walknav{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 51px)}\n #actions{bottom:calc(var(--base) + 106px)}\n #nearby,#progress,#how,#cue{bottom:auto;top:calc(var(--top) + 63px)}\n #companion{bottom:calc(var(--base) + 107px);padding:7px 7px 7px 17px;gap:9px;min-height:56px}\n #whoName{font-size:17px}\n #whoJob{font-size:10px}\n #nearby{flex-wrap:wrap;border-radius:19px;padding:7px 11px 10px;min-width:222px;gap:6px}\n #via{width:100%;font-size:11px;line-height:20px}\n #roadDismiss{position:absolute;right:2px;top:0;height:29px}\n #options button{font-size:12px;padding:0 12px}\n #stick{bottom:calc(var(--base) + 154px)}\n :host(.meeting) #stick{bottom:calc(var(--base) + 179px)}\n #list{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 108px)}\n}\n@media(max-width:380px){\n #way span,#here .caret{display:none}\n #way{padding:0 7px}\n #meet{padding:0 10px}\n #walknav button{min-width:29px}\n}\n@media(max-height:550px) and (min-width:691px){\n #nearby,#progress,#how,#cue{top:var(--top);bottom:auto;max-width:calc(100vw - 406px)}\n #nearby{padding:3px 4px 3px 10px;gap:6px}\n #via span{display:none}\n #waypoints{max-height:calc(100dvh - 108px);bottom:calc(var(--base) + 47px)}\n #waypoints button{padding:6px}\n #companion{bottom:calc(var(--base) + 49px);min-height:46px;padding-block:4px}\n #whoName{font-size:16px}\n}\n@media(max-height:550px) and (max-width:690px){\n #waypoints{bottom:calc(var(--base) + 98px);max-height:calc(100dvh - 125px)}\n #nearby,#progress{top:calc(var(--top) + 49px)}\n #stick{bottom:calc(var(--base) + 104px)}\n}\n\n#overture{position:absolute;inset:0;cursor:default;touch-action:manipulation;background:\n radial-gradient(ellipse 49% 68% at 15% 51%,#06102781,transparent),\n linear-gradient(90deg,#06112678 0%,#0811262e 35%,transparent 58%),\n linear-gradient(180deg,#050c1f3b 0%,transparent 17%,transparent 78%,#040c1c3f)}\n#frontnav{position:absolute;right:var(--far);top:var(--top);display:flex;gap:9px}\n#frontnav button{height:41px;font-size:13px;letter-spacing:.135em;gap:8px;border-radius:40px;color:var(--paper);background:#10233392;padding:0 16px}\n#frontnav #frontsound{width:41px;padding:0}\n#frontnav svg{width:17px;height:17px;color:#f1d7a3}\n#verse{position:absolute;left:7.3%;top:48%;width:max-content;text-align:center;transform:translateY(-50%);isolation:isolate;filter:drop-shadow(0 3px 12px #030a2470)}\n#verse h1{font:600 clamp(48px,min(6.15vw,10vh),112px)/1.3 var(--title);letter-spacing:.116em;margin:.055em 0 0 .116em;color:#fffae9;text-shadow:0 0 .34em #ffdea426,0 2px 6px #0c132882}\n#lampmark{display:flex;justify-content:center;align-items:center;color:#ffdfa3;gap:13px;filter:drop-shadow(0 1px 5px #ffcc6029)}\n#lampmark svg{width:clamp(74px,min(8.5vw,13vh),158px);height:auto;stroke-width:1.3}\n#lampmark i{display:block;width:23%;height:1px;background:linear-gradient(to right,transparent,#e0bf79d9);margin-top:7%}\n#lampmark i:last-child{transform:rotate(180deg)}\n#nights{font:500 clamp(12px,min(1.12vw,2.02vh),19px)/1.6 var(--title);letter-spacing:.17em;color:#ffdfa5;display:flex;align-items:center;justify-content:center;gap:.9em;margin-top:.72em;padding-left:.15em;text-shadow:0 1px 5px #010613}\n#nights i{display:block;transform:rotate(45deg);width:.25em;height:.25em;background:#ffdf95}\n#frontactions{display:flex;align-items:center;justify-content:center;gap:clamp(14px,1.18vw,24px);margin-top:clamp(24px,5vh,58px)}\n#frontactions button{border-radius:60px;height:clamp(46px,5.97vh,62px);letter-spacing:.095em;padding:0 clamp(17px,1.64vw,37px);font-size:clamp(14px,1.01vw,19px);gap:.58em}\n#frontactions #embark{background:linear-gradient(135deg,#ffebbe,#f9cf82);color:#493118;box-shadow:inset 0 0 0 1px #fff0be,0 3px 22px #ffc95638}\n#embark b{font-weight:600;letter-spacing:.14em;white-space:nowrap}\n#embark svg{width:1em;height:1em}\n#embark span{font-size:.8em;letter-spacing:.04em;color:#674729;border-left:1px solid #83532170;padding-left:.78em;line-height:1;white-space:nowrap}\n#ramble{background:#07192f8a;border:1px solid #eee3ce87;color:#fff2d6;backdrop-filter:blur(12px);white-space:nowrap}\n#frontactions #ramble svg{width:1.18em;height:1.18em;color:#ffdc9d}\n@media(hover:hover){\n #frontactions button:hover{transform:translateY(-2px)}\n #frontactions #embark:hover{box-shadow:0 0 28px #ffc86f7a;background:#ffe5a8}\n #frontactions #ramble:hover,#frontnav button:hover{background:#57442bca;color:#ffeba1}\n}\n@media(min-width:830px) and (max-aspect-ratio:13/10){#verse{left:5.1%}}\n@media(max-aspect-ratio:1/1){\n #overture{background:linear-gradient(180deg,#080c1c1c,transparent 39%,#070f2724 51%,#040d22e6 100%)}\n #verse{left:50%;top:auto;bottom:max(10vh,calc(44px + max(env(safe-area-inset-bottom),var(--outer-bottom,0px))));transform:translateX(-50%)}\n #verse h1{font-size:clamp(43px,11.9vw,85px);text-shadow:0 2px 15px #01122a}\n #lampmark svg{width:clamp(67px,18.3vw,120px)}\n #nights{font-size:clamp(11px,2.99vw,18px);letter-spacing:.107em}\n #frontactions{gap:12px;margin-top:clamp(25px,4.15vh,42px)}\n #frontactions button{height:47px;font-size:14px;padding:0 19px}\n}\n@media(max-width:370px),(max-height:495px){\n #frontactions{gap:11px;margin-top:22px}\n #frontactions button{height:39px;font-size:13px;gap:7px;padding:0 13px}\n #frontnav button{height:35px;padding:0 11px;font-size:12px}\n #frontnav #frontsound{width:35px}\n #frontnav svg{width:16px;height:16px}\n #verse h1{font-size:42px}\n #nights{letter-spacing:.072em;font-size:11px}\n #lampmark svg{width:62px}\n}\n@media(max-height:495px) and (min-aspect-ratio:1/1){#verse{left:5%;top:51%}}\n@media(max-width:302px),(max-height:322px){#embark span{display:none}#lampmark{display:none}}\n@media (prefers-reduced-motion:no-preference){\n #verse>*{animation:constellation .96s cubic-bezier(.3,.75,.24,1) backwards}\n #lampmark{animation-name:lampfade}@keyframes lampfade{from{opacity:0}to{opacity:1}}\n #verse h1{animation-delay:.114s}#nights{animation-delay:.28s}#frontactions{animation-delay:.41s}\n #lampmark g{animation:twinkle 2.7s ease-in-out infinite alternate}\n @keyframes constellation{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:none}}\n @keyframes twinkle{from{opacity:.38}to{opacity:1}}\n}\n\n:host(.starStart) .trim,:host(.inGame) .trim,:host(.companions) .trim{visibility:hidden;opacity:0}\n:host(.starStart) .trim *,:host(.inGame) .trim *,:host(.companions) .trim *{pointer-events:none!important}\n#friendsDock{display:flex;align-items:center;gap:7px;left:var(--near);top:calc(var(--top) + 68px);pointer-events:auto;z-index:1}\n:host(.meeting) #friendsDock,.trim:has(:is(#list,#waypoints):not([hidden])) :is(#friendsDock,#skySpeech,#arrival){visibility:hidden}\n#friendsDock button{border-radius:32px;height:40px;min-width:40px;font-size:12px;position:relative}\n#pair{padding:0 12px 0 6px}\n#pair[data-filled=\"0\"]{padding-inline:14px}\n#pair svg{width:15px;color:var(--sun)}\n.rowFaces,.rowFaces i,#slots,.slot{display:flex;align-items:center}\n.rowFaces i{border-radius:50%;background:#32474b;box-shadow:0 0 0 1px #ceb67b7a;overflow:hidden}\n.rowFaces i+i{margin-left:-5px}\n.rowFaces:empty,#sealCount:empty{display:none}\n#heads canvas,#welcomePals canvas,.velvet canvas,.pickOne img{image-rendering:pixelated}\n#sealCount{position:absolute;background:#ffdc8d;color:#243638;width:16px;height:16px;border-radius:9px;line-height:16px;right:-2px;top:-3px;font:600 11px/16px system-ui}\n#skySpeech{top:calc(var(--top) + 14px);left:50%;transform:translateX(-50%);border:1px solid #ffebb93d;max-width:min(480px,55vw);width:max-content;display:flex;align-items:baseline;gap:12px;line-height:1.65;letter-spacing:.05em;color:#fff7df;padding:11px 20px;background:#0b1923db;border-radius:19px;text-align:left;text-shadow:0 1px 4px #061b24;box-shadow:0 5px 26px #0003;animation:lineUp .35s ease both;pointer-events:none}\n#skySpeech b{color:var(--sun);font-weight:550;flex:none}\n#arrival{top:23%;left:50%;transform:translateX(-50%);width:max-content;display:flex;align-items:center;justify-content:center;gap:18px;color:#fff5d9;text-shadow:0 2px 9px #081620,0 1px 25px #081620,0 1px 4px #081620;font:600 clamp(21px,3vw,34px)/1.45 var(--title);letter-spacing:.22em;animation:risePlace 3.1s ease both}\n#arrival i{display:block;width:52px;height:1px;background:linear-gradient(90deg,transparent,#ffe7a9)}\n#arrival i:last-child{transform:scaleX(-1)}\n#together{border-radius:22px;padding:0 14px;height:38px;font-size:13px}\n/* A clear view of the whale stays open on the right. */\n#beginStory{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,#040e21e8 0%,#091932a6 24%,#07122822 47%,transparent 66%),linear-gradient(0deg,#040e2199,transparent 27%,transparent 84%,#040e2144);animation:faint .68s ease;--edge:clamp(30px,6vw,120px)}\n#introType{position:relative;padding-left:var(--edge);align-self:flex-start;display:flex;flex-direction:column;align-items:flex-start;color:#fff0ca;text-shadow:0 3px 27px #04152b,0 1px 4px #09152c;animation:emerge 1.12s ease both}\n#introTop{display:flex;justify-content:space-between;position:absolute;inset:var(--top) var(--far) auto var(--near);align-items:center;gap:16px}\n#introTop>span{display:flex;align-items:center;gap:10px;font-size:12px;color:#f5dbac;letter-spacing:.25em;text-shadow:0 1px 5px #041b29}\n#introTop i{width:7px;height:7px;border:1px solid #ffda93;transform:rotate(45deg);margin-left:8px;box-shadow:inset 0 0 0 1px #142233,0 0 13px #ffd993;background:#ffdf9e}\n#earlySound{width:46px;height:46px;border-radius:50%;background:#09183280}\n.skySigil{width:157px;height:auto;stroke-width:1.22;color:#f9cd87;filter:drop-shadow(0 1px 8px #ffb75866)}\n#introType h1{font:600 clamp(48px,6.8vw,112px)/1.38 var(--title);margin:12px 0 8px -.035em;letter-spacing:.107em;white-space:nowrap}\n#introType p{font:400 clamp(14px,1.32vw,19px)/1.7 var(--title);color:#fff3cf;letter-spacing:.13em}\n#welcomePals{display:flex;align-items:center;gap:20px;padding:clamp(22px,5vh,56px) 0 19px;font-size:13px}\n#welcomePals button{letter-spacing:.09em;text-shadow:0 1px 5px #0c161d;color:var(--paper)}\n#welcomePals canvas{border-radius:50%;background:#10213280;border:1px solid #f9ce886e;box-shadow:0 2px 12px #06132290}\n.startButtons{display:flex;gap:13px}\n.startButtons button{font-size:15px;height:50px;padding:0 26px;border-radius:32px;letter-spacing:.125em;gap:13px;white-space:nowrap}\n.startButtons .special{font-weight:600;padding-inline:29px;box-shadow:0 0 21px #ffcc7f22,inset 0 1px #fff5cd}\n.startButtons .glass{background:#142239a8;border-color:#f1d69c77}\n#introFoot{position:absolute;bottom:calc(var(--base) + 6px);left:var(--edge);display:flex;align-items:center;gap:15px;color:#eae7dacc;font-size:12px;letter-spacing:.116em;text-shadow:0 2px 6px #071325}\n#introFoot i{height:3px;width:3px;border-radius:50%;background:#ffdc96b8}\n.velvet{position:absolute;inset:0;z-index:7;display:grid;place-items:center;background:#06152488;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);padding:var(--top) var(--far) var(--base) var(--near);animation:faint .17s ease both;--line:#e5c98938;--muted:#becdc8;--tint:#eed297}\n.velvet article{background:radial-gradient(ellipse at top right,#31424588,transparent 65%),linear-gradient(135deg,#102433fa,#101f2dfc);border:1px solid #e5c98961;border-radius:26px;width:min(880px,100%);max-height:100%;padding:25px 29px;box-shadow:0 24px 92px #031422a8,inset 0 0 0 5px #172b38,inset 0 0 0 6px #e7d49810;min-height:0;min-width:0;overflow:hidden;animation:emerge .28s ease both}\n.velvet header,.velvet footer,.journalActions,#activity header{display:flex;align-items:center;justify-content:space-between;gap:12px}\n.velvet header{grid-area:h}\n.velvet header small,#actMark{display:block;color:var(--sun);font-size:11px;letter-spacing:.19em}\n.velvet h2{letter-spacing:.14em;font:600 27px/1.4 var(--title)}\n.xBtn{height:38px;width:38px;border-radius:100%;border:1px solid #ffedb733;background:#c5eafa07}\n.velvet footer{grid-area:f;padding-top:17px;border-top:1px solid var(--line)}\n.velvet :where(footer,.journalActions,#personActions) button{height:41px;padding:0 22px;border-radius:30px}\nbutton:disabled{opacity:.44;cursor:default}\n#buddies article{display:grid;height:min(682px,100%);grid-template-columns:minmax(0,1.54fr) minmax(234px,1fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:\"h h\" \"a b\" \"f f\";gap:17px 26px}\n#slots{margin-left:auto;gap:9px;margin-right:15px}\n#slots button{width:46px;height:46px;border:1px dashed #e4c07861;border-radius:50%;background:#0a1a2866;overflow:hidden;color:#f5d69d;font-size:20px}\n#slots button:has(canvas){border-style:solid;background:#ab865d2e}\n.leftBook{grid-area:a;display:flex;flex-direction:column;gap:13px;min-height:0;min-width:0}\n.findFriend{display:flex;align-items:center;padding:0 16px;gap:12px;min-height:41px;border-radius:14px;background:#040e1870;border:1px solid #e5d6ad22;box-sizing:border-box}\n.findFriend svg{color:#dbd4ba;width:16px}\n#findFriend{background:none;outline:none;color:var(--paper);border:0;width:0;flex:1;min-width:0;font:14px/1.3 inherit;line-height:1.4;font-family:inherit;font-size:14px;user-select:text;-webkit-user-select:text}\n.findFriend:focus-within{border-color:#e6ca85a1}\n#findFriend::placeholder,.findFriend small{color:#b0bfbd;letter-spacing:.09em;font-weight:400}\n#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(69px,1fr));grid-auto-rows:max-content;align-content:start;gap:6px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#928568 #07182344;touch-action:pan-y;min-height:0;padding:1px 3px 4px 0;overscroll-behavior:contain;flex:1}\n#gallery button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-width:0;overflow:hidden;text-align:center;border-radius:13px;color:#edecde;font-size:12px;border:1px solid #bcd7da0f;background:linear-gradient(25deg,#a4cbe906,#bbcbbf12);height:81px;padding:0 3px;position:relative}\n#gallery button[aria-current=true]{border-color:#f5d89f;box-shadow:inset 0 0 17px #ffd27f17;background:#e6ac5326;color:var(--sun)}\n#gallery button[aria-pressed=true]::before{content:\"\";width:6px;height:6px;position:absolute;top:8px;right:8px;background:var(--sun);box-shadow:0 0 8px var(--sun);transform:rotate(45deg)}\n#gallery i{width:48px;display:flex;justify-content:center;overflow:hidden}\n#gallery span{white-space:nowrap;width:100%;overflow:hidden;text-overflow:ellipsis;letter-spacing:.035em}\n#gallery.none:after{content:\"换个名字试试\";grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;padding-top:24px}\n.rightBook{grid-area:b;display:flex;align-items:center;flex-direction:column;justify-content:space-between;min-width:0;min-height:0;padding:7px 10px 14px;background:radial-gradient(ellipse at 50% 25%,#4b9f9a3b,transparent 58%),linear-gradient(#86dbda0d,#10253400);border:1px solid #d4e7e216;border-radius:17px;gap:9px;overflow:auto;touch-action:pan-y}\n#stand{position:relative;flex:1;min-height:86px;width:100%;display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden}\n#stand:before{content:\"✦   ✧\";color:#ffe49f88;letter-spacing:4em;position:absolute;top:17%;left:3%;right:3%;font:20px/1 var(--title);transform:rotate(19deg);text-shadow:74px -16px 4px #fff9cc66}\n#standee{position:absolute;width:auto;height:min(100%,222px);max-width:118%;object-fit:contain;animation:floatPals 4.8s ease-in-out infinite;filter:drop-shadow(0 7px 5px #0004)}\n#stand .floor{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:49%;height:9%;border-radius:50%;border:1px solid #d8c98d33;background:#00101942}\n.friendBio{width:100%;padding:0 9px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px}\n.friendName{display:flex;align-items:baseline;justify-content:center;gap:9px;flex-wrap:wrap}\n#friendName{font:600 24px/1.3 var(--title);letter-spacing:.09em}\n#friendJob,#wardrobe small{color:#dec891;font-weight:400;letter-spacing:.12em;font-size:12px}\n#wardrobe{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}\n#wardrobe button{font-size:12px;border-radius:18px;border:1px solid var(--line);height:27px;padding:0 10px;letter-spacing:.05em;color:#cedcda}\n#wardrobe button[aria-pressed=true]{background:#fbe2ae28;color:var(--sun);border-color:#e9cd8b7a}\n#friendWords{font-size:14px;line-height:1.7;letter-spacing:.055em;min-height:48px;color:#e4e8df}\n#personActions{display:flex;justify-content:center;gap:9px;width:100%}\n#personActions button{font-size:13px;padding:0 17px}\n#unpair{margin-right:auto;padding-left:2px;color:#c3ccc6;font-size:13px}\n#letsGo{min-width:142px}\n#portraitTogether{color:#eed198}\n#journal article{width:min(629px,100%);display:flex;flex-direction:column;gap:16px}\n#journalList{overflow:auto;min-height:0;overscroll-behavior:contain;touch-action:pan-y}\n#journalList button{position:relative;padding:13px 10px 13px 2px;gap:14px;width:100%;text-align:left;border-bottom:1px solid #ffda931e;letter-spacing:.04em;justify-content:flex-start}\n#journalList i{width:38px;height:38px;border:1px solid #fff2cf33;border-radius:50%;display:grid;place-items:center;color:#f1cd88aa;flex:none}\n#journalList .signed i{border:2.6px double #efa777cf;background:#923e292e;color:#ffba8e;font:600 21px/1 var(--title);transform:rotate(-12deg);border-radius:12px}\n#journalList strong{display:block;letter-spacing:.06em;font:600 16px/1.55 var(--title)}\n#journalList small{display:block;color:var(--muted);letter-spacing:.04em;font-size:12px;line-height:1.56;margin-top:3px}\n#journalList span{margin-left:auto;font-size:12px;color:var(--sun);flex:none}\n#journalLine{font-size:13px;color:#efd4a0;line-height:1.6}\n.journalActions{justify-content:center}\n#memo article{display:flex;align-items:center;justify-content:center;gap:13px;flex-direction:column;width:max-content;max-width:100%;padding:16px;border-radius:18px}\n#memo article>div{max-width:100%;min-height:0;display:grid;place-items:center}\n#memo #film{display:block;max-width:100%;width:auto;max-height:calc(100dvh - var(--top) - var(--base) - 110px);height:auto;object-fit:contain;image-rendering:auto;user-select:auto;-webkit-user-select:auto;touch-action:manipulation}\n#memo footer{padding:0;border:0;justify-content:center;gap:10px}\n#activity{position:absolute;z-index:6;bottom:max(var(--base),5vh);left:50%;transform:translateX(-50%);width:min(438px,calc(100% - var(--near) - var(--far)));border-radius:23px;padding:17px 24px 22px;box-shadow:0 24px 68px #020a1988,inset 0 0 0 4px #e3cf9b05;background:linear-gradient(145deg,#152c3de5,#0f1e2ff0);backdrop-filter:blur(19px);-webkit-backdrop-filter:blur(19px);border-color:#f7d99b63;animation:lineUp .37s ease both;text-align:center}\n#activity header{margin-bottom:2px}\n#stopGame{height:30px;width:30px}\n#stopGame svg{width:15px}\n#actName{font:600 25px/1.46 var(--title);letter-spacing:.11em;color:#fff4db}\n#actText{font-size:14px;line-height:1.6;letter-spacing:.06em;margin-top:7px;color:#f9e8c9}\n#choices,#actSteps{display:flex;align-items:stretch;justify-content:center;gap:10px;margin-top:18px}\n#choices:empty,#actSteps:empty{display:none}\n#actSteps i{height:4px;width:23px;border-radius:4px;background:#ffe9b533;transition:background .16s}\n#actSteps .lit{background:#ffd08a;box-shadow:0 0 10px #ffd89083}\n.pickOne{border-radius:15px;flex:1;min-width:0;min-height:56px;border:1px solid #ffdd9738;background:linear-gradient(#49666974,#49666925);font-size:15px;display:flex;flex-direction:column;padding:11px 5px;letter-spacing:.085em;transform-origin:50% top;gap:5px}\n.pickOne img{width:39px;height:39px}\n.pickOne svg{height:33px;width:33px;stroke-width:1.42}\n.pickOne.note0{color:#b6f7ee;background:linear-gradient(#28626f77,#20576832);border-color:#b0ffe15c}\n.pickOne.note1{color:#ffdf98;background:linear-gradient(#996f3677,#b6854826);border-color:#ffd2846e}\n.pickOne.note2{color:#dccaff;background:linear-gradient(#6759986e,#4d377533);border-color:#d2abff63}\n#activity[data-kind=\"SUPPER\"] .pickOne{font-size:13px}\n#fireflies{position:absolute;inset:0;z-index:5;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 50% 38%,#04233908,#030d2399)}\n#fireflies[data-kind=\"star\"]{background:linear-gradient(0deg,#08132840,#08132844 66%,#050c24a8)}\n#fireflies>svg{position:absolute;inset:0;width:100%;height:100%;display:block;stroke-width:.25;stroke:#fbf0be;filter:drop-shadow(0 0 5px #ffe394)}\n#fireflies button{border-radius:50%;position:absolute;width:68px;height:68px;display:grid;place-items:center;margin:-34px 0 0 -34px;outline-offset:-7px;background:radial-gradient(circle,#66c5ee36,transparent 70%);color:#89cbff}\n#fireflies button svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;filter:drop-shadow(0 0 11px #8cddff)}\n#fireflies button.active,#fireflies button.link{background:radial-gradient(circle,#ffca697d,transparent 69%);color:#ffffcd;opacity:1}\n#fireflies .active svg{width:32px;height:32px;filter:drop-shadow(0 0 10px #ffb945)}\n#fireflies button.active:after,#fireflies b{content:\"\";display:block;position:absolute;inset:6px;border-radius:50%;border:1px solid #ffe287cc;animation:beckon 1.83s ease infinite}\n#fireflies[data-kind=\"fly\"] button{background:radial-gradient(closest-side,#faffaa 3%,#f9ff80a1 19%,#d5ff4936 53%,transparent);animation:flyLight 4.5s ease-in-out infinite alternate}\n#fireflies i{display:block;border-radius:50%;background:#ffffb9;box-shadow:0 0 7px #fffede,0 0 19px #fffda9;width:12px;height:14px}\n#fireflies em,#fireflies em:after{position:absolute;display:block;width:16px;height:8px;background:#ffffd4ce;border-radius:100%;content:\"\"}\n#fireflies em{transform:translate(-9px,-6px) rotate(34deg)}\n#fireflies em:after{transform:translate(14px,-10px) rotate(-68deg)}\n#fireflies[data-kind=\"fly\"] button:disabled{opacity:0;pointer-events:none}\n@keyframes faint{from{opacity:0}to{opacity:1}}\n@keyframes lineUp{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}\n@keyframes risePlace{0%{opacity:0;transform:translate(-50%,11px)}18%,68%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-5px)}}\n@keyframes emerge{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}\n@keyframes flyLight{0%{transform:translate(-12px,2px)}35%{transform:translate(15px,-19px)}70%{transform:translate(22px,-5px)}100%{transform:translate(-4px,-28px)}}\n@keyframes beckon{0%{opacity:.97;transform:scale(.56)}100%{opacity:0;transform:scale(1.27)}}\n@keyframes floatPals{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}\n@media(hover:hover){\n .velvet button:not(:disabled):hover,#friendsDock button:hover,.startButtons button:hover,.pickOne:hover,#earlySound:hover{filter:brightness(1.15);border-color:#ffde93b3}\n #gallery button:hover,#journalList button:hover,.xBtn:hover{background-color:#ffe2b410}\n #welcomePals button:hover{color:#ffdc8b;transform:translateY(-2px)}\n}\n@media(max-width:930px){\n #skySpeech{max-width:45vw;top:var(--top);font-size:13px;gap:10px}\n #buddies article{gap:13px 15px;grid-template-columns:minmax(0,1.44fr) minmax(224px,1fr);padding:19px 20px}\n .startButtons button,.startButtons .special{height:46px;font-size:14px;padding:0 21px}\n}\n@media(max-width:740px),(max-aspect-ratio:9/10){\n #friendsDock{top:calc(var(--top) + 54px);gap:6px}\n #friendsDock button{height:36px;min-width:36px;font-size:11px}\n #pair{gap:5px;padding:0 9px 0 5px}\n #heads canvas{max-width:26px;max-height:26px}\n #friendsDock #pairName:not(:first-child){letter-spacing:.025em}\n #skySpeech{top:calc(var(--top) + 104px);max-width:calc(100vw - 38px);padding:10px 15px;line-height:1.55}\n #arrival{top:32%;gap:10px}#arrival i{width:30px}\n #companion{gap:7px}\n #companion>div{min-width:63px}\n #together{font-size:12px;padding:0 9px;height:34px}\n #activity{padding:13px 16px 18px;border-radius:20px;bottom:calc(var(--base) + 13px)}\n #choices{gap:7px}\n .pickOne{font-size:14px;letter-spacing:.04em}\n #actText{font-size:13px}\n #actName{font-size:22px}\n #actMark{font-size:10px}\n #memo footer button{padding:0 15px;font-size:13px}\n}\n@media(max-width:680px) and (orientation:portrait),(max-aspect-ratio:9/10){\n #beginStory{justify-content:flex-end;align-items:center;background:linear-gradient(0deg,#040c20f6 0%,#071731ca 26%,#07172b12 61%,transparent 80%,#071a344f)}\n #introType{align-self:center;padding:0 10px;align-items:center;margin-bottom:calc(var(--base) + max(54px,7vh));text-align:center}\n #introType h1{font-size:clamp(42px,12.6vw,69px);margin:6px -.15em 4px 0;letter-spacing:.15em}\n #introType p{font-size:14px;letter-spacing:.083em}\n .skySigil{width:125px}\n #introTop span{font-size:11px}\n #earlySound{width:40px;height:40px}\n #welcomePals{gap:18px;padding:18px 0 16px}\n .startButtons{gap:11px}\n .startButtons button,.startButtons .special{font-size:14px;letter-spacing:.08em;height:46px;padding:0 20px;gap:8px}\n #introFoot{left:0;right:0;justify-content:center;font-size:11px;gap:11px}\n}\n@media(max-width:680px) and (min-height:521px){\n .velvet{padding:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px))) 10px max(12px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n .velvet article,#buddies article{padding:16px 15px;gap:13px;border-radius:20px}\n #buddies article{height:min(780px,100%);grid-template-columns:minmax(0,1fr);grid-template-areas:\"h\" \"a\" \"b\" \"f\";grid-template-rows:auto minmax(70px,1fr) auto auto}\n .velvet h2{font-size:22px}\n .velvet header small{font-size:10px}\n #slots{margin-right:3px;gap:5px}\n #slots button{width:41px;height:41px}\n .leftBook{gap:9px}\n .findFriend{min-height:38px}\n #findFriend{font-size:16px}\n #gallery{grid-template-columns:repeat(auto-fill,minmax(57px,1fr));gap:4px}\n #gallery button{font-size:11px;gap:3px;height:70px}\n #gallery canvas{max-height:43px;max-width:43px}\n .rightBook{display:grid;grid-template-columns:minmax(74px,32%) minmax(0,1fr);grid-template-rows:max-content auto;gap:8px 2px;padding:10px 6px;overflow:visible}\n #stand{grid-row:1/3;align-self:stretch;height:100%}\n #standee{max-width:143%}\n .friendBio{gap:6px;text-align:left;align-items:flex-start;padding:0 2px}\n #friendName{font-size:19px}\n #friendJob,#wardrobe small{font-size:11px}\n .friendName,#wardrobe{justify-content:flex-start;gap:5px}\n #wardrobe button{padding-inline:7px;height:25px;font-size:11px}\n #friendWords{min-height:39px;font-size:12px;line-height:1.56;letter-spacing:.02em}\n #personActions{justify-content:flex-start}\n #personActions button{height:34px;font-size:12px;padding:0 12px}\n .velvet footer{padding-top:12px;gap:8px}\n .velvet footer button,.velvet .journalActions button{padding-inline:13px;font-size:13px;height:39px}\n #unpair{padding:0 3px;font-size:12px}\n #letsGo{min-width:93px}\n #portraitTogether{padding:0 7px}\n #journalList button{gap:10px;padding:13px 0}\n #journalList strong{font-size:14px}\n #journalList small{font-size:12px}\n #journalList span{font-size:11px}\n #journalLine{font-size:12px}\n}\n@media(max-height:555px){\n #beginStory{--edge:6vw}\n #introType h1{font-size:clamp(36px,6vw,56px);margin-block:3px}\n #introTop span,.skySigil{display:none}\n #introTop{justify-content:flex-end}\n #earlySound{height:36px;width:36px}\n #introType p{font-size:13px}\n #welcomePals{padding:14px 0}\n #introFoot{bottom:12px;font-size:10px}\n .startButtons button,.startButtons .special{font-size:13px;height:40px;padding-inline:17px}\n .velvet{padding:8px max(10px,max(env(safe-area-inset-right),var(--outer-right,0px))) 8px max(10px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n .velvet article,#buddies article{padding:11px 16px;gap:8px 14px;border-radius:16px}\n #buddies article{grid-template-columns:minmax(0,1.16fr) minmax(225px,1fr);grid-template-areas:\"h h\" \"a b\" \"f f\";grid-template-rows:auto minmax(0,1fr) auto}\n .velvet h2{font-size:20px}\n .velvet header>div:first-child{display:flex;align-items:center;flex-direction:row-reverse;gap:12px}\n #slots{margin-right:0}\n #slots button,.xBtn{width:34px;height:34px;overflow:hidden}\n .leftBook{gap:7px}\n .findFriend{min-height:33px}\n #gallery{grid-template-columns:repeat(auto-fill,minmax(55px,1fr));gap:4px}\n #gallery button{height:64px;font-size:11px}\n #gallery canvas{max-width:39px;max-height:39px}\n .rightBook{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto auto;padding:8px;gap:5px}\n #stand{height:100%;grid-row:1/3}\n .friendBio{padding:0 3px;gap:5px;align-items:flex-start}\n #friendName{font-size:17px}\n #friendWords{font-size:12px;line-height:1.45;text-align:left;min-height:auto}\n #wardrobe{justify-content:flex-start}\n #wardrobe button{font-size:11px;padding:0 5px;height:23px}\n #personActions{justify-content:flex-start}\n #personActions button{height:30px;font-size:11px;padding:0 10px}\n .velvet footer{padding-top:8px}\n .velvet :is(footer,.journalActions) button{height:34px;font-size:12px}\n #activity{padding:8px 15px 12px;border-radius:15px;bottom:10px}\n #actName{font-size:18px}\n #actText{font-size:12px;margin-top:2px}\n #choices,#actSteps{margin-top:8px}\n .pickOne{flex-direction:row;min-height:42px;font-size:13px;padding:6px 3px}\n .pickOne svg,.pickOne img{max-height:26px;max-width:26px}\n #activity:is([data-kind=ASTRA],[data-kind=PINES]) #actName{display:none}\n #activity:is([data-kind=ASTRA],[data-kind=PINES]){padding-block:6px 10px}\n #friendsDock{top:calc(var(--top) + 46px)}\n #friendsDock button{height:31px;min-width:31px}\n #skySpeech{font-size:12px;top:var(--top);max-width:42vw;padding:8px 12px}\n #arrival{top:29%}\n}\n@media(prefers-reduced-motion:reduce){\n #fireflies *,#arrival,#skySpeech,.velvet,.velvet *,#beginStory,#introType,#activity{animation:none!important}\n}\n.trim:has(#progress:not([hidden]),#nearby:not([hidden]),#how:not(.hide),#cue:not([hidden])) #skySpeech{opacity:0;visibility:hidden}\n@media(max-width:740px) and (min-height:556px){\n #nearby,#progress,#how,#cue{bottom:auto;top:calc(var(--top) + 100px)}\n}\n@media(min-width:741px) and (max-width:1020px){\n #skySpeech{max-width:44vw}\n}\n#journal .journalActions{justify-content:center;gap:9px}\n#journal .journalActions button{white-space:nowrap;padding-inline:clamp(7px,3.2vw,20px);font-size:clamp(12px,3.05vw,14px);letter-spacing:.04em}\n#inviteLink{user-select:text;-webkit-user-select:text;min-height:39px;outline:none;font:13px system-ui;border:1px solid var(--line);border-radius:12px;background:#0b1322;color:#ffefcb;padding:8px 11px}\n#learn{max-height:calc(100dvh - 2 * var(--base));overflow:auto;touch-action:pan-y}\n@media(max-width:375px){#journal .journalActions{gap:5px}#journal .journalActions button{padding-inline:7px}}\n/* The album is part of the world UI, completely outside the legacy HTML. */\n#albumStart,#albumBtn,#albumLink{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}\n#albumBtn{padding:0 14px}\n:is(#albumStart,#albumBtn,#albumLink)>svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n#albumStart{border-color:#ffdca786;color:#ffe7b5}\n.startButtons button{white-space:nowrap}\n#introTop{gap:10px;z-index:2}\n#shortWays{margin-left:auto;display:flex;align-items:center;gap:10px}\n#shortWays button{height:44px;border-radius:30px;padding:0 18px;gap:7px;white-space:nowrap;font-size:14px;line-height:1.2;background:#0d24378c;border:1px solid #edd09870;color:#fff1ca;letter-spacing:.08em}\n#shortWays svg{width:18px;height:18px}\n#shortWays b{font-weight:500}\n#shortWays button:hover{background:#21516bdb;border-color:#fff0be}\n#springStart:not(.hasLetter) svg+svg,#springStart.hasLetter svg:first-child{display:none}\n#shortWays #springStart.hasLetter{color:#ffd998;background:#1c3a4db5}\n@media(max-width:710px),(max-height:500px){\n #introTop,#shortWays{gap:8px}#shortWays button{height:37px;padding:0 13px;font-size:13px;letter-spacing:.03em;gap:5px}\n #shortWays svg{width:16px;height:16px}\n}\n@media(max-width:550px){#introTop>span{display:none}#shortWays{margin:0 auto 0 0}#introTop{gap:6px}}\n@media(max-width:361px){#shortWays button{font-size:12px;padding-inline:9px}#shortWays{gap:5px}}\n@media(max-height:348px){#shortWays button{height:33px;font-size:12px;padding-inline:11px}}\n#personActions #albumLink{color:#ffe1a0;background:#744d2847;border-color:#e2bf8299}\n#personActions:has(#albumLink:not([hidden])) button{padding-inline:13px}\n#album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 14px) max(13px,max(env(safe-area-inset-right),var(--outer-right,0px))) calc(max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) + 14px) max(13px,max(env(safe-area-inset-left),var(--outer-left,0px)));overflow:hidden;z-index:18}\n#album article{display:flex;flex-direction:column;gap:0;width:min(908px,100%);height:min(692px,100%);max-height:100%;margin:0;padding:0;background:radial-gradient(ellipse at 82% -5%,#265655a6,transparent 61%),linear-gradient(129deg,#0d1e30f8,#122c37fc 47%,#0e202dfd);border:1px solid #e3c38162;overflow:hidden;box-shadow:0 24px 90px #02091677}\n#album :is(header,footer){padding:15px clamp(16px,2.2vw,28px);flex:none}\n#album header{gap:16px;justify-content:flex-start}\n#album .albumHead{display:flex;align-items:center;gap:18px;flex:1;min-width:max-content}\n#album .albumHead h2{order:-1;white-space:nowrap;letter-spacing:.08em}\n#album .albumHead small{letter-spacing:.08em;border-left:1px solid #f6d69742;padding-left:18px}\n.folioSwitch{display:flex;gap:3px;padding:3px;background:#07142172;border-radius:30px;border:1px solid #eeead122}\n.folioSwitch button{font:500 13px/1 system-ui;height:31px;border-radius:24px;padding-inline:16px;color:#cbdbd9;white-space:nowrap}\n.folioSwitch button[aria-pressed=\"true\"]{background:#395257;color:#ffe9bc;box-shadow:inset 0 0 0 1px #f6dfab39}\n.folioSwitch b{font:400 11px/1 system-ui;opacity:.72;margin-left:4px;font-variant-numeric:tabular-nums}\n#folioGrid{display:grid;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:repeat(6,minmax(0,1fr));align-content:space-evenly;align-content:safe space-evenly;scrollbar-color:#ffc6804d transparent;scrollbar-width:thin;gap:clamp(12px,2.4vh,24px) 10px;border-top:1px solid #eed19829;padding:18px clamp(12px,2vw,30px);background:linear-gradient(165deg,#edfbea04,transparent)}\n.folioTile{display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:13px;gap:0;white-space:nowrap;min-width:0;touch-action:pan-y}\n.folioTile .porcelain{--side:min(11vw,13.5vh,101px);position:relative;border-radius:50% 50% 43% 43%;aspect-ratio:1;height:var(--side);margin:2px 0 7px;background:linear-gradient(145deg,#fce5ab,#b18752 40%,#eec68e 85%);padding:1px;box-shadow:0 5px 18px #07111c42;transition:transform .24s,box-shadow .24s}\n.folioTile .folioFace{display:block;width:100%;height:100%;background-size:1000% 1000%;border-radius:inherit;background-color:#436171}\n.folioTile:nth-child(3n+2) .folioFace{background-color:#545171}.folioTile:nth-child(3n+3) .folioFace{background-color:#45625c}\n.folioTile strong{font:600 16px/1.4 var(--title);letter-spacing:.06em;color:#fff1d5}\n.folioTile small{font:12px/1.35 system-ui;color:#adc3c2;margin-top:1px;max-width:100%;overflow:hidden;text-overflow:ellipsis}\n.folioTile em{position:absolute;bottom:1px;right:-10px;background:#184f50;border:1px solid #96d4b985;color:#ccffe3;letter-spacing:.05em;padding:3px 7px;font:500 10px/1.1 system-ui;border-radius:20px}\n#folioGrid.extra{grid-template-columns:repeat(3,minmax(0,1fr));align-content:center}\n#folioGrid.extra .porcelain{--side:min(15vw,22vh,128px)}\n#folioGrid.extra .porcelain:has(span+span){left:-12%}\n#folioGrid.extra .porcelain :nth-child(2){position:absolute;left:53%;bottom:0;width:76%;height:76%;border:1px solid #f6da99}\n#album footer{border-color:#eed19829;font-size:12px;letter-spacing:.07em;color:#d0dacc}\n#album footer button{height:36px;padding-inline:15px}\n#album #lastPage{color:#e6cf98;padding-left:0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#allPals{white-space:nowrap;flex-shrink:0}\n@media(hover:hover){.folioTile:hover .porcelain,.folioTile:focus-visible .porcelain{transform:translateY(-3px);box-shadow:0 5px 26px #f9c9784d}#albumStart:hover,#albumBtn:hover{background:#465660d9}}\n@media(max-width:660px) and (orientation:portrait){\n #album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 10px) 9px calc(max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) + 10px)}\n #album article{height:100%;border-radius:22px}\n #album :is(header,footer){padding:12px 14px;gap:7px}\n #album .albumHead small{display:none}\n #album h2{font-size:21px}.folioSwitch button{padding:0 10px;font-size:12px}.folioSwitch b{font-size:10px;margin-left:2px}\n #folioGrid{grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;gap:19px 8px;padding:17px 12px 25px}\n #folioGrid.extra{grid-template-columns:minmax(0,1fr);align-content:safe center}\n #folioGrid .porcelain,#folioGrid.extra .porcelain{--side:min(20vw,12vh,93px)}\n #folioGrid.extra .porcelain:has(span+span){left:-5%}\n .folioTile strong{font-size:14px}.folioTile small{font-size:11px}\n #album footer button{padding:0 12px}\n #introType .startButtons{width:100%;gap:8px;justify-content:center}\n #introType .startButtons button{font-size:13px;letter-spacing:.02em;height:44px;gap:4px;padding:0 clamp(11px,4vw,19px)}\n #introType .startButtons button svg{width:15px}\n #friendsDock #albumBtn{padding-inline:11px;font-size:12px}\n #personActions:has(#albumLink:not([hidden])){gap:7px}\n #personActions:has(#albumLink:not([hidden])) button{padding-inline:13px}\n}\n@media(max-width:360px){#album .folioSwitch b,#albumStart>svg,#introType #setOut>svg,#albumBtn>svg{display:none}#personActions:has(#albumLink:not([hidden])) button{font-size:12px;padding-inline:10px}}\n@media(orientation:landscape) and (max-height:538px){\n #album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 6px) max(12px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(5px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(12px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n #album article{border-radius:18px;height:100%}\n #album :is(header,footer){padding:6px 15px;gap:10px}\n #album header h2{font-size:20px}#album header small{display:none}\n #album .xBtn{width:32px;height:32px}\n .folioSwitch button{font-size:12px;height:26px;padding:0 12px}\n #folioGrid{align-content:start;grid-template-columns:repeat(6,minmax(0,1fr));padding:10px;gap:12px 4px}\n .folioTile .porcelain{--side:min(10.8vw,16.5vh);margin-bottom:4px}\n .folioTile strong{font:600 13px/1.42 var(--title)}.folioTile small{font-size:10px}\n #album footer button{height:30px}#album footer{font-size:11px}\n #introType .startButtons button{height:38px;padding-inline:14px;font-size:13px;gap:5px}\n #introType .startButtons{gap:9px}\n #friendsDock #albumBtn{height:33px;padding-inline:10px}\n #personActions:has(#albumLink:not([hidden])) button{font-size:12px;padding:0 11px}\n}\n@media(max-width:700px) and (orientation:landscape){.folioTile small{display:none}#introType .startButtons button{padding-inline:10px;font-size:12px}#albumStart>svg{display:none}}\n#album .albumHead{justify-content:flex-start;align-items:center;flex-direction:row}\n#album .albumHead h2{flex:initial;margin:0}\n#album header{justify-content:space-between}\n@media(orientation:landscape) and (max-height:538px){\n #album #folioGrid:not(.extra){grid-template-rows:repeat(3,minmax(0,1fr));align-content:stretch;gap:5px 4px;padding-block:6px 7px}\n #album #folioGrid:not(.extra) .folioTile{height:100%;justify-content:center;gap:1px;min-height:0}\n #album #folioGrid:not(.extra) .porcelain{height:calc(100% - 22px);max-height:min(9.5vw,84px);aspect-ratio:1;min-height:32px;margin:0 auto 1px}\n #album #folioGrid:not(.extra) .folioTile small{display:none}\n #album #folioGrid:not(.extra) .folioTile strong{line-height:1.32;letter-spacing:.025em;font-size:13px}\n #album .folioTile em{bottom:-1px;right:-13px;font-size:9px;padding:2px 4px}\n #album footer{padding-block:5px}\n}\n@media(max-height:335px) and (orientation:landscape){#album footer{display:none}#album .folioTile strong{font-size:12px}}\n/* Let the available column, not the device model, choose the action text. */\n#buddies #personActions{min-width:0;gap:5px;container:friendActions / inline-size}\n#buddies #personActions>button{min-width:0;flex:1 1 0;padding-inline:2px;letter-spacing:.02em;white-space:nowrap}\n#buddies #personActions #albumLink{flex-grow:1.21}\n#buddies #personActions #befriend{flex-grow:1.25}\n#personActions .swapFull{display:none}\n@container friendActions (min-width:254px){\n #buddies #personActions #befriend:has(.swapFull){flex-grow:1.85}\n #personActions .swapFull{display:block}#personActions .swapCompact{display:none}\n}\n@media(max-height:555px){\n #buddies .rightBook{grid-template-columns:minmax(55px,32%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;overflow:hidden;gap:4px;padding:6px}\n #buddies .friendBio{min-width:0;max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}\n #buddies #personActions>button{font-size:12px;height:34px}\n}\n@media(max-width:359px){\n #buddies footer{gap:5px}\n #buddies footer button{padding-inline:8px;font-size:12px}\n #buddies footer #unpair{padding-left:1px}\n #buddies #letsGo{min-width:81px}\n}\n#spring{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;z-index:6;--salt:#ffe4a5;padding:var(--top) var(--far) max(4vh,var(--base)) var(--near);background:linear-gradient(180deg,transparent 44%,#0212211f 61%,#06142780);pointer-events:auto}\n.tub{position:relative;width:min(680px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;border:1px solid #e4c37f77;box-shadow:0 12px 48px #06102155,inset 0 0 40px #23394377;background:radial-gradient(ellipse 64% 100% at 15% 0%,#25506197,transparent),linear-gradient(120deg,#0b2634ed,#142837fb);-webkit-backdrop-filter:blur(21px);backdrop-filter:blur(21px);padding:17px 21px 15px;border-radius:25px;color:var(--paper)}\n.tub header,.tub footer,#guests,#changeBather,#saltCaption,#saltCaption button,#guestFilter{display:flex;align-items:center;gap:13px}\n.tub footer{margin-top:14px;justify-content:space-between}\n#changeBather{padding-right:12px;gap:6px;flex-shrink:0;border-right:1px solid #ffda933b;max-width:41%;letter-spacing:.08em}\n#changeBather:hover:not(:disabled) b{color:var(--sun)}#changeBather b{font-size:15px;font-weight:600}\n#changeBather:disabled{opacity:1;cursor:default}#changeBather:disabled svg{display:none}\n#changeBather svg{height:16px;width:16px;color:#ffde9b}\n#springFace,#spring .folioFace,#letters .folioFace{display:block;flex-shrink:0;background-size:1000% 1000%;border-radius:50%;overflow:hidden}\n#springFace{width:53px;height:53px;box-shadow:0 0 0 1px #ffcf88b8;margin-right:3px}\n#spring .folioFace,#letters .folioFace{width:100%;height:100%;background-color:#426471}\n#spring .folioFace canvas,#letters .folioFace canvas{max-width:100%;max-height:100%;image-rendering:pixelated}\n#springMark{color:var(--salt);font-weight:500;letter-spacing:.105em;font-size:11px}\n#springWhisper{font-size:15px;letter-spacing:.045em;line-height:1.58;font-family:var(--title);font-weight:600;margin-top:2px}\n.mistTitle{flex:1;min-width:0}\n#springBack{align-self:flex-start;height:33px;width:33px;flex:none}\n#brews{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}\n.grain{position:relative;flex-direction:column;gap:4px;min-height:74px;padding:8px 1px 6px;background:#ebfffe0b;border:1px solid #b3e1f526;border-radius:12px;font-weight:500;font-size:13px;text-align:center;letter-spacing:.036em}\n.grain img{height:31px;width:31px;image-rendering:pixelated;filter:drop-shadow(0 3px 3px #000b164f)}\n.grain:is(:hover,:focus-visible){background-color:#ffffff1a}\n.grain[aria-pressed=true]{background:linear-gradient(150deg,#ffedbb29,#e6c0780d);box-shadow:inset 0 0 22px #edb04618;border-color:var(--hue);color:var(--hue)}\n.grain[aria-pressed=true]::after{content:\"\";position:absolute;width:5px;height:5px;top:7px;right:8px;transform:rotate(45deg);background:var(--hue)}\n#saltCaption{font-size:12px;letter-spacing:.05em;color:#c9d4cf}\n#saltCaption button{font-size:13px;gap:9px;min-height:36px;letter-spacing:.04em;color:#ffdb99}\n#saltCaption button b{font-weight:550;color:var(--salt)}\n#saltCaption button span{color:#d0dad7}#saltCaption button:hover span{color:#fff}\n#infuse,#pickPost{font-weight:600;min-width:128px;height:41px;white-space:nowrap;border-radius:32px;padding:0 22px}\n#infuse{margin-left:auto}\n#springChoice{display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;gap:9px}\n#springChoice button,#guestFilter button,#guestRoll button{min-height:43px;border-radius:12px;color:#ffdfab;background-color:#fbf7e10e;letter-spacing:.05em;border:1px solid #ffd48840}\n#springChoice button:hover,#guestRoll button:is([aria-pressed=true],:hover),#guestFilter button[aria-pressed=true]{background-color:#ffd48624;border-color:#ffdd87ab}\n#spring[data-step=ask] footer{display:none}\n#spring[data-step=guests]{align-items:center;background-color:#09192a68}\n#spring[data-step=guests] .tub{display:flex;flex-direction:column;overflow:hidden}\n#guests{flex:1;min-height:0;flex-direction:column;gap:11px;margin-top:14px}\n#guestFilter{width:100%;align-items:stretch;gap:6px}\n#guestFilter button{font-size:12px;white-space:nowrap;min-height:35px;border-radius:20px;padding:0 15px}\n#guestRoll{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;min-height:0;max-height:40dvh;overflow:auto;touch-action:pan-y;overscroll-behavior:contain;padding:3px 4px}\n#guestRoll button{height:52px;min-width:0;gap:8px;padding:6px 8px;color:var(--paper);font-size:13px;justify-content:flex-start}\n#guestRoll .folioFace{border-radius:9px;height:39px;width:39px}\n#keeps.withMail::after{content:\"\";position:absolute;top:1px;right:0;height:8px;width:8px;border-radius:50%;background:#ffc375;box-shadow:0 0 9px #ffc15a}\n#journalList button[data-mail] i{border-radius:12px;color:#ffd790;background:#e7be7a0c}\n#journalList button[data-mail=lake]{color:#ffe2a4}\n#actions #pickPost{position:relative;left:auto;bottom:auto;z-index:2;pointer-events:auto;box-shadow:0 5px 19px #07152d5c;letter-spacing:.04em}\n#actions:has(#pickPost:not([hidden])) #encounter{display:none}\n@media(min-width:901px){#actions:has(#pickPost:not([hidden])){bottom:calc(var(--base) + 58px)}}\n@media(max-width:530px){#actions:has(#pickPost:not([hidden])) :is(#boat svg,#encounter,#lotus i,#lotus svg){display:none}#actions:has(#pickPost:not([hidden])) button{padding-inline:11px;font-size:12px;letter-spacing:.025em}#actions #pickPost{min-width:95px}}\n#letters article{display:flex;flex-direction:column;gap:18px;width:min(860px,100%);height:min(552px,100%)}\n#letters footer{padding:0;border:0}\n#letters footer div{flex:1}\n#paperFold{flex:1;display:flex;gap:15px;min-height:0}\n#envelopes{flex:none;width:30%;display:flex;gap:6px;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}\n#envelopes button{border:1px solid transparent;background-color:#c3e8fa09;flex-shrink:0;gap:13px;padding:11px;min-height:70px;justify-content:flex-start;text-align:left;border-radius:14px;letter-spacing:.036em}\n#envelopes button[aria-current=true]{border-color:#e6c48780;background:linear-gradient(120deg,#eebe662e,#f2c4770d)}\n#envelopes button b{display:block;font-size:14px;font-weight:550;color:#ffdfaa}\n#envelopes button small{display:block;color:#cedad9;letter-spacing:0;line-height:1.66;margin-top:2px}\n#envelopes .folioFace{width:44px;height:44px}\n#letterSheet{flex:1;min-width:0;position:relative;overflow:auto;touch-action:pan-y;overscroll-behavior:contain;color:#45382e;background:radial-gradient(ellipse at 105% -18%,var(--wax),transparent 55%),linear-gradient(139deg,#fff5d9,#efe1c3);border-radius:5px 22px 5px 22px;padding:30px 36px;isolation:isolate;font-family:var(--title)}\n#letterSheet:before{position:absolute;inset:10px;content:\"\";border:1px solid #ac7c4956;border-radius:2px 15px 2px 15px;pointer-events:none;z-index:-1}\n#letterSheet:after{content:\"\";position:absolute;right:4%;bottom:6%;width:33%;aspect-ratio:1;z-index:-1;background:radial-gradient(transparent 33%,#cc974715 34% 35%,transparent 36% 44%,#cc974720 45% 47%,transparent 48% 55%,#cc974716 56% 57%,transparent 58%)}\n#letterText{position:relative;font-size:18px;letter-spacing:.084em;line-height:2}\n.letterMark{display:flex;gap:14px;font:500 12px/1.4 system-ui,sans-serif;letter-spacing:.09em;color:#816749;margin-top:9px}\n#letterText h3{color:#885735;font-size:16px;margin:24px 0 17px}\n#letterText p{background:repeating-linear-gradient(180deg,transparent 0 calc(2em - 1px),#95613731 calc(2em - 1px) 2em);font-weight:510}\n#letterText b{display:block;text-align:right;color:#713e2a;transform:rotate(-4deg);margin-top:16px;margin-right:2%;font-size:20px}\n#waxSeal{width:72px;height:79px;position:absolute;top:23px;right:28px;transform:rotate(6deg);background:var(--wax);border:4px dotted #fff4d8;padding:3px;box-shadow:0 2px 6px #39271f25}\n#waxSeal .folioFace{border-radius:0;background-color:#ac906f40}\n@media(max-width:690px) and (orientation:portrait){\n #spring{padding-inline:max(10px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(10px,max(env(safe-area-inset-right),var(--outer-right,0px)));padding-bottom:max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n .tub{padding:12px 11px 11px;border-radius:19px}.tub header,.tub footer{gap:8px}\n #springFace{width:38px;height:38px;margin:0}#changeBather{gap:0;flex-direction:column;max-width:27%;padding-right:8px}\n #changeBather b{font-size:12px;margin-top:2px}#changeBather:not(:disabled) b:after{content:\"﹀\";font-size:10px;vertical-align:middle;padding-left:2px}\n #changeBather svg{display:none}#springBack{width:29px;height:29px}\n #springWhisper{font-size:14px;line-height:1.53}#springMark{font-size:11px}\n #brews{gap:4px;margin-top:12px}.grain{min-height:68px;gap:6px;font-size:clamp(10px,2.96vw,12px);letter-spacing:0;line-height:1.25;border-radius:10px}.grain img{width:26px;height:26px}\n #saltCaption{font-size:11px;line-height:1.5}#saltCaption button{font-size:11px;gap:4px;letter-spacing:0}#saltCaption button b{flex-shrink:0}\n #infuse{height:39px;padding-inline:15px;min-width:103px;font-size:13px}.tub footer{margin-top:10px}\n #springChoice{gap:6px;grid-template-columns:1fr}#springChoice button{min-height:40px;font-size:13px}\n #guestRoll{grid-template-columns:repeat(2,1fr);gap:6px}\n #guestFilter button{padding:0 10px}#guestRoll button{height:43px;font-size:12px}\n #guestRoll .folioFace{width:29px;height:29px}\n #letters article{gap:12px;padding:16px 12px}\n #paperFold{flex-direction:column;gap:11px}\n #envelopes{width:100%;flex-direction:row;overflow-x:auto;overflow-y:hidden;touch-action:pan-x}\n #envelopes button{max-width:174px;padding:6px;gap:8px;min-height:54px}\n #envelopes button b{font-size:13px}#envelopes button small{font-size:10px}\n #envelopes .folioFace{width:35px;height:35px}#letterSheet{padding:20px 22px}\n #letterText{font-size:16px}#letterText h3{font-size:14px}.letterMark{font-size:10px;flex-direction:column;gap:3px;margin:3px 0}\n #waxSeal{width:56px;height:61px;top:19px;right:19px}\n #letters footer{gap:6px}#letters footer button{font-size:12px;padding:0 11px;height:37px}\n #pickPost{bottom:calc(var(--base) + 100px);font-size:13px;max-width:94%}\n}\n@media(max-height:500px) and (orientation:landscape){\n #spring{padding-top:max(7px,max(env(safe-area-inset-top),var(--outer-top,0px)));padding-bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));background:linear-gradient(transparent 54%,#0012225e)}\n .tub{padding:8px 14px 8px;border-radius:16px;width:min(588px,100%)}\n #springFace{width:36px;height:36px;margin-right:1px}#changeBather b{font-size:13px}#changeBather{padding-right:8px;gap:2px}\n .tub header{gap:10px}#springBack{width:29px;height:29px}#springMark{font-size:10px}\n #springWhisper{font-size:13px;margin:0;line-height:1.37}#springChoice{margin-top:8px}\n #brews{margin-top:7px;gap:6px}.grain{min-height:38px;font-size:12px;padding:4px 2px;flex-direction:row;border-radius:9px}\n .grain img{width:23px;height:23px}.grain[aria-pressed=true]:after{height:3px;width:3px;right:4px;top:4px}\n .tub footer{margin-top:5px}#saltCaption button{min-height:31px;font-size:12px}\n #infuse,#pickPost{height:33px;font-size:12px;min-width:113px;padding-inline:16px}\n #guests{margin-top:6px;gap:5px}#guestRoll{max-height:38vh;gap:5px}\n #guestRoll button{height:41px;font-size:12px}#guestRoll .folioFace{width:31px;height:31px}\n #guestFilter button{min-height:29px;font-size:11px}\n #springChoice button{font-size:12px;min-height:35px}\n #pickPost{bottom:calc(var(--base) + 43px)}\n #letters article{gap:8px;padding:10px 15px;max-width:750px}\n #letters header h2{font-size:19px}#letters header .xBtn{width:30px;height:30px}\n #letters footer button{height:32px;padding-inline:15px}\n #paperFold{gap:9px}#envelopes{width:29%}#envelopes button{padding:6px;gap:6px;min-height:48px}\n #envelopes .folioFace{width:34px;height:34px}#envelopes button b{font-size:12px}#envelopes button small{font-size:10px;line-height:1.32}\n #letterSheet{padding:11px 22px}.letterMark{font-size:10px;margin-top:4px}\n #letterText{font-size:14px;line-height:1.75}#letterText p{background:none}#letterText h3{font-size:13px;margin:9px 0 12px}#letterText b{font-size:15px;margin-top:5px}\n #waxSeal{width:42px;height:47px;top:10px;right:16px;border-width:2px}\n}\n\n#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{min-width:0;flex-wrap:wrap;gap:0 16px;line-height:1.42}\n#spring :is(#cupAfter,#springMoon){color:var(--salt);font-weight:600;position:relative}\n#spring :is(#cupAfter,#springMoon):before{content:'✦';font-size:10px}\n#spring :is(#cupAfter,#springMoon):hover{filter:brightness(1.25)}\n@media(max-width:600px){#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{gap:0 11px}}\n@media(max-width:355px){.tub footer{gap:4px}#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{gap:0 7px}#spring :is(#cupAfter,#springMoon):before{display:none}}\n\n#wishLake{position:absolute;inset:0;z-index:6;pointer-events:auto;touch-action:none;display:grid;place-items:center;font-size:14px;user-select:none;-webkit-user-select:none;background:linear-gradient(#02051365,transparent 21%,transparent 79%,#02071666);--skyBlue:#80c8f6}\n#wishLake[data-phase=\"edit\"],#wishLake[data-phase=\"gift\"]{background:radial-gradient(ellipse at 52% 22%,#17396733,#06152c92)}\n#sparkTop{position:absolute;z-index:2;top:var(--top);left:var(--near);right:var(--far);display:flex;align-items:center;gap:9px}\n#skyNames{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:#fff2d7;text-shadow:0 1px 8px #000,0 2px 16px #091327;font-size:14px;letter-spacing:.07em}\n#skyNames b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#skyFaces{display:flex;flex-shrink:0;padding-left:7px}\n#skyFaces .folioFace{display:block;background-size:1000% 1000%;width:35px;height:35px;overflow:hidden;border-radius:50%;border:1.5px solid #ebc891;background-color:#162c3f;margin-left:-7px}\n#skyFaces canvas{width:100%;height:100%;image-rendering:pixelated}\n#sparkTop button{width:43px;height:43px;border-radius:50%;background:#0a192f8c}\n#draftDesk,#inBottle{border:1px solid #f5dc9d59;border-radius:25px;padding:23px;background:radial-gradient(ellipse at 90% -20%,#2b6260bb,transparent 65%),linear-gradient(135deg,#142740fa,#08182af3);box-shadow:0 18px 70px #02091c66,inset 0 1px #fff2cf18;animation:emerge .55s ease both}\n#draftDesk{display:grid;grid-template:'info draw' 1fr 'info row' auto/215px 1fr;gap:16px 24px;width:min(calc(100% - var(--near) - var(--far)),814px,calc((100dvh - 302px)*1.672 + 282px));margin-top:34px}\n.pencil{grid-area:info;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:17px}\n.sparkHead em,#inBottle p{color:#fad391;font-size:11px;letter-spacing:.21em;font-style:normal}\n.sparkHead h2,#inBottle h2{font:600 30px/1.32 var(--title);letter-spacing:.089em;margin:8px 0;color:#fff0cc}\n#inkHint{color:#d6e6e4;line-height:1.85;font-size:14px;letter-spacing:.047em;min-height:3.7em;text-wrap:pretty}\n#inkBox{grid-area:draw;min-width:0;align-self:center}\n.inkFrame{width:100%;aspect-ratio:102/61;position:relative;border-radius:14px;background:radial-gradient(ellipse at 74% 135%,#175574,#0c223d 45%,#071028 90%);outline:1px solid #e8d6a452;box-shadow:inset 0 3px 14px #030c229c}\n#skyPad{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;position:absolute;inset:0;overflow:hidden;border-radius:inherit}\n#skyPlaceholder{display:grid;position:absolute;inset:0;place-items:center;color:#b4d2dfb3;letter-spacing:.12em;pointer-events:none}\n#inkPaint,#inkTools,.plate,#sparkBar,#shareSketch,#inkLine{display:flex;align-items:center}\n#inkPaint{gap:0;margin-left:-7px}\n#inkPaint button{height:40px;width:40px;position:relative;border-radius:50%}\n#inkPaint button i{width:21px;height:21px;display:block;border-radius:50%;background:radial-gradient(ellipse at 30% 23%,#fffbdf,var(--tone) 56%,var(--edge));box-shadow:0 1px 16px color-mix(in srgb,var(--tone) 28%,transparent)}\n#inkPaint button[aria-pressed=true]:before{content:'';position:absolute;inset:4px;border:1.4px solid var(--tone);border-radius:50%}\n#inkTools{gap:12px;color:#d2dfeb;font-size:13px}\n#inkTools i{height:13px;width:1px;background:#fce3ac44}#inkTools button{height:36px}\n#draftDesk button:disabled{opacity:.4;cursor:default}\n.plate{grid-area:row;justify-content:space-between;gap:8px}\n.plate button,#sparkBar button,#lightGift{padding:0 17px;min-height:43px;border-radius:40px;white-space:nowrap}\n#nextSketch{color:#d9e7ea;padding-left:0}#liftOff{padding:0 27px;font-weight:600}\n#inBottle{padding:calc(24px + 1.25vw) clamp(18px,5vw,63px);display:flex;flex-direction:column;align-items:center;gap:8px;max-width:94%}\n#inBottle>svg{width:69px;height:60px;margin-bottom:6px;color:#fdd589;filter:drop-shadow(0 0 12px #ffb94a99)}\n#inBottle h2{font-size:clamp(19px,5.3vw,32px)}\n#lightGift{font-weight:600;margin-top:13px;padding-inline:35px}\n#sparkBar,#inkLine,#shareSketch{position:absolute;bottom:var(--base);left:50%;transform:translateX(-50%);padding:7px;border-radius:40px;gap:4px;white-space:nowrap;background:linear-gradient(130deg,#19283cce,#0b2036d8);border-color:#e4cca05a}\n#sparkBar button{height:40px;padding:0 19px}\n#inkLine{padding:12px 23px;gap:10px;color:#fff3d2;max-width:calc(100% - var(--near) - var(--far));line-height:1.6;white-space:normal;border-radius:18px}\n#inkLine b{white-space:nowrap;color:#ffd893;font:600 16px/1.75 var(--title)}\n#shareSketch{z-index:3;flex-wrap:wrap;justify-content:center;gap:10px;width:min(440px,92%);padding:16px;white-space:normal;background:#102437f5;border-radius:22px}\n#shareSketch label{width:100%;text-align:center;color:#e0ece9}#shareSketch button{padding:0 12px;min-height:42px}\n#skyInvite{font:14px system-ui;color:#fcf0d4;background:#08172380;outline:0;border:1px solid var(--line);flex:1;min-width:0;border-radius:11px;padding:10px;user-select:text;-webkit-user-select:text}\n#letters footer:has(#inkDate) {gap:9px}\n#letters #inkDate{color:var(--sun)}\n@media(hover:hover){#wishLake button:not(.special):hover{background-color:#ffe6ad16;color:#fff1a8}#wishLake .special:hover{background:#ffe4a3}}\n@media(max-width:900px),(max-height:640px){\n #draftDesk{--room:min(calc((100dvh - 187px)*1.672),500px);grid-template-columns:178px 1fr;gap:13px 17px;padding:16px;width:min(calc(100% - var(--near) - var(--far)),calc(231px + var(--room)));border-radius:19px}\n .sparkHead h2{font-size:23px}.pencil{gap:11px}#inkPaint button{width:36px;height:36px}\n #inkHint{font-size:13px;line-height:1.63}#sparkTop button{width:37px;height:37px}\n .plate button,#sparkBar button{min-height:37px;font-size:13px}\n #letters footer:has(#inkDate) button{font-size:13px;padding-inline:14px}\n}\n@media(max-height:499px) and (orientation:landscape){\n #sparkTop{gap:7px}#sparkTop button{height:34px;width:34px}\n #skyFaces .folioFace{height:30px;width:30px}#skyNames{font-size:12px}\n #draftDesk{width:min(calc(100% - var(--near) - var(--far)),calc((100dvh - 147px)*1.671 + 232px));margin-top:40px;gap:10px 14px;padding:13px}\n .pencil{gap:6px}.sparkHead h2{margin:3px 0 6px}#inkTools button{height:32px}\n #inkHint{font-size:12px;min-height:0}#inkLine{bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));font-size:13px;padding:8px 17px}#inkLine b{font-size:14px}\n #sparkBar{padding:4px}#sparkBar button{height:35px;min-height:35px}\n #inBottle{padding:12px 28px;gap:2px;margin-top:25px}#inBottle h2{font-size:22px}\n #inBottle>svg{width:44px;height:39px}#lightGift{margin-top:5px;min-height:35px}\n}\n@media(max-height:339px) and (orientation:landscape){#draftDesk{margin-top:36px;gap:7px 11px;padding:11px}.sparkHead em{display:none}#nextSketch{font-size:12px;padding-right:0}#liftOff{font-size:12px;padding-inline:12px}.plate button{min-height:34px}}\n@media(max-width:610px) and (orientation:portrait){\n #draftDesk{display:flex;flex-direction:column;gap:16px;width:min(92%,450px);padding:19px;margin-top:26px;max-height:calc(100dvh - var(--top) - var(--base) - 52px);overflow-y:auto;touch-action:pan-y}\n .pencil{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;width:100%;gap:8px 2px;align-items:center}\n .sparkHead{grid-area:1/1/2/-1}#inkPaint{grid-area:2/1/3/2}#inkPaint button{width:34px;height:36px}\n #inkTools{grid-area:2/2/3/3;justify-content:flex-end}\n .sparkHead h2{margin:5px 0}#inkHint{min-height:0;font-size:13px}\n #inkBox,.plate{width:100%;flex-shrink:0}#skyNames{font-size:12px;gap:6px}\n #skyFaces .folioFace{height:31px;width:31px}\n #sparkBar{padding:5px;gap:0}#sparkBar button{font-size:13px;letter-spacing:.01em;padding-inline:10px;height:40px}#againInk svg{display:none}\n #inkLine{width:90%;flex-direction:column;align-items:flex-start;padding:11px 18px;gap:2px}\n #letters footer:has(#inkDate){justify-content:space-between;gap:5px}#letters footer:has(#inkDate) div{display:none}\n #letters footer:has(#inkDate) button{font-size:12px;letter-spacing:.01em;padding-inline:10px}\n}\n@media(max-width:360px){\n #draftDesk{padding:14px;gap:12px}.sparkHead em{display:none}#inkPaint button{width:30px;height:30px}#inkPaint button i{height:17px;width:17px}#inkTools{gap:6px;font-size:12px}\n #letters footer:has(#inkDate) button{font-size:12px;letter-spacing:0;padding-inline:7px}\n #sparkBar button{font-size:12px;padding-inline:8px}#skyNames{letter-spacing:0}#skyFaces .folioFace{width:25px;height:25px}\n}\n\n#sparkTop #keepInk{border-radius:30px;padding:0 15px;gap:6px;width:auto;color:#f9ead6;font-size:13px}\n#keepInk b{font-weight:500;white-space:nowrap}\n#keepInk svg{width:17px;height:17px}\n#keepInk[aria-pressed=true] svg{fill:currentColor;color:#ffe39d}\n#sparkNews{position:absolute;bottom:calc(var(--base) + 71px);left:50%;transform:translateX(-50%);width:max-content;max-width:89%;text-align:center;background:#0a1a30dc;padding:8px 18px;line-height:1.58;font-size:13px;pointer-events:none}\n#skyBook article{display:flex;flex-direction:column;width:min(760px,100%);gap:19px}\n#skyBook header>div{flex:auto}\n#fromSkies{border-radius:30px;font-size:13px;padding:0 15px;height:37px;gap:5px}\n#skyShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;min-height:0;scrollbar-width:thin}\n#skyShelf button{display:flex;min-width:0;flex-direction:column;align-items:stretch;gap:6px;border-radius:14px;overflow:hidden;background:#b6d2ed0a;border:1px solid #fce3b931;color:#f4e6c8;padding:6px 6px 11px;text-align:left}\n#skyShelf canvas{width:100%;height:auto;aspect-ratio:102/61;image-rendering:auto;border-radius:9px}\n#skyShelf strong,#skyShelf small{display:block;min-width:0;padding:0 6px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}\n#skyShelf strong{font:600 16px/1.4 var(--title);letter-spacing:.056em}\n#skyShelf small{font-size:11px;letter-spacing:.05em;color:#b8ced5}\n#afterSky{font-size:12px;line-height:1.55;color:#bcd1d4}\n@media(hover:hover){#skyShelf button:hover{background:#e7be761f;border-color:#e7ca91aa}}\n@media(max-width:600px) and (orientation:portrait){\n #skyShelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}\n #skyShelf strong{font-size:14px;letter-spacing:.016em}#skyShelf small{font-size:10px}\n #skyBook article{gap:14px;padding:18px 13px}#skyBook h2{font-size:21px}\n #skyBook header{gap:7px}\n #sparkTop #keepInk{font-size:12px;padding:0 8px;gap:4px}\n}\n@media(max-height:470px) and (orientation:landscape){\n #sparkTop #keepInk{font-size:12px;padding:0 12px}\n #skyBook article{padding:11px 16px;gap:10px}\n #skyBook h2{font-size:19px}#skyBook header small{display:none}\n #skyBook header button{height:32px}#skyBook .xBtn{width:32px}\n #skyShelf{gap:9px;grid-template-columns:repeat(3,minmax(0,1fr))}\n #skyShelf button{padding:5px 5px 8px;gap:4px}#skyShelf strong{font-size:14px}\n #afterSky{font-size:11px}#sparkNews{bottom:calc(var(--base) + 54px);font-size:12px}\n}\n@media(max-height:340px){#afterSky{display:none}}\n#listening article{display:flex;flex-direction:column;gap:16px;max-width:427px}\n#listening header>div{flex:auto}\n#listening header small{letter-spacing:.11em}\n#listening .glass{border-radius:24px;font-size:13px;height:37px;padding:0 15px}\n#listening label{display:flex;align-items:center;gap:16px;font-size:14px;color:#f1e5cd;letter-spacing:.09em}\n#listening input{appearance:none;-webkit-appearance:none;padding:0;margin:0;flex:1 1 64px;min-width:30px;height:36px;border:none;touch-action:none;cursor:pointer;border-radius:3px;background:linear-gradient(90deg,#e1b577,#ffe5a6 var(--howmuch),#d3efee36 var(--howmuch)) center/100% 5px no-repeat}\n#listening input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border:2px solid #feebbb;background:#ffda93;width:20px;height:20px;border-radius:30px;box-shadow:0 2px 8px #10242b80}\n#listening input::-moz-range-thumb{border:2px solid #ffedbd;background:#efc181;width:16px;height:16px;border-radius:50%}\n#listening output{font-variant-numeric:tabular-nums;min-width:31px;text-align:right}\n#listening footer{gap:9px}\n#listening #roomReset{width:auto;margin-left:auto;padding:0 2px;font-size:13px;color:var(--muted)}\n#listening footer [aria-pressed=true]{background:#f6d28c22;color:var(--sun);border-color:#efd29199}\n@media(max-width:374px){\n #listening article{padding:18px 15px}\n #listening footer{gap:5px}\n #listening :is(.glass,#roomReset){font-size:12px;letter-spacing:.02em;padding:0 10px}\n}\n@media(max-height:400px){\n #listening article{padding:15px 20px;gap:8px;max-height:100%;overflow:auto}\n #listening .glass{height:34px}#listening footer{padding-top:10px}\n}\n\n/* Narrow landscape phones have plenty of width but almost no spare height.\n   Keep the two control groups level with each other, away from the companions. */\n@media(min-width:540px) and (max-width:690px) and (max-height:538px){\n #walknav{left:var(--near);bottom:var(--base);transform:none}\n #optics{right:var(--far);transform:none}\n #here strong{max-width:78px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}\n #here .caret,#cruise svg{display:none}\n #here{padding-inline:4px}#optics button{min-width:32px}\n #actions{bottom:calc(var(--base) + 47px)}\n #companion{bottom:calc(var(--base) + 48px);min-height:45px;padding-block:4px}\n #list,#waypoints{bottom:calc(var(--base) + 47px);max-height:calc(100dvh - 90px)}\n #stick,:host(.meeting) #stick{bottom:calc(var(--base) + 57px)}\n #whoName{font-size:16px}\n}\n@media(min-width:540px) and (max-width:626px) and (max-height:538px){\n #walknav .compass,#way svg{display:none}\n #here strong{max-width:58px}\n #optics button,#walknav button{min-width:30px}\n #way,#cruise{padding-inline:5px}\n nav hr{margin-inline:2px}\n}\n\n@media(max-height:555px) and (min-width:540px) and (max-width:890px) {\n #skySpeech,#how,#cue,#progress,#nearby{\n  left:calc(50% + 123px + (var(--near) - var(--far)) / 2);\n  top:calc(var(--top) + 47px);bottom:auto;\n  max-width:min(465px,calc(100vw - var(--near) - var(--far) - 250px));\n }\n #skySpeech{letter-spacing:.025em;line-height:1.55}\n #progress,#nearby{min-width:0;font-size:12px}\n #via span{display:none}\n #options button{padding:0 10px;font-size:12px}\n}\n@media(max-height:555px) and (min-width:891px) {\n #skySpeech{max-width:min(470px,calc(100vw - var(--near) - var(--far) - 390px))}\n}\n\n/* One tap reveals the occasional controls without moving the camera buttons. */\n#moreShelf{display:contents}\n#fastMore{display:none}\n#optics hr{order:1}#photo{order:2}#clean{order:3}#manual{order:4}\n@media (orientation:landscape) and (max-height:560px) and (max-width:1200px){\n #optics{isolation:isolate}\n #optics hr{display:none}\n #optics button{min-width:37px;height:36px}\n #fastMore{display:flex;order:5}\n #fastMore[aria-expanded=true]{background:#edbd683a;color:#ffda8a}\n #fastMore[aria-expanded=false]~#moreShelf{display:none}\n #fastMore[aria-expanded=true]~#moreShelf{display:flex;position:absolute;bottom:calc(100% + 7px);right:0;flex-direction:row;align-items:center;border-radius:25px;padding:3px;gap:2px;pointer-events:auto;background:linear-gradient(115deg,#24383bf5,#13212afa);z-index:5}\n #moreShelf button{width:39px;height:38px}\n}\n@media (orientation:landscape) and (max-height:380px) and (max-width:656px){\n #optics button{min-width:32px;height:32px}\n #optics #moreShelf button{width:35px;height:34px}\n}\n@media(max-width:540px) and (orientation:landscape){\n #walknav{left:var(--near);transform:none;bottom:var(--base)}\n #optics{right:var(--far);transform:none}\n #here strong{max-width:54px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}\n #here .caret,#cruise svg,#walknav .compass,#way svg{display:none}\n #way,#cruise{padding:0 5px}\n #optics button,#walknav button{min-width:29px}\n #actions{bottom:calc(var(--base) + 47px)}\n}\n#dawnTalk{position:absolute;inset:0;z-index:13;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(0deg,#030911ad,transparent 69%);padding:12px max(14px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(19px,calc(12px + max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px)));color:#fff6e6}\n#dawnTalk article{width:min(580px,100%);border:1px solid #ddc59665;background:linear-gradient(125deg,#192d39ed,#101d30f5 86%);box-shadow:inset 0 1px #fff8bc12,0 16px 65px #040e1780;border-radius:18px;display:flex;align-items:center;gap:18px;padding:19px 23px;backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y}\n#dawnTalk article>section{flex:1;min-width:0;text-align:left}\n#dawnTalk header{display:flex;align-items:center;gap:11px;color:var(--sun);font:600 16px/1.45 var(--title);letter-spacing:.11em}\n#dawnTalk header i{height:1px;background:linear-gradient(to right,#ffe3b744,transparent);flex:1}\n#dawnTalk header small{color:#ebeddfa1;font-weight:400;font-size:11px;line-height:1.3;font-family:inherit;letter-spacing:.04em}\n#dawnTalk p{font-size:15px;line-height:1.78;white-space:pre-line;letter-spacing:.021em;margin:7px 0 14px}\n#dawnAnswers{display:flex;flex-wrap:wrap;gap:8px}\n#dawnAnswers button{font-size:13px;padding:0 17px;min-height:39px;line-height:1.35;border-radius:40px;letter-spacing:.045em;max-width:100%}\n#dawnFace:empty{display:none}\n#dawnFace .folioFace{width:76px;height:76px;border-radius:50%;border:1px solid #ffdea988;box-shadow:0 0 0 4px #ffffff0b,0 8px 25px #0003}\n#dawnShutter{position:absolute;inset:0;opacity:0;background:#0d1829;z-index:15;pointer-events:none}\n@media(max-height:510px),(max-width:560px){\n #dawnTalk article{padding:12px 15px;gap:13px;border-radius:14px}\n #dawnTalk p{font-size:14px;line-height:1.56;margin:4px 0 9px}\n #dawnAnswers button{min-height:35px;font-size:13px;padding:0 13px}\n #dawnFace .folioFace{width:56px;height:56px}\n}\n@media(max-width:420px){#dawnFace{align-self:flex-start}#dawnFace .folioFace{width:43px;height:43px}#dawnTalk header small{display:none}}\n/* Contact prints, brass pegs and fine linen string. Keep the letter\n   exporter intact; only the active photo presentation gets this layout. */\n#memo.hasPhoto,#photoWall{\n grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)\n}\n#memo.hasPhoto article{\n max-width:min(100%,1140px);width:max-content;gap:12px;overflow:auto;overscroll-behavior:contain;\n padding:18px 20px 16px\n}\n#memo.hasPhoto article>div:first-child{max-width:100%;min-width:0;min-height:0;place-self:center}\n#memo.hasPhoto #film{max-height:calc(100dvh - var(--top) - var(--base) - 226px);box-shadow:0 9px 24px #02080f70;min-width:0}\n#memo.hasPhoto #filmTools{display:flex;gap:11px;flex-direction:column;max-width:100%;flex:none}\n#filmReview,#wallNote,#wallCaption{line-height:1.68;letter-spacing:.062em;text-align:center;font-size:14px;color:#f0d596;min-height:1.68em;max-width:38em;text-wrap:pretty}\n#memo.hasPhoto #filmTools nav{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}\n#memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{\n min-height:38px;white-space:nowrap;height:auto;padding:6px 16px;font-size:13px;letter-spacing:.05em;border-radius:25px\n}\n#memo.hasPhoto #hangPrint{border-color:#ffdf969e;color:#ffe6ba;background:#52352366}\n#memo.hasPhoto #hangPrint:disabled{color:#aac5b8;border-color:#a8d6ba70;background:#15332b99;cursor:default}\n#memo.hasPhoto footer{align-items:center;max-width:100%;gap:7px;flex-wrap:wrap}\n#photoWall article{\n display:grid;grid-template-areas:'h' 'photos' 'voice' 'f';\n grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto;\n gap:17px;max-height:100%;width:min(100%,880px);height:min(100%,680px);overflow:hidden\n}\n#photoWall #wallCount{letter-spacing:.125em}\n#photoWall footer{justify-content:center}\n#wallHangers,#wallDetail{\n grid-area:photos;min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;margin:0;\n border-radius:16px;border:1px solid #b6956359;box-shadow:inset 0 6px 24px #0e10154b;\n background:radial-gradient(ellipse at 68% -12%,#ffc87d3d,transparent 64%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers{\n display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));\n grid-auto-rows:180px;align-content:start;padding:0 20px;scrollbar-width:thin;\n background:repeating-linear-gradient(180deg,transparent 0 20px,#d3ac7229 20px 21px,#cead7299 21px 22px,transparent 23px 180px),\n radial-gradient(ellipse at 72% -17%,#ffc87d42,transparent 70%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers button{display:grid;place-items:center;position:relative;padding:23px 8px 10px;min-width:0;min-height:0}\n#wallHangers button::before{\n content:'';position:absolute;z-index:1;top:12px;left:50%;height:20px;width:7px;border-radius:2px;\n background:linear-gradient(90deg,#a57542,#e3b676 28% 74%,#96653e 75%);\n box-shadow:0 1px 2px #160b0bad,1px 1px 3px #16111bb3;transform:translateX(-50%) rotate(-7deg)\n}\n#wallHangers img{\n align-self:start;object-fit:contain;max-height:146px;max-width:100%;border:2px solid #efe6d5;\n background:#f6edda;box-shadow:0 4px 9px #0308158c;transform:rotate(-2deg);transform-origin:top center;transition:transform .2s\n}\n#wallHangers button:nth-child(even) img{transform:rotate(2deg)}\n#wallHangers button:nth-child(3n) img{transform:rotate(-1deg)}\n#wallHangers button:focus-visible img{transform:rotate(0) scale(1.04)}\n@media(hover:hover){#wallHangers button:hover img{transform:rotate(0) scale(1.04)}}\n#wallHangers.emptyWall{display:grid;grid-template-columns:1fr;grid-template-rows:1fr;place-items:center}\n.firstPrint{display:grid;gap:12px;text-align:center;max-width:24em;color:#fff2d1;padding:26px 6px}\n.firstPrint h3{font:600 24px/1.5 var(--title);letter-spacing:.15em}\n.firstPrint p{font-size:13px;letter-spacing:.08em;line-height:1.7;color:#e1cfaa}\n#wallDetail{display:grid;place-items:center;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:14px;padding:18px}\n#wallPrint{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 5px 16px #0a060aaa;user-select:auto;-webkit-user-select:auto}\n#wallNote{grid-area:voice;justify-self:center;max-width:100%;color:#ffdf9f}\n#wallCaption{color:#fdf0d0}\n#photoWall #wallRemove{color:#f6bc95}\n#viewfinder{\n position:absolute;inset:0;pointer-events:none;z-index:1;\n background:linear-gradient(to bottom,#0a152253,transparent 15%,transparent 78%,#09172947)\n}\n#viewfinder::before{\n content:'';position:absolute;inset:calc(var(--top) + 5px) calc(var(--far) + 5px) calc(var(--base) + 5px) calc(var(--near) + 5px);\n --wire:linear-gradient(#fff5dad9,#fff5dad9);\n background:var(--wire) left top/22px 1px,var(--wire) left top/1px 22px,var(--wire) right top/22px 1px,var(--wire) right top/1px 22px,\n var(--wire) left bottom/22px 1px,var(--wire) left bottom/1px 22px,var(--wire) right bottom/22px 1px,var(--wire) right bottom/1px 22px;\n background-repeat:no-repeat;filter:drop-shadow(0 1px 1px #111c)\n}\n#viewfinder button{position:absolute;pointer-events:auto;border-radius:50%;filter:drop-shadow(0 3px 5px #1018246b)}\n#finderShot{\n width:66px;height:66px;right:calc(var(--far) + 24px);top:calc(50% - 33px);\n border:2px solid #ffedc5;background:#07142244\n}\n#finderShot i{width:52px;height:52px;background:#fff1d3;border-radius:50%}\n#finderOut{width:42px;height:42px;top:calc(var(--top) + 15px);right:calc(var(--far) + 17px)}\n#finderPrompt{\n position:absolute;top:calc(var(--top) + 7px);left:50%;transform:translateX(-50%);\n border-radius:18px;padding:7px 15px;max-width:min(58vw,430px);width:max-content;\n text-align:center;letter-spacing:.065em;color:#fff1ce;background:#061425b0;\n font-size:13px;line-height:1.6;text-shadow:0 1px 5px #07131d;animation:finderFade 5s both\n}\n@keyframes finderFade{0%,68%{opacity:1}100%{opacity:0}}\n:host(.shooting) .trim>*:not(#stick){visibility:hidden!important;pointer-events:none!important}\n:host(.shooting) .trim #stick{bottom:calc(var(--base) + 25px);left:calc(var(--near) + 23px);opacity:.8}\n@media(max-width:600px){\n #memo.hasPhoto article{padding:15px 10px}\n #memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{padding:6px 11px;font-size:12px}\n #filmReview,#wallNote,#wallCaption{font-size:13px}\n #photoWall article{padding:16px 13px;gap:12px}\n #wallHangers{grid-template-columns:repeat(auto-fit,minmax(min(100%,119px),1fr));padding-inline:9px}\n #wallDetail{padding:12px;gap:9px}\n #finderPrompt{max-width:calc(100vw - 154px);padding:6px 11px;font-size:12px}\n}\n@media(max-width:390px){\n #memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{padding-inline:8px}\n #memo.hasPhoto #filmTools nav{gap:4px}\n}\n@media(orientation:portrait){\n #finderShot{top:auto;bottom:calc(var(--base) + 23px);right:calc(50% - 33px)}\n}\n@media(max-height:490px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto,#photoWall{padding-top:max(8px,max(env(safe-area-inset-top),var(--outer-top,0px)));padding-bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n #memo.hasPhoto article{display:grid;grid-template-columns:minmax(0,1fr) clamp(194px,28vw,232px);grid-template-rows:minmax(0,1fr) auto;\n  grid-template-areas:\"paper options\" \"paper f\";gap:10px 15px;width:min(100%,950px);height:100%;padding:13px 15px}\n #memo.hasPhoto article>div:first-child{grid-area:paper;display:flex;justify-content:center;align-items:center;height:100%;max-width:100%}\n #memo.hasPhoto #film{max-height:calc(100dvh - var(--top) - var(--base) - 44px);min-width:0}\n #memo.hasPhoto #filmTools{grid-area:options;align-self:end;gap:10px}\n #memo.hasPhoto #filmTools nav,#memo.hasPhoto footer{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n #memo.hasPhoto :is(#filmTools nav,footer) button{height:36px;min-height:32px;padding:3px 4px;font-size:12px;width:100%}\n #memo.hasPhoto #shareFilm:not([hidden]){grid-column:1 / 3}\n #memo.hasPhoto #filmReview{text-align:left;font-size:13px;line-height:1.55}\n #photoWall article{padding:10px 16px;gap:8px}\n #photoWall footer{padding-top:7px}\n #photoWall footer button{height:35px;min-height:32px;font-size:12px}\n #wallDetail{grid-template-columns:minmax(0,1fr) clamp(136px,30%,250px);grid-template-rows:minmax(0,1fr);padding:8px 13px}\n #wallCaption{text-align:left}\n #wallNote,#wallCaption{font-size:12px}\n #wallHangers{grid-template-columns:repeat(auto-fit,minmax(min(100%,124px),1fr));grid-auto-rows:144px;\n  background-size:100% 144px,100% 100%,100% 100%;padding-inline:9px}\n #wallHangers img{max-height:112px}\n .firstPrint{gap:4px;padding:15px 4px}\n .firstPrint h3{font-size:19px}\n}\n@media(max-height:345px){\n #memo.hasPhoto article{gap:6px 10px;padding:9px 12px}\n #memo.hasPhoto #filmTools{gap:6px}\n #memo.hasPhoto #filmReview{font-size:12px}\n #photoWall article{padding:7px 11px;gap:6px}\n #photoWall footer{padding-top:5px}\n}\n@media(prefers-reduced-motion:reduce){#wallHangers img{transition:none}#finderPrompt{animation:none}}\n#filmIdentity{display:none;color:#eed699;letter-spacing:.16em;font:600 18px/1.38 var(--title)}\n#filmIdentity #filmAvatar{height:56px;width:56px;display:grid;place-items:center;border-radius:50%;background:#32454e;box-shadow:0 0 0 3px #142937,0 0 0 4px #cca55c88,0 4px 18px #070d1652}\n#filmAvatar svg{height:25px;width:25px}\n#filmAvatar .folioFace{display:block;width:100%;height:100%;border-radius:inherit;background-size:1000% 1000%;overflow:hidden}\n@media(max-height:490px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmTools{width:100%;align-self:stretch;align-items:stretch;justify-content:flex-end;gap:10px}\n #memo.hasPhoto #filmIdentity{display:flex;justify-content:center;align-items:center;gap:13px;flex-direction:column;flex-grow:1}\n #memo.hasPhoto #filmReview{padding-inline:3px}\n #memo.hasPhoto #filmTools nav{width:100%}\n}\n@media(max-height:378px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmIdentity{flex-direction:row;font-size:16px}\n #memo.hasPhoto #filmAvatar{width:38px;height:38px}\n #memo.hasPhoto #filmTools{gap:8px}\n}\n@media(max-height:308px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmIdentity{display:none}\n #memo.hasPhoto #filmTools{justify-content:center}\n}\n#wallHangers.onePrint{\n grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding-inline:14px;\n background:linear-gradient(180deg,transparent 20px,#d3ac7229 20px 21px,#cead7299 21px 22px,transparent 23px),\n radial-gradient(ellipse at 72% -17%,#ffc87d42,transparent 70%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers.onePrint button{height:100%;grid-template-rows:minmax(0,1fr);padding-bottom:22px}\n#wallHangers.onePrint img{max-height:min(100%,374px)}\n/* A dark cloth cover beside a page of small appointments. */\n#promises{position:absolute;inset:0;z-index:12;background:#040d18a3;display:grid;place-items:center;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);padding:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(12px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(14px,max(env(safe-area-inset-left),var(--outer-left,0px)));touch-action:none}\n.promiseBook{height:min(602px,87vh,100%);max-height:100%;width:min(930px,100%);display:grid;grid-template-columns:1.02fr 1fr;background:#163137;border:1px solid #f7da9b8c;border-radius:24px;overflow:hidden;box-shadow:0 16px 90px #04091299,0 0 0 5px #203537,0 0 0 6px #e6d2a857;isolation:isolate}\n.promiseBook button{font-weight:500}\n#promiseCover{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;background:#11373c}\n#promiseCover:after,#promiseView{position:absolute;inset:0;pointer-events:none;content:\"\";z-index:-1}\n#promiseView{background-size:cover;background-position:center;image-rendering:auto;transition:opacity .2s;opacity:.99}\n#promiseCover:after{background:linear-gradient(0deg,#081a2bfc,#0c2337df 28%,#0a1b2d82 54%,#0e1d2b0d 84%,#070c1866),linear-gradient(-90deg,#0004,#0000 7%)}\n.pcHead{position:absolute;inset:8% 0 auto;display:flex;align-items:center;justify-content:center;gap:14px;text-shadow:0 1px 9px #081429;letter-spacing:.25em;font:600 11px var(--title);color:#fff0cd}\n.pcHead i{width:33px;height:1px;background:#ffe1ac9e}\n.pcWords{width:100%;padding:clamp(21px,3vw,49px);color:#fff3d8;text-align:left;display:grid;justify-items:start;align-items:end;grid-template-columns:1fr}\n#promises .folioFace,#dawnFace .folioFace{display:block;background-size:1000% 1000%;background-color:#355063}\n#promiseCast{display:flex;margin-bottom:17px}\n#promiseCast .folioFace{width:65px;height:65px;border-radius:50%;box-shadow:0 0 0 1px #31241e,0 6px 15px #02081466;outline:1px solid #ffdfa6;border:3px solid #243644;margin-right:-7px}\n#promiseCast .folioFace:nth-child(2){transform:translateY(8%) scale(.85)}\n.pcWhen{font-size:12px;letter-spacing:.16em;color:#ffe1a8;font-weight:500;line-height:1.52}\n#promiseTitle{font:600 clamp(26px,3vw,36px)/1.27 var(--title);letter-spacing:.08em;margin:8px 0 10px;text-shadow:0 2px 12px #020b1c}\n#promiseLetter{color:#f8efdfdd;font-size:15px;font-weight:400;line-height:1.8;letter-spacing:.034em;max-width:26em;min-height:3.6em;margin:0 0 19px;white-space:pre-line}\n#promiseGo{height:46px;border-radius:35px;padding:0 24px;gap:18px;letter-spacing:.09em;font-size:15px;box-shadow:0 6px 22px #0a0e1878}\n#promiseGo svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}\n.pcPage{display:grid;min-height:0;min-width:0;grid-template-rows:auto minmax(0,1fr) auto;color:#442e23;background:radial-gradient(ellipse at top right,#fffae7aa,transparent 65%),linear-gradient(90deg,#61441f33,transparent 5%),#f2e6cf}\n.pcPage header,.pcPage footer,.pcTabs,.pcLine{display:flex;align-items:center}\n.pcPage header{padding:17px 22px 12px 28px;justify-content:space-between;border-bottom:1px solid #7a593b36}\n.pcPage button{color:#50372b;box-shadow:none}\n.pcPage .xBtn{color:#6e533e;border:1px solid #a7896254;background:#e1c8a53b}\n.pcTabs{gap:20px}\n.pcTabs button{position:relative;font:600 17px/36px var(--title);letter-spacing:.1em;color:#856849;padding:0}\n.pcTabs button[aria-pressed=true]{color:#164d4e}\n.pcTabs button[aria-pressed=true]:after{content:\"\";position:absolute;inset:auto .2em -4px .1em;height:2px;border-radius:2px;background:#30605b}\n#promiseList{padding:9px 15px 12px 19px;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#98744e60 transparent;touch-action:pan-y;scroll-padding:12px}\n#promiseList .pcLine{width:100%;gap:14px;padding:13px 14px;text-align:left;justify-content:flex-start;min-height:75px;border-bottom:1px solid #73573826;transition:background .2s;position:relative;touch-action:pan-y}\n#promiseList .pcLine[aria-current=true]{border-color:transparent;background:#1e524f14;box-shadow:inset 0 0 0 1px #3e695a6b;border-radius:12px;color:#174744}\n#promiseList .pcLine:hover{background:#73522d11}\n.pcLine .folioFace,.pcMark{width:48px;height:48px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #6853384a;overflow:hidden}\n.pcMark{display:grid;place-items:center;background:#32645d;color:#ffe9b2;font:600 21px var(--title);border:3px double #cfa369}\n.pcLine>div{flex:1;min-width:0;display:grid;gap:5px}\n.pcLine strong{font:600 17px/1.4 var(--title);letter-spacing:.055em;white-space:normal}\n.pcLine small{font-size:12px;line-height:1.45;color:#77593f;letter-spacing:.04em;white-space:normal}\n.pcLine em{border:1px solid #9c442f99;font:500 11px/1.5 var(--title);letter-spacing:.09em;padding:3px 4px 3px 6px;color:#953d2e;transform:rotate(-5deg);white-space:nowrap;border-radius:4px}\n.pcLine em.blank{font:400 23px/1 var(--title);border:0;transform:none;color:#9e7d57}\n.pcPage footer{justify-content:center;gap:clamp(8px,1.25vw,17px);border-top:1px solid #8561393a;padding:7px 9px}\n.pcPage footer button{height:38px;font-size:13px;color:#584331;letter-spacing:.045em;white-space:nowrap}\n.pcPage footer i{height:12px;width:1px;background:#6f4b2845}\n#firstDates{color:#ffe3ad;border-color:#d4b67d88!important;background:linear-gradient(140deg,#225658aa,#173044d8)!important}\n#datesFromLetter{display:flex;color:#6d3d2b;background:#c5833318;border:1px solid #98573166;font-size:13px;letter-spacing:.05em;border-radius:22px;margin-top:14px;padding:8px 16px;min-height:36px}\n#dawnCue{position:absolute;pointer-events:none;left:50%;top:calc(var(--top,14px) + 22px);transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:9px;color:#fff6d9;padding:8px 19px;border-radius:60px;background:#0b1d2abf;box-shadow:0 2px 28px #06152738,inset 0 0 0 1px #ffedbd35;font-size:14px;letter-spacing:.09em;backdrop-filter:blur(6px);max-width:54vw;text-align:center;line-height:1.4}\n#dawnCue i{flex:none;width:6px;height:6px;transform:rotate(45deg);box-shadow:0 0 8px #f6cf87;border:1px solid #ffe09e;background:#fff3b4}\n#dawnHush,#dawnSky{position:absolute;pointer-events:none;inset:0;opacity:0;width:100%;height:100%}\n#dawnHush{background:radial-gradient(ellipse,#1f394900 28%,#111d3cbe 89%);transition:opacity .42s}\n:host(.bare) :is(#dawnCue,#dawnSky),:host(.companions) #dawnCue{visibility:hidden}\n@media(orientation:landscape) and (max-height:600px){\n .promiseBook{height:100%;width:min(785px,100%);border-radius:17px}\n .pcWords{padding:16px 23px}.pcHead{display:none}#promiseCast{margin-bottom:9px}#promiseCast .folioFace{width:43px;height:43px}\n #promiseTitle{font-size:25px;margin:4px 0 6px}#promiseLetter{font-size:13px;line-height:1.57;margin:0 0 11px}\n #promiseGo{height:38px;font-size:13px}.pcWhen{font-size:11px}\n .pcPage header{padding:7px 12px 7px 20px}.pcTabs{gap:15px}.pcTabs button{font-size:15px;line-height:32px}.pcTabs button[aria-pressed=true]:after{bottom:0}\n #promiseList{padding:6px 12px}.pcLine .folioFace,.pcMark{width:40px;height:40px}\n #promiseList .pcLine{padding:8px;gap:11px;min-height:62px}.pcLine strong{font-size:15px}.pcLine small{font-size:11px;letter-spacing:.01em}.pcLine>div{gap:2px}\n .pcPage footer{padding:3px}.pcPage footer button{height:34px;font-size:12px}\n #dawnCue{top:calc(var(--top,12px) + 5px);font-size:12px;padding:7px 12px;max-width:min(42vw,calc(100vw - 338px))}\n}\n@media(max-width:680px) and (orientation:landscape){\n .pcWords{padding:12px 15px}#promiseTitle{font-size:21px}.pcLine small{font-size:10px}.pcLine em{font-size:10px;letter-spacing:0}\n .pcPage footer{gap:5px}.pcPage footer button{font-size:11px}\n #promiseList .pcLine{padding:7px 6px;gap:7px}#promiseList{padding:5px 7px}\n #promiseGo{font-size:12px}\n}\n@media(orientation:portrait),(max-width:520px){\n .promiseBook{height:100%;width:min(500px,100%);grid-template-columns:1fr;grid-template-rows:minmax(206px,41%) minmax(0,1fr);border-radius:19px}\n .pcWords{padding:17px 20px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 10px}\n .pcHead{display:none}\n #promiseCast{grid-row:1/3;grid-column:2;margin:0;align-self:center;justify-self:end}\n #promiseCast .folioFace{width:49px;height:49px}\n #promiseTitle{font-size:24px;margin:4px 0 8px}\n #promiseLetter{grid-column:1/-1;font-size:14px;line-height:1.56;margin:0 0 10px;max-width:100%;min-height:0}\n #promiseGo{height:37px;font-size:13px}.pcWhen{font-size:11px}\n .pcPage header{padding:7px 15px 7px 21px}.pcTabs button{font-size:16px}\n #promiseList{padding:7px 12px}#promiseList .pcLine{min-height:68px;gap:11px;padding:8px}\n .pcLine strong{font-size:16px}.pcLine .folioFace,.pcMark{width:44px;height:44px}.pcLine small{font-size:11px}\n .pcPage footer{padding:3px}.pcPage footer button{font-size:12px}\n #dawnCue{top:calc(var(--top,12px) + 95px);max-width:85vw;font-size:12px;width:max-content}\n}\n@media(max-width:380px) and (orientation:portrait),(max-height:635px) and (orientation:portrait){\n #promises{padding:9px}#promiseTitle{font-size:21px}.pcWords{padding:10px 14px}#promiseLetter{font-size:12.5px}#promiseCast .folioFace{width:39px;height:39px}\n #shortWays{gap:4px}#shortWays button{padding-inline:9px;font-size:12px}#shortWays button svg{display:none}\n}\n\n\n#dawnCue.whileSpeaking{visibility:hidden}\n#frostTable{position:absolute;inset:0;z-index:14;display:flex;align-items:center;justify-content:center;gap:clamp(15px,4vw,48px);padding:calc(var(--top) + 4px) calc(var(--far) + 12px) calc(var(--base,12px) + 6px) calc(var(--near) + 12px);background:radial-gradient(ellipse at 38% 49%,#07324882,#091426ee);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#f0fbff}\n#frostGlass{position:relative;width:min(54vw,calc(100svh - 72px),502px);aspect-ratio:1;box-shadow:0 12px 50px #0006,0 0 0 1px #fff1bf99,inset 0 0 36px #9cecff88;background:linear-gradient(141deg,#448ba86b,#4294b526);border-radius:20px;overflow:hidden}\n#frostGlass i{pointer-events:none;position:absolute;inset:6px;border:1px solid #ecfbff45;border-radius:14px}\n#frostPaper{display:block;touch-action:none;cursor:crosshair;width:100%;height:100%}\n#frostTable article{width:200px;text-align:left}\n#frostTable h2{font:600 24px/1.45 var(--title);letter-spacing:.04em;margin:8px 0}\n#frostTable p{font-size:14px;line-height:1.8;color:#d2e3ee;margin:8px 0 20px}\n#frostTable small{color:var(--sun);letter-spacing:.19em}\n#frostTable article div{display:flex;gap:8px;margin-bottom:10px}\n#frostTable button{border-radius:28px;font-size:14px;min-height:40px;width:100%;background-color:#1727349e;border:1px solid #fff3ce45}\n#frostTable button.special{background:linear-gradient(105deg,#f7efcb,#ffcc88);color:#342622;font-weight:600}\n#frostTable button:disabled{opacity:.5}\n@media(orientation:portrait),(max-width:500px) and (min-height:462px){\n #frostTable{flex-direction:column;gap:16px}\n #frostGlass{width:min(81vw,calc(100svh - 282px),484px)}\n #frostTable article{width:min(78vw,324px);text-align:center}\n #frostTable h2{font-size:20px;margin:4px 0}\n #frostTable p{font-size:13px;margin:4px 0 12px}\n #frostGuide br{display:none}\n}\n@media(max-height:345px){#frostTable article{width:172px}#frostTable h2{font-size:19px}#frostTable p{font-size:12px;margin:6px 0 11px}#frostTable button{min-height:36px;font-size:13px}}\n\n#frostTable article div button{min-width:0;width:auto;flex:1 1 0;padding:0 4px}\n</style><canvas id=\"pan\" tabindex=\"0\" aria-label=\"平视漫步，拖动环视，点地面或用 WASD 走动\"></canvas>\n<div id=\"shutter\"></div>\n<div class=\"trim\">\n  <header><h2 id=\"title\"></h2><p><i></i><span id=\"hour\"></span><b></b><span id=\"place\"></span></p></header>\n  <button id=\"stick\" aria-label=\"按住摇杆行走\"><i></i><b></b></button>\n  <nav class=\"glass\" id=\"walknav\" aria-label=\"沿途景点\">\n    <button id=\"backward\" title=\"上一处\" aria-label=\"上一处\"><svg viewBox=\"0 0 24 24\"><path d=\"m15 5-7 7 7 7\"/></svg></button>\n    <button id=\"here\" title=\"选择落脚点\" aria-haspopup=\"true\" aria-expanded=\"false\">\n      <svg viewBox=\"0 0 24 24\" class=\"compass\"><circle cx=\"12\" cy=\"12\" r=\"9.7\"/><g id=\"bearing\"><path d=\"m12 5 3 7h-6z\" fill=\"currentColor\"/><path d=\"m9 12 3 7 3-7\"/></g></svg>\n      <strong></strong><svg viewBox=\"0 0 24 24\" class=\"caret\"><path d=\"m5 15 7-7 7 7\"/></svg>\n    </button>\n    <button id=\"forward\" title=\"下一处\" aria-label=\"下一处\"><svg viewBox=\"0 0 24 24\"><path d=\"m9 5 7 7-7 7\"/></svg></button>\n    <hr>\n    <button id=\"cruise\" aria-label=\"自动漫游\" title=\"沿路慢慢走\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 19h14a3 3 0 0 0 0-6h-5M5 19a2 2 0 1 0 0 .1zm6-10a4 4 0 1 0-8 0c0 2 4 6 4 6s4-4 4-6ZM7 9h.1M16 4l5 3-5 3z\"/></svg><span>慢游</span></button>\n    <button id=\"way\" title=\"问路 · N\" aria-expanded=\"false\" aria-controls=\"waypoints\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3v18M4 5h14l3 3-3 3H4zM20 14H6l-3 3 3 3h14z\"/></svg><span>问路</span></button>\n  </nav>\n  <div id=\"waypoints\" class=\"glass\" aria-label=\"步行带路\" hidden></div>\n  <div id=\"progress\" class=\"glass\" hidden><i></i><span id=\"walkTo\"></span><small id=\"remains\"></small><button id=\"stopWay\" aria-label=\"停止带路\">停下</button></div>\n  <div id=\"nearby\" class=\"glass\" hidden aria-live=\"polite\">\n    <div id=\"via\"></div><div id=\"options\"></div>\n    <button id=\"roadDismiss\" aria-label=\"留在这里\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </div>\n  <div id=\"companion\" class=\"glass\" hidden>\n    <div><strong id=\"whoName\"></strong><small id=\"whoJob\"></small></div>\n    <button class=\"special\" id=\"meet\"><span id=\"meetLabel\">个人页</span><svg viewBox=\"0 0 24 24\"><path d=\"M9 5l7 7-7 7\"/></svg></button>\n    <button id=\"unfocus\" aria-label=\"结束近景\" title=\"继续漫步 · Esc\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </div>\n  <div id=\"list\" class=\"glass\" hidden></div>\n  <nav id=\"actions\" aria-label=\"身边的事\">\n    <button id=\"encounter\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-7l-5 4 .5-4H6a2 2 0 0 1-2-2zM8 8h8m-8 4h5\"/></svg><span></span></button>\n    <button id=\"stairs\" class=\"glass\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M3 20h6v-5h5v-5h6V4M4 11l6-6M4 5h6v6\"/></svg><span>下楼</span></button>\n    <button id=\"lotus\" class=\"special\" hidden title=\"放一盏莲灯 · L\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 18C8 14 7 9 12 3q7 9 0 15Zm-.5 0Q2 17 2 8q4 .2 7 4m3.5 6Q22 17 22 8q-4 .2-7 4M4 20q4 1 8 0t8 0\"/></svg><span>放莲灯</span><i></i></button>\n    <button id=\"boat\" class=\"glass\" hidden title=\"泛舟湖上 · B\"><svg viewBox=\"0 0 24 24\"><path d=\"M2 14q2 4 5 4h10q3 0 5-4H2Zm10 0V2l-8 9h8m3-6 5 6h-5zM4 21h16\"/></svg><span>乘船</span></button>\n  </nav>\n  <nav id=\"optics\" class=\"glass\" aria-label=\"环境与留影\">\n    <button id=\"clock\"></button><button id=\"wet\"></button><button id=\"listen\"></button><hr>\n    <button id=\"photo\" title=\"保存无界面照片 · O\" aria-label=\"留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"12.5\" r=\"3.6\"/></svg></button>\n    <button id=\"fastMore\" type=\"button\" title=\"更多\" aria-label=\"声音设置、隐藏界面与帮助\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"moreShelf\"><svg viewBox=\"0 0 24 24\"><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"5\" cy=\"12\" r=\"1.84\"/><circle cx=\"12\" cy=\"12\" r=\"1.84\"/><circle cx=\"19\" cy=\"12\" r=\"1.84\"/></g></svg></button>\n    <div id=\"moreShelf\" class=\"glass\" role=\"group\" aria-label=\"更多工具\">\n    <button id=\"levels\" title=\"音乐和环境声\"></button>\n    <button id=\"clean\" title=\"隐藏界面 · H\" aria-label=\"隐藏界面\"><svg viewBox=\"0 0 24 24\"><path d=\"M2 12c6-10 14-10 20 0-6 10-14 10-20 0Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg></button>\n    <button id=\"manual\" aria-label=\"操作说明\" title=\"操作说明 · ?\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M9.2 9a3 3 0 1 1 4.8 2.4Q12 12.6 12 14m0 3h.1\"/></svg></button>\n    </div>\n  </nav>\n  <p id=\"how\" class=\"glass\"></p>\n  <p id=\"cue\" role=\"status\" hidden></p>\n  <div id=\"whose\" hidden></div>\n</div>\n<section id=\"learn\" class=\"glass\" aria-label=\"漫步说明\" hidden>\n <button id=\"ok\" aria-label=\"收起说明\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n <h3>一起走走</h3><p id=\"idea\"></p>\n <div><span>朝四周看</span>拖动，滚轮或双指变焦</div>\n <div><span>往前走</span>点地面、WASD 或摇杆</div>\n <div><span>选旅伴</span>点头像或按 C，最多两人</div>\n <div><span>同行手记</span>J 看回信、画烟花、分享邀请</div>\n <div><span>沿途活动</span>走进新场景，点金色按钮或按 E</div>\n <div><span>去出口</span>点问路或按 N 带路</div>\n <div><span>到达路口</span>步行可直穿，马车按 E 选</div>\n <div><span>走快一点</span>按住 Shift 行走</div>\n <div><span>换个地方</span>点景点名或左右箭头</div>\n <div><span>停下慢游</span>拖动画面或再点一次</div>\n <div><span>旅伴</span>P 个人页，C 选人，J 手记</div>\n <div><span>留影</span>K 合影，O 风景，H 隐藏界面</div>\n <div><span>回到俯瞰</span>右上角或 Esc</div>\n <small>R 下雨　 M 声音　 G 地图　 F 全屏</small>\n</section>\n<section id=\"reel\" hidden aria-label=\"星灯夜游\">\n  <div id=\"slug\"><div><i></i><span>星灯夜游</span><b></b><span id=\"part\"></span><i></i></div><h3 id=\"lyric\"></h3></div>\n  <div id=\"reelnav\" class=\"glass\">\n    <button id=\"reelhold\" title=\"暂停夜游\" aria-label=\"暂停夜游\"><svg viewBox=\"0 0 24 24\"><path d=\"M8 5v14m8-14v14\"/></svg></button>\n    <button id=\"reelskip\" title=\"下一幕\" aria-label=\"下一幕\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5v14l11-7zM19 5v14\"/></svg></button>\n    <button id=\"reelsound\" aria-label=\"音乐\"></button>\n    <button id=\"reelshot\" title=\"留影 · P\" aria-label=\"留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v13H3ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z\"/></svg></button>\n    <button id=\"free\">自由漫步</button>\n  </div>\n  <div id=\"running\"><i></i></div>\n  <p id=\"pitchmark\" hidden></p>\n</section>\n<section id=\"overture\" aria-label=\"星灯夜游\" hidden>\n <div id=\"frontnav\">\n   <button id=\"frontsound\" class=\"glass\" type=\"button\" aria-label=\"原声\"></button>\n   <button id=\"frontmap\" class=\"glass\" type=\"button\" aria-label=\"马车地图\" title=\"马车地图 · G\">\n    <svg viewBox=\"0 0 24 24\"><path d=\"m2.8 5.9 6.2-3 6 2.5 6.2-2.6v15.4l-6.2 3-6-2.6-6.2 2.6zM9 3v15.6m6-13.3v15.8\"/></svg>地图\n   </button>\n </div>\n <div id=\"verse\">\n  <div id=\"lampmark\" aria-hidden=\"true\">\n   <i></i>\n   <svg viewBox=\"0 0 122 78\" stroke-width=\"1.24\">\n    <path d=\"M42 50a26 26 0 1 1 38 0\" opacity=\".74\" stroke-dasharray=\"1.35 3.4\"/>\n    <path d=\"M48.6 48.7A22 22 0 1 1 73.5 49M61 5V1M37 16l3 2M85 16l-3 2\" />\n    <path d=\"M65 14c-12 2-14 21 2 23 3 .4 6-.6 8-2.5-6.6 14-30.7 8.4-28-7.5 1.2-8.9 10-14.1 18-13Z\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"m69 18 1.55 5.22L76 25l-5.45 1.68L69 32l-1.65-5.32L62 25l5.35-1.78Z\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M61 64C54 58 53 50 61 42c8 8 7 16 0 22ZM60 64C49 63 43 55 42 45q10 2 14 8M62 64q15-2 18-19-9 2-14 8M54 64q-19 1-23-11 8 0 14 4m23 7q19 1 23-11-8 0-14 4M18 64h20m46 0h20M40 69h42M54 74h14\"/>\n    <g fill=\"currentColor\" stroke=\"none\"><path d=\"m15 43 1.4 5.4L22 50l-5.6 1.4L15 57l-1.4-5.6L8 50l5.6-1.6Zm92 0 1.4 5.4L114 50l-5.6 1.4L107 57l-1.4-5.6L100 50l5.6-1.6Z\"/><circle cx=\"26\" cy=\"33\" r=\"1.46\"/><circle cx=\"96\" cy=\"33\" r=\"1.46\"/></g>\n   </svg><i></i>\n  </div>\n  <h1>星灯夜游</h1>\n  <p id=\"nights\">边境的村落<i></i>林间酒馆<i></i>木莲湖畔</p>\n  <div id=\"frontactions\">\n    <button id=\"embark\" title=\"开始夜游 · 回车\" aria-label=\"开始夜游，约九十秒\">\n     <svg viewBox=\"0 0 24 24\"><path d=\"M6 4v16l13.7-8z\" fill=\"currentColor\" stroke=\"none\"/></svg>\n     <b>启程</b><span>约 90 秒</span>\n    </button>\n    <button id=\"ramble\" title=\"自由漫步 · Esc\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9.7\"/><path d=\"m16.3 6.9-2.38 6.9L7 16.9l2.72-7.1zM12 12l4.3-5.1M13.92 13.8 9.72 9.8\"/></svg>自由漫步</button>\n  </div>\n </div>\n</section>\n<div id=\"friendsDock\" hidden>\n  <button class=\"glass\" id=\"pair\" aria-label=\"选择同行伙伴\" title=\"选择同行伙伴 · C\">\n    <span id=\"heads\"></span><span id=\"pairName\">邀同行</span>\n    <svg viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\"/></svg>\n  </button>\n  <button class=\"glass\" id=\"albumBtn\" title=\"个人页 · P\">个人页</button>\n  <button class=\"glass\" id=\"keeps\" title=\"同行手记 · J\" aria-label=\"同行手记\">\n   <svg viewBox=\"0 0 24 24\"><path d=\"M4 5q4-2 8 1 4-3 8-1v14q-4-2-8 1-4-3-8-1ZM12 6v14M7 9l2 .4m-2 3 2 .4m6-3.4 2-.4m-2 3.8 2-.4\"/></svg>\n   <b id=\"sealCount\"></b>\n  </button>\n</div>\n<div id=\"skySpeech\" hidden><b></b><span></span></div>\n<div id=\"arrival\" hidden><i></i><span></span><i></i></div>\n<button id=\"together\" class=\"glass\" title=\"邀请对方同行\">邀同行</button>\n<button id=\"doScene\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M11 2c-1 6-3 8-9 9 6 1 8 3 9 9 1-6 3-8 9-9-6-1-8-3-9-9ZM19 2v5m-2.5-2.5h5M19 16v6m-3-3h6\"/></svg><span></span></button>\n<section id=\"buddies\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"选择旅伴\">\n <article>\n  <header><div><small id=\"partyHeading\">今夜同游</small><h2>选个旅伴</h2></div>\n    <div id=\"slots\"></div>\n    <button class=\"xBtn\" id=\"leaveParty\" aria-label=\"关闭旅伴册\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div class=\"leftBook\">\n    <div class=\"findFriend\"><svg viewBox=\"0 0 24 24\"><circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"m15 15 6 6\"/></svg><input type=\"search\" placeholder=\"搜名字或职业\" autocomplete=\"off\" id=\"findFriend\" aria-label=\"搜名字或职业\"><small id=\"friendTotal\"></small></div>\n    <div id=\"gallery\"></div>\n  </div>\n  <div class=\"rightBook\">\n    <button id=\"stand\" aria-label=\"让小人转身\"><span class=\"floor\"></span><canvas height=\"62\" width=\"74\" id=\"standee\"></canvas></button>\n    <div class=\"friendBio\"><div class=\"friendName\"><h3 id=\"friendName\"></h3><small id=\"friendJob\"></small></div>\n     <div id=\"wardrobe\"></div>\n     <p id=\"friendWords\"></p>\n    </div>\n    <div id=\"personActions\">\n     <button id=\"murmur\" class=\"glass\">聊聊</button>\n     <button id=\"albumLink\" class=\"glass\" hidden>个人页</button>\n     <button id=\"befriend\" class=\"special\"></button>\n    </div>\n  </div>\n  <footer><button id=\"unpair\">独自走走</button><button id=\"portraitTogether\" title=\"一起留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v13H3z\"/><circle cx=\"12\" cy=\"13\" r=\"4.2\"/></svg>合影</button><button id=\"letsGo\" class=\"special\">一起走</button></footer>\n </article>\n</section>\n<section id=\"journal\" class=\"velvet\" hidden role=\"dialog\" aria-label=\"同行手记\" aria-modal=\"true\"><article>\n <header><div><small>星 灯 同 行</small><h2>同行手记</h2></div><button class=\"xBtn\" id=\"journalClose\" aria-label=\"合上手记\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <div id=\"journalList\"></div>\n <p id=\"journalLine\"></p>\n <input id=\"inviteLink\" type=\"text\" readonly aria-label=\"同行邀请链接\" hidden><div class=\"journalActions\"><button class=\"glass\" id=\"copyInvite\">复制邀请</button><button id=\"goPhoto\" class=\"special\">一起合影</button><button id=\"againWhale\" class=\"glass\">去看星鲸</button></div>\n</article></section>\n<section id=\"activity\" class=\"glass\" hidden role=\"dialog\" aria-label=\"沿途活动\"><header><span id=\"actMark\"></span><button id=\"stopGame\" class=\"xBtn\" aria-label=\"结束活动\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <h3 id=\"actName\"></h3><p id=\"actText\"></p><div id=\"choices\"></div><div id=\"actSteps\"></div></section>\n<div id=\"fireflies\" hidden></div>\n<section id=\"memo\" class=\"velvet\" hidden role=\"dialog\" aria-label=\"旅行明信片\" aria-modal=\"true\">\n  <article><div><canvas id=\"film\"></canvas></div><footer><button id=\"outFilm\" class=\"glass\">收起</button><button id=\"downloadFilm\" class=\"special\">存下合影</button><button id=\"shareFilm\" class=\"glass\" hidden>分享</button></footer></article>\n</section>\n<section id=\"beginStory\" hidden>\n <div id=\"introTop\"><span><i></i>朝圣者之道</span><div id=\"shortWays\">\n  <button class=\"glass\" id=\"resumeStop\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M3 5v6h6M4 10a8.5 8.5 0 1 1 .6 6M12 7v5l4 2\"/></svg><b>继续</b></button>\n  <button id=\"firstDates\" class=\"glass\" aria-label=\"明天见，翻开角色约定\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 6h18v13H3zM3 7l9 7 9-7\"/></svg><b>赴约</b></button>\n  <button class=\"glass\" id=\"springStart\"><svg viewBox=\"0 0 24 24\"><path d=\"M8 15q-2.6-2.7 0-5t0-5M12 13q-2.7-2.7 0-5t0-6M16 15q-2.7-2.7 0-5t0-5M5 12c-6 2-3 8 7 8s13-6 7-8\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M2 5h20v14H2zM2 6l10 7L22 6\"/></svg><b>去浴场</b></button>\n  </div><button id=\"earlySound\" class=\"glass\" aria-label=\"开启声音\"></button></div>\n <div id=\"introType\">\n  <svg class=\"skySigil\" viewBox=\"0 0 200 48\"><path d=\"M5 33h57l10-6 12 6h8m16 0h8l12-6 10 6h57M66 33l6 5 6-5M122 33l6 5 6-5M100 3q-1 18-14 21 13 2 14 20 2-18 14-20-13-3-14-21Z\"/><path d=\"M88 11 126 38M111 11 74 38\" opacity=\".48\"/><circle cx=\"100\" cy=\"24\" r=\"16\" opacity=\".8\"/></svg>\n  <h1>星灯同行</h1><p>风铃响过三次，星鲸就会游回来。</p>\n  <div id=\"welcomePals\"></div>\n  <div class=\"startButtons\"><button id=\"setOut\" class=\"special\">一起出发 <svg viewBox=\"0 0 24 24\"><path d=\"M3 12h18m-7-7 7 7-7 7\"/></svg></button><button id=\"selectFirst\" class=\"glass\">挑选旅伴</button><button id=\"albumStart\" class=\"glass\">个人页</button></div>\n </div>\n <div id=\"introFoot\"><span>拖动环视</span><i></i><span id=\"introHow\">WASD 行走</span><i></i><span>点角色聊天</span></div>\n</section>\n<section id=\"album\" class=\"velvet\" role=\"dialog\" aria-label=\"个人页\" aria-modal=\"true\" hidden>\n <article>\n  <header>\n   <div class=\"albumHead\"><small>星 灯 同 行</small><h2>个人页</h2></div>\n   <div class=\"folioSwitch\" aria-label=\"选择册页\"><button id=\"allPages\" aria-pressed=\"true\">角色 <b>18</b></button><button id=\"alsoPages\" aria-pressed=\"false\">旧作 <b>3</b></button></div>\n   <button class=\"xBtn\" id=\"bookBack\" aria-label=\"合上个人页\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5l14 14M5 19 19 5\"/></svg></button>\n  </header>\n  <div id=\"folioGrid\"></div>\n  <footer><button id=\"lastPage\" hidden></button><span id=\"albumInfo\">选择肖像进入个人页</span><button id=\"allPals\" class=\"glass\">挑选旅伴</button></footer>\n </article>\n</section>\n<section id=\"spring\" role=\"dialog\" aria-modal=\"true\" aria-label=\"月泉浴场\" hidden>\n <article class=\"tub\">\n  <header><button id=\"changeBather\" title=\"换一位旅伴\"><i id=\"springFace\"></i><b id=\"springName\"></b><svg viewBox=\"0 0 24 24\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n   <div class=\"mistTitle\"><small id=\"springMark\"></small><p aria-live=\"polite\" id=\"springWhisper\"></p></div>\n   <button id=\"springBack\" class=\"xBtn\" aria-label=\"离开池畔\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div id=\"brews\" aria-label=\"浴盐\"></div>\n  <div id=\"springChoice\"></div>\n  <div id=\"guests\" hidden><div id=\"guestFilter\"></div><div id=\"guestRoll\"></div></div>\n  <footer><div id=\"saltCaption\"></div><button class=\"special\" id=\"infuse\"></button></footer>\n </article>\n</section>\n<button id=\"pickPost\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M2 5.5h20v13H2zM2 6l10 7L22 6\"/></svg><span></span></button>\n<section id=\"letters\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"漂流纸舟\"><article>\n <header><div><small>木 莲 湖</small><h2>漂流纸舟</h2></div><button id=\"letterClose\" class=\"xBtn\" aria-label=\"合上书信\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <div id=\"paperFold\"><div id=\"envelopes\"></div><section id=\"letterSheet\"><div id=\"waxSeal\"></div><div id=\"letterText\"></div></section></div>\n <footer><button class=\"glass\" id=\"writeAgain\">再寄一封</button><button id=\"inkDate\" class=\"glass\">看烟花</button><div></div><button class=\"glass\" id=\"respondent\">个人页</button><button class=\"special\" id=\"saveLetter\">保存信笺</button></footer>\n</article></section>\n<section id=\"wishLake\" hidden role=\"dialog\" aria-label=\"湖上烟花\" aria-modal=\"true\">\n  <header id=\"sparkTop\">\n   <div id=\"skyNames\"><span id=\"skyFaces\"></span><b></b></div>\n   <button class=\"glass\" id=\"keepInk\" hidden aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\"><path d=\"m12 3 3 6 6 .8-4.5 4.7 1.1 6.4-5.6-3.1-5.6 3.1 1.1-6.4L3 9.8 9 9Z\"/></svg><b>收藏</b></button>\n   <button class=\"glass\" id=\"inkAudio\" aria-label=\"原声\"></button>\n   <button class=\"glass\" id=\"inkOut\" aria-label=\"回到木莲湖\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n  </header>\n  <section id=\"draftDesk\" class=\"glass\">\n    <div class=\"pencil\">\n      <div class=\"sparkHead\"><em>木 莲 湖　 /　夜 航</em><h2>画一场烟花</h2><p id=\"inkHint\"></p></div>\n      <div id=\"inkPaint\" aria-label=\"烟花颜色\"></div>\n      <div id=\"inkTools\"><button id=\"inkUndo\">撤一笔</button><i></i><button id=\"inkClear\">清空</button></div>\n    </div>\n    <div id=\"inkBox\">\n     <div class=\"inkFrame\"><canvas id=\"skyPad\" width=\"1020\" height=\"610\" aria-label=\"在星空中画出想放的烟花\"></canvas>\n      <div id=\"skyPlaceholder\" hidden>在这里画一笔</div>\n     </div>\n    </div>\n    <div class=\"plate\">\n     <button id=\"nextSketch\"><svg viewBox=\"0 0 24 24\"><path d=\"M4.5 10a8.5 8.5 0 0 1 15.4-3M20 3v5h-5M19.5 14a8.5 8.5 0 0 1-15.4 3M4 21v-5h5\"/></svg>换个图案</button>\n     <button id=\"liftOff\" class=\"special\">放到天上<svg viewBox=\"0 0 24 24\"><path d=\"m4 12 16-8-6 16-3-6zM11 14l9-10\"/></svg></button>\n    </div>\n  </section>\n  <div id=\"inBottle\" class=\"glass\" hidden>\n    <svg viewBox=\"0 0 72 66\"><path d=\"m36 5 3 17 15 5-15 4-3 18-3-18-15-4 15-5ZM15 34l1 7 7 2-7 1-1 9-2-9-6-1 6-2ZM55 4l1 6 6 2-6 1-1 7-2-7-5-1 5-2ZM46 49l1 5 5 1-5 2-1 6-2-6-4-2 4-1Z\"/></svg>\n    <p>星 灯 同 行　·　木 莲 湖</p><h2>有人给你留了一场烟花</h2>\n    <button class=\"special\" id=\"lightGift\">一起看</button>\n  </div>\n  <div id=\"inkLine\" class=\"glass\" hidden aria-live=\"polite\"><b></b><span></span></div>\n  <div id=\"sparkBar\" class=\"glass\" hidden>\n    <button id=\"againInk\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 5v6h5M4 10a8.5 8.5 0 1 1 .6 6M11 9l5 3-5 3Z\"/></svg>再放一次</button>\n    <button id=\"editInk\">我来画</button>\n    <button id=\"stillInk\" title=\"存下烟花明信片\">留影</button>\n    <button id=\"sendInk\" class=\"special\">分享烟花</button>\n  </div>\n  <div id=\"sparkNews\" class=\"glass\" role=\"status\" hidden></div>\n  <div id=\"shareSketch\" class=\"glass\" hidden><label id=\"shareHint\" for=\"skyInvite\">复制链接，让朋友打开看</label><input id=\"skyInvite\" type=\"text\" readonly aria-label=\"烟花链接\"><button id=\"closeSketch\" aria-label=\"收起链接\">好</button></div>\n</section>\n<section id=\"skyBook\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"烟花收藏\">\n <article>\n  <header><div><small>同 行 手 记</small><h2>烟花收藏</h2></div>\n  <button id=\"fromSkies\" class=\"glass\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 12H5m6-6-6 6 6 6\"/></svg>手记</button>\n  <button id=\"shelfOut\" class=\"xBtn\" aria-label=\"收起\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5 19 19M19 5 5 19\"/></svg></button></header>\n  <div id=\"skyShelf\"></div>\n  <div id=\"afterSky\">轻点一张，和那晚的旅伴再看一回。收藏保存在这台设备上。</div>\n </article>\n</section>\n<section id=\"listening\" class=\"velvet\" role=\"dialog\" aria-modal=\"true\" aria-label=\"声音\" hidden>\n <article>\n  <header>\n   <div><small id=\"acousticPlace\"></small><h2>声音</h2></div>\n   <button class=\"glass\" id=\"roomMute\"></button>\n   <button class=\"xBtn\" aria-label=\"收起声音设置\" id=\"soundBack\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6 18 18 M18 6 6 18\"/></svg></button>\n  </header>\n  <label>音乐<input type=\"range\" id=\"songLevel\" min=\"0\" max=\"100\" aria-label=\"音乐\"><output for=\"songLevel\"></output></label>\n  <label>环境<input type=\"range\" id=\"airLevel\" min=\"0\" max=\"100\" aria-label=\"环境\"><output for=\"airLevel\"></output></label>\n  <footer>\n   <button class=\"glass\" id=\"oneSound\" hidden></button>\n   <button class=\"glass\" id=\"rainSound\">只听雨声</button>\n   <button id=\"roomReset\">恢复默认</button>\n  </footer>\n </article>\n</section>\n<section id=\"dawnTalk\" hidden role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"dawnWho\" aria-describedby=\"dawnLine\">\n <article>\n  <div id=\"dawnFace\"></div>\n  <section>\n   <header><span id=\"dawnWho\"></span><i></i><small id=\"dawnPlace\"></small></header>\n   <p id=\"dawnLine\" aria-live=\"polite\"></p>\n   <div id=\"dawnAnswers\"></div>\n  </section>\n </article>\n</section>\n<div id=\"dawnShutter\" aria-hidden=\"true\"></div>\n<section id=\"photoWall\" class=\"velvet\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"wallTitle\" hidden>\n <article>\n  <header>\n   <div><small id=\"wallCount\"></small><h2 id=\"wallTitle\">自室照片墙</h2></div>\n   <button id=\"wallOut\" class=\"xBtn\" aria-label=\"关上照片墙\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div id=\"wallHangers\"></div>\n  <figure id=\"wallDetail\" hidden><img id=\"wallPrint\" alt=\"\"><figcaption id=\"wallCaption\"></figcaption></figure>\n  <p id=\"wallNote\" role=\"status\"></p>\n  <footer id=\"wallActions\">\n   <button id=\"wallTogether\" class=\"glass\">一起合影</button>\n   <button id=\"wallCapture\" class=\"special\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"12.5\" r=\"3.6\"/></svg>去抓拍</button>\n  </footer>\n  <footer id=\"printActions\" hidden>\n   <button id=\"wallBack\" class=\"glass\">返回</button><button id=\"wallRemove\" class=\"glass\">摘下</button><button id=\"wallSave\" class=\"special\">保存小照</button>\n  </footer>\n </article>\n</section>\n<div id=\"filmTools\" hidden>\n <div id=\"filmIdentity\" aria-hidden=\"true\"><span id=\"filmAvatar\"></span><span id=\"filmTitle\"></span></div>\n <p id=\"filmReview\" role=\"status\"></p>\n <nav aria-label=\"合影和抓拍\"><button class=\"glass\" id=\"changePose\">换姿势</button><button class=\"glass\" id=\"filmLive\">抓拍</button><button class=\"glass\" id=\"filmWall\">照片墙</button><button class=\"glass\" id=\"hangPrint\">挂回自室</button></nav>\n</div>\n<section id=\"viewfinder\" aria-label=\"抓拍取景器\" hidden>\n <span id=\"finderPrompt\"></span>\n <button id=\"finderShot\" aria-label=\"按下快门\" title=\"按下快门 · 空格\"><i></i></button>\n <button id=\"finderOut\" aria-label=\"退出抓拍\" title=\"退出抓拍 · Esc\" class=\"glass\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n</section>\n<section id=\"promises\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"promiseTitle\" hidden>\n <div class=\"promiseBook\">\n  <div id=\"promiseCover\">\n   <div id=\"promiseView\" aria-hidden=\"true\"></div>\n   <div class=\"pcHead\"><i></i><b>星 灯 同 行</b><i></i></div>\n   <div class=\"pcWords\">\n    <div id=\"promiseCast\"></div>\n    <div class=\"pcWhen\"></div>\n    <h2 id=\"promiseTitle\"></h2>\n    <p id=\"promiseLetter\"></p>\n    <button class=\"special\" id=\"promiseGo\"></button>\n   </div>\n  </div>\n  <div class=\"pcPage\">\n   <header>\n    <div class=\"pcTabs\">\n     <button data-tab=\"dates\">约定</button>\n     <button data-tab=\"keeps\">纪念</button>\n     <button data-tab=\"notes\">手记</button>\n    </div>\n    <button id=\"promiseClose\" class=\"xBtn\" aria-label=\"合起约定\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n   </header>\n   <div id=\"promiseList\"></div>\n   <footer><button id=\"promiseHome\">回自室</button><i></i><button id=\"promisePhotos\">照片墙</button><i></i><button id=\"promisePack\">备份与恢复</button></footer>\n  </div>\n </div>\n</section>\n<div id=\"dawnCue\" role=\"status\" aria-live=\"polite\" hidden><i></i><span></span></div>\n<div id=\"dawnHush\" aria-hidden=\"true\"></div>\n<canvas id=\"dawnSky\" aria-hidden=\"true\"></canvas>\n<input type=\"file\" id=\"dawnImport\" hidden accept=\".json,application/json\">\n\n<section id=\"frostTable\" role=\"dialog\" aria-label=\"在窗上画一笔\" hidden>\n <div id=\"frostGlass\">\n  <canvas id=\"frostPaper\" width=\"640\" height=\"640\" aria-label=\"用手指或鼠标在这里画\"></canvas>\n  <i aria-hidden=\"true\"></i>\n </div>\n <article>\n  <small>自室　·　清晨</small>\n  <h2>在窗上画一笔</h2>\n  <p id=\"frostGuide\">把手指贴在玻璃上。<br>明早还会见到它。</p>\n  <div><button id=\"frostUndo\">撤一笔</button><button id=\"frostExit\">算了</button></div>\n  <button class=\"special\" id=\"frostDone\" disabled>留给他看</button>\n </article>\n</section>\n","program":{"vert":"#version 300 es\nprecision highp float;\nlayout(location=0) in vec3 P;\nlayout(location=1) in vec2 ST;\nlayout(location=2) in vec4 tint;\nlayout(location=3) in vec3 offset;\nout vec4 m;\nout vec3 world;\nout vec2 uv;\nflat out int k;\nflat out float centerD;\nflat out vec2 anchor;\nuniform vec4 rot,eye,lens,light;\nuniform int pass;\nuniform vec3 origin;\nvoid main(){\n k=int(offset.z+.12);\n centerD=k==2?distance(P.xz,eye.xz):1000.;\n vec3 q=P;anchor=P.xz;\n if(k==8){\n  float f=offset.x;\n  q.z+=offset.y*f*(1.1+sin(5.*f+light.x*2.44+P.x*.043)+.52*sin(7.*f+light.x*3.5+P.z*.2));\n  q.y+=f*f*.58*sin(P.x*.174+light.x*2.55);\n }\n bool bill=k==1||k==2||k==6||k==4;\n if(bill){\n   float dx=offset.x+(k==1?.009*offset.y*sin(light.x*.49+P.x+P.z*.7):0.);\n   vec2 rt=rot.yx*vec2(1.,-1.);\n   if(k!=4){\n    vec2 v=eye.xz-q.xz;\n    if(dot(v,v)>.0001)rt=normalize(vec2(v.y,-v.x));\n   }\n   if(pass==2)rt=vec2(.54,.842);\n   q.xz+=dx*rt;\n   q.y+=offset.y;\n   if(k==4){\n    q.y-=offset.y*(1.-rot.w);\n    q.xz+=rot.xy*rot.z*offset.y;\n    q.xz+=rot.xy*1.75;\n   }\n }\n world=q;uv=ST;m=tint;\n if(pass==2){\n   vec2 p=(q.xz-origin.xz+q.y*vec2(.661,-.394))/origin.y;\n   gl_Position=vec4(p,-q.y/680.,1.);\n   return;\n }\n if(pass==1)q.y=eye.w*2.-q.y;\n vec3 d=q-eye.xyz;\n float depth=-dot(d.xz,rot.xy);\n float z=depth*rot.w+d.y*rot.z;\n float x=dot(d.xz,vec2(rot.y,-rot.x));\n float y=d.y*rot.w-depth*rot.z;\n gl_Position=vec4(x*lens.x,y*lens.y,z*lens.z-lens.w,z);\n}\n","frag":"#version 300 es\nprecision highp float;precision highp int;\nprecision highp sampler2DShadow;\nuniform highp sampler2D book,reflection;\nuniform highp sampler2DShadow shade;\nuniform vec4 light,eye,screen,moon,cabin;\nuniform vec3 origin,weather;\nuniform highp sampler3D irradiance;\nuniform vec4 fire[16];\nuniform vec3 glow[16];\nuniform int pass,which,album;\nuniform vec4 roadGate,roadState;\nuniform vec2 dawnTone;\n\nin vec4 m;\nin vec3 world;\nin vec2 uv;\nflat in int k;\nflat in float centerD;\nflat in vec2 anchor;\nout vec4 result;\nfloat hash(vec2 p){\n vec3 v=fract(p.xyx*vec3(.1031,.103,.0973));v+=dot(v,v.yzx+31.32);return fract((v.x+v.y)*v.z);\n}\nfloat noise(vec2 p){\n vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);\n return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);\n}\nfloat lit(){\n vec2 st=.5+.5*(world.xz-origin.xz+world.y*vec2(.661,-.394))/origin.y;\n float z=.5-world.y/1360.;\n float bias=min(.0045,.00054+1.68*max(abs(dFdx(z)),abs(dFdy(z))));\n float d=1.05/screen.w;\n vec3 p=vec3(st,z-bias);\n float s=texture(shade,p)*.34;\n s+=texture(shade,p+vec3(d,d*.34,0.))*.22;\n s+=texture(shade,p+vec3(-d*.37,-d,0.))*.22;\n s+=texture(shade,p+vec3(-d*.87,d*.77,0.))*.22;\n return mix(s,1.,smoothstep(.444,.50,max(abs(st.x-.5),abs(st.y-.5))));\n}\nvec3 lamp(vec3 p){\n vec3 sum=album==1?vec3(0.):texture(irradiance,(p+vec3(135.,63.,135.))/vec3(2088.,270.,2088.)).rgb;\n if(album==0&&(which!=4||world.y>45.0))return sum;\n for(int i=0;i<16;i++){\n  vec3 d=p-fire[i].xyz;\n  float a=max(0.,1.-dot(d,d)*fire[i].w);\n  sum+=a*a*glow[i];\n }\n return sum;\n}\nvec2 ripples(vec2 p,float t){\n vec2 b=p*.07;\n float a=sin(b.x*.68+b.y*1.7+t*.87+sin(b.y*.31-t*.68))+.53*cos(b.x*1.13-b.y*2.04+t*1.37);\n vec2 h=vec2(noise(b+vec2(t*.44,-t*.41)),noise(b.yx*vec2(2.1,.49)-t*.31))-.5;\n h+=.46*(noise(b*vec2(2.24,4.3)+t*.74)-.5);\n return h*vec2(.59,1.04)+a*vec2(.06,.16);\n}\nfloat ring(vec2 p,float t){\n vec2 grid=floor(p);float id=hash(grid),v=fract(id+t*1.71);\n vec2 c=.5+.55*(vec2(hash(grid.yx+5.),id)-.5);\n float r=length(fract(p)-c);\n return (1.-smoothstep(.01,.045,abs(r-v*.263)))*(1.-v)*(1.-v);\n}\n// 三层火舌沿炉膛前后分布。向上的热流拖长纹理，每一层分别在铁栏与木柴后测试深度。\nvec3 fireColor(vec3 point,float t,float fuel){\n float layer=clamp((584.4-point.x)/2.72,0.,2.);\n float heat=1.+.27*fuel;\n float h=(point.y-76.2)/((23.6-4.7*layer)*heat);\n float x=point.z-210.;\n vec2 flow=vec2(x*.32+.17*layer,point.y*.193-3.24*t+6.98*layer);\n float wind=sin(2.8*t-x*.83+h*6.2)*.38+.45*sin(x*.78-h*9.28+t*3.73);\n flow.x+=wind*(.13+.89*h)+.266*sin(t*1.66);\n float plume=noise(flow+40.)*.54+noise(flow*1.89-10.)*.28+noise(flow*4.31)*.133+noise(flow*9.46)*.047;\n float body=.54+.76*(plume-.5)-.147*abs(x)*.067;\n float bright=body-h+sin(x*1.312+t*.64)*.092+.077*cos(x*1.76-t*1.87)+.123*sin(4.27*t+x*.28);\n bright-=smoothstep(12.7,17.1,abs(x))*.79;\n if(bright<-.039||h>1.09)discard;\n vec3 flicker=mix(vec3(.824,.132,.018),vec3(1.,.494,.034),smoothstep(-.046,.196,bright));\n flicker=mix(flicker,vec3(1.,.86,.203),smoothstep(.066,.393,bright+.055*layer));\n flicker=mix(flicker,vec3(1.,.946,.665),smoothstep(.29,.68,bright+.033*layer));\n return flicker;\n}\n// The north window is a backlit landscape with independent cloud and star layers.\n// cabin.yzw carry the salt index, seconds since the infusion, and boat age.\nvec3 bathHue(){\n float a=cabin.y;\n if(a<.5)return vec3(.17,.89,.88);\n if(a<1.5)return vec3(1.,.43,.433);\n if(a<2.5)return vec3(.372,.974,.672);\n if(a<3.5)return vec3(1.,.783,.218);\n if(a<4.5)return vec3(.692,.423,1.);\n return vec3(1.,.885,.498);\n}\nfloat dapple(vec2 p,float t){\n p+=.48*vec2(sin(p.y+.32*t),cos(p.x*.96+.45*t));\n float a=sin(p.x*1.9+t*.61)+sin(p.y*1.8+.32*t)+cos((p.y-p.x)*1.43-.73*t);\n return exp2(-abs(a)*5.3);\n}\nvec3 lunette(vec3 w,float t){\n vec2 p=vec2(w.x-432.,w.y-103.)/81.;\n vec2 v=p+vec2(.036,-.19),m=p-vec2(0.,.123);\n float d=length(m);\n vec3 c=mix(vec3(.645,.526,.741),vec3(.035,.141,.338),smoothstep(-.6,.92,p.y));\n float cloud=noise(v*vec2(2.1,6.4)+vec2(.017*t,.001*t))*.48+noise(v*vec2(6.4,17.6)+.029*t)*.32;\n c=mix(c,vec3(.086,.569,.766),smoothstep(.235,.721,cloud)*.56);\n float ribbon=p.y+.202+.142*sin(p.x*2.81+.24*t)+.06*sin(p.x*6.19+.152*t);\n c+=vec3(.087,.44,.431)*exp(-pow(abs(ribbon),1.51)*6.)*(.5+.49*noise(v*vec2(41.,1.)+t*.067));\n vec2 cell=floor(v*20.7),z=fract(v*20.7)-.5;\n float id=hash(cell),lightStar=.45+.49*sin(id*912.+t*1.66);\n c+=vec3(.99,.939,.83)*smoothstep(.81,.94,id)*lightStar*(1.-smoothstep(.0,.161,length(z)));\n c+=vec3(.306,.473,.596)*exp(-d*2.48)+vec3(.21,.31,.23)*exp2(-abs(d-.512)*122.);\n c+=vec3(.26,.28,.18)*exp2(-abs(d-.54)*173.);\n float haze=exp(-abs(d-.324)*6.5);\n vec3 moonTone=mix(vec3(.923,.911,.849),vec3(.989,.811,.494),clamp(.22-p.y+.53*noise(m*18.)+.185*noise(m*43.),0.,1.));\n c+=haze*vec3(.138,.238,.212);\n c=mix(c,moonTone,1.-smoothstep(.321,.335,d));\n // Three ridges seen through the steam; the stars stay above the waterline.\n for(int i=0;i<3;i++){\n   float j=float(i);\n   float y=-.453-j*.16+.29*abs(p.x)+.145*sin(4.*p.x+j*73.)+.061*sin(10.1*p.x+j*34.)+.091*noise(vec2(24.*p.x,j*124.));\n   c=mix(c,mix(vec3(.228,.441,.588),vec3(.047,.183,.275),.49*j),1.-smoothstep(-.009,.003,p.y-y));\n }\n return c;\n}\nvec3 poolRoom(vec3 a,vec3 w,float t,int kind,vec3 lampLight,bool person){\n vec3 p=vec3(w.x-432.,w.y,206.-w.z);\n float y=max(0.,p.y),r=length(vec2(p.x,p.z-273.));\n float k=1.-smoothstep(85.,197.,r);\n float q=exp2(-abs(p.z-416.)*.013-abs(p.x)*.0045);\n float stem=exp2(-y*.024);\n vec3 hue=bathHue();\n vec3 ambient=mix(vec3(.526,.424,.431),vec3(.364,.546,.703),.418+.38*k);\n ambient+=vec3(.115,.17,.231)*q;\n ambient+=vec3(.096,.062,.042)*smoothstep(48.,169.,y);\n vec3 col=a*ambient;\n float flood=dapple((p.xz+vec2(1.14,.52)*p.y)*.064,t);\n col+=a*mix(vec3(.12,.612,.74),hue,.51)*(.35+.41*flood)*(.32+.94*stem)*k;\n col+=a*vec3(.014,.072,.143)*(.6+.31*flood)*q;\n if(kind==3){\n   float edge=exp2(-pow(abs(abs(p.x)-146.),2.)*.018);\n   float band=exp2(-pow(abs(p.x*.021),2.));\n   col*=.99-.33*edge;\n   col+=band*vec3(.079,.104,.112);\n   vec3 v=normalize(eye.xyz-w);\n   float gloss=pow(max(0.,1.-v.y),3.);\n   col+=gloss*(vec3(.069,.138,.149)*(.94+.1*flood)+lampLight*.11);\n }\n if(person)col=mix(col,a*vec3(.944,.867,.78),.64);\n return col;\n}\nvec3 mineral(vec2 st,float t,float edge,vec2 rip,vec3 mirror,float distanceToWater){\n vec2 p=vec2(st.x-432.,206.-st.y);\n vec2 v=p-vec2(0.,243.);\n float d=length(v);\n float age=cabin.z,inner=1.-smoothstep(0.,2.6,age);\n float wave=3.+age*65.;\n float front=1.-smoothstep(wave-25.,wave+25.,d);\n vec3 tint=mix(vec3(.161,.918,.948),bathHue(),front);\n float caustics=dapple(p*.145+rip*.6,t)*.47+dapple(p*.07+rip*.81,-t*.79)*.53;\n vec2 q=abs(fract((p+rip*4.8)*.137)-.5);\n float seam=smoothstep(.442,.5,max(q.x,q.y));\n float rim=1.-smoothstep(93.,106.,max(abs(p.x),1.21*abs(p.y-276.)));\n float day=1.-smoothstep(6.,68.,abs(p.x));\n float oil=(.411+.27*noise(p*.043+t*.139));\n vec3 shallow=mix(vec3(.018,.234,.303),tint*.78,oil);\n vec3 bed=mix(shallow*.83,shallow,smoothstep(.5,.88,rim))*(.808+caustics*.43-.161*seam);\n float fresnel=.315+.52*pow(1.-clamp(edge,0.,1.),2.);\n vec3 c=mix(bed,mirror*vec3(.89,.935,1.04),fresnel);\n float crest=smoothstep(.17,.752,rip.y+.27*rip.x);\n c+=vec3(.74,.975,1.)*crest*(.058+.23*day);\n c+=max(vec3(0.),mirror-.56)*vec3(.83,.69,.53)*(.7+crest);\n c+=tint*(.062+.076*caustics)*rim;\n float ringA=abs(d-wave+1.13*rip.y);\n c+=vec3(1.,.935,.81)*(exp2(-ringA*.51)+exp2(-abs(ringA-7.)*.54)*.41)*inner;\n vec2 a=vec2(abs(p.x)-83.,p.y-342.);\n float spray=length(a*vec2(.89,1.1));\n float ripples=sin(spray*2.13-t*6.7+.99*rip.y);\n c+=vec3(.42,.925,.89)*exp2(-spray*.155)*(.76+.36*ripples+.22*sin(t*4.4));\n return c;\n}\n\n// All three streams use the same scene reflection, then pick up the colour\n// of their own bed. Coastline distance is measured along the gate, so foam\n// stays attached to wet sand through swells and camera turns.\nvec3 wildWater(vec3 col,vec2 xz,float t,float edge,vec2 rip,vec3 mirror,float dist){\n vec2 local=xz-roadGate.xy;\n float s=dot(local,roadGate.zw);\n float u=dot(local,vec2(-roadGate.w,roadGate.z));\n float dusk=light.z,night=light.w;\n float sun=max(0.,1.-dusk-night);\n float close=1.-smoothstep(166.,670.,dist);\n if(roadState.y==8.){\n   // The sand used by the mesh is the same smooth terrace as the footprint field.\n   float bed=6.-12.*smoothstep(212.,628.,s)+.41*sin(u*.036)+.15*sin(s*.061+u*.053);\n   float depth=world.y-roadState.w-bed;\n   float channel=s+12.*sin(u*.036)+4.*sin(s*.04+u*.053);\n   float slope=smoothstep(-.06,4.6,depth);\n   vec3 shallows=sun*vec3(.135,.755,.71)+dusk*vec3(.19,.45,.54)+night*vec3(.026,.374,.405);\n   vec3 deep=sun*vec3(.033,.36,.46)+dusk*vec3(.093,.23,.34)+night*vec3(.013,.071,.221);\n   vec3 base=mix(shallows,deep,slope);\n   float gloss=clamp(.24+.67*pow(1.-edge,2.4)+.12*slope,.0,.95);\n   vec3 wine=sun*vec3(.89,.716,.449)+dusk*vec3(.903,.58,.351)+night*vec3(.131,.192,.271);\n   base=mix(wine,base,smoothstep(.02,1.65,depth));\n   col=mix(base,col,gloss);\n   float lengthwise=noise(vec2(u*.083,channel*.121-t*.62));\n   float fine=noise(vec2(u*.239+t*.29,s*.314+t*.51));\n   float line=depth-.12-lengthwise*.31-.078*rip.y;\n   float lace=(1.-smoothstep(.008,.089,abs(line)))*(.61+fine*.4)\n             +(1.-smoothstep(.11,.77,depth))*smoothstep(.41,.66,fine+.39*rip.y);\n   float groove=sin(channel*.168+t*2.1+lengthwise*1.85+.69*rip.y);\n   float wave=smoothstep(.84,.994,groove)*smoothstep(.49,.78,fine+.26*rip.x)\n             *smoothstep(.33,.67,depth)*(1.-smoothstep(2.6,6.,depth));\n   vec3 foam=sun*vec3(.92,1.,.96)+dusk*vec3(1.,.85,.63)+night*vec3(.26,.94,1.);\n   col=mix(col,foam,min(.94,lace+.64*wave)*(.53+.47*close));\n   col+=foam*night*.23*exp(-.8*depth)*(.38+fine);\n   col+=smoothstep(.64,.89,rip.y+.38*fine)*smoothstep(.36,1.24,depth)*foam*(.12+.29*close);\n }else if(roadState.y==9.){\n   vec3 jade=vec3(.072,.564,.514)*sun+vec3(.116,.423,.392)*dusk+vec3(.036,.196,.251)*night;\n   vec2 eddy=vec2(u*.033,s*.061+t*.65);\n   float p=noise(eddy+rip*.39)+.33*noise(eddy*3.1+t*.51);\n   col=mix(col,jade*(.71+.38*p),.22+.24*edge);\n   col+=vec3(.34,.76,.69)*smoothstep(.993,1.26,p)*(.22+.4*edge);\n }else{\n   float wisp=noise(local*.026+vec2(.026,-.045)*t);\n   vec3 tint=vec3(.041,.316,.277)*sun+vec3(.091,.19,.23)*dusk+vec3(.023,.132,.166)*night;\n   col=mix(col,tint,.21+edge*.31);\n   col+=vec3(.287,.864,.731)*(.063+.26*night)*smoothstep(.57,1.02,wisp+.27*rip.x);\n }\n return col;\n}\n\nvoid main(){\n if(pass==1&&(world.y<=eye.w+.021||k==7))discard;\n if(roadState.x>.1){\n  vec2 dd=(k==1?anchor:world.xz)-roadGate.xy;\n  float dp=dot(dd,roadGate.zw),u=abs(dot(dd,vec2(-roadGate.w,roadGate.z)));\n  bool room=roadState.y==3.||roadState.y==6.;\n  bool inside=room||roadState.y==5.&&which==0;\n  if(album==0){\n   float w=inside?(room?19.9:31.):roadState.x+7.+max(dp,0.)*.74;\n   if(roadState.y==6.&&dp>=59.94)discard;\n   if(dp>=-.03&&(u<w&&(!inside||world.y<73.0||dp>64.)||dp>22.&&roadState.z>23.&&(!inside||dp>63.)))discard;\n   if(roadState.z>99.&&dp>-22.&&u<roadState.z*3.)discard;\n  }else if(roadState.y<7.&&dp<-.3&&k!=2&&k!=4&&k!=5&&k!=10&&k!=15&&roadState.z<57.)discard;\n }\n if((roadState.y==6.||roadState.y==3.)&&album==1){\n  // Intersect the ray with the doorway. The vault can't bleed through the\n  // original facade even when the player looks in from across the court.\n  if(roadState.z<-.1&&k!=2&&k!=4&&k!=5){\n   float a=-roadState.z/max(.01,eye.z-world.z);\n   vec2 pt=mix(eye.xy,world.xy,a);\n   if(abs(pt.x-roadGate.x)>20.2||pt.y>72.3)discard;\n  }\n  if(k==19){result=vec4(lunette(world,light.x),1.);return;}\n }\n if(k==17&&album==0){result=vec4(fireColor(world,light.x,cabin.z),0.);return;}\n if(album==1&&k==17){\n   float t=light.x;\n   vec2 p=vec2((world.x+world.z+world.y*.31)*.24,world.y*.037+t*1.72);\n   float a=noise(p),b=noise(p*vec2(2.1,2.7));\n   vec3 water=mix(vec3(.023,.31,.43),vec3(.72,.984,1.),smoothstep(.21,.95,a*.66+b*.5));\n   result=vec4(water*vec3(.88-light.w*.46,.93-light.w*.21,1.),1.);return;\n }\n if(album==1&&k==18){\n   vec2 z=world.xz*.0037+vec2(.032,.015)*light.x;\n   float cloud=noise(z)+noise(2.67*z)*.5+.25*noise(z*5.3);\n   float range=smoothstep(303.,1900.,distance(eye.xz,world.xz));\n   vec3 low=mix(vec3(.404,.63,.76),vec3(.048,.115,.242),light.w)+light.z*vec3(.42,-.126,-.13);\n   vec3 fog=mix(low,weather,range)+smoothstep(.53,1.42,cloud)*vec3(.3,.26,.31)*(1.-.66*light.w);\n   result=vec4(fog,1.);return;\n }\n if(album==1&&k==16){result=vec4(m.rgb,1.);return;}\n vec2 dims=vec2(textureSize(book,0));\n vec2 px=uv*dims;\n vec2 fw=max(fwidth(px),vec2(.05)),b=floor(px+.5);\n float lod=clamp(log2(max(fw.x,fw.y))-.58,0.,1.65);\n vec2 texel=b+clamp((px-b)/min(vec2(1.),max(fw,vec2(.15))),vec2(-.50),vec2(.50));\n vec4 s=textureLod(book,texel/dims,lod);\n if(k==4){\n   float a=s.a*m.a*smoothstep(1.6,30.,length(world-eye.xyz));\n   a*=mix(.94,.69,float(which==2&&album==0));\n   result=vec4(m.rgb,a);return;\n }\n if(k==5||k==10){result=vec4(.041,.029,.067,s.a*m.a);return;}\n if(k==12){result=vec4(s.rgb*m.rgb,s.a*m.a);return;}\n if(s.a<.39)discard;\n if(k==2&&(album==1?centerD<14.:which==0&&centerD<21.))discard;\n float t=light.x,r=light.y,e=light.z,n=light.w,h=1.-e-n;\n vec3 ray=world-eye.xyz;\n float dist=length(ray);\n ray/=max(.01,dist);\n vec3 a=s.rgb*m.rgb;\n float vis=album==1?.955:lit();\n bool person=(k==2&&(which!=2||album==1))||(k==6&&which==2);\n if(k==1)vis=.44+.56*vis;\n if(person)vis=.76+.24*vis;\n vec3 direct=h*vec3(1.025,1.0,.919)+e*vec3(1.051,.78,.595)+n*vec3(.338,.505,.749);\n if(which==2&&album==0)direct=k==3?vec3(.784,.878,.969):k==1?vec3(.88,.98,1.07):vec3(.827,.81,.793);\n vec3 shadeCol=vec3(.584,.715,.89)+n*vec3(.047,.00,-.016);\n vec3 col=a*mix(direct,direct*shadeCol,(1.-vis)*(.82-.51*r));\n col=mix(col,col*vec3(.72,.842,.95)+vec3(.004,.02,.043),r*.88);\n vec3 illum=lamp(world)*(.955+.029*sin(t*3.37+world.z*.006)+.023*sin(t*5.03));\n illum*=.056+.479*e+.98*n+.066*r;\n if(album==1&&roadState.y==3.){col=a*vec3(.70,.49,.37);illum*=1.23;}\n if(album==1&&roadState.y==6.){col=poolRoom(a,world,t,k,illum,person);illum*=person?.067:.66;}\n if(album==1&&roadState.y==2.&&k==1)col+=a*vec3(.21,.03,.19);\n if(album==1&&person){\n    col+=a*vec3(.24,.18,.11)*n;\n    illum*=.55;\n }\n col+=min(illum,vec3(.924,.723,.623))*(a*.69+vec3(.19,.147,.089));\n if(k==14)col=mix(col,a*vec3(.613,.68,.801)+illum*.21,.338*n);\n if(k==15)col=mix(col,a*vec3(.924,.898,1.),.52*n+.14);\n if(k==11||k==13){\n   col=mix(col,a*(1.04+.34*n),clamp(.36+.61*n+.42*e,0.,.99));\n }\n if(person)col=mix(col,a*vec3(1.02,.993,.961),.135+.31*n);\n if(k==6&&which!=2)col=mix(col,a*vec3(1.1,1.04,.99),.79);\n if(which==2&&album==0&&k==0&&a.r>.68&&a.g>.4)col=max(col,a*vec3(1.09,1.036,.99));\n bool inside=cabin.x>.5&&world.z>134.&&world.y>62.;\n if(inside){\n  vec3 firePoint=world-vec3(577.,85.,210.);\n  vec3 tint=vec3(1.,.443,.137);\n  float pulse=.949+.077*sin(t*8.7)+.041*sin(t*12.3+world.z*.16);\n  float wood=pulse*(1.+cabin.z*.6)/(1.+.0028*dot(firePoint,firePoint));\n  vec3 wax1=world-vec3(503.,97.,159.);\n  vec3 wax2=world-vec3(557.,96.,162.);\n  float taper=cabin.w*(1./(1.+.0115*dot(wax1,wax1))+1./(1.+.014*dot(wax2,wax2)));\n  float cold=exp(-abs(world.z-143.)*.047)*smoothstep(61.,103.,world.y);\n  vec3 warm=wood*tint*1.786+taper*vec3(1.,.682,.323)*pulse*1.35;\n  float shine=1.0;\n  float indoors=.88+.075*smoothstep(66.,93.,world.y);\n  if(world.y<86.05&&world.z>148.&&world.z<172.&&world.x>491.&&world.x<569.)shine=.65+.35*smoothstep(81.,86.,world.y);\n  col=a*vec3(.637,.569,.518)*indoors+warm*(a*.746+vec3(.117,.079,.017))+cold*a*vec3(.073,.195,.282);\n  col+=illum*.37*(a+vec3(.154,.094,.025));\n  // 桌面短距离的接触阴影。杯底、托盘和书页会压暗各自遮住的木纹。\n  if(world.y>85.93&&world.y<86.25&&world.z>145.&&world.z<173.){\n    vec2 p=world.xz;\n    float a=length((p-vec2(526.,164.4))*vec2(.91,.99));\n    float b=length((p-vec2(515.31,157.68))*vec2(.961,.85));\n    vec2 edge=max(abs(p-vec2(540.8,164.76))-vec2(7.42,4.82),vec2(0.));\n    float shadow=.45*exp(-a*a*.045)+.61*exp(-b*b*.064)+.57*exp(-dot(edge,edge)*.57);\n    shadow+=.32*exp(-pow(length(p-vec2(550.2,154.1)),2.)*.032);\n    shine*=1.-clamp(shadow,.0,.84);\n  }\n  if(abs(world.y-86.51)<.04)shine*=.89-.46*exp2(-.146*pow(length(world.xz-vec2(526.,164.4)),2.));\n  if(abs(world.y-90.58)<.012&&length(world.xz-vec2(526.,164.4))<2.26){\n    vec2 uvTea=world.xz-vec2(526.1,164.4);\n    col*=.833+.081*cos(uvTea.y*.81+light.x*.63);\n    col+=vec3(.95,.726,.322)*smoothstep(.64,.91,cos(uvTea.x+light.x*.14))*exp(-pow(abs(length(uvTea)-1.81),2.)*87.)*.741;\n  }\n  col*=shine;\n  if(world.x>577.&&world.x<586.&&world.y>77.&&world.y<104.&&a.r>.751&&a.g>.28)\n    col=max(col,a*vec3(1.39,1.18,.89));\n  if(world.y>88.&&a.r>.87&&a.g>.626&&a.b<.55)col=max(col,a*1.14);\n }\n if(!inside&&(k==3||k==7)){\n  vec2 xz=world.xz;\n  float edge=clamp(-ray.y,0.,1.);\n  bool water=k==7;\n  if(cabin.x<.5&&pass==0&&(water||r>.002)&&abs(eye.w-world.y)<2.7){\n   vec2 st=gl_FragCoord.xy/screen.xy;\n   vec2 rip=ripples(xz,t);\n   float d=clamp(135./max(10.,dist),.19,1.27);\n   float peak=0.;\n   if(r>.018){\n    peak=ring(xz*.055,t)+ring((xz+vec2(7.75,11.))*.059,t+.47);\n    rip+=r*peak*.98;\n   }\n   vec2 delta=rip*vec2(.016,.049)*d;\n   vec3 mirror=textureLod(reflection,clamp(st+delta*(water?1.:.53),.001,.999),water?.45:1.25).rgb;\n   if(water){\n    float gloss=pow(1.-edge,2.43);\n    vec3 ink=h*vec3(.087,.405,.494)+e*vec3(.149,.23,.335)+n*vec3(.019,.113,.172);\n    vec3 bed=mix(ink,ink*vec3(.41,.65,.67),smoothstep(.13,.69,edge));\n    float shine=smoothstep(.46,.85,rip.y+.1*rip.x);\n    col=mix(bed+a*vec3(.104,.18,.22),mirror*vec3(.95,.99,1.05),.37+.49*gloss);\n    col+=vec3(.083,.18,.22)*shine*(1.-edge)*(.9-.48*n);\n    vec3 lampHit=max(vec3(0.),mirror-.51);\n    col+=lampHit*vec3(.79,.58,.44)*(.64+shine);\n    vec3 v=normalize(vec3(ray.x+rip.x*.23,-ray.y+rip.y*.29,ray.z+rip.x*.15));\n    float highlight=pow(max(0.,dot(v,moon.xyz)),625.);\n    // 月亮在波峰上跳成细长的亮片，波谷保持暗蓝。\n    float deviation=abs(dot(ray.xz,vec2(moon.z,-moon.x)))+.026*rip.x;\n    float path=exp2(-deviation*deviation*182.-pow(abs(edge-abs(moon.y)),2.)*12.)*smoothstep(.04,.72,dot(ray.xz,moon.xz));\n    float glimmer=path*smoothstep(.33,.79,rip.y+.38*rip.x)*(.48+.37*n);\n    col+=mix(vec3(1.,.658,.33),vec3(.64,.855,1.),n)*(highlight*(.419+.48*shine)+glimmer)*(1.-r);\n    if(album==1&&roadState.y==6.)col=mineral(xz,t,edge,rip,mirror,dist);\n    if(album==1&&roadState.y>=7.&&roadState.y<=9.)col=wildWater(col,xz,t,edge,rip,mirror,dist);\n   }else{\n    float puddle=noise(xz*.025)+.36*noise(xz*.088);\n    float damp=(.096+.52*smoothstep(.52,.98,puddle))*(1.-edge*.84);\n    col=mix(col*.93,mirror*r*.91+col*(1.-r),damp*r);\n    col+=max(vec3(0.),mirror-.38)*r*vec3(.189,.138,.096);\n   }\n   col+=vec3(.59,.77,.93)*peak*.53*r*min(1.,d*1.7);\n  }\n  if(k==3)col*=1.+.013*sin(xz.x*.06+xz.y*.079+t*.15)+.023*(hash(floor(xz*.6))-.5);\n }\n float faraway=smoothstep(77.,1250.,dist);\n float haze=1.-exp2(-max(0.,dist-88.)*(.00098+r*.00083)*(which==4&&album==0?.85:1.));\n float bank=.075*exp2(-.026*abs(world.y-10.))*(.7+.3*sin(world.x*.028+world.z*.009+t*.197))*smoothstep(100.,410.,dist);\n if(album==1&&roadState.y==6.)col=mix(col,vec3(.24,.39,.506),haze*.34+bank*.88);\n else col=mix(col,weather,min(.97,haze*.80+bank+faraway*.075));\n if(roadState.x>.1){\n   if(album==0)col=mix(col,weather,smoothstep(143.,332.,roadState.z));\n   else{\n    if(roadState.y==1.&&k==3){\n      float depth=dot(world.xz-roadGate.xy,roadGate.zw);\n      float rough=2.*noise(world.xz*.111)-1.;\n      float blend=smoothstep(1.,106.,depth+rough*12.);\n      col*=mix(vec3(.56,.48,.53)+vec3(.16)*h+.122*rough,vec3(1.),blend);\n    }\n    if(roadState.y==3.)col=mix(col,col*vec3(1.05,1.019,.975),.77);\n    if(k==11)col=max(col,a*(1.-smoothstep(125.,850.,dist)*.37));\n   }\n }\n if(dawnTone.x>.0){\n   float veil=smoothstep(29.,432.,dist)*.44+smoothstep(210.,870.,dist)*.17;\n   float cool=exp2(-.024*abs(world.y-11.));\n   float shafts=.5+.5*sin((world.x+.32*world.z)*.028+t*.17);\n   col=mix(col*vec3(1.078,.982,.97)+vec3(.012,.014,.029),mix(vec3(.63,.78,.88),vec3(1.,.804,.631),.15+.48*shafts),veil*(.7+cool*.32));\n }\n vec3 hl=max(col-.72,vec3(0.));\n col=min(col,vec3(.72))+.32*(1.-exp(-hl*3.13));\n result=vec4(col,inside?0.:1.);\n}\n","sky":"#version 300 es\nprecision highp float;\nin vec2 v;\nout vec4 result;\nuniform highp sampler2D sky;\nuniform vec4 rot,light,lens,moon;\nuniform vec3 weather;\nuniform vec2 dawnTone;\nuniform int pass;\nuniform float festival,skyShift;\nuniform int greeting;\nfloat hash(vec2 p){\n vec3 u=fract(p.xyx*vec3(.1031,.103,.0973));u+=dot(u,u.yzx+31.32);return fract((u.x+u.y)*u.z);\n}\nfloat noise(vec2 p){\n vec2 f=fract(p);f=f*f*(3.-2.*f);vec2 a=floor(p);\n return mix(mix(hash(a),hash(a+vec2(1.,0)),f.x),mix(hash(a+vec2(0.,1)),hash(a+1.),f.x),f.y);\n}\nvec3 sheet(vec2 p,float u,float n){\n p.x=1.-abs(mod(p.x,2.)-1.);\n return texture(sky,(vec2(u,n)+clamp(p,.002,.998))*vec2(.5,.25)).rgb;\n}\nfloat stars(vec2 p,float t){\n vec2 id=floor(p);\n float s=hash(id);\n if(s>.176)return 0.;\n vec2 q=fract(p)-(.11+.78*vec2(hash(id+34.),hash(id+73.)));\n float size=.011+.033*hash(id+7.);\n float g=exp2(-dot(q,q)/(size*size));\n if(s<.0017)g+=.51*exp(-36.*min(abs(q.x),abs(q.y))-11.*length(q));\n return g*(.66+.34*cos(s*400.+t*(1.+4.*s)));\n}\nfloat shooting(vec2 p,float t){\n float id=floor(t/14.);\n float event=mod(t,14.)-1.8;\n if(event>1.21||event<0.)return 0.;\n vec2 pos=vec2((hash(vec2(id,9.))-.5)*1.26,.39+.29*hash(vec2(id,8.)));\n vec2 d=normalize(vec2(-1.,-.48));\n vec2 q=p-pos-.52*event*d;\n float x=dot(q,d),y=dot(q,vec2(-d.y,d.x));\n float f=exp(-abs(y)*720.)*smoothstep(-.232,0.,x)*(1.-smoothstep(.0,.004,x))*.75+exp2(-dot(q,q)*28400.)*.83;\n return f*smoothstep(0.,.27,event)*(1.-smoothstep(.58,1.21,event));\n}\n// 风从湖面拂过，两层薄光沿同一片天幕流动。倒影也沿用同一个方向。\nvec3 curtains(float az,float height,float t){\n float alpha=smoothstep(.085,.245,height)*(1.-smoothstep(.64,.94,height));\n if(alpha<=.002)return vec3(0.);\n vec3 aurora=vec3(0.);\n for(int j=0;j<2;j++){\n  float d=float(j),x=az+d*1.91+t*(.015+.011*d);\n  float ripple=sin(x*4.+.17*t+d*.7);\n  float lane=x+.13*ripple+.062*sin(x*8.-t*.258);\n  float fold=sin(12.*lane+.23*t);\n  float heel=.292+d*.125+.099*sin(x*3.-.73)+.045*fold+.013*sin(lane*19.-t*.37);\n  float y=height-heel;\n  float strand=lane*123.+5.5*height+2.1*sin(lane*15.-t*.29);\n  float ray=noise(vec2(strand,t*.22+d))+noise(vec2(strand*2.93,t*.37))*.52;\n  float fade=.45+.55*pow(.5+.5*sin(x*5.-.3*t),2.);\n  float cloth=smoothstep(-.036,.019,y)*exp(-max(0.,y)*(8.2-3.37*ray))*(.29+.39*ray);\n  float hem=exp2(-abs(y)*61.)*.32;\n  vec3 hue=mix(vec3(.076,.924,.673),vec3(.359,.229,.879),clamp(4.9*y+.34*d,0.,1.));\n  aurora+=hue*(cloth+hem)*fade*(.61-.19*d);\n }\n return aurora*alpha;\n}\nfloat shootingStar(vec2 p,float phase,float seed){\n if(phase<0.||phase>1.45)return 0.;\n float k=hash(vec2(seed,39.));\n float x=mod(p.x+1.04719755,2.0943951)-1.04719755;\n vec2 dirt=normalize(vec2(1.,.37+.48*k));\n vec2 center=vec2((hash(vec2(seed,14.))-.5)*.99,.405+.267*hash(vec2(seed,11.)));\n if(seed==0.)center=vec2(-.135,.444);\n vec2 at=vec2(x,p.y)-center+dirt*(phase-.54)*(.47+.09*k);\n float h=dot(at,dirt),v=abs(dot(at,vec2(dirt.y,-dirt.x)));\n float tail=exp(-v*909.)*smoothstep(.0,.319,.319-h)*(1.-smoothstep(.0,.006,-h));\n float spark=exp2(-dot(at,at)*38600.)+exp2(-dot(at,at)*2119.)*.188;\n return (.967*tail+spark)*smoothstep(.0,.212,phase)*(1.-smoothstep(.739,1.44,phase));\n}\nvoid main(){\n vec2 st=(v*2.-1.)/lens.xy;\n float z=rot.w-st.y*rot.z;\n vec3 ray=normalize(vec3(-rot.x*z+rot.y*st.x,rot.z+st.y*rot.w,-rot.y*z-rot.x*st.x));\n if(pass==1)ray.y*=-1.;\n float t=light.x,r=light.y,e=light.z,n=light.w,h=1.-e-n;\n float angle=atan(-ray.x,-ray.z)-skyShift;angle=atan(sin(angle),cos(angle));\n vec2 p=vec2(angle*.63661977+.45,ray.y);\n vec2 drift=vec2(p.x+t*.005,.79-.85*ray.y);\n vec2 ridge=vec2(p.x,.581-1.43*ray.y);\n vec3 clouds=sheet(drift,1.,0.)*h+sheet(drift,1.,1.)*e;\n vec3 vapor=sheet(drift,1.,3.);\n vec3 cosmos=sheet(vec2(p.x-.09+.0006*t,.82-.953*ray.y),1.,2.);\n float line=smoothstep(-.08,.51,ray.y);\n vec3 night=mix(vec3(.079,.181,.318),vec3(.022,.032,.113),line)+cosmos*vec3(.69,.78,.86);\n vec2 sh=vec2(p.x,ray.y*.638);\n float w=sh.y-.088*sin(3.7*p.x-.98)-.273;\n float star=stars(sh*47.,t)+.46*stars(sh*96.,t*.7);\n night+=vec3(.734,.891,1.)*star*smoothstep(.02,.24,ray.y);\n float band=noise(sh*10.)*.6+noise(sh*24.)*.26+noise(sh*64.)*.14;\n night+=vec3(.135,.109,.197)*exp2(-w*w*87.)*smoothstep(.24,.82,band);\n night+=shooting(vec2(angle+moon.w,ray.y),t)*vec3(.80,.891,1.);\n if((greeting>0||(festival>0.&&festival<31.))&&ray.y>.063){\n  float rise=greeting>0?.856:smoothstep(.2,4.13,festival)*(1.-smoothstep(14.81,30.94,festival));\n  night+=curtains(angle+moon.w,ray.y,festival)*rise;\n  float elapse=(greeting>0?mod(festival,22.):festival)/.697;\n  for(int i=0;i<3;i++){\n   float j=floor(elapse)-float(i);\n   if(j<0.||j>18.)continue;\n   float phase=(elapse-j)*.697;\n   vec3 hue=mod(j,3.)<1.?vec3(.98,.84,.632):vec3(.716,.903,1.);\n   night+=hue*shootingStar(vec2(angle+moon.w,ray.y),phase,j);\n  }\n }\n vec3 color=clouds+night*n;\n vec3 ridgeColor=sheet(ridge,0.,0.)*h+sheet(ridge,0.,1.)*e+sheet(ridge,0.,2.)*n*vec3(.83,1.24,1.82);\n float hill=1.-smoothstep(.075,.157,ray.y);\n color=mix(color,ridgeColor,hill);\n vec3 storm=mix(vapor,sheet(ridge,0.,3.)*.94,hill);\n // 雨中放灯时云层露出一角，水面与雨声照旧。\n float opening=festival<31.?smoothstep(.0,2.3,festival)*(1.-smoothstep(14.,31.,festival)):0.;\n float cloudCover=r*(1.-.924*opening*smoothstep(.086,.227,ray.y));\n color=mix(color,storm*(h*vec3(.91,.98,1.06)+e*vec3(.924,.75,.71)+n*vec3(.14,.239,.41)),cloudCover*.912);\n // 光源方向固定在世界坐标，月面和倒影沿用同一条射线。\n vec3 delta=ray-moon.xyz;\n float d=length(delta);\n vec3 origin=vec3(-rot.x*rot.w,rot.z,-rot.y*rot.w);if(pass==1)origin.y*=-1.;\n float q=dot(delta,origin)/max(.44,dot(moon.xyz,origin));\n if(d<.44)d=sqrt(d*d+q*q);\n vec3 hot=mix(vec3(1.,.637,.239),vec3(.39,.669,.99),n);\n float brighten=(1.-.958*cloudCover)*smoothstep(.024,.161,ray.y);\n color+=hot*(.157*exp(-d*4.2)+.41*exp(-d*13.)+.73*exp(-abs(d-.048)*75.))*brighten;\n float disc=1.-smoothstep(.046,.0486,d);\n // 月海和环形山。用局部月面坐标，环视时保持纹理跟随月亮。\n if(disc>.0){\n   vec3 axis=normalize(vec3(moon.z,0.,-moon.x));\n   vec2 disk=vec2(dot(ray,axis),dot(ray,cross(moon.xyz,axis)))/.0486;\n   float z=sqrt(max(.0,1.-dot(disk,disk)));\n   vec2 coord=disk*(1.2-.21*z);\n   float earth=noise(coord*3.1+51.)+.52*noise(coord*7.7)+.27*noise(coord*24.6+15.);\n   float maria=smoothstep(.823,1.286,earth+coord.x*.22);\n   float detail=.033*noise(coord*26.)+.014*noise(coord*52.);\n   vec2 c=coord*4.1;vec2 cell=floor(c);\n   float r=length(fract(c)-.5),rim=(.07+.21*hash(cell));\n   float craters=(smoothstep(-.06,.02,r-rim)-smoothstep(.027,.105,r-rim))*.065-.028*(1.-smoothstep(.0,rim,r));\n   vec3 pearl=mix(vec3(1.,.963,.75),vec3(.774,.866,.893)+vec3(craters-detail)-maria*vec3(.168,.12,.077)+.074*(1.-z),n);\n   color=mix(color,pearl,disc*brighten);\n }\n color=mix(weather,color,smoothstep(-.076,.06,ray.y));\n if(dawnTone.x>.0){\n    float rim=1.-smoothstep(.02,.53,abs(ray.y));\n    color=mix(color*vec3(1.03,.95,1.),vec3(1.,.748,.55),.48*rim);\n    color+=vec3(.27,.14,.065)*pow(max(dot(ray,moon.xyz),.0),12.);\n }\n result=vec4(color,1.);\n}\n","post":"#version 300 es\nprecision highp float;\nuniform highp sampler2D viewMap;\nuniform vec2 dawnTone;\nuniform vec4 light,screen,cabin,lens,eye,rot;\nin vec2 v;\nout vec4 result;\nfloat hash(vec2 p){\n vec3 h=fract(p.xyx*vec3(.1031,.1371,.0973));h+=dot(h,h.yzx+33.33);return fract((h.x+h.y)*h.z);\n}\nfloat rainLayer(float f,float t){\n vec2 p=(v-.5)*vec2(screen.x/screen.y,1.);\n p.x-=p.y*(.13+.022*cos(t*.42));\n p.y+=t*(1.48+f*.57);\n vec2 w=p*vec2(142.,12.)/f;\n vec2 id=floor(w);float speed=hash(vec2(id.x,8.32));\n w.y+=t*(.4+10.*speed);id=floor(w);\n float n=hash(id);\n vec2 d=abs(fract(w)-vec2(.18+.64*n,.5));\n float a=smoothstep(.807,.972,n);\n return a*(1.-smoothstep(.0,.102,d.x))*(1.-smoothstep(.011,.19+.17*speed,d.y));\n}\n// 水珠锚在实际的玻璃上。推动木窗时连同折射的光点一起滑走。\nvec3 droplets(vec2 plane,float time,float density){\n vec2 z=plane*vec2(.472,.251)*density,cell=floor(z);\n float lane=hash(vec2(cell.x,38.13));\n z.y+=time*(.41+1.34*lane)*density;\n cell=floor(z);float seed=hash(cell);\n vec2 u=fract(z)-vec2(.51+.29*sin(seed*661.+cell.y),.43+.18*lane);\n u.x+=.028*sin(13.1*u.y+lane*100.);\n u.y*=1.71;\n float radius=.013+.064*pow(hash(cell-184.38),2.);\n u/=radius;\n float d=length(u),bead=(1.-smoothstep(.68,1.02,d))*smoothstep(.278,.7,seed);\n float stem=(1.-smoothstep(.036,.277,abs(u.x)))*smoothstep(.14,.78,u.y)*(1.-smoothstep(.85,7.,u.y))*step(.87,seed);\n return vec3(u*vec2(.63,.97)*bead,bead*.65+stem*.46);\n}\nvec3 wetWindow(vec3 col,float rain,float t){\n vec2 st=(v*2.-1.)/lens.xy;\n float z=rot.w-st.y*rot.z;\n vec3 ray=vec3(-rot.x*z+rot.y*st.x,rot.z+st.y*rot.w,-rot.y*z-rot.x*st.x);\n if(ray.z>=-.0001||textureLod(viewMap,v,0.).a<.98)return col;\n vec3 meet=eye.xyz+ray*((145.35-eye.z)/ray.z);\n if(meet.y<84.||meet.y>131.||abs(meet.x-530.)>54.)return col;\n float x=meet.x-530.;\n float movement=24.*cabin.y*float(meet.y<117.7);\n bool glass=abs(x)>movement;\n float drop=rainLayer(.73,t)*.61+rainLayer(.41,t+77.)*.46;\n col+=drop*rain*vec3(.55,.77,.93);\n if(!glass)return col;\n vec2 pane=vec2(x-sign(x)*movement,meet.y);\n vec3 lightSpot=vec3(1.,.627,.266)*cabin.w*(.023+.004*sin(t*3.6));\n col+=vec3(.028,.049,.077)+lightSpot*exp(-.16*abs(meet.y-96.));\n if(rain<.01)return col;\n vec3 smear=droplets(pane,t*.56,1.)+droplets(pane+7.,t*.144,1.518)*.83;\n vec2 tiny=pane*vec2(1.33,1.04);vec2 id=floor(tiny);\n vec2 q=fract(tiny)-vec2(.25+.5*hash(id),.25+.5*hash(id+19.8));\n float sparkle=(1.-smoothstep(.015,.067,length(q)))*smoothstep(.58,.97,hash(id-111.));\n vec2 uv=clamp(v+smear.xy*vec2(.028,.057),.001,.999);\n vec3 ref=textureLod(viewMap,uv,1.28).rgb;\n vec3 water=ref*.78+vec3(.163,.216,.282)*(.51+max(.0,-smear.y)*2.17);\n float condensation=.085+.052*cos(pane.x*1.62+pane.y*.06);\n vec3 mist=mix(col,textureLod(viewMap,v,2.17).rgb+vec3(.02,.04,.058),condensation*rain);\n return mix(mist,water,clamp(smear.z*1.46*rain,0.,1.))+sparkle*rain*vec3(.159,.23,.31);\n}\nvoid main(){\n float t=light.x,r=light.y,n=light.w;\n vec3 c=textureLod(viewMap,v,0.).rgb;\n vec3 s=textureLod(viewMap,v,2.11).rgb;\n vec3 g=textureLod(viewMap,v,3.83).rgb;\n vec3 w=textureLod(viewMap,v,5.26).rgb;\n vec3 bloom=.18*s+.46*g+.36*w;\n float hot=max(max(bloom.r,bloom.b*.82),bloom.g);\n c+=bloom*smoothstep(.34-.16*n,.98,hot)*(.036+.071*light.z+.127*n);\n c+=max(vec3(0.),s-.67)*.073;\n float gray=dot(c,vec3(.21,.69,.10));\n c=mix(vec3(gray),c,1.066);\n c=(c-.36)*(1.054+n*.012)+.368+vec3(.004,.009,.02)*n;\n vec2 q=(v-.5);\n c*=1.-.387*pow(max(.0,1.84*dot(q,q)),1.46);\n if(cabin.x>.5)c=wetWindow(c,r,t);\n else if(r>.001){\n   float rain=rainLayer(1.04,t)+.57*rainLayer(.581,t+59.)+.617*rainLayer(1.68,t-17.);\n   c=mix(c,vec3(.85,.922,.984),min(1.,rain*r*.365));\n }\n c+=vec3((hash(gl_FragCoord.xy)-.5)*.0045);\n c=mix(c,vec3(.76,.849,.991),dawnTone.y*(.21+.25*v.y));\n result=vec4(c,1.);\n}\n"},"sky":"assets/cf187dd9b2c53570976.webp","step":"assets/61d3d7e2db950c5daff.mp3"}}
+function streetPack(){return {"markup":"<style>:host{all:initial;font:14px/1.5 \"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",system-ui,sans-serif;--paper:#fff5dd;--sun:#ffda93;--near:max(23px,max(env(safe-area-inset-left),var(--outer-left,0px)));--far:max(23px,max(env(safe-area-inset-right),var(--outer-right,0px)));--base:max(23px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));--top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));--title:\"Songti SC\",STSong,\"Noto Serif CJK SC\",serif;display:block;position:fixed;inset:0;z-index:10;background:#0d1d27;overflow:hidden;color:var(--paper);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}\n*{box-sizing:border-box}:host([hidden]),[hidden]{display:none!important}\nbutton{font:inherit;letter-spacing:.065em;border:0;padding:0;background:none;color:inherit;display:flex;align-items:center;justify-content:center;outline:none;cursor:pointer;gap:6px;transition:background-color .22s,color .22s,opacity .22s,transform .16s;flex:none;touch-action:manipulation}\nbutton:active{transform:scale(.953)}\nbutton:focus-visible{outline:2px solid var(--sun);outline-offset:3px}\nbutton>*{pointer-events:none}\nsvg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}\np,h2,h3,hr{margin:0}\n#pan,#shutter,.trim{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:none}\n#pan{cursor:grab}\n#pan:active{cursor:grabbing}\n#shutter{background:#0e1a22;z-index:2;pointer-events:none;opacity:0}\n.trim{pointer-events:none;transition:opacity .54s;background:linear-gradient(180deg,#000c162e,transparent 18%,transparent 78%,#000a1426)}\n.trim>*{position:absolute}\nnav,#list,#stick{pointer-events:auto}\n:host(.bare) .trim{opacity:0}\n:host(.bare) .trim *{pointer-events:none}\n.trim header{left:calc(var(--near) + 4px);top:var(--top);text-shadow:0 1px 6px #111821b5,0 1px 11px #001017a3,0 1px 2px #0809158c}\nheader h2{font:600 25px/1.48 var(--title);letter-spacing:.145em}\nheader p{display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.145em;color:#ffebb7}\nheader p i{width:20px;height:1px;background:#ecc67b}header p b{transform:rotate(45deg);width:4px;height:4px;background:#f7cb7d}\n.glass,#cue,#whose{border:1px solid #ffe7af47;background:linear-gradient(145deg,#213432de,#101c20dc);color:var(--paper);-webkit-backdrop-filter:blur(17px);backdrop-filter:blur(17px);box-shadow:0 3px 20px #09191c35,inset 0 0 0 1px #ffffff04;text-shadow:0 1px 4px #0309138a}\n#walknav,#optics,#actions{display:flex;align-items:center;white-space:nowrap;bottom:var(--base);border-radius:30px;padding:4px;gap:1px;font-size:13px}\n#walknav{left:var(--near)}\n#optics{right:var(--far)}\nnav button,#ok{height:37px;min-width:37px;border-radius:24px}\nnav hr{width:1px;height:17px;background:#ffefc534;border:0;margin:0 4px}\nnav button[aria-pressed=true],nav button[aria-expanded=true]{background:#e0cc881a;color:var(--sun)}\n#here{padding:0 8px;font-size:13px}\n#here strong{font-weight:550;letter-spacing:.125em}\n#here .compass{stroke-width:1.5;color:var(--sun);width:21px;height:21px}\n#bearing{transform-origin:12px 12px}\n#here .caret{width:12px;opacity:.81;margin:0 1px}\n#cruise{padding:0 11px 0 8px}\n#cruise svg{width:18px}\n#list{left:var(--near);bottom:calc(var(--base) + 59px);border-radius:19px;width:248px;padding:7px;max-height:calc(100dvh - 156px);overflow:auto;scrollbar-width:thin}\n#list button{padding:0 12px;justify-content:space-between;width:100%;height:42px;border-radius:12px;font-size:14px}\n#list small{font-size:11px;letter-spacing:.045em;color:#f6e5c0bd}\n#list button[aria-current=true]{color:var(--sun);background:#ffc9701c}\n#actions{left:50%;transform:translateX(-50%);gap:10px;padding:0}\n#actions button{height:46px;padding:0 19px;font-weight:530;letter-spacing:.12em}\n#actions button svg{width:19px;height:19px}\n.special{box-shadow:0 2px 16px #00151a42,inset 0 1px #fff6bcad;background:linear-gradient(123deg,#ffebbc,#f0bb70);color:#422d1d;text-shadow:none}\n#lotus i{display:flex;align-items:center;gap:4px;margin:0 1px 0 3px}\n#lotus em{width:6px;height:6px;transform:rotate(45deg);border:1px solid #73512998;border-radius:1px}\n#lotus .on{background:#69411d;box-shadow:0 0 4px #ffdb88}\n#how,#cue,#whose{font-size:12px;letter-spacing:.083em;white-space:nowrap;line-height:1.65;pointer-events:none;border-radius:14px}\n#how,#cue{max-width:85vw;width:max-content;white-space:normal;bottom:calc(var(--base) + 62px);left:50%;transform:translateX(-50%);padding:6px 15px;text-align:center;transition:opacity .63s}\n#whose{padding:6px 12px}#how.hide{opacity:0}\n#learn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:23px;background:linear-gradient(141deg,#203b36f5,#112224fa);width:min(367px,90vw);max-height:85dvh;padding:23px 27px 24px;overflow:auto}\n#learn h3{font:600 23px/1.4 var(--title);letter-spacing:.11em}#learn p{color:#f6d49d;font-size:13px;line-height:1.9;margin:9px 0 11px}#learn div{display:flex;justify-content:space-between;line-height:2.58;border-bottom:1px solid #faedd519;font-size:12px}#learn div span{color:#efe6cb}#learn small{display:block;text-align:center;margin-top:15px;font-size:12px;color:#fbe0ac}#ok{position:absolute;top:17px;right:16px}\n#stick{display:none;width:85px;height:85px;bottom:calc(var(--base) + 65px);left:var(--near);background:#13212152;border-radius:50%;border:1px solid #fff0ba62;touch-action:none;box-shadow:inset 0 0 16px #0210153d}\n#stick b{position:absolute;width:32px;height:32px;border:1px solid #fff1b782;background:#fff5db57;box-shadow:0 3px 11px #07171540;border-radius:50%}\n#stick i{position:absolute;top:9px;width:8px;height:8px;transform:rotate(45deg);border-top:2px solid #fff1bc8c;border-left:2px solid #fff1bc8c}\n:host(.at-sea) #stick{display:none}\n:host(.faint) .trim header,:host(.faint) .trim nav:not(:hover){opacity:.45}\n.trim header,.trim nav{transition:opacity .63s}\n@media(hover:hover){\n nav button:hover,#ok:hover,#list button:hover{background-color:#ead5a222;color:#ffdfa3}\n nav button.special:hover{color:#3f2811;background:#ffe8b1}\n nav button.glass:hover{border-color:#ffe3a081}\n}\n@media(pointer:coarse){#stick{display:flex}}\n@media(max-width:970px){\n :host{--near:max(15px,max(env(safe-area-inset-left),var(--outer-left,0px)));--far:max(15px,max(env(safe-area-inset-right),var(--outer-right,0px)));--base:max(15px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n #actions{bottom:calc(var(--base) + 58px)}\n #actions button{height:40px;font-size:12px;padding:0 15px}\n #how,#cue{bottom:calc(var(--base) + 110px)}\n}\n@media(max-width:625px){\n :host{--top:max(16px,max(env(safe-area-inset-top),var(--outer-top,0px)));--base:max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n header h2{font-size:19px}header p{font-size:10.5px;gap:6px;letter-spacing:.065em}header p i{width:12px}\n #optics,#walknav{padding:3px;gap:0}\n #optics{right:50%;transform:translateX(50%)}\n #walknav{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 51px)}\n #actions{bottom:calc(var(--base) + 105px)}\n #actions button{height:40px}\n #how,#cue{bottom:auto;top:calc(var(--top) + 62px);font-size:11px;letter-spacing:.04em;max-width:92vw;padding:6px 13px}\n #stick{bottom:calc(var(--base) + 152px);width:76px;height:76px}\n #list{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 107px);max-height:calc(100dvh - 217px);z-index:2}\n #list button{height:39px}\n}\n@media(max-height:550px){\n :host{--top:max(11px,max(env(safe-area-inset-top),var(--outer-top,0px)));--base:max(10px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n header h2{font-size:18px}header p{font-size:10px}nav button{height:32px;min-width:32px}#walknav,#optics{gap:0;padding:3px}\n #actions{bottom:calc(var(--base) + 48px)}#actions button{height:35px;padding:0 13px}\n #how,#cue{font-size:11px;bottom:auto;top:13px;max-width:48vw}\n #stick{width:71px;height:71px;bottom:calc(var(--base) + 53px)}\n #list{bottom:calc(var(--base) + 46px);max-height:calc(100dvh - 124px)}\n}\n@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}\n\n:host(.at-sea) #walknav hr{display:none}\n#how.hide{visibility:hidden;transition:opacity .3s,visibility 0s .32s}\n#pan:focus{outline:0}\n#list{z-index:3;overscroll-behavior:contain}\n@media(min-width:971px) and (max-width:1040px){\n #actions{gap:7px}#actions button{padding-inline:14px}#optics button{min-width:35px}\n}\n@media(max-width:625px){\n #actions{gap:7px}\n #actions button{padding:0 12px}\n #actions:has(#encounter:not([hidden])):has(#lotus:not([hidden])) button{padding:0 10px}\n}\n@media(max-width:375px){\n #actions:has(#encounter:not([hidden])):has(#lotus:not([hidden])){gap:5px}\n #actions button{gap:4px;letter-spacing:.066em}\n #actions #encounter svg{display:none}\n #actions #lotus i{gap:3px}\n #lotus em{width:5px;height:5px}\n #walknav{padding:2px}\n}\n@media(max-width:343px){\n #actions #boat svg{display:none}\n}\n@media(max-width:625px) and (max-height:550px){\n #actions{bottom:calc(var(--base) + 93px)}#stick{bottom:calc(var(--base) + 137px);width:61px;height:61px}\n #list{bottom:calc(var(--base) + 89px);max-height:calc(100dvh - 159px)}\n #how,#cue{top:calc(var(--top) + 50px);max-width:84vw}\n}\n\n#reel{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,#07101b2b 0%,transparent 17%,transparent 77%,#030a172e 100%)}\n#reelnav{position:absolute;right:var(--far);bottom:var(--base);border-radius:24px;pointer-events:auto;display:flex;padding:4px;align-items:center;transition:opacity .66s}\n#reelnav button{height:36px;min-width:39px;border-radius:22px;font-size:12px;letter-spacing:.1em}\n#reelnav button:hover{background:#e6cb8d29;color:#ffdda1}#reelnav #free{color:#ffdfa6;padding:0 12px}\n#reelnav #free:before{content:\"\";height:13px;width:1px;background:#eddec451;position:relative;left:-10px}\n#reelnav svg{width:17px;height:17px}\n#slug{position:absolute;bottom:calc(var(--base) + 15px);left:calc(var(--near) + 16px);opacity:0;text-shadow:0 1px 12px #120e18,0 1px 3px #100e12;transition:opacity .9s,transform 1.95s;transform:translateY(8px)}\n#slug div{display:flex;gap:10px;align-items:center;font-weight:500;color:#ffdb96;letter-spacing:.19em;font-size:12px}\n#slug i{width:22px;height:1px;background:linear-gradient(90deg,transparent,#e6b75d)}\n#slug i:last-child{transform:rotate(180deg)}\n#slug b{width:5px;height:5px;transform:rotate(45deg);background:#ffce79}\n#slug h3{font:600 clamp(28px,3vw,42px)/1.42 var(--title);letter-spacing:.194em;margin-top:5px}\n#reel.asleep #reelnav:not(:hover){opacity:.16}\n#reel.asleep #running{opacity:.39}\n#running{position:absolute;bottom:max(7px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));left:var(--near);right:var(--far);height:2px;background:#f6e4ba22;transition:opacity 1.2s}\n#running i{display:block;height:100%;background:#ffdb8cd4;width:100%;transform-origin:0 0;transform:scaleX(0)}\n#pitchmark{position:absolute;top:var(--top);left:50%;transform:translateX(-50%);padding:7px 18px;border-radius:22px;font-size:12px;background:#0c1f28b5;letter-spacing:.06em;max-width:86vw;width:max-content;text-align:center;color:#ffeac4}\n#reel.hush{opacity:0}#reel.hush *{pointer-events:none}\n#slug.appear{opacity:1;transform:translateY(0)}\n@media(max-width:665px){\n #reelnav{right:50%;transform:translateX(50%);bottom:calc(var(--base) + 9px)}\n #slug{bottom:calc(var(--base) + 87px);left:26px}\n #slug div{font-size:10px}\n}\n@media(max-height:400px){#reelnav button{height:31px;min-width:32px}#slug h3{font-size:24px}#slug div{font-size:9px}}\n\n/* A single, local prompt at the edge of the view. */\n#way{padding:0 11px 0 7px;color:#ffe3a6}\n#way svg{width:17px}\n#way[data-leading]{background:#ffde962c}\n#waypoints,#nearby,#companion,#progress{pointer-events:auto;box-shadow:0 8px 26px #030d1f42,inset 0 0 0 1px #fff1bc0b}\n#waypoints{bottom:calc(var(--base) + 58px);left:var(--near);width:min(305px,92vw);max-height:calc(100dvh - 154px);overflow:auto;overscroll-behavior:contain;padding:10px;border-radius:20px;z-index:4}\n#waypoints p{font:600 17px/1.5 var(--title);letter-spacing:.1em;color:#ffe6ad;padding:5px 10px 9px;margin-bottom:3px;border-bottom:1px solid #ffe5b128}\n#waypoints button{width:100%;padding:10px 8px;border-radius:13px;text-align:left;gap:11px;justify-content:flex-start}\n#waypoints button span{display:grid;gap:4px}\n#waypoints svg,#via svg{color:#ffd48c}\n#waypoints button svg:last-child{margin-left:auto;width:16px}\n#waypoints strong{font:550 14px/1.5 \"PingFang SC\",sans-serif}\n#waypoints small,#remains,#whoJob{color:#eadfc9cc;font-size:11px;letter-spacing:.06em}\n#companion,#nearby,#progress{display:flex;align-items:center;justify-content:center;left:50%;transform:translateX(-50%);gap:11px;border-radius:26px;white-space:nowrap;max-width:calc(100vw - 22px);width:max-content;letter-spacing:.075em}\n#nearby,#progress{bottom:calc(var(--base) + 63px);padding:5px 6px 5px 16px}\n#nearby{animation:signIn .24s ease-out both}\n@keyframes signIn{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}\n#via,#options{display:flex;align-items:center;justify-content:center;gap:7px}\n#via{font-size:12px;color:#ffe7b4}\n#via svg{width:17px}\n#options button,#stopWay,#meet{height:36px;border-radius:21px;padding:0 13px;font-size:13px;font-weight:530;color:#ffe0a8;border:1px solid #f7cf8452;background:#f8c26514}\n#options svg,#meet svg{width:15px}\n#options button:first-child,#meet{color:#402c19;background:linear-gradient(128deg,#fff0bf,#f1bf71);text-shadow:none;box-shadow:inset 0 1px #ffe5a7}\nkbd{font:600 11px/17px system-ui;border:1px solid #784b2680;border-radius:5px;width:18px}\n#roadDismiss,#unfocus{width:32px;height:34px;border-radius:18px;color:#ffe9bf}\n#progress{padding-left:19px;font-size:13px}\n#progress i{width:7px;height:7px;transform:rotate(45deg);background:#ffd68e;box-shadow:0 0 11px #ffda9e}\n#companion{bottom:calc(var(--base) + 68px);padding:9px 9px 9px 22px;gap:14px;border-radius:21px;min-height:66px}\n#companion>div{display:grid;gap:1px;min-width:78px;white-space:normal;overflow-wrap:anywhere}\n#whoName{font:600 19px/1.35 var(--title);letter-spacing:.12em}\n#whoJob:empty{display:none}\n#meet{height:39px;font-size:14px;padding-left:18px}\n:host(.meeting) #actions,:host(.meeting) #how,:host(.meeting) #cue,.trim:has(#waypoints:not([hidden])) :is(#actions,#how,#stick),.trim:has(#list:not([hidden])) :is(#actions,#stick,#companion),.trim:has(#progress:not([hidden])) :is(#encounter,#how),.trim:has(#nearby:not([hidden])) :is(#how,#cue){display:none}\n#waypoints button:hover,#roadDismiss:hover,#unfocus:hover,#stopWay:hover{background:#f8cf8526}\n#options button:hover,#meet:hover{filter:brightness(1.11)}\n@media(max-width:1150px){\n #actions{bottom:calc(var(--base) + 58px)}\n #nearby,#progress,#how,#cue{bottom:calc(var(--base) + 113px)}\n #companion{bottom:calc(var(--base) + 60px)}\n}\n@media(max-width:690px){\n #waypoints{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 109px);max-height:calc(100dvh - 209px)}\n #way{padding:0 9px 0 6px}\n #walknav{white-space:nowrap;font-size:12px}\n #here{padding:0 5px;font-size:12px}\n #cruise{padding:0 7px}\n #walknav button{gap:4px;min-width:31px}\n #optics{right:50%;transform:translateX(50%)}\n #walknav{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 51px)}\n #actions{bottom:calc(var(--base) + 106px)}\n #nearby,#progress,#how,#cue{bottom:auto;top:calc(var(--top) + 63px)}\n #companion{bottom:calc(var(--base) + 107px);padding:7px 7px 7px 17px;gap:9px;min-height:56px}\n #whoName{font-size:17px}\n #whoJob{font-size:10px}\n #nearby{flex-wrap:wrap;border-radius:19px;padding:7px 11px 10px;min-width:222px;gap:6px}\n #via{width:100%;font-size:11px;line-height:20px}\n #roadDismiss{position:absolute;right:2px;top:0;height:29px}\n #options button{font-size:12px;padding:0 12px}\n #stick{bottom:calc(var(--base) + 154px)}\n :host(.meeting) #stick{bottom:calc(var(--base) + 179px)}\n #list{left:50%;transform:translateX(-50%);bottom:calc(var(--base) + 108px)}\n}\n@media(max-width:380px){\n #way span,#here .caret{display:none}\n #way{padding:0 7px}\n #meet{padding:0 10px}\n #walknav button{min-width:29px}\n}\n@media(max-height:550px) and (min-width:691px){\n #nearby,#progress,#how,#cue{top:var(--top);bottom:auto;max-width:calc(100vw - 406px)}\n #nearby{padding:3px 4px 3px 10px;gap:6px}\n #via span{display:none}\n #waypoints{max-height:calc(100dvh - 108px);bottom:calc(var(--base) + 47px)}\n #waypoints button{padding:6px}\n #companion{bottom:calc(var(--base) + 49px);min-height:46px;padding-block:4px}\n #whoName{font-size:16px}\n}\n@media(max-height:550px) and (max-width:690px){\n #waypoints{bottom:calc(var(--base) + 98px);max-height:calc(100dvh - 125px)}\n #nearby,#progress{top:calc(var(--top) + 49px)}\n #stick{bottom:calc(var(--base) + 104px)}\n}\n\n#overture{position:absolute;inset:0;cursor:default;touch-action:manipulation;background:\n radial-gradient(ellipse 49% 68% at 15% 51%,#06102781,transparent),\n linear-gradient(90deg,#06112678 0%,#0811262e 35%,transparent 58%),\n linear-gradient(180deg,#050c1f3b 0%,transparent 17%,transparent 78%,#040c1c3f)}\n#frontnav{position:absolute;right:var(--far);top:var(--top);display:flex;gap:9px}\n#frontnav button{height:41px;font-size:13px;letter-spacing:.135em;gap:8px;border-radius:40px;color:var(--paper);background:#10233392;padding:0 16px}\n#frontnav #frontsound{width:41px;padding:0}\n#frontnav svg{width:17px;height:17px;color:#f1d7a3}\n#verse{position:absolute;left:7.3%;top:48%;width:max-content;text-align:center;transform:translateY(-50%);isolation:isolate;filter:drop-shadow(0 3px 12px #030a2470)}\n#verse h1{font:600 clamp(48px,min(6.15vw,10vh),112px)/1.3 var(--title);letter-spacing:.116em;margin:.055em 0 0 .116em;color:#fffae9;text-shadow:0 0 .34em #ffdea426,0 2px 6px #0c132882}\n#lampmark{display:flex;justify-content:center;align-items:center;color:#ffdfa3;gap:13px;filter:drop-shadow(0 1px 5px #ffcc6029)}\n#lampmark svg{width:clamp(74px,min(8.5vw,13vh),158px);height:auto;stroke-width:1.3}\n#lampmark i{display:block;width:23%;height:1px;background:linear-gradient(to right,transparent,#e0bf79d9);margin-top:7%}\n#lampmark i:last-child{transform:rotate(180deg)}\n#nights{font:500 clamp(12px,min(1.12vw,2.02vh),19px)/1.6 var(--title);letter-spacing:.17em;color:#ffdfa5;display:flex;align-items:center;justify-content:center;gap:.9em;margin-top:.72em;padding-left:.15em;text-shadow:0 1px 5px #010613}\n#nights i{display:block;transform:rotate(45deg);width:.25em;height:.25em;background:#ffdf95}\n#frontactions{display:flex;align-items:center;justify-content:center;gap:clamp(14px,1.18vw,24px);margin-top:clamp(24px,5vh,58px)}\n#frontactions button{border-radius:60px;height:clamp(46px,5.97vh,62px);letter-spacing:.095em;padding:0 clamp(17px,1.64vw,37px);font-size:clamp(14px,1.01vw,19px);gap:.58em}\n#frontactions #embark{background:linear-gradient(135deg,#ffebbe,#f9cf82);color:#493118;box-shadow:inset 0 0 0 1px #fff0be,0 3px 22px #ffc95638}\n#embark b{font-weight:600;letter-spacing:.14em;white-space:nowrap}\n#embark svg{width:1em;height:1em}\n#embark span{font-size:.8em;letter-spacing:.04em;color:#674729;border-left:1px solid #83532170;padding-left:.78em;line-height:1;white-space:nowrap}\n#ramble{background:#07192f8a;border:1px solid #eee3ce87;color:#fff2d6;backdrop-filter:blur(12px);white-space:nowrap}\n#frontactions #ramble svg{width:1.18em;height:1.18em;color:#ffdc9d}\n@media(hover:hover){\n #frontactions button:hover{transform:translateY(-2px)}\n #frontactions #embark:hover{box-shadow:0 0 28px #ffc86f7a;background:#ffe5a8}\n #frontactions #ramble:hover,#frontnav button:hover{background:#57442bca;color:#ffeba1}\n}\n@media(min-width:830px) and (max-aspect-ratio:13/10){#verse{left:5.1%}}\n@media(max-aspect-ratio:1/1){\n #overture{background:linear-gradient(180deg,#080c1c1c,transparent 39%,#070f2724 51%,#040d22e6 100%)}\n #verse{left:50%;top:auto;bottom:max(10vh,calc(44px + max(env(safe-area-inset-bottom),var(--outer-bottom,0px))));transform:translateX(-50%)}\n #verse h1{font-size:clamp(43px,11.9vw,85px);text-shadow:0 2px 15px #01122a}\n #lampmark svg{width:clamp(67px,18.3vw,120px)}\n #nights{font-size:clamp(11px,2.99vw,18px);letter-spacing:.107em}\n #frontactions{gap:12px;margin-top:clamp(25px,4.15vh,42px)}\n #frontactions button{height:47px;font-size:14px;padding:0 19px}\n}\n@media(max-width:370px),(max-height:495px){\n #frontactions{gap:11px;margin-top:22px}\n #frontactions button{height:39px;font-size:13px;gap:7px;padding:0 13px}\n #frontnav button{height:35px;padding:0 11px;font-size:12px}\n #frontnav #frontsound{width:35px}\n #frontnav svg{width:16px;height:16px}\n #verse h1{font-size:42px}\n #nights{letter-spacing:.072em;font-size:11px}\n #lampmark svg{width:62px}\n}\n@media(max-height:495px) and (min-aspect-ratio:1/1){#verse{left:5%;top:51%}}\n@media(max-width:302px),(max-height:322px){#embark span{display:none}#lampmark{display:none}}\n@media (prefers-reduced-motion:no-preference){\n #verse>*{animation:constellation .96s cubic-bezier(.3,.75,.24,1) backwards}\n #lampmark{animation-name:lampfade}@keyframes lampfade{from{opacity:0}to{opacity:1}}\n #verse h1{animation-delay:.114s}#nights{animation-delay:.28s}#frontactions{animation-delay:.41s}\n #lampmark g{animation:twinkle 2.7s ease-in-out infinite alternate}\n @keyframes constellation{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:none}}\n @keyframes twinkle{from{opacity:.38}to{opacity:1}}\n}\n\n:host(.starStart) .trim,:host(.inGame) .trim,:host(.companions) .trim{visibility:hidden;opacity:0}\n:host(.starStart) .trim *,:host(.inGame) .trim *,:host(.companions) .trim *{pointer-events:none!important}\n#friendsDock{display:flex;align-items:center;gap:7px;left:var(--near);top:calc(var(--top) + 68px);pointer-events:auto;z-index:1}\n:host(.meeting) #friendsDock,.trim:has(:is(#list,#waypoints):not([hidden])) :is(#friendsDock,#skySpeech,#arrival){visibility:hidden}\n#friendsDock button{border-radius:32px;height:40px;min-width:40px;font-size:12px;position:relative}\n#pair{padding:0 12px 0 6px}\n#pair[data-filled=\"0\"]{padding-inline:14px}\n#pair svg{width:15px;color:var(--sun)}\n.rowFaces,.rowFaces i,#slots,.slot{display:flex;align-items:center}\n.rowFaces i{border-radius:50%;background:#32474b;box-shadow:0 0 0 1px #ceb67b7a;overflow:hidden}\n.rowFaces i+i{margin-left:-5px}\n.rowFaces:empty,#sealCount:empty{display:none}\n#heads canvas,#welcomePals canvas,.velvet canvas,.pickOne img{image-rendering:pixelated}\n#sealCount{position:absolute;background:#ffdc8d;color:#243638;width:16px;height:16px;border-radius:9px;line-height:16px;right:-2px;top:-3px;font:600 11px/16px system-ui}\n#skySpeech{top:calc(var(--top) + 14px);left:50%;transform:translateX(-50%);border:1px solid #ffebb93d;max-width:min(480px,55vw);width:max-content;display:flex;align-items:baseline;gap:12px;line-height:1.65;letter-spacing:.05em;color:#fff7df;padding:11px 20px;background:#0b1923db;border-radius:19px;text-align:left;text-shadow:0 1px 4px #061b24;box-shadow:0 5px 26px #0003;animation:lineUp .35s ease both;pointer-events:none}\n#skySpeech b{color:var(--sun);font-weight:550;flex:none}\n#arrival{top:23%;left:50%;transform:translateX(-50%);width:max-content;display:flex;align-items:center;justify-content:center;gap:18px;color:#fff5d9;text-shadow:0 2px 9px #081620,0 1px 25px #081620,0 1px 4px #081620;font:600 clamp(21px,3vw,34px)/1.45 var(--title);letter-spacing:.22em;animation:risePlace 3.1s ease both}\n#arrival i{display:block;width:52px;height:1px;background:linear-gradient(90deg,transparent,#ffe7a9)}\n#arrival i:last-child{transform:scaleX(-1)}\n#together{border-radius:22px;padding:0 14px;height:38px;font-size:13px}\n/* A clear view of the whale stays open on the right. */\n#beginStory{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,#040e21e8 0%,#091932a6 24%,#07122822 47%,transparent 66%),linear-gradient(0deg,#040e2199,transparent 27%,transparent 84%,#040e2144);animation:faint .68s ease;--edge:clamp(30px,6vw,120px)}\n#introType{position:relative;padding-left:var(--edge);align-self:flex-start;display:flex;flex-direction:column;align-items:flex-start;color:#fff0ca;text-shadow:0 3px 27px #04152b,0 1px 4px #09152c;animation:emerge 1.12s ease both}\n#introTop{display:flex;justify-content:space-between;position:absolute;inset:var(--top) var(--far) auto var(--near);align-items:center;gap:16px}\n#introTop>span{display:flex;align-items:center;gap:10px;font-size:12px;color:#f5dbac;letter-spacing:.25em;text-shadow:0 1px 5px #041b29}\n#introTop i{width:7px;height:7px;border:1px solid #ffda93;transform:rotate(45deg);margin-left:8px;box-shadow:inset 0 0 0 1px #142233,0 0 13px #ffd993;background:#ffdf9e}\n#earlySound{width:46px;height:46px;border-radius:50%;background:#09183280}\n.skySigil{width:157px;height:auto;stroke-width:1.22;color:#f9cd87;filter:drop-shadow(0 1px 8px #ffb75866)}\n#introType h1{font:600 clamp(48px,6.8vw,112px)/1.38 var(--title);margin:12px 0 8px -.035em;letter-spacing:.107em;white-space:nowrap}\n#introType p{font:400 clamp(14px,1.32vw,19px)/1.7 var(--title);color:#fff3cf;letter-spacing:.13em}\n#welcomePals{display:flex;align-items:center;gap:20px;padding:clamp(22px,5vh,56px) 0 19px;font-size:13px}\n#welcomePals button{letter-spacing:.09em;text-shadow:0 1px 5px #0c161d;color:var(--paper)}\n#welcomePals canvas{border-radius:50%;background:#10213280;border:1px solid #f9ce886e;box-shadow:0 2px 12px #06132290}\n.startButtons{display:flex;gap:13px}\n.startButtons button{font-size:15px;height:50px;padding:0 26px;border-radius:32px;letter-spacing:.125em;gap:13px;white-space:nowrap}\n.startButtons .special{font-weight:600;padding-inline:29px;box-shadow:0 0 21px #ffcc7f22,inset 0 1px #fff5cd}\n.startButtons .glass{background:#142239a8;border-color:#f1d69c77}\n#introFoot{position:absolute;bottom:calc(var(--base) + 6px);left:var(--edge);display:flex;align-items:center;gap:15px;color:#eae7dacc;font-size:12px;letter-spacing:.116em;text-shadow:0 2px 6px #071325}\n#introFoot i{height:3px;width:3px;border-radius:50%;background:#ffdc96b8}\n.velvet{position:absolute;inset:0;z-index:7;display:grid;place-items:center;background:#06152488;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);padding:var(--top) var(--far) var(--base) var(--near);animation:faint .17s ease both;--line:#e5c98938;--muted:#becdc8;--tint:#eed297}\n.velvet article{background:radial-gradient(ellipse at top right,#31424588,transparent 65%),linear-gradient(135deg,#102433fa,#101f2dfc);border:1px solid #e5c98961;border-radius:26px;width:min(880px,100%);max-height:100%;padding:25px 29px;box-shadow:0 24px 92px #031422a8,inset 0 0 0 5px #172b38,inset 0 0 0 6px #e7d49810;min-height:0;min-width:0;overflow:hidden;animation:emerge .28s ease both}\n.velvet header,.velvet footer,.journalActions,#activity header{display:flex;align-items:center;justify-content:space-between;gap:12px}\n.velvet header{grid-area:h}\n.velvet header small,#actMark{display:block;color:var(--sun);font-size:11px;letter-spacing:.19em}\n.velvet h2{letter-spacing:.14em;font:600 27px/1.4 var(--title)}\n.xBtn{height:38px;width:38px;border-radius:100%;border:1px solid #ffedb733;background:#c5eafa07}\n.velvet footer{grid-area:f;padding-top:17px;border-top:1px solid var(--line)}\n.velvet :where(footer,.journalActions,#personActions) button{height:41px;padding:0 22px;border-radius:30px}\nbutton:disabled{opacity:.44;cursor:default}\n#buddies article{display:grid;height:min(682px,100%);grid-template-columns:minmax(0,1.54fr) minmax(234px,1fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:\"h h\" \"a b\" \"f f\";gap:17px 26px}\n#slots{margin-left:auto;gap:9px;margin-right:15px}\n#slots button{width:46px;height:46px;border:1px dashed #e4c07861;border-radius:50%;background:#0a1a2866;overflow:hidden;color:#f5d69d;font-size:20px}\n#slots button:has(canvas){border-style:solid;background:#ab865d2e}\n.leftBook{grid-area:a;display:flex;flex-direction:column;gap:13px;min-height:0;min-width:0}\n.findFriend{display:flex;align-items:center;padding:0 16px;gap:12px;min-height:41px;border-radius:14px;background:#040e1870;border:1px solid #e5d6ad22;box-sizing:border-box}\n.findFriend svg{color:#dbd4ba;width:16px}\n#findFriend{background:none;outline:none;color:var(--paper);border:0;width:0;flex:1;min-width:0;font:14px/1.3 inherit;line-height:1.4;font-family:inherit;font-size:14px;user-select:text;-webkit-user-select:text}\n.findFriend:focus-within{border-color:#e6ca85a1}\n#findFriend::placeholder,.findFriend small{color:#b0bfbd;letter-spacing:.09em;font-weight:400}\n#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(69px,1fr));grid-auto-rows:max-content;align-content:start;gap:6px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#928568 #07182344;touch-action:pan-y;min-height:0;padding:1px 3px 4px 0;overscroll-behavior:contain;flex:1}\n#gallery button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-width:0;overflow:hidden;text-align:center;border-radius:13px;color:#edecde;font-size:12px;border:1px solid #bcd7da0f;background:linear-gradient(25deg,#a4cbe906,#bbcbbf12);height:81px;padding:0 3px;position:relative}\n#gallery button[aria-current=true]{border-color:#f5d89f;box-shadow:inset 0 0 17px #ffd27f17;background:#e6ac5326;color:var(--sun)}\n#gallery button[aria-pressed=true]::before{content:\"\";width:6px;height:6px;position:absolute;top:8px;right:8px;background:var(--sun);box-shadow:0 0 8px var(--sun);transform:rotate(45deg)}\n#gallery i{width:48px;display:flex;justify-content:center;overflow:hidden}\n#gallery span{white-space:nowrap;width:100%;overflow:hidden;text-overflow:ellipsis;letter-spacing:.035em}\n#gallery.none:after{content:\"换个名字试试\";grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;padding-top:24px}\n.rightBook{grid-area:b;display:flex;align-items:center;flex-direction:column;justify-content:space-between;min-width:0;min-height:0;padding:7px 10px 14px;background:radial-gradient(ellipse at 50% 25%,#4b9f9a3b,transparent 58%),linear-gradient(#86dbda0d,#10253400);border:1px solid #d4e7e216;border-radius:17px;gap:9px;overflow:auto;touch-action:pan-y}\n#stand{position:relative;flex:1;min-height:86px;width:100%;display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden}\n#stand:before{content:\"✦   ✧\";color:#ffe49f88;letter-spacing:4em;position:absolute;top:17%;left:3%;right:3%;font:20px/1 var(--title);transform:rotate(19deg);text-shadow:74px -16px 4px #fff9cc66}\n#standee{position:absolute;width:auto;height:min(100%,222px);max-width:118%;object-fit:contain;animation:floatPals 4.8s ease-in-out infinite;filter:drop-shadow(0 7px 5px #0004)}\n#stand .floor{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:49%;height:9%;border-radius:50%;border:1px solid #d8c98d33;background:#00101942}\n.friendBio{width:100%;padding:0 9px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px}\n.friendName{display:flex;align-items:baseline;justify-content:center;gap:9px;flex-wrap:wrap}\n#friendName{font:600 24px/1.3 var(--title);letter-spacing:.09em}\n#friendJob,#wardrobe small{color:#dec891;font-weight:400;letter-spacing:.12em;font-size:12px}\n#wardrobe{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}\n#wardrobe button{font-size:12px;border-radius:18px;border:1px solid var(--line);height:27px;padding:0 10px;letter-spacing:.05em;color:#cedcda}\n#wardrobe button[aria-pressed=true]{background:#fbe2ae28;color:var(--sun);border-color:#e9cd8b7a}\n#friendWords{font-size:14px;line-height:1.7;letter-spacing:.055em;min-height:48px;color:#e4e8df}\n#personActions{display:flex;justify-content:center;gap:9px;width:100%}\n#personActions button{font-size:13px;padding:0 17px}\n#unpair{margin-right:auto;padding-left:2px;color:#c3ccc6;font-size:13px}\n#letsGo{min-width:142px}\n#portraitTogether{color:#eed198}\n#journal article{width:min(629px,100%);display:flex;flex-direction:column;gap:16px}\n#journalList{overflow:auto;min-height:0;overscroll-behavior:contain;touch-action:pan-y}\n#journalList button{position:relative;padding:13px 10px 13px 2px;gap:14px;width:100%;text-align:left;border-bottom:1px solid #ffda931e;letter-spacing:.04em;justify-content:flex-start}\n#journalList i{width:38px;height:38px;border:1px solid #fff2cf33;border-radius:50%;display:grid;place-items:center;color:#f1cd88aa;flex:none}\n#journalList .signed i{border:2.6px double #efa777cf;background:#923e292e;color:#ffba8e;font:600 21px/1 var(--title);transform:rotate(-12deg);border-radius:12px}\n#journalList strong{display:block;letter-spacing:.06em;font:600 16px/1.55 var(--title)}\n#journalList small{display:block;color:var(--muted);letter-spacing:.04em;font-size:12px;line-height:1.56;margin-top:3px}\n#journalList span{margin-left:auto;font-size:12px;color:var(--sun);flex:none}\n#journalLine{font-size:13px;color:#efd4a0;line-height:1.6}\n.journalActions{justify-content:center}\n#memo article{display:flex;align-items:center;justify-content:center;gap:13px;flex-direction:column;width:max-content;max-width:100%;padding:16px;border-radius:18px}\n#memo article>div{max-width:100%;min-height:0;display:grid;place-items:center}\n#memo #film{display:block;max-width:100%;width:auto;max-height:calc(100dvh - var(--top) - var(--base) - 110px);height:auto;object-fit:contain;image-rendering:auto;user-select:auto;-webkit-user-select:auto;touch-action:manipulation}\n#memo footer{padding:0;border:0;justify-content:center;gap:10px}\n#activity{position:absolute;z-index:6;bottom:max(var(--base),5vh);left:50%;transform:translateX(-50%);width:min(438px,calc(100% - var(--near) - var(--far)));border-radius:23px;padding:17px 24px 22px;box-shadow:0 24px 68px #020a1988,inset 0 0 0 4px #e3cf9b05;background:linear-gradient(145deg,#152c3de5,#0f1e2ff0);backdrop-filter:blur(19px);-webkit-backdrop-filter:blur(19px);border-color:#f7d99b63;animation:lineUp .37s ease both;text-align:center}\n#activity header{margin-bottom:2px}\n#stopGame{height:30px;width:30px}\n#stopGame svg{width:15px}\n#actName{font:600 25px/1.46 var(--title);letter-spacing:.11em;color:#fff4db}\n#actText{font-size:14px;line-height:1.6;letter-spacing:.06em;margin-top:7px;color:#f9e8c9}\n#choices,#actSteps{display:flex;align-items:stretch;justify-content:center;gap:10px;margin-top:18px}\n#choices:empty,#actSteps:empty{display:none}\n#actSteps i{height:4px;width:23px;border-radius:4px;background:#ffe9b533;transition:background .16s}\n#actSteps .lit{background:#ffd08a;box-shadow:0 0 10px #ffd89083}\n.pickOne{border-radius:15px;flex:1;min-width:0;min-height:56px;border:1px solid #ffdd9738;background:linear-gradient(#49666974,#49666925);font-size:15px;display:flex;flex-direction:column;padding:11px 5px;letter-spacing:.085em;transform-origin:50% top;gap:5px}\n.pickOne img{width:39px;height:39px}\n.pickOne svg{height:33px;width:33px;stroke-width:1.42}\n.pickOne.note0{color:#b6f7ee;background:linear-gradient(#28626f77,#20576832);border-color:#b0ffe15c}\n.pickOne.note1{color:#ffdf98;background:linear-gradient(#996f3677,#b6854826);border-color:#ffd2846e}\n.pickOne.note2{color:#dccaff;background:linear-gradient(#6759986e,#4d377533);border-color:#d2abff63}\n#activity[data-kind=\"SUPPER\"] .pickOne{font-size:13px}\n#fireflies{position:absolute;inset:0;z-index:5;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 50% 38%,#04233908,#030d2399)}\n#fireflies[data-kind=\"star\"]{background:linear-gradient(0deg,#08132840,#08132844 66%,#050c24a8)}\n#fireflies>svg{position:absolute;inset:0;width:100%;height:100%;display:block;stroke-width:.25;stroke:#fbf0be;filter:drop-shadow(0 0 5px #ffe394)}\n#fireflies button{border-radius:50%;position:absolute;width:68px;height:68px;display:grid;place-items:center;margin:-34px 0 0 -34px;outline-offset:-7px;background:radial-gradient(circle,#66c5ee36,transparent 70%);color:#89cbff}\n#fireflies button svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;filter:drop-shadow(0 0 11px #8cddff)}\n#fireflies button.active,#fireflies button.link{background:radial-gradient(circle,#ffca697d,transparent 69%);color:#ffffcd;opacity:1}\n#fireflies .active svg{width:32px;height:32px;filter:drop-shadow(0 0 10px #ffb945)}\n#fireflies button.active:after,#fireflies b{content:\"\";display:block;position:absolute;inset:6px;border-radius:50%;border:1px solid #ffe287cc;animation:beckon 1.83s ease infinite}\n#fireflies[data-kind=\"fly\"] button{background:radial-gradient(closest-side,#faffaa 3%,#f9ff80a1 19%,#d5ff4936 53%,transparent);animation:flyLight 4.5s ease-in-out infinite alternate}\n#fireflies i{display:block;border-radius:50%;background:#ffffb9;box-shadow:0 0 7px #fffede,0 0 19px #fffda9;width:12px;height:14px}\n#fireflies em,#fireflies em:after{position:absolute;display:block;width:16px;height:8px;background:#ffffd4ce;border-radius:100%;content:\"\"}\n#fireflies em{transform:translate(-9px,-6px) rotate(34deg)}\n#fireflies em:after{transform:translate(14px,-10px) rotate(-68deg)}\n#fireflies[data-kind=\"fly\"] button:disabled{opacity:0;pointer-events:none}\n@keyframes faint{from{opacity:0}to{opacity:1}}\n@keyframes lineUp{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}\n@keyframes risePlace{0%{opacity:0;transform:translate(-50%,11px)}18%,68%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-5px)}}\n@keyframes emerge{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}\n@keyframes flyLight{0%{transform:translate(-12px,2px)}35%{transform:translate(15px,-19px)}70%{transform:translate(22px,-5px)}100%{transform:translate(-4px,-28px)}}\n@keyframes beckon{0%{opacity:.97;transform:scale(.56)}100%{opacity:0;transform:scale(1.27)}}\n@keyframes floatPals{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}\n@media(hover:hover){\n .velvet button:not(:disabled):hover,#friendsDock button:hover,.startButtons button:hover,.pickOne:hover,#earlySound:hover{filter:brightness(1.15);border-color:#ffde93b3}\n #gallery button:hover,#journalList button:hover,.xBtn:hover{background-color:#ffe2b410}\n #welcomePals button:hover{color:#ffdc8b;transform:translateY(-2px)}\n}\n@media(max-width:930px){\n #skySpeech{max-width:45vw;top:var(--top);font-size:13px;gap:10px}\n #buddies article{gap:13px 15px;grid-template-columns:minmax(0,1.44fr) minmax(224px,1fr);padding:19px 20px}\n .startButtons button,.startButtons .special{height:46px;font-size:14px;padding:0 21px}\n}\n@media(max-width:740px),(max-aspect-ratio:9/10){\n #friendsDock{top:calc(var(--top) + 54px);gap:6px}\n #friendsDock button{height:36px;min-width:36px;font-size:11px}\n #pair{gap:5px;padding:0 9px 0 5px}\n #heads canvas{max-width:26px;max-height:26px}\n #friendsDock #pairName:not(:first-child){letter-spacing:.025em}\n #skySpeech{top:calc(var(--top) + 104px);max-width:calc(100vw - 38px);padding:10px 15px;line-height:1.55}\n #arrival{top:32%;gap:10px}#arrival i{width:30px}\n #companion{gap:7px}\n #companion>div{min-width:63px}\n #together{font-size:12px;padding:0 9px;height:34px}\n #activity{padding:13px 16px 18px;border-radius:20px;bottom:calc(var(--base) + 13px)}\n #choices{gap:7px}\n .pickOne{font-size:14px;letter-spacing:.04em}\n #actText{font-size:13px}\n #actName{font-size:22px}\n #actMark{font-size:10px}\n #memo footer button{padding:0 15px;font-size:13px}\n}\n@media(max-width:680px) and (orientation:portrait),(max-aspect-ratio:9/10){\n #beginStory{justify-content:flex-end;align-items:center;background:linear-gradient(0deg,#040c20f6 0%,#071731ca 26%,#07172b12 61%,transparent 80%,#071a344f)}\n #introType{align-self:center;padding:0 10px;align-items:center;margin-bottom:calc(var(--base) + max(54px,7vh));text-align:center}\n #introType h1{font-size:clamp(42px,12.6vw,69px);margin:6px -.15em 4px 0;letter-spacing:.15em}\n #introType p{font-size:14px;letter-spacing:.083em}\n .skySigil{width:125px}\n #introTop span{font-size:11px}\n #earlySound{width:40px;height:40px}\n #welcomePals{gap:18px;padding:18px 0 16px}\n .startButtons{gap:11px}\n .startButtons button,.startButtons .special{font-size:14px;letter-spacing:.08em;height:46px;padding:0 20px;gap:8px}\n #introFoot{left:0;right:0;justify-content:center;font-size:11px;gap:11px}\n}\n@media(max-width:680px) and (min-height:521px){\n .velvet{padding:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px))) 10px max(12px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n .velvet article,#buddies article{padding:16px 15px;gap:13px;border-radius:20px}\n #buddies article{height:min(780px,100%);grid-template-columns:minmax(0,1fr);grid-template-areas:\"h\" \"a\" \"b\" \"f\";grid-template-rows:auto minmax(70px,1fr) auto auto}\n .velvet h2{font-size:22px}\n .velvet header small{font-size:10px}\n #slots{margin-right:3px;gap:5px}\n #slots button{width:41px;height:41px}\n .leftBook{gap:9px}\n .findFriend{min-height:38px}\n #findFriend{font-size:16px}\n #gallery{grid-template-columns:repeat(auto-fill,minmax(57px,1fr));gap:4px}\n #gallery button{font-size:11px;gap:3px;height:70px}\n #gallery canvas{max-height:43px;max-width:43px}\n .rightBook{display:grid;grid-template-columns:minmax(74px,32%) minmax(0,1fr);grid-template-rows:max-content auto;gap:8px 2px;padding:10px 6px;overflow:visible}\n #stand{grid-row:1/3;align-self:stretch;height:100%}\n #standee{max-width:143%}\n .friendBio{gap:6px;text-align:left;align-items:flex-start;padding:0 2px}\n #friendName{font-size:19px}\n #friendJob,#wardrobe small{font-size:11px}\n .friendName,#wardrobe{justify-content:flex-start;gap:5px}\n #wardrobe button{padding-inline:7px;height:25px;font-size:11px}\n #friendWords{min-height:39px;font-size:12px;line-height:1.56;letter-spacing:.02em}\n #personActions{justify-content:flex-start}\n #personActions button{height:34px;font-size:12px;padding:0 12px}\n .velvet footer{padding-top:12px;gap:8px}\n .velvet footer button,.velvet .journalActions button{padding-inline:13px;font-size:13px;height:39px}\n #unpair{padding:0 3px;font-size:12px}\n #letsGo{min-width:93px}\n #portraitTogether{padding:0 7px}\n #journalList button{gap:10px;padding:13px 0}\n #journalList strong{font-size:14px}\n #journalList small{font-size:12px}\n #journalList span{font-size:11px}\n #journalLine{font-size:12px}\n}\n@media(max-height:555px){\n #beginStory{--edge:6vw}\n #introType h1{font-size:clamp(36px,6vw,56px);margin-block:3px}\n #introTop span,.skySigil{display:none}\n #introTop{justify-content:flex-end}\n #earlySound{height:36px;width:36px}\n #introType p{font-size:13px}\n #welcomePals{padding:14px 0}\n #introFoot{bottom:12px;font-size:10px}\n .startButtons button,.startButtons .special{font-size:13px;height:40px;padding-inline:17px}\n .velvet{padding:8px max(10px,max(env(safe-area-inset-right),var(--outer-right,0px))) 8px max(10px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n .velvet article,#buddies article{padding:11px 16px;gap:8px 14px;border-radius:16px}\n #buddies article{grid-template-columns:minmax(0,1.16fr) minmax(225px,1fr);grid-template-areas:\"h h\" \"a b\" \"f f\";grid-template-rows:auto minmax(0,1fr) auto}\n .velvet h2{font-size:20px}\n .velvet header>div:first-child{display:flex;align-items:center;flex-direction:row-reverse;gap:12px}\n #slots{margin-right:0}\n #slots button,.xBtn{width:34px;height:34px;overflow:hidden}\n .leftBook{gap:7px}\n .findFriend{min-height:33px}\n #gallery{grid-template-columns:repeat(auto-fill,minmax(55px,1fr));gap:4px}\n #gallery button{height:64px;font-size:11px}\n #gallery canvas{max-width:39px;max-height:39px}\n .rightBook{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto auto;padding:8px;gap:5px}\n #stand{height:100%;grid-row:1/3}\n .friendBio{padding:0 3px;gap:5px;align-items:flex-start}\n #friendName{font-size:17px}\n #friendWords{font-size:12px;line-height:1.45;text-align:left;min-height:auto}\n #wardrobe{justify-content:flex-start}\n #wardrobe button{font-size:11px;padding:0 5px;height:23px}\n #personActions{justify-content:flex-start}\n #personActions button{height:30px;font-size:11px;padding:0 10px}\n .velvet footer{padding-top:8px}\n .velvet :is(footer,.journalActions) button{height:34px;font-size:12px}\n #activity{padding:8px 15px 12px;border-radius:15px;bottom:10px}\n #actName{font-size:18px}\n #actText{font-size:12px;margin-top:2px}\n #choices,#actSteps{margin-top:8px}\n .pickOne{flex-direction:row;min-height:42px;font-size:13px;padding:6px 3px}\n .pickOne svg,.pickOne img{max-height:26px;max-width:26px}\n #activity:is([data-kind=ASTRA],[data-kind=PINES]) #actName{display:none}\n #activity:is([data-kind=ASTRA],[data-kind=PINES]){padding-block:6px 10px}\n #friendsDock{top:calc(var(--top) + 46px)}\n #friendsDock button{height:31px;min-width:31px}\n #skySpeech{font-size:12px;top:var(--top);max-width:42vw;padding:8px 12px}\n #arrival{top:29%}\n}\n@media(prefers-reduced-motion:reduce){\n #fireflies *,#arrival,#skySpeech,.velvet,.velvet *,#beginStory,#introType,#activity{animation:none!important}\n}\n.trim:has(#progress:not([hidden]),#nearby:not([hidden]),#how:not(.hide),#cue:not([hidden])) #skySpeech{opacity:0;visibility:hidden}\n@media(max-width:740px) and (min-height:556px){\n #nearby,#progress,#how,#cue{bottom:auto;top:calc(var(--top) + 100px)}\n}\n@media(min-width:741px) and (max-width:1020px){\n #skySpeech{max-width:44vw}\n}\n#journal .journalActions{justify-content:center;gap:9px}\n#journal .journalActions button{white-space:nowrap;padding-inline:clamp(7px,3.2vw,20px);font-size:clamp(12px,3.05vw,14px);letter-spacing:.04em}\n#inviteLink{user-select:text;-webkit-user-select:text;min-height:39px;outline:none;font:13px system-ui;border:1px solid var(--line);border-radius:12px;background:#0b1322;color:#ffefcb;padding:8px 11px}\n#learn{max-height:calc(100dvh - 2 * var(--base));overflow:auto;touch-action:pan-y}\n@media(max-width:375px){#journal .journalActions{gap:5px}#journal .journalActions button{padding-inline:7px}}\n/* The album is part of the world UI, completely outside the legacy HTML. */\n#albumStart,#albumBtn,#albumLink{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}\n#albumBtn{padding:0 14px}\n:is(#albumStart,#albumBtn,#albumLink)>svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n#albumStart{border-color:#ffdca786;color:#ffe7b5}\n.startButtons button{white-space:nowrap}\n#introTop{gap:10px;z-index:2}\n#shortWays{margin-left:auto;display:flex;align-items:center;gap:10px}\n#shortWays button{height:44px;border-radius:30px;padding:0 18px;gap:7px;white-space:nowrap;font-size:14px;line-height:1.2;background:#0d24378c;border:1px solid #edd09870;color:#fff1ca;letter-spacing:.08em}\n#shortWays svg{width:18px;height:18px}\n#shortWays b{font-weight:500}\n#shortWays button:hover{background:#21516bdb;border-color:#fff0be}\n#springStart:not(.hasLetter) svg+svg,#springStart.hasLetter svg:first-child{display:none}\n#shortWays #springStart.hasLetter{color:#ffd998;background:#1c3a4db5}\n@media(max-width:710px),(max-height:500px){\n #introTop,#shortWays{gap:8px}#shortWays button{height:37px;padding:0 13px;font-size:13px;letter-spacing:.03em;gap:5px}\n #shortWays svg{width:16px;height:16px}\n}\n@media(max-width:550px){#introTop>span{display:none}#shortWays{margin:0 auto 0 0}#introTop{gap:6px}}\n@media(max-width:361px){#shortWays button{font-size:12px;padding-inline:9px}#shortWays{gap:5px}}\n@media(max-height:348px){#shortWays button{height:33px;font-size:12px;padding-inline:11px}}\n#personActions #albumLink{color:#ffe1a0;background:#744d2847;border-color:#e2bf8299}\n#personActions:has(#albumLink:not([hidden])) button{padding-inline:13px}\n#album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 14px) max(13px,max(env(safe-area-inset-right),var(--outer-right,0px))) calc(max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) + 14px) max(13px,max(env(safe-area-inset-left),var(--outer-left,0px)));overflow:hidden;z-index:18}\n#album article{display:flex;flex-direction:column;gap:0;width:min(908px,100%);height:min(692px,100%);max-height:100%;margin:0;padding:0;background:radial-gradient(ellipse at 82% -5%,#265655a6,transparent 61%),linear-gradient(129deg,#0d1e30f8,#122c37fc 47%,#0e202dfd);border:1px solid #e3c38162;overflow:hidden;box-shadow:0 24px 90px #02091677}\n#album :is(header,footer){padding:15px clamp(16px,2.2vw,28px);flex:none}\n#album header{gap:16px;justify-content:flex-start}\n#album .albumHead{display:flex;align-items:center;gap:18px;flex:1;min-width:max-content}\n#album .albumHead h2{order:-1;white-space:nowrap;letter-spacing:.08em}\n#album .albumHead small{letter-spacing:.08em;border-left:1px solid #f6d69742;padding-left:18px}\n.folioSwitch{display:flex;gap:3px;padding:3px;background:#07142172;border-radius:30px;border:1px solid #eeead122}\n.folioSwitch button{font:500 13px/1 system-ui;height:31px;border-radius:24px;padding-inline:16px;color:#cbdbd9;white-space:nowrap}\n.folioSwitch button[aria-pressed=\"true\"]{background:#395257;color:#ffe9bc;box-shadow:inset 0 0 0 1px #f6dfab39}\n.folioSwitch b{font:400 11px/1 system-ui;opacity:.72;margin-left:4px;font-variant-numeric:tabular-nums}\n#folioGrid{display:grid;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:repeat(6,minmax(0,1fr));align-content:space-evenly;align-content:safe space-evenly;scrollbar-color:#ffc6804d transparent;scrollbar-width:thin;gap:clamp(12px,2.4vh,24px) 10px;border-top:1px solid #eed19829;padding:18px clamp(12px,2vw,30px);background:linear-gradient(165deg,#edfbea04,transparent)}\n.folioTile{display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:13px;gap:0;white-space:nowrap;min-width:0;touch-action:pan-y}\n.folioTile .porcelain{--side:min(11vw,13.5vh,101px);position:relative;border-radius:50% 50% 43% 43%;aspect-ratio:1;height:var(--side);margin:2px 0 7px;background:linear-gradient(145deg,#fce5ab,#b18752 40%,#eec68e 85%);padding:1px;box-shadow:0 5px 18px #07111c42;transition:transform .24s,box-shadow .24s}\n.folioTile .folioFace{display:block;width:100%;height:100%;background-size:1000% 1000%;border-radius:inherit;background-color:#436171}\n.folioTile:nth-child(3n+2) .folioFace{background-color:#545171}.folioTile:nth-child(3n+3) .folioFace{background-color:#45625c}\n.folioTile strong{font:600 16px/1.4 var(--title);letter-spacing:.06em;color:#fff1d5}\n.folioTile small{font:12px/1.35 system-ui;color:#adc3c2;margin-top:1px;max-width:100%;overflow:hidden;text-overflow:ellipsis}\n.folioTile em{position:absolute;bottom:1px;right:-10px;background:#184f50;border:1px solid #96d4b985;color:#ccffe3;letter-spacing:.05em;padding:3px 7px;font:500 10px/1.1 system-ui;border-radius:20px}\n#folioGrid.extra{grid-template-columns:repeat(3,minmax(0,1fr));align-content:center}\n#folioGrid.extra .porcelain{--side:min(15vw,22vh,128px)}\n#folioGrid.extra .porcelain:has(span+span){left:-12%}\n#folioGrid.extra .porcelain :nth-child(2){position:absolute;left:53%;bottom:0;width:76%;height:76%;border:1px solid #f6da99}\n#album footer{border-color:#eed19829;font-size:12px;letter-spacing:.07em;color:#d0dacc}\n#album footer button{height:36px;padding-inline:15px}\n#album #lastPage{color:#e6cf98;padding-left:0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#allPals{white-space:nowrap;flex-shrink:0}\n@media(hover:hover){.folioTile:hover .porcelain,.folioTile:focus-visible .porcelain{transform:translateY(-3px);box-shadow:0 5px 26px #f9c9784d}#albumStart:hover,#albumBtn:hover{background:#465660d9}}\n@media(max-width:660px) and (orientation:portrait){\n #album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 10px) 9px calc(max(env(safe-area-inset-bottom),var(--outer-bottom,0px)) + 10px)}\n #album article{height:100%;border-radius:22px}\n #album :is(header,footer){padding:12px 14px;gap:7px}\n #album .albumHead small{display:none}\n #album h2{font-size:21px}.folioSwitch button{padding:0 10px;font-size:12px}.folioSwitch b{font-size:10px;margin-left:2px}\n #folioGrid{grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;gap:19px 8px;padding:17px 12px 25px}\n #folioGrid.extra{grid-template-columns:minmax(0,1fr);align-content:safe center}\n #folioGrid .porcelain,#folioGrid.extra .porcelain{--side:min(20vw,12vh,93px)}\n #folioGrid.extra .porcelain:has(span+span){left:-5%}\n .folioTile strong{font-size:14px}.folioTile small{font-size:11px}\n #album footer button{padding:0 12px}\n #introType .startButtons{width:100%;gap:8px;justify-content:center}\n #introType .startButtons button{font-size:13px;letter-spacing:.02em;height:44px;gap:4px;padding:0 clamp(11px,4vw,19px)}\n #introType .startButtons button svg{width:15px}\n #friendsDock #albumBtn{padding-inline:11px;font-size:12px}\n #personActions:has(#albumLink:not([hidden])){gap:7px}\n #personActions:has(#albumLink:not([hidden])) button{padding-inline:13px}\n}\n@media(max-width:360px){#album .folioSwitch b,#albumStart>svg,#introType #setOut>svg,#albumBtn>svg{display:none}#personActions:has(#albumLink:not([hidden])) button{font-size:12px;padding-inline:10px}}\n@media(orientation:landscape) and (max-height:538px){\n #album{padding:calc(max(env(safe-area-inset-top),var(--outer-top,0px)) + 6px) max(12px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(5px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(12px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n #album article{border-radius:18px;height:100%}\n #album :is(header,footer){padding:6px 15px;gap:10px}\n #album header h2{font-size:20px}#album header small{display:none}\n #album .xBtn{width:32px;height:32px}\n .folioSwitch button{font-size:12px;height:26px;padding:0 12px}\n #folioGrid{align-content:start;grid-template-columns:repeat(6,minmax(0,1fr));padding:10px;gap:12px 4px}\n .folioTile .porcelain{--side:min(10.8vw,16.5vh);margin-bottom:4px}\n .folioTile strong{font:600 13px/1.42 var(--title)}.folioTile small{font-size:10px}\n #album footer button{height:30px}#album footer{font-size:11px}\n #introType .startButtons button{height:38px;padding-inline:14px;font-size:13px;gap:5px}\n #introType .startButtons{gap:9px}\n #friendsDock #albumBtn{height:33px;padding-inline:10px}\n #personActions:has(#albumLink:not([hidden])) button{font-size:12px;padding:0 11px}\n}\n@media(max-width:700px) and (orientation:landscape){.folioTile small{display:none}#introType .startButtons button{padding-inline:10px;font-size:12px}#albumStart>svg{display:none}}\n#album .albumHead{justify-content:flex-start;align-items:center;flex-direction:row}\n#album .albumHead h2{flex:initial;margin:0}\n#album header{justify-content:space-between}\n@media(orientation:landscape) and (max-height:538px){\n #album #folioGrid:not(.extra){grid-template-rows:repeat(3,minmax(0,1fr));align-content:stretch;gap:5px 4px;padding-block:6px 7px}\n #album #folioGrid:not(.extra) .folioTile{height:100%;justify-content:center;gap:1px;min-height:0}\n #album #folioGrid:not(.extra) .porcelain{height:calc(100% - 22px);max-height:min(9.5vw,84px);aspect-ratio:1;min-height:32px;margin:0 auto 1px}\n #album #folioGrid:not(.extra) .folioTile small{display:none}\n #album #folioGrid:not(.extra) .folioTile strong{line-height:1.32;letter-spacing:.025em;font-size:13px}\n #album .folioTile em{bottom:-1px;right:-13px;font-size:9px;padding:2px 4px}\n #album footer{padding-block:5px}\n}\n@media(max-height:335px) and (orientation:landscape){#album footer{display:none}#album .folioTile strong{font-size:12px}}\n/* Let the available column, not the device model, choose the action text. */\n#buddies #personActions{min-width:0;gap:5px;container:friendActions / inline-size}\n#buddies #personActions>button{min-width:0;flex:1 1 0;padding-inline:2px;letter-spacing:.02em;white-space:nowrap}\n#buddies #personActions #albumLink{flex-grow:1.21}\n#buddies #personActions #befriend{flex-grow:1.25}\n#personActions .swapFull{display:none}\n@container friendActions (min-width:254px){\n #buddies #personActions #befriend:has(.swapFull){flex-grow:1.85}\n #personActions .swapFull{display:block}#personActions .swapCompact{display:none}\n}\n@media(max-height:555px){\n #buddies .rightBook{grid-template-columns:minmax(55px,32%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;overflow:hidden;gap:4px;padding:6px}\n #buddies .friendBio{min-width:0;max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}\n #buddies #personActions>button{font-size:12px;height:34px}\n}\n@media(max-width:359px){\n #buddies footer{gap:5px}\n #buddies footer button{padding-inline:8px;font-size:12px}\n #buddies footer #unpair{padding-left:1px}\n #buddies #letsGo{min-width:81px}\n}\n#spring{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;z-index:6;--salt:#ffe4a5;padding:var(--top) var(--far) max(4vh,var(--base)) var(--near);background:linear-gradient(180deg,transparent 44%,#0212211f 61%,#06142780);pointer-events:auto}\n.tub{position:relative;width:min(680px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;border:1px solid #e4c37f77;box-shadow:0 12px 48px #06102155,inset 0 0 40px #23394377;background:radial-gradient(ellipse 64% 100% at 15% 0%,#25506197,transparent),linear-gradient(120deg,#0b2634ed,#142837fb);-webkit-backdrop-filter:blur(21px);backdrop-filter:blur(21px);padding:17px 21px 15px;border-radius:25px;color:var(--paper)}\n.tub header,.tub footer,#guests,#changeBather,#saltCaption,#saltCaption button,#guestFilter{display:flex;align-items:center;gap:13px}\n.tub footer{margin-top:14px;justify-content:space-between}\n#changeBather{padding-right:12px;gap:6px;flex-shrink:0;border-right:1px solid #ffda933b;max-width:41%;letter-spacing:.08em}\n#changeBather:hover:not(:disabled) b{color:var(--sun)}#changeBather b{font-size:15px;font-weight:600}\n#changeBather:disabled{opacity:1;cursor:default}#changeBather:disabled svg{display:none}\n#changeBather svg{height:16px;width:16px;color:#ffde9b}\n#springFace,#spring .folioFace,#letters .folioFace{display:block;flex-shrink:0;background-size:1000% 1000%;border-radius:50%;overflow:hidden}\n#springFace{width:53px;height:53px;box-shadow:0 0 0 1px #ffcf88b8;margin-right:3px}\n#spring .folioFace,#letters .folioFace{width:100%;height:100%;background-color:#426471}\n#spring .folioFace canvas,#letters .folioFace canvas{max-width:100%;max-height:100%;image-rendering:pixelated}\n#springMark{color:var(--salt);font-weight:500;letter-spacing:.105em;font-size:11px}\n#springWhisper{font-size:15px;letter-spacing:.045em;line-height:1.58;font-family:var(--title);font-weight:600;margin-top:2px}\n.mistTitle{flex:1;min-width:0}\n#springBack{align-self:flex-start;height:33px;width:33px;flex:none}\n#brews{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}\n.grain{position:relative;flex-direction:column;gap:4px;min-height:74px;padding:8px 1px 6px;background:#ebfffe0b;border:1px solid #b3e1f526;border-radius:12px;font-weight:500;font-size:13px;text-align:center;letter-spacing:.036em}\n.grain img{height:31px;width:31px;image-rendering:pixelated;filter:drop-shadow(0 3px 3px #000b164f)}\n.grain:is(:hover,:focus-visible){background-color:#ffffff1a}\n.grain[aria-pressed=true]{background:linear-gradient(150deg,#ffedbb29,#e6c0780d);box-shadow:inset 0 0 22px #edb04618;border-color:var(--hue);color:var(--hue)}\n.grain[aria-pressed=true]::after{content:\"\";position:absolute;width:5px;height:5px;top:7px;right:8px;transform:rotate(45deg);background:var(--hue)}\n#saltCaption{font-size:12px;letter-spacing:.05em;color:#c9d4cf}\n#saltCaption button{font-size:13px;gap:9px;min-height:36px;letter-spacing:.04em;color:#ffdb99}\n#saltCaption button b{font-weight:550;color:var(--salt)}\n#saltCaption button span{color:#d0dad7}#saltCaption button:hover span{color:#fff}\n#infuse,#pickPost{font-weight:600;min-width:128px;height:41px;white-space:nowrap;border-radius:32px;padding:0 22px}\n#infuse{margin-left:auto}\n#springChoice{display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;gap:9px}\n#springChoice button,#guestFilter button,#guestRoll button{min-height:43px;border-radius:12px;color:#ffdfab;background-color:#fbf7e10e;letter-spacing:.05em;border:1px solid #ffd48840}\n#springChoice button:hover,#guestRoll button:is([aria-pressed=true],:hover),#guestFilter button[aria-pressed=true]{background-color:#ffd48624;border-color:#ffdd87ab}\n#spring[data-step=ask] footer{display:none}\n#spring[data-step=guests]{align-items:center;background-color:#09192a68}\n#spring[data-step=guests] .tub{display:flex;flex-direction:column;overflow:hidden}\n#guests{flex:1;min-height:0;flex-direction:column;gap:11px;margin-top:14px}\n#guestFilter{width:100%;align-items:stretch;gap:6px}\n#guestFilter button{font-size:12px;white-space:nowrap;min-height:35px;border-radius:20px;padding:0 15px}\n#guestRoll{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;min-height:0;max-height:40dvh;overflow:auto;touch-action:pan-y;overscroll-behavior:contain;padding:3px 4px}\n#guestRoll button{height:52px;min-width:0;gap:8px;padding:6px 8px;color:var(--paper);font-size:13px;justify-content:flex-start}\n#guestRoll .folioFace{border-radius:9px;height:39px;width:39px}\n#keeps.withMail::after{content:\"\";position:absolute;top:1px;right:0;height:8px;width:8px;border-radius:50%;background:#ffc375;box-shadow:0 0 9px #ffc15a}\n#journalList button[data-mail] i{border-radius:12px;color:#ffd790;background:#e7be7a0c}\n#journalList button[data-mail=lake]{color:#ffe2a4}\n#actions #pickPost{position:relative;left:auto;bottom:auto;z-index:2;pointer-events:auto;box-shadow:0 5px 19px #07152d5c;letter-spacing:.04em}\n#actions:has(#pickPost:not([hidden])) #encounter{display:none}\n@media(min-width:901px){#actions:has(#pickPost:not([hidden])){bottom:calc(var(--base) + 58px)}}\n@media(max-width:530px){#actions:has(#pickPost:not([hidden])) :is(#boat svg,#encounter,#lotus i,#lotus svg){display:none}#actions:has(#pickPost:not([hidden])) button{padding-inline:11px;font-size:12px;letter-spacing:.025em}#actions #pickPost{min-width:95px}}\n#letters article{display:flex;flex-direction:column;gap:18px;width:min(860px,100%);height:min(552px,100%)}\n#letters footer{padding:0;border:0}\n#letters footer div{flex:1}\n#paperFold{flex:1;display:flex;gap:15px;min-height:0}\n#envelopes{flex:none;width:30%;display:flex;gap:6px;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}\n#envelopes button{border:1px solid transparent;background-color:#c3e8fa09;flex-shrink:0;gap:13px;padding:11px;min-height:70px;justify-content:flex-start;text-align:left;border-radius:14px;letter-spacing:.036em}\n#envelopes button[aria-current=true]{border-color:#e6c48780;background:linear-gradient(120deg,#eebe662e,#f2c4770d)}\n#envelopes button b{display:block;font-size:14px;font-weight:550;color:#ffdfaa}\n#envelopes button small{display:block;color:#cedad9;letter-spacing:0;line-height:1.66;margin-top:2px}\n#envelopes .folioFace{width:44px;height:44px}\n#letterSheet{flex:1;min-width:0;position:relative;overflow:auto;touch-action:pan-y;overscroll-behavior:contain;color:#45382e;background:radial-gradient(ellipse at 105% -18%,var(--wax),transparent 55%),linear-gradient(139deg,#fff5d9,#efe1c3);border-radius:5px 22px 5px 22px;padding:30px 36px;isolation:isolate;font-family:var(--title)}\n#letterSheet:before{position:absolute;inset:10px;content:\"\";border:1px solid #ac7c4956;border-radius:2px 15px 2px 15px;pointer-events:none;z-index:-1}\n#letterSheet:after{content:\"\";position:absolute;right:4%;bottom:6%;width:33%;aspect-ratio:1;z-index:-1;background:radial-gradient(transparent 33%,#cc974715 34% 35%,transparent 36% 44%,#cc974720 45% 47%,transparent 48% 55%,#cc974716 56% 57%,transparent 58%)}\n#letterText{position:relative;font-size:18px;letter-spacing:.084em;line-height:2}\n.letterMark{display:flex;gap:14px;font:500 12px/1.4 system-ui,sans-serif;letter-spacing:.09em;color:#816749;margin-top:9px}\n#letterText h3{color:#885735;font-size:16px;margin:24px 0 17px}\n#letterText p{background:repeating-linear-gradient(180deg,transparent 0 calc(2em - 1px),#95613731 calc(2em - 1px) 2em);font-weight:510}\n#letterText b{display:block;text-align:right;color:#713e2a;transform:rotate(-4deg);margin-top:16px;margin-right:2%;font-size:20px}\n#waxSeal{width:72px;height:79px;position:absolute;top:23px;right:28px;transform:rotate(6deg);background:var(--wax);border:4px dotted #fff4d8;padding:3px;box-shadow:0 2px 6px #39271f25}\n#waxSeal .folioFace{border-radius:0;background-color:#ac906f40}\n@media(max-width:690px) and (orientation:portrait){\n #spring{padding-inline:max(10px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(10px,max(env(safe-area-inset-right),var(--outer-right,0px)));padding-bottom:max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n .tub{padding:12px 11px 11px;border-radius:19px}.tub header,.tub footer{gap:8px}\n #springFace{width:38px;height:38px;margin:0}#changeBather{gap:0;flex-direction:column;max-width:27%;padding-right:8px}\n #changeBather b{font-size:12px;margin-top:2px}#changeBather:not(:disabled) b:after{content:\"﹀\";font-size:10px;vertical-align:middle;padding-left:2px}\n #changeBather svg{display:none}#springBack{width:29px;height:29px}\n #springWhisper{font-size:14px;line-height:1.53}#springMark{font-size:11px}\n #brews{gap:4px;margin-top:12px}.grain{min-height:68px;gap:6px;font-size:clamp(10px,2.96vw,12px);letter-spacing:0;line-height:1.25;border-radius:10px}.grain img{width:26px;height:26px}\n #saltCaption{font-size:11px;line-height:1.5}#saltCaption button{font-size:11px;gap:4px;letter-spacing:0}#saltCaption button b{flex-shrink:0}\n #infuse{height:39px;padding-inline:15px;min-width:103px;font-size:13px}.tub footer{margin-top:10px}\n #springChoice{gap:6px;grid-template-columns:1fr}#springChoice button{min-height:40px;font-size:13px}\n #guestRoll{grid-template-columns:repeat(2,1fr);gap:6px}\n #guestFilter button{padding:0 10px}#guestRoll button{height:43px;font-size:12px}\n #guestRoll .folioFace{width:29px;height:29px}\n #letters article{gap:12px;padding:16px 12px}\n #paperFold{flex-direction:column;gap:11px}\n #envelopes{width:100%;flex-direction:row;overflow-x:auto;overflow-y:hidden;touch-action:pan-x}\n #envelopes button{max-width:174px;padding:6px;gap:8px;min-height:54px}\n #envelopes button b{font-size:13px}#envelopes button small{font-size:10px}\n #envelopes .folioFace{width:35px;height:35px}#letterSheet{padding:20px 22px}\n #letterText{font-size:16px}#letterText h3{font-size:14px}.letterMark{font-size:10px;flex-direction:column;gap:3px;margin:3px 0}\n #waxSeal{width:56px;height:61px;top:19px;right:19px}\n #letters footer{gap:6px}#letters footer button{font-size:12px;padding:0 11px;height:37px}\n #pickPost{bottom:calc(var(--base) + 100px);font-size:13px;max-width:94%}\n}\n@media(max-height:500px) and (orientation:landscape){\n #spring{padding-top:max(7px,max(env(safe-area-inset-top),var(--outer-top,0px)));padding-bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));background:linear-gradient(transparent 54%,#0012225e)}\n .tub{padding:8px 14px 8px;border-radius:16px;width:min(588px,100%)}\n #springFace{width:36px;height:36px;margin-right:1px}#changeBather b{font-size:13px}#changeBather{padding-right:8px;gap:2px}\n .tub header{gap:10px}#springBack{width:29px;height:29px}#springMark{font-size:10px}\n #springWhisper{font-size:13px;margin:0;line-height:1.37}#springChoice{margin-top:8px}\n #brews{margin-top:7px;gap:6px}.grain{min-height:38px;font-size:12px;padding:4px 2px;flex-direction:row;border-radius:9px}\n .grain img{width:23px;height:23px}.grain[aria-pressed=true]:after{height:3px;width:3px;right:4px;top:4px}\n .tub footer{margin-top:5px}#saltCaption button{min-height:31px;font-size:12px}\n #infuse,#pickPost{height:33px;font-size:12px;min-width:113px;padding-inline:16px}\n #guests{margin-top:6px;gap:5px}#guestRoll{max-height:38vh;gap:5px}\n #guestRoll button{height:41px;font-size:12px}#guestRoll .folioFace{width:31px;height:31px}\n #guestFilter button{min-height:29px;font-size:11px}\n #springChoice button{font-size:12px;min-height:35px}\n #pickPost{bottom:calc(var(--base) + 43px)}\n #letters article{gap:8px;padding:10px 15px;max-width:750px}\n #letters header h2{font-size:19px}#letters header .xBtn{width:30px;height:30px}\n #letters footer button{height:32px;padding-inline:15px}\n #paperFold{gap:9px}#envelopes{width:29%}#envelopes button{padding:6px;gap:6px;min-height:48px}\n #envelopes .folioFace{width:34px;height:34px}#envelopes button b{font-size:12px}#envelopes button small{font-size:10px;line-height:1.32}\n #letterSheet{padding:11px 22px}.letterMark{font-size:10px;margin-top:4px}\n #letterText{font-size:14px;line-height:1.75}#letterText p{background:none}#letterText h3{font-size:13px;margin:9px 0 12px}#letterText b{font-size:15px;margin-top:5px}\n #waxSeal{width:42px;height:47px;top:10px;right:16px;border-width:2px}\n}\n\n#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{min-width:0;flex-wrap:wrap;gap:0 16px;line-height:1.42}\n#spring :is(#cupAfter,#springMoon){color:var(--salt);font-weight:600;position:relative}\n#spring :is(#cupAfter,#springMoon):before{content:'✦';font-size:10px}\n#spring :is(#cupAfter,#springMoon):hover{filter:brightness(1.25)}\n@media(max-width:600px){#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{gap:0 11px}}\n@media(max-width:355px){.tub footer{gap:4px}#spring:is([data-step=bloom],[data-step=table],[data-step=clink]) #saltCaption{gap:0 7px}#spring :is(#cupAfter,#springMoon):before{display:none}}\n\n#wishLake{position:absolute;inset:0;z-index:6;pointer-events:auto;touch-action:none;display:grid;place-items:center;font-size:14px;user-select:none;-webkit-user-select:none;background:linear-gradient(#02051365,transparent 21%,transparent 79%,#02071666);--skyBlue:#80c8f6}\n#wishLake[data-phase=\"edit\"],#wishLake[data-phase=\"gift\"]{background:radial-gradient(ellipse at 52% 22%,#17396733,#06152c92)}\n#sparkTop{position:absolute;z-index:2;top:var(--top);left:var(--near);right:var(--far);display:flex;align-items:center;gap:9px}\n#skyNames{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:#fff2d7;text-shadow:0 1px 8px #000,0 2px 16px #091327;font-size:14px;letter-spacing:.07em}\n#skyNames b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#skyFaces{display:flex;flex-shrink:0;padding-left:7px}\n#skyFaces .folioFace{display:block;background-size:1000% 1000%;width:35px;height:35px;overflow:hidden;border-radius:50%;border:1.5px solid #ebc891;background-color:#162c3f;margin-left:-7px}\n#skyFaces canvas{width:100%;height:100%;image-rendering:pixelated}\n#sparkTop button{width:43px;height:43px;border-radius:50%;background:#0a192f8c}\n#draftDesk,#inBottle{border:1px solid #f5dc9d59;border-radius:25px;padding:23px;background:radial-gradient(ellipse at 90% -20%,#2b6260bb,transparent 65%),linear-gradient(135deg,#142740fa,#08182af3);box-shadow:0 18px 70px #02091c66,inset 0 1px #fff2cf18;animation:emerge .55s ease both}\n#draftDesk{display:grid;grid-template:'info draw' 1fr 'info row' auto/215px 1fr;gap:16px 24px;width:min(calc(100% - var(--near) - var(--far)),814px,calc((100dvh - 302px)*1.672 + 282px));margin-top:34px}\n.pencil{grid-area:info;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:17px}\n.sparkHead em,#inBottle p{color:#fad391;font-size:11px;letter-spacing:.21em;font-style:normal}\n.sparkHead h2,#inBottle h2{font:600 30px/1.32 var(--title);letter-spacing:.089em;margin:8px 0;color:#fff0cc}\n#inkHint{color:#d6e6e4;line-height:1.85;font-size:14px;letter-spacing:.047em;min-height:3.7em;text-wrap:pretty}\n#inkBox{grid-area:draw;min-width:0;align-self:center}\n.inkFrame{width:100%;aspect-ratio:102/61;position:relative;border-radius:14px;background:radial-gradient(ellipse at 74% 135%,#175574,#0c223d 45%,#071028 90%);outline:1px solid #e8d6a452;box-shadow:inset 0 3px 14px #030c229c}\n#skyPad{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;position:absolute;inset:0;overflow:hidden;border-radius:inherit}\n#skyPlaceholder{display:grid;position:absolute;inset:0;place-items:center;color:#b4d2dfb3;letter-spacing:.12em;pointer-events:none}\n#inkPaint,#inkTools,.plate,#sparkBar,#shareSketch,#inkLine{display:flex;align-items:center}\n#inkPaint{gap:0;margin-left:-7px}\n#inkPaint button{height:40px;width:40px;position:relative;border-radius:50%}\n#inkPaint button i{width:21px;height:21px;display:block;border-radius:50%;background:radial-gradient(ellipse at 30% 23%,#fffbdf,var(--tone) 56%,var(--edge));box-shadow:0 1px 16px color-mix(in srgb,var(--tone) 28%,transparent)}\n#inkPaint button[aria-pressed=true]:before{content:'';position:absolute;inset:4px;border:1.4px solid var(--tone);border-radius:50%}\n#inkTools{gap:12px;color:#d2dfeb;font-size:13px}\n#inkTools i{height:13px;width:1px;background:#fce3ac44}#inkTools button{height:36px}\n#draftDesk button:disabled{opacity:.4;cursor:default}\n.plate{grid-area:row;justify-content:space-between;gap:8px}\n.plate button,#sparkBar button,#lightGift{padding:0 17px;min-height:43px;border-radius:40px;white-space:nowrap}\n#nextSketch{color:#d9e7ea;padding-left:0}#liftOff{padding:0 27px;font-weight:600}\n#inBottle{padding:calc(24px + 1.25vw) clamp(18px,5vw,63px);display:flex;flex-direction:column;align-items:center;gap:8px;max-width:94%}\n#inBottle>svg{width:69px;height:60px;margin-bottom:6px;color:#fdd589;filter:drop-shadow(0 0 12px #ffb94a99)}\n#inBottle h2{font-size:clamp(19px,5.3vw,32px)}\n#lightGift{font-weight:600;margin-top:13px;padding-inline:35px}\n#sparkBar,#inkLine,#shareSketch{position:absolute;bottom:var(--base);left:50%;transform:translateX(-50%);padding:7px;border-radius:40px;gap:4px;white-space:nowrap;background:linear-gradient(130deg,#19283cce,#0b2036d8);border-color:#e4cca05a}\n#sparkBar button{height:40px;padding:0 19px}\n#inkLine{padding:12px 23px;gap:10px;color:#fff3d2;max-width:calc(100% - var(--near) - var(--far));line-height:1.6;white-space:normal;border-radius:18px}\n#inkLine b{white-space:nowrap;color:#ffd893;font:600 16px/1.75 var(--title)}\n#shareSketch{z-index:3;flex-wrap:wrap;justify-content:center;gap:10px;width:min(440px,92%);padding:16px;white-space:normal;background:#102437f5;border-radius:22px}\n#shareSketch label{width:100%;text-align:center;color:#e0ece9}#shareSketch button{padding:0 12px;min-height:42px}\n#skyInvite{font:14px system-ui;color:#fcf0d4;background:#08172380;outline:0;border:1px solid var(--line);flex:1;min-width:0;border-radius:11px;padding:10px;user-select:text;-webkit-user-select:text}\n#letters footer:has(#inkDate) {gap:9px}\n#letters #inkDate{color:var(--sun)}\n@media(hover:hover){#wishLake button:not(.special):hover{background-color:#ffe6ad16;color:#fff1a8}#wishLake .special:hover{background:#ffe4a3}}\n@media(max-width:900px),(max-height:640px){\n #draftDesk{--room:min(calc((100dvh - 187px)*1.672),500px);grid-template-columns:178px 1fr;gap:13px 17px;padding:16px;width:min(calc(100% - var(--near) - var(--far)),calc(231px + var(--room)));border-radius:19px}\n .sparkHead h2{font-size:23px}.pencil{gap:11px}#inkPaint button{width:36px;height:36px}\n #inkHint{font-size:13px;line-height:1.63}#sparkTop button{width:37px;height:37px}\n .plate button,#sparkBar button{min-height:37px;font-size:13px}\n #letters footer:has(#inkDate) button{font-size:13px;padding-inline:14px}\n}\n@media(max-height:499px) and (orientation:landscape){\n #sparkTop{gap:7px}#sparkTop button{height:34px;width:34px}\n #skyFaces .folioFace{height:30px;width:30px}#skyNames{font-size:12px}\n #draftDesk{width:min(calc(100% - var(--near) - var(--far)),calc((100dvh - 147px)*1.671 + 232px));margin-top:40px;gap:10px 14px;padding:13px}\n .pencil{gap:6px}.sparkHead h2{margin:3px 0 6px}#inkTools button{height:32px}\n #inkHint{font-size:12px;min-height:0}#inkLine{bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)));font-size:13px;padding:8px 17px}#inkLine b{font-size:14px}\n #sparkBar{padding:4px}#sparkBar button{height:35px;min-height:35px}\n #inBottle{padding:12px 28px;gap:2px;margin-top:25px}#inBottle h2{font-size:22px}\n #inBottle>svg{width:44px;height:39px}#lightGift{margin-top:5px;min-height:35px}\n}\n@media(max-height:339px) and (orientation:landscape){#draftDesk{margin-top:36px;gap:7px 11px;padding:11px}.sparkHead em{display:none}#nextSketch{font-size:12px;padding-right:0}#liftOff{font-size:12px;padding-inline:12px}.plate button{min-height:34px}}\n@media(max-width:610px) and (orientation:portrait){\n #draftDesk{display:flex;flex-direction:column;gap:16px;width:min(92%,450px);padding:19px;margin-top:26px;max-height:calc(100dvh - var(--top) - var(--base) - 52px);overflow-y:auto;touch-action:pan-y}\n .pencil{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;width:100%;gap:8px 2px;align-items:center}\n .sparkHead{grid-area:1/1/2/-1}#inkPaint{grid-area:2/1/3/2}#inkPaint button{width:34px;height:36px}\n #inkTools{grid-area:2/2/3/3;justify-content:flex-end}\n .sparkHead h2{margin:5px 0}#inkHint{min-height:0;font-size:13px}\n #inkBox,.plate{width:100%;flex-shrink:0}#skyNames{font-size:12px;gap:6px}\n #skyFaces .folioFace{height:31px;width:31px}\n #sparkBar{padding:5px;gap:0}#sparkBar button{font-size:13px;letter-spacing:.01em;padding-inline:10px;height:40px}#againInk svg{display:none}\n #inkLine{width:90%;flex-direction:column;align-items:flex-start;padding:11px 18px;gap:2px}\n #letters footer:has(#inkDate){justify-content:space-between;gap:5px}#letters footer:has(#inkDate) div{display:none}\n #letters footer:has(#inkDate) button{font-size:12px;letter-spacing:.01em;padding-inline:10px}\n}\n@media(max-width:360px){\n #draftDesk{padding:14px;gap:12px}.sparkHead em{display:none}#inkPaint button{width:30px;height:30px}#inkPaint button i{height:17px;width:17px}#inkTools{gap:6px;font-size:12px}\n #letters footer:has(#inkDate) button{font-size:12px;letter-spacing:0;padding-inline:7px}\n #sparkBar button{font-size:12px;padding-inline:8px}#skyNames{letter-spacing:0}#skyFaces .folioFace{width:25px;height:25px}\n}\n\n#sparkTop #keepInk{border-radius:30px;padding:0 15px;gap:6px;width:auto;color:#f9ead6;font-size:13px}\n#keepInk b{font-weight:500;white-space:nowrap}\n#keepInk svg{width:17px;height:17px}\n#keepInk[aria-pressed=true] svg{fill:currentColor;color:#ffe39d}\n#sparkNews{position:absolute;bottom:calc(var(--base) + 71px);left:50%;transform:translateX(-50%);width:max-content;max-width:89%;text-align:center;background:#0a1a30dc;padding:8px 18px;line-height:1.58;font-size:13px;pointer-events:none}\n#skyBook article{display:flex;flex-direction:column;width:min(760px,100%);gap:19px}\n#skyBook header>div{flex:auto}\n#fromSkies{border-radius:30px;font-size:13px;padding:0 15px;height:37px;gap:5px}\n#skyShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;min-height:0;scrollbar-width:thin}\n#skyShelf button{display:flex;min-width:0;flex-direction:column;align-items:stretch;gap:6px;border-radius:14px;overflow:hidden;background:#b6d2ed0a;border:1px solid #fce3b931;color:#f4e6c8;padding:6px 6px 11px;text-align:left}\n#skyShelf canvas{width:100%;height:auto;aspect-ratio:102/61;image-rendering:auto;border-radius:9px}\n#skyShelf strong,#skyShelf small{display:block;min-width:0;padding:0 6px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}\n#skyShelf strong{font:600 16px/1.4 var(--title);letter-spacing:.056em}\n#skyShelf small{font-size:11px;letter-spacing:.05em;color:#b8ced5}\n#afterSky{font-size:12px;line-height:1.55;color:#bcd1d4}\n@media(hover:hover){#skyShelf button:hover{background:#e7be761f;border-color:#e7ca91aa}}\n@media(max-width:600px) and (orientation:portrait){\n #skyShelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}\n #skyShelf strong{font-size:14px;letter-spacing:.016em}#skyShelf small{font-size:10px}\n #skyBook article{gap:14px;padding:18px 13px}#skyBook h2{font-size:21px}\n #skyBook header{gap:7px}\n #sparkTop #keepInk{font-size:12px;padding:0 8px;gap:4px}\n}\n@media(max-height:470px) and (orientation:landscape){\n #sparkTop #keepInk{font-size:12px;padding:0 12px}\n #skyBook article{padding:11px 16px;gap:10px}\n #skyBook h2{font-size:19px}#skyBook header small{display:none}\n #skyBook header button{height:32px}#skyBook .xBtn{width:32px}\n #skyShelf{gap:9px;grid-template-columns:repeat(3,minmax(0,1fr))}\n #skyShelf button{padding:5px 5px 8px;gap:4px}#skyShelf strong{font-size:14px}\n #afterSky{font-size:11px}#sparkNews{bottom:calc(var(--base) + 54px);font-size:12px}\n}\n@media(max-height:340px){#afterSky{display:none}}\n#listening article{display:flex;flex-direction:column;gap:16px;max-width:427px}\n#listening header>div{flex:auto}\n#listening header small{letter-spacing:.11em}\n#listening .glass{border-radius:24px;font-size:13px;height:37px;padding:0 15px}\n#listening label{display:flex;align-items:center;gap:16px;font-size:14px;color:#f1e5cd;letter-spacing:.09em}\n#listening input{appearance:none;-webkit-appearance:none;padding:0;margin:0;flex:1 1 64px;min-width:30px;height:36px;border:none;touch-action:none;cursor:pointer;border-radius:3px;background:linear-gradient(90deg,#e1b577,#ffe5a6 var(--howmuch),#d3efee36 var(--howmuch)) center/100% 5px no-repeat}\n#listening input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border:2px solid #feebbb;background:#ffda93;width:20px;height:20px;border-radius:30px;box-shadow:0 2px 8px #10242b80}\n#listening input::-moz-range-thumb{border:2px solid #ffedbd;background:#efc181;width:16px;height:16px;border-radius:50%}\n#listening output{font-variant-numeric:tabular-nums;min-width:31px;text-align:right}\n#listening footer{gap:9px}\n#listening #roomReset{width:auto;margin-left:auto;padding:0 2px;font-size:13px;color:var(--muted)}\n#listening footer [aria-pressed=true]{background:#f6d28c22;color:var(--sun);border-color:#efd29199}\n@media(max-width:374px){\n #listening article{padding:18px 15px}\n #listening footer{gap:5px}\n #listening :is(.glass,#roomReset){font-size:12px;letter-spacing:.02em;padding:0 10px}\n}\n@media(max-height:400px){\n #listening article{padding:15px 20px;gap:8px;max-height:100%;overflow:auto}\n #listening .glass{height:34px}#listening footer{padding-top:10px}\n}\n\n/* Narrow landscape phones have plenty of width but almost no spare height.\n   Keep the two control groups level with each other, away from the companions. */\n@media(min-width:540px) and (max-width:690px) and (max-height:538px){\n #walknav{left:var(--near);bottom:var(--base);transform:none}\n #optics{right:var(--far);transform:none}\n #here strong{max-width:78px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}\n #here .caret,#cruise svg{display:none}\n #here{padding-inline:4px}#optics button{min-width:32px}\n #actions{bottom:calc(var(--base) + 47px)}\n #companion{bottom:calc(var(--base) + 48px);min-height:45px;padding-block:4px}\n #list,#waypoints{bottom:calc(var(--base) + 47px);max-height:calc(100dvh - 90px)}\n #stick,:host(.meeting) #stick{bottom:calc(var(--base) + 57px)}\n #whoName{font-size:16px}\n}\n@media(min-width:540px) and (max-width:626px) and (max-height:538px){\n #walknav .compass,#way svg{display:none}\n #here strong{max-width:58px}\n #optics button,#walknav button{min-width:30px}\n #way,#cruise{padding-inline:5px}\n nav hr{margin-inline:2px}\n}\n\n@media(max-height:555px) and (min-width:540px) and (max-width:890px) {\n #skySpeech,#how,#cue,#progress,#nearby{\n  left:calc(50% + 123px + (var(--near) - var(--far)) / 2);\n  top:calc(var(--top) + 47px);bottom:auto;\n  max-width:min(465px,calc(100vw - var(--near) - var(--far) - 250px));\n }\n #skySpeech{letter-spacing:.025em;line-height:1.55}\n #progress,#nearby{min-width:0;font-size:12px}\n #via span{display:none}\n #options button{padding:0 10px;font-size:12px}\n}\n@media(max-height:555px) and (min-width:891px) {\n #skySpeech{max-width:min(470px,calc(100vw - var(--near) - var(--far) - 390px))}\n}\n\n/* One tap reveals the occasional controls without moving the camera buttons. */\n#moreShelf{display:contents}\n#fastMore{display:none}\n#optics hr{order:1}#photo{order:2}#clean{order:3}#manual{order:4}\n@media (orientation:landscape) and (max-height:560px) and (max-width:1200px){\n #optics{isolation:isolate}\n #optics hr{display:none}\n #optics button{min-width:37px;height:36px}\n #fastMore{display:flex;order:5}\n #fastMore[aria-expanded=true]{background:#edbd683a;color:#ffda8a}\n #fastMore[aria-expanded=false]~#moreShelf{display:none}\n #fastMore[aria-expanded=true]~#moreShelf{display:flex;position:absolute;bottom:calc(100% + 7px);right:0;flex-direction:row;align-items:center;border-radius:25px;padding:3px;gap:2px;pointer-events:auto;background:linear-gradient(115deg,#24383bf5,#13212afa);z-index:5}\n #moreShelf button{width:39px;height:38px}\n}\n@media (orientation:landscape) and (max-height:380px) and (max-width:656px){\n #optics button{min-width:32px;height:32px}\n #optics #moreShelf button{width:35px;height:34px}\n}\n@media(max-width:540px) and (orientation:landscape){\n #walknav{left:var(--near);transform:none;bottom:var(--base)}\n #optics{right:var(--far);transform:none}\n #here strong{max-width:54px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}\n #here .caret,#cruise svg,#walknav .compass,#way svg{display:none}\n #way,#cruise{padding:0 5px}\n #optics button,#walknav button{min-width:29px}\n #actions{bottom:calc(var(--base) + 47px)}\n}\n#dawnTalk{position:absolute;inset:0;z-index:13;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(0deg,#030911ad,transparent 69%);padding:12px max(14px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(19px,calc(12px + max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px)));color:#fff6e6}\n#dawnTalk article{width:min(580px,100%);border:1px solid #ddc59665;background:linear-gradient(125deg,#192d39ed,#101d30f5 86%);box-shadow:inset 0 1px #fff8bc12,0 16px 65px #040e1780;border-radius:18px;display:flex;align-items:center;gap:18px;padding:19px 23px;backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y}\n#dawnTalk article>section{flex:1;min-width:0;text-align:left}\n#dawnTalk header{display:flex;align-items:center;gap:11px;color:var(--sun);font:600 16px/1.45 var(--title);letter-spacing:.11em}\n#dawnTalk header i{height:1px;background:linear-gradient(to right,#ffe3b744,transparent);flex:1}\n#dawnTalk header small{color:#ebeddfa1;font-weight:400;font-size:11px;line-height:1.3;font-family:inherit;letter-spacing:.04em}\n#dawnTalk p{font-size:15px;line-height:1.78;white-space:pre-line;letter-spacing:.021em;margin:7px 0 14px}\n#dawnAnswers{display:flex;flex-wrap:wrap;gap:8px}\n#dawnAnswers button{font-size:13px;padding:0 17px;min-height:39px;line-height:1.35;border-radius:40px;letter-spacing:.045em;max-width:100%}\n#dawnFace:empty{display:none}\n#dawnFace .folioFace{width:76px;height:76px;border-radius:50%;border:1px solid #ffdea988;box-shadow:0 0 0 4px #ffffff0b,0 8px 25px #0003}\n#dawnShutter{position:absolute;inset:0;opacity:0;background:#0d1829;z-index:15;pointer-events:none}\n@media(max-height:510px),(max-width:560px){\n #dawnTalk article{padding:12px 15px;gap:13px;border-radius:14px}\n #dawnTalk p{font-size:14px;line-height:1.56;margin:4px 0 9px}\n #dawnAnswers button{min-height:35px;font-size:13px;padding:0 13px}\n #dawnFace .folioFace{width:56px;height:56px}\n}\n@media(max-width:420px){#dawnFace{align-self:flex-start}#dawnFace .folioFace{width:43px;height:43px}#dawnTalk header small{display:none}}\n/* Contact prints, brass pegs and fine linen string. Keep the letter\n   exporter intact; only the active photo presentation gets this layout. */\n#memo.hasPhoto,#photoWall{\n grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)\n}\n#memo.hasPhoto article{\n max-width:min(100%,1140px);width:max-content;gap:12px;overflow:auto;overscroll-behavior:contain;\n padding:18px 20px 16px\n}\n#memo.hasPhoto article>div:first-child{max-width:100%;min-width:0;min-height:0;place-self:center}\n#memo.hasPhoto #film{max-height:calc(100dvh - var(--top) - var(--base) - 226px);box-shadow:0 9px 24px #02080f70;min-width:0}\n#memo.hasPhoto #filmTools{display:flex;gap:11px;flex-direction:column;max-width:100%;flex:none}\n#filmReview,#wallNote,#wallCaption{line-height:1.68;letter-spacing:.062em;text-align:center;font-size:14px;color:#f0d596;min-height:1.68em;max-width:38em;text-wrap:pretty}\n#memo.hasPhoto #filmTools nav{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}\n#memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{\n min-height:38px;white-space:nowrap;height:auto;padding:6px 16px;font-size:13px;letter-spacing:.05em;border-radius:25px\n}\n#memo.hasPhoto #hangPrint{border-color:#ffdf969e;color:#ffe6ba;background:#52352366}\n#memo.hasPhoto #hangPrint:disabled{color:#aac5b8;border-color:#a8d6ba70;background:#15332b99;cursor:default}\n#memo.hasPhoto footer{align-items:center;max-width:100%;gap:7px;flex-wrap:wrap}\n#photoWall article{\n display:grid;grid-template-areas:'h' 'photos' 'voice' 'f';\n grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto;\n gap:17px;max-height:100%;width:min(100%,880px);height:min(100%,680px);overflow:hidden\n}\n#photoWall #wallCount{letter-spacing:.125em}\n#photoWall footer{justify-content:center}\n#wallHangers,#wallDetail{\n grid-area:photos;min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;margin:0;\n border-radius:16px;border:1px solid #b6956359;box-shadow:inset 0 6px 24px #0e10154b;\n background:radial-gradient(ellipse at 68% -12%,#ffc87d3d,transparent 64%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers{\n display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));\n grid-auto-rows:180px;align-content:start;padding:0 20px;scrollbar-width:thin;\n background:repeating-linear-gradient(180deg,transparent 0 20px,#d3ac7229 20px 21px,#cead7299 21px 22px,transparent 23px 180px),\n radial-gradient(ellipse at 72% -17%,#ffc87d42,transparent 70%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers button{display:grid;place-items:center;position:relative;padding:23px 8px 10px;min-width:0;min-height:0}\n#wallHangers button::before{\n content:'';position:absolute;z-index:1;top:12px;left:50%;height:20px;width:7px;border-radius:2px;\n background:linear-gradient(90deg,#a57542,#e3b676 28% 74%,#96653e 75%);\n box-shadow:0 1px 2px #160b0bad,1px 1px 3px #16111bb3;transform:translateX(-50%) rotate(-7deg)\n}\n#wallHangers img{\n align-self:start;object-fit:contain;max-height:146px;max-width:100%;border:2px solid #efe6d5;\n background:#f6edda;box-shadow:0 4px 9px #0308158c;transform:rotate(-2deg);transform-origin:top center;transition:transform .2s\n}\n#wallHangers button:nth-child(even) img{transform:rotate(2deg)}\n#wallHangers button:nth-child(3n) img{transform:rotate(-1deg)}\n#wallHangers button:focus-visible img{transform:rotate(0) scale(1.04)}\n@media(hover:hover){#wallHangers button:hover img{transform:rotate(0) scale(1.04)}}\n#wallHangers.emptyWall{display:grid;grid-template-columns:1fr;grid-template-rows:1fr;place-items:center}\n.firstPrint{display:grid;gap:12px;text-align:center;max-width:24em;color:#fff2d1;padding:26px 6px}\n.firstPrint h3{font:600 24px/1.5 var(--title);letter-spacing:.15em}\n.firstPrint p{font-size:13px;letter-spacing:.08em;line-height:1.7;color:#e1cfaa}\n#wallDetail{display:grid;place-items:center;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:14px;padding:18px}\n#wallPrint{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 5px 16px #0a060aaa;user-select:auto;-webkit-user-select:auto}\n#wallNote{grid-area:voice;justify-self:center;max-width:100%;color:#ffdf9f}\n#wallCaption{color:#fdf0d0}\n#photoWall #wallRemove{color:#f6bc95}\n#viewfinder{\n position:absolute;inset:0;pointer-events:none;z-index:1;\n background:linear-gradient(to bottom,#0a152253,transparent 15%,transparent 78%,#09172947)\n}\n#viewfinder::before{\n content:'';position:absolute;inset:calc(var(--top) + 5px) calc(var(--far) + 5px) calc(var(--base) + 5px) calc(var(--near) + 5px);\n --wire:linear-gradient(#fff5dad9,#fff5dad9);\n background:var(--wire) left top/22px 1px,var(--wire) left top/1px 22px,var(--wire) right top/22px 1px,var(--wire) right top/1px 22px,\n var(--wire) left bottom/22px 1px,var(--wire) left bottom/1px 22px,var(--wire) right bottom/22px 1px,var(--wire) right bottom/1px 22px;\n background-repeat:no-repeat;filter:drop-shadow(0 1px 1px #111c)\n}\n#viewfinder button{position:absolute;pointer-events:auto;border-radius:50%;filter:drop-shadow(0 3px 5px #1018246b)}\n#finderShot{\n width:66px;height:66px;right:calc(var(--far) + 24px);top:calc(50% - 33px);\n border:2px solid #ffedc5;background:#07142244\n}\n#finderShot i{width:52px;height:52px;background:#fff1d3;border-radius:50%}\n#finderOut{width:42px;height:42px;top:calc(var(--top) + 15px);right:calc(var(--far) + 17px)}\n#finderPrompt{\n position:absolute;top:calc(var(--top) + 7px);left:50%;transform:translateX(-50%);\n border-radius:18px;padding:7px 15px;max-width:min(58vw,430px);width:max-content;\n text-align:center;letter-spacing:.065em;color:#fff1ce;background:#061425b0;\n font-size:13px;line-height:1.6;text-shadow:0 1px 5px #07131d;animation:finderFade 5s both\n}\n@keyframes finderFade{0%,68%{opacity:1}100%{opacity:0}}\n:host(.shooting) .trim>*:not(#stick){visibility:hidden!important;pointer-events:none!important}\n:host(.shooting) .trim #stick{bottom:calc(var(--base) + 25px);left:calc(var(--near) + 23px);opacity:.8}\n@media(max-width:600px){\n #memo.hasPhoto article{padding:15px 10px}\n #memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{padding:6px 11px;font-size:12px}\n #filmReview,#wallNote,#wallCaption{font-size:13px}\n #photoWall article{padding:16px 13px;gap:12px}\n #wallHangers{grid-template-columns:repeat(auto-fit,minmax(min(100%,119px),1fr));padding-inline:9px}\n #wallDetail{padding:12px;gap:9px}\n #finderPrompt{max-width:calc(100vw - 154px);padding:6px 11px;font-size:12px}\n}\n@media(max-width:390px){\n #memo.hasPhoto #filmTools button,#memo.hasPhoto footer button,#photoWall footer button{padding-inline:8px}\n #memo.hasPhoto #filmTools nav{gap:4px}\n}\n@media(orientation:portrait){\n #finderShot{top:auto;bottom:calc(var(--base) + 23px);right:calc(50% - 33px)}\n}\n@media(max-height:490px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto,#photoWall{padding-top:max(8px,max(env(safe-area-inset-top),var(--outer-top,0px)));padding-bottom:max(8px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px)))}\n #memo.hasPhoto article{display:grid;grid-template-columns:minmax(0,1fr) clamp(194px,28vw,232px);grid-template-rows:minmax(0,1fr) auto;\n  grid-template-areas:\"paper options\" \"paper f\";gap:10px 15px;width:min(100%,950px);height:100%;padding:13px 15px}\n #memo.hasPhoto article>div:first-child{grid-area:paper;display:flex;justify-content:center;align-items:center;height:100%;max-width:100%}\n #memo.hasPhoto #film{max-height:calc(100dvh - var(--top) - var(--base) - 44px);min-width:0}\n #memo.hasPhoto #filmTools{grid-area:options;align-self:end;gap:10px}\n #memo.hasPhoto #filmTools nav,#memo.hasPhoto footer{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n #memo.hasPhoto :is(#filmTools nav,footer) button{height:36px;min-height:32px;padding:3px 4px;font-size:12px;width:100%}\n #memo.hasPhoto #shareFilm:not([hidden]){grid-column:1 / 3}\n #memo.hasPhoto #filmReview{text-align:left;font-size:13px;line-height:1.55}\n #photoWall article{padding:10px 16px;gap:8px}\n #photoWall footer{padding-top:7px}\n #photoWall footer button{height:35px;min-height:32px;font-size:12px}\n #wallDetail{grid-template-columns:minmax(0,1fr) clamp(136px,30%,250px);grid-template-rows:minmax(0,1fr);padding:8px 13px}\n #wallCaption{text-align:left}\n #wallNote,#wallCaption{font-size:12px}\n #wallHangers{grid-template-columns:repeat(auto-fit,minmax(min(100%,124px),1fr));grid-auto-rows:144px;\n  background-size:100% 144px,100% 100%,100% 100%;padding-inline:9px}\n #wallHangers img{max-height:112px}\n .firstPrint{gap:4px;padding:15px 4px}\n .firstPrint h3{font-size:19px}\n}\n@media(max-height:345px){\n #memo.hasPhoto article{gap:6px 10px;padding:9px 12px}\n #memo.hasPhoto #filmTools{gap:6px}\n #memo.hasPhoto #filmReview{font-size:12px}\n #photoWall article{padding:7px 11px;gap:6px}\n #photoWall footer{padding-top:5px}\n}\n@media(prefers-reduced-motion:reduce){#wallHangers img{transition:none}#finderPrompt{animation:none}}\n#filmIdentity{display:none;color:#eed699;letter-spacing:.16em;font:600 18px/1.38 var(--title)}\n#filmIdentity #filmAvatar{height:56px;width:56px;display:grid;place-items:center;border-radius:50%;background:#32454e;box-shadow:0 0 0 3px #142937,0 0 0 4px #cca55c88,0 4px 18px #070d1652}\n#filmAvatar svg{height:25px;width:25px}\n#filmAvatar .folioFace{display:block;width:100%;height:100%;border-radius:inherit;background-size:1000% 1000%;overflow:hidden}\n@media(max-height:490px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmTools{width:100%;align-self:stretch;align-items:stretch;justify-content:flex-end;gap:10px}\n #memo.hasPhoto #filmIdentity{display:flex;justify-content:center;align-items:center;gap:13px;flex-direction:column;flex-grow:1}\n #memo.hasPhoto #filmReview{padding-inline:3px}\n #memo.hasPhoto #filmTools nav{width:100%}\n}\n@media(max-height:378px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmIdentity{flex-direction:row;font-size:16px}\n #memo.hasPhoto #filmAvatar{width:38px;height:38px}\n #memo.hasPhoto #filmTools{gap:8px}\n}\n@media(max-height:308px) and (min-aspect-ratio:5/4){\n #memo.hasPhoto #filmIdentity{display:none}\n #memo.hasPhoto #filmTools{justify-content:center}\n}\n#wallHangers.onePrint{\n grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding-inline:14px;\n background:linear-gradient(180deg,transparent 20px,#d3ac7229 20px 21px,#cead7299 21px 22px,transparent 23px),\n radial-gradient(ellipse at 72% -17%,#ffc87d42,transparent 70%),linear-gradient(125deg,#28262a,#1c252c)\n}\n#wallHangers.onePrint button{height:100%;grid-template-rows:minmax(0,1fr);padding-bottom:22px}\n#wallHangers.onePrint img{max-height:min(100%,374px)}\n/* A dark cloth cover beside a page of small appointments. */\n#promises{position:absolute;inset:0;z-index:12;background:#040d18a3;display:grid;place-items:center;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);padding:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(12px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(14px,max(env(safe-area-inset-left),var(--outer-left,0px)));touch-action:none}\n.promiseBook{height:min(602px,87vh,100%);max-height:100%;width:min(930px,100%);display:grid;grid-template-columns:1.02fr 1fr;background:#163137;border:1px solid #f7da9b8c;border-radius:24px;overflow:hidden;box-shadow:0 16px 90px #04091299,0 0 0 5px #203537,0 0 0 6px #e6d2a857;isolation:isolate}\n.promiseBook button{font-weight:500}\n#promiseCover{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;background:#11373c}\n#promiseCover:after,#promiseView{position:absolute;inset:0;pointer-events:none;content:\"\";z-index:-1}\n#promiseView{background-size:cover;background-position:center;image-rendering:auto;transition:opacity .2s;opacity:.99}\n#promiseCover:after{background:linear-gradient(0deg,#081a2bfc,#0c2337df 28%,#0a1b2d82 54%,#0e1d2b0d 84%,#070c1866),linear-gradient(-90deg,#0004,#0000 7%)}\n.pcHead{position:absolute;inset:8% 0 auto;display:flex;align-items:center;justify-content:center;gap:14px;text-shadow:0 1px 9px #081429;letter-spacing:.25em;font:600 11px var(--title);color:#fff0cd}\n.pcHead i{width:33px;height:1px;background:#ffe1ac9e}\n.pcWords{width:100%;padding:clamp(21px,3vw,49px);color:#fff3d8;text-align:left;display:grid;justify-items:start;align-items:end;grid-template-columns:1fr}\n#promises .folioFace,#dawnFace .folioFace{display:block;background-size:1000% 1000%;background-color:#355063}\n#promiseCast{display:flex;margin-bottom:17px}\n#promiseCast .folioFace{width:65px;height:65px;border-radius:50%;box-shadow:0 0 0 1px #31241e,0 6px 15px #02081466;outline:1px solid #ffdfa6;border:3px solid #243644;margin-right:-7px}\n#promiseCast .folioFace:nth-child(2){transform:translateY(8%) scale(.85)}\n.pcWhen{font-size:12px;letter-spacing:.16em;color:#ffe1a8;font-weight:500;line-height:1.52}\n#promiseTitle{font:600 clamp(26px,3vw,36px)/1.27 var(--title);letter-spacing:.08em;margin:8px 0 10px;text-shadow:0 2px 12px #020b1c}\n#promiseLetter{color:#f8efdfdd;font-size:15px;font-weight:400;line-height:1.8;letter-spacing:.034em;max-width:26em;min-height:3.6em;margin:0 0 19px;white-space:pre-line}\n#promiseGo{height:46px;border-radius:35px;padding:0 24px;gap:18px;letter-spacing:.09em;font-size:15px;box-shadow:0 6px 22px #0a0e1878}\n#promiseGo svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}\n.pcPage{display:grid;min-height:0;min-width:0;grid-template-rows:auto minmax(0,1fr) auto;color:#442e23;background:radial-gradient(ellipse at top right,#fffae7aa,transparent 65%),linear-gradient(90deg,#61441f33,transparent 5%),#f2e6cf}\n.pcPage header,.pcPage footer,.pcTabs,.pcLine{display:flex;align-items:center}\n.pcPage header{padding:17px 22px 12px 28px;justify-content:space-between;border-bottom:1px solid #7a593b36}\n.pcPage button{color:#50372b;box-shadow:none}\n.pcPage .xBtn{color:#6e533e;border:1px solid #a7896254;background:#e1c8a53b}\n.pcTabs{gap:20px}\n.pcTabs button{position:relative;font:600 17px/36px var(--title);letter-spacing:.1em;color:#856849;padding:0}\n.pcTabs button[aria-pressed=true]{color:#164d4e}\n.pcTabs button[aria-pressed=true]:after{content:\"\";position:absolute;inset:auto .2em -4px .1em;height:2px;border-radius:2px;background:#30605b}\n#promiseList{padding:9px 15px 12px 19px;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#98744e60 transparent;touch-action:pan-y;scroll-padding:12px}\n#promiseList .pcLine{width:100%;gap:14px;padding:13px 14px;text-align:left;justify-content:flex-start;min-height:75px;border-bottom:1px solid #73573826;transition:background .2s;position:relative;touch-action:pan-y}\n#promiseList .pcLine[aria-current=true]{border-color:transparent;background:#1e524f14;box-shadow:inset 0 0 0 1px #3e695a6b;border-radius:12px;color:#174744}\n#promiseList .pcLine:hover{background:#73522d11}\n.pcLine .folioFace,.pcMark{width:48px;height:48px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #6853384a;overflow:hidden}\n.pcMark{display:grid;place-items:center;background:#32645d;color:#ffe9b2;font:600 21px var(--title);border:3px double #cfa369}\n.pcLine>div{flex:1;min-width:0;display:grid;gap:5px}\n.pcLine strong{font:600 17px/1.4 var(--title);letter-spacing:.055em;white-space:normal}\n.pcLine small{font-size:12px;line-height:1.45;color:#77593f;letter-spacing:.04em;white-space:normal}\n.pcLine em{border:1px solid #9c442f99;font:500 11px/1.5 var(--title);letter-spacing:.09em;padding:3px 4px 3px 6px;color:#953d2e;transform:rotate(-5deg);white-space:nowrap;border-radius:4px}\n.pcLine em.blank{font:400 23px/1 var(--title);border:0;transform:none;color:#9e7d57}\n.pcPage footer{justify-content:center;gap:clamp(8px,1.25vw,17px);border-top:1px solid #8561393a;padding:7px 9px}\n.pcPage footer button{height:38px;font-size:13px;color:#584331;letter-spacing:.045em;white-space:nowrap}\n.pcPage footer i{height:12px;width:1px;background:#6f4b2845}\n#firstDates{color:#ffe3ad;border-color:#d4b67d88!important;background:linear-gradient(140deg,#225658aa,#173044d8)!important}\n#datesFromLetter{display:flex;color:#6d3d2b;background:#c5833318;border:1px solid #98573166;font-size:13px;letter-spacing:.05em;border-radius:22px;margin-top:14px;padding:8px 16px;min-height:36px}\n#dawnCue{position:absolute;pointer-events:none;left:50%;top:calc(var(--top,14px) + 22px);transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:9px;color:#fff6d9;padding:8px 19px;border-radius:60px;background:#0b1d2abf;box-shadow:0 2px 28px #06152738,inset 0 0 0 1px #ffedbd35;font-size:14px;letter-spacing:.09em;backdrop-filter:blur(6px);max-width:54vw;text-align:center;line-height:1.4}\n#dawnCue i{flex:none;width:6px;height:6px;transform:rotate(45deg);box-shadow:0 0 8px #f6cf87;border:1px solid #ffe09e;background:#fff3b4}\n#dawnHush,#dawnSky{position:absolute;pointer-events:none;inset:0;opacity:0;width:100%;height:100%}\n#dawnHush{background:radial-gradient(ellipse,#1f394900 28%,#111d3cbe 89%);transition:opacity .42s}\n:host(.bare) :is(#dawnCue,#dawnSky),:host(.companions) #dawnCue{visibility:hidden}\n@media(orientation:landscape) and (max-height:600px){\n .promiseBook{height:100%;width:min(785px,100%);border-radius:17px}\n .pcWords{padding:16px 23px}.pcHead{display:none}#promiseCast{margin-bottom:9px}#promiseCast .folioFace{width:43px;height:43px}\n #promiseTitle{font-size:25px;margin:4px 0 6px}#promiseLetter{font-size:13px;line-height:1.57;margin:0 0 11px}\n #promiseGo{height:38px;font-size:13px}.pcWhen{font-size:11px}\n .pcPage header{padding:7px 12px 7px 20px}.pcTabs{gap:15px}.pcTabs button{font-size:15px;line-height:32px}.pcTabs button[aria-pressed=true]:after{bottom:0}\n #promiseList{padding:6px 12px}.pcLine .folioFace,.pcMark{width:40px;height:40px}\n #promiseList .pcLine{padding:8px;gap:11px;min-height:62px}.pcLine strong{font-size:15px}.pcLine small{font-size:11px;letter-spacing:.01em}.pcLine>div{gap:2px}\n .pcPage footer{padding:3px}.pcPage footer button{height:34px;font-size:12px}\n #dawnCue{top:calc(var(--top,12px) + 5px);font-size:12px;padding:7px 12px;max-width:min(42vw,calc(100vw - 338px))}\n}\n@media(max-width:680px) and (orientation:landscape){\n .pcWords{padding:12px 15px}#promiseTitle{font-size:21px}.pcLine small{font-size:10px}.pcLine em{font-size:10px;letter-spacing:0}\n .pcPage footer{gap:5px}.pcPage footer button{font-size:11px}\n #promiseList .pcLine{padding:7px 6px;gap:7px}#promiseList{padding:5px 7px}\n #promiseGo{font-size:12px}\n}\n@media(orientation:portrait),(max-width:520px){\n .promiseBook{height:100%;width:min(500px,100%);grid-template-columns:1fr;grid-template-rows:minmax(206px,41%) minmax(0,1fr);border-radius:19px}\n .pcWords{padding:17px 20px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 10px}\n .pcHead{display:none}\n #promiseCast{grid-row:1/3;grid-column:2;margin:0;align-self:center;justify-self:end}\n #promiseCast .folioFace{width:49px;height:49px}\n #promiseTitle{font-size:24px;margin:4px 0 8px}\n #promiseLetter{grid-column:1/-1;font-size:14px;line-height:1.56;margin:0 0 10px;max-width:100%;min-height:0}\n #promiseGo{height:37px;font-size:13px}.pcWhen{font-size:11px}\n .pcPage header{padding:7px 15px 7px 21px}.pcTabs button{font-size:16px}\n #promiseList{padding:7px 12px}#promiseList .pcLine{min-height:68px;gap:11px;padding:8px}\n .pcLine strong{font-size:16px}.pcLine .folioFace,.pcMark{width:44px;height:44px}.pcLine small{font-size:11px}\n .pcPage footer{padding:3px}.pcPage footer button{font-size:12px}\n #dawnCue{top:calc(var(--top,12px) + 95px);max-width:85vw;font-size:12px;width:max-content}\n}\n@media(max-width:380px) and (orientation:portrait),(max-height:635px) and (orientation:portrait){\n #promises{padding:9px}#promiseTitle{font-size:21px}.pcWords{padding:10px 14px}#promiseLetter{font-size:12.5px}#promiseCast .folioFace{width:39px;height:39px}\n #shortWays{gap:4px}#shortWays button{padding-inline:9px;font-size:12px}#shortWays button svg{display:none}\n}\n\n\n#dawnCue.whileSpeaking{visibility:hidden}\n#frostTable{position:absolute;inset:0;z-index:14;display:flex;align-items:center;justify-content:center;gap:clamp(15px,4vw,48px);padding:calc(var(--top) + 4px) calc(var(--far) + 12px) calc(var(--base,12px) + 6px) calc(var(--near) + 12px);background:radial-gradient(ellipse at 38% 49%,#07324882,#091426ee);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#f0fbff}\n#frostGlass{position:relative;width:min(54vw,calc(100svh - 72px),502px);aspect-ratio:1;box-shadow:0 12px 50px #0006,0 0 0 1px #fff1bf99,inset 0 0 36px #9cecff88;background:linear-gradient(141deg,#448ba86b,#4294b526);border-radius:20px;overflow:hidden}\n#frostGlass i{pointer-events:none;position:absolute;inset:6px;border:1px solid #ecfbff45;border-radius:14px}\n#frostPaper{display:block;touch-action:none;cursor:crosshair;width:100%;height:100%}\n#frostTable article{width:200px;text-align:left}\n#frostTable h2{font:600 24px/1.45 var(--title);letter-spacing:.04em;margin:8px 0}\n#frostTable p{font-size:14px;line-height:1.8;color:#d2e3ee;margin:8px 0 20px}\n#frostTable small{color:var(--sun);letter-spacing:.19em}\n#frostTable article div{display:flex;gap:8px;margin-bottom:10px}\n#frostTable button{border-radius:28px;font-size:14px;min-height:40px;width:100%;background-color:#1727349e;border:1px solid #fff3ce45}\n#frostTable button.special{background:linear-gradient(105deg,#f7efcb,#ffcc88);color:#342622;font-weight:600}\n#frostTable button:disabled{opacity:.5}\n@media(orientation:portrait),(max-width:500px) and (min-height:462px){\n #frostTable{flex-direction:column;gap:16px}\n #frostGlass{width:min(81vw,calc(100svh - 282px),484px)}\n #frostTable article{width:min(78vw,324px);text-align:center}\n #frostTable h2{font-size:20px;margin:4px 0}\n #frostTable p{font-size:13px;margin:4px 0 12px}\n #frostGuide br{display:none}\n}\n@media(max-height:345px){#frostTable article{width:172px}#frostTable h2{font-size:19px}#frostTable p{font-size:12px;margin:6px 0 11px}#frostTable button{min-height:36px;font-size:13px}}\n\n#frostTable article div button{min-width:0;width:auto;flex:1 1 0;padding:0 4px}\n</style><canvas id=\"pan\" tabindex=\"0\" aria-label=\"平视漫步，拖动环视，点地面或用 WASD 走动\"></canvas>\n<div id=\"shutter\"></div>\n<div class=\"trim\">\n  <header><h2 id=\"title\"></h2><p><i></i><span id=\"hour\"></span><b></b><span id=\"place\"></span></p></header>\n  <button id=\"stick\" aria-label=\"按住摇杆行走\"><i></i><b></b></button>\n  <nav class=\"glass\" id=\"walknav\" aria-label=\"沿途景点\">\n    <button id=\"backward\" title=\"上一处\" aria-label=\"上一处\"><svg viewBox=\"0 0 24 24\"><path d=\"m15 5-7 7 7 7\"/></svg></button>\n    <button id=\"here\" title=\"选择落脚点\" aria-haspopup=\"true\" aria-expanded=\"false\">\n      <svg viewBox=\"0 0 24 24\" class=\"compass\"><circle cx=\"12\" cy=\"12\" r=\"9.7\"/><g id=\"bearing\"><path d=\"m12 5 3 7h-6z\" fill=\"currentColor\"/><path d=\"m9 12 3 7 3-7\"/></g></svg>\n      <strong></strong><svg viewBox=\"0 0 24 24\" class=\"caret\"><path d=\"m5 15 7-7 7 7\"/></svg>\n    </button>\n    <button id=\"forward\" title=\"下一处\" aria-label=\"下一处\"><svg viewBox=\"0 0 24 24\"><path d=\"m9 5 7 7-7 7\"/></svg></button>\n    <hr>\n    <button id=\"cruise\" aria-label=\"自动漫游\" title=\"沿路慢慢走\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 19h14a3 3 0 0 0 0-6h-5M5 19a2 2 0 1 0 0 .1zm6-10a4 4 0 1 0-8 0c0 2 4 6 4 6s4-4 4-6ZM7 9h.1M16 4l5 3-5 3z\"/></svg><span>慢游</span></button>\n    <button id=\"way\" title=\"问路 · N\" aria-expanded=\"false\" aria-controls=\"waypoints\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3v18M4 5h14l3 3-3 3H4zM20 14H6l-3 3 3 3h14z\"/></svg><span>问路</span></button>\n  </nav>\n  <div id=\"waypoints\" class=\"glass\" aria-label=\"步行带路\" hidden></div>\n  <div id=\"progress\" class=\"glass\" hidden><i></i><span id=\"walkTo\"></span><small id=\"remains\"></small><button id=\"stopWay\" aria-label=\"停止带路\">停下</button></div>\n  <div id=\"nearby\" class=\"glass\" hidden aria-live=\"polite\">\n    <div id=\"via\"></div><div id=\"options\"></div>\n    <button id=\"roadDismiss\" aria-label=\"留在这里\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </div>\n  <div id=\"companion\" class=\"glass\" hidden>\n    <div><strong id=\"whoName\"></strong><small id=\"whoJob\"></small></div>\n    <button class=\"special\" id=\"meet\"><span id=\"meetLabel\">个人页</span><svg viewBox=\"0 0 24 24\"><path d=\"M9 5l7 7-7 7\"/></svg></button>\n    <button id=\"unfocus\" aria-label=\"结束近景\" title=\"继续漫步 · Esc\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </div>\n  <div id=\"list\" class=\"glass\" hidden></div>\n  <nav id=\"actions\" aria-label=\"身边的事\">\n    <button id=\"encounter\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-7l-5 4 .5-4H6a2 2 0 0 1-2-2zM8 8h8m-8 4h5\"/></svg><span></span></button>\n    <button id=\"stairs\" class=\"glass\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M3 20h6v-5h5v-5h6V4M4 11l6-6M4 5h6v6\"/></svg><span>下楼</span></button>\n    <button id=\"lotus\" class=\"special\" hidden title=\"放一盏莲灯 · L\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 18C8 14 7 9 12 3q7 9 0 15Zm-.5 0Q2 17 2 8q4 .2 7 4m3.5 6Q22 17 22 8q-4 .2-7 4M4 20q4 1 8 0t8 0\"/></svg><span>放莲灯</span><i></i></button>\n    <button id=\"boat\" class=\"glass\" hidden title=\"泛舟湖上 · B\"><svg viewBox=\"0 0 24 24\"><path d=\"M2 14q2 4 5 4h10q3 0 5-4H2Zm10 0V2l-8 9h8m3-6 5 6h-5zM4 21h16\"/></svg><span>乘船</span></button>\n  </nav>\n  <nav id=\"optics\" class=\"glass\" aria-label=\"环境与留影\">\n    <button id=\"clock\"></button><button id=\"wet\"></button><button id=\"listen\"></button><hr>\n    <button id=\"photo\" title=\"保存无界面照片 · O\" aria-label=\"留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"12.5\" r=\"3.6\"/></svg></button>\n    <button id=\"fastMore\" type=\"button\" title=\"更多\" aria-label=\"声音设置、隐藏界面与帮助\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"moreShelf\"><svg viewBox=\"0 0 24 24\"><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"5\" cy=\"12\" r=\"1.84\"/><circle cx=\"12\" cy=\"12\" r=\"1.84\"/><circle cx=\"19\" cy=\"12\" r=\"1.84\"/></g></svg></button>\n    <div id=\"moreShelf\" class=\"glass\" role=\"group\" aria-label=\"更多工具\">\n    <button id=\"levels\" title=\"音乐和环境声\"></button>\n    <button id=\"clean\" title=\"隐藏界面 · H\" aria-label=\"隐藏界面\"><svg viewBox=\"0 0 24 24\"><path d=\"M2 12c6-10 14-10 20 0-6 10-14 10-20 0Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg></button>\n    <button id=\"manual\" aria-label=\"操作说明\" title=\"操作说明 · ?\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M9.2 9a3 3 0 1 1 4.8 2.4Q12 12.6 12 14m0 3h.1\"/></svg></button>\n    </div>\n  </nav>\n  <p id=\"how\" class=\"glass\"></p>\n  <p id=\"cue\" role=\"status\" hidden></p>\n  <div id=\"whose\" hidden></div>\n</div>\n<section id=\"learn\" class=\"glass\" aria-label=\"漫步说明\" hidden>\n <button id=\"ok\" aria-label=\"收起说明\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n <h3>一起走走</h3><p id=\"idea\"></p>\n <div><span>朝四周看</span>拖动，滚轮或双指变焦</div>\n <div><span>往前走</span>点地面、WASD 或摇杆</div>\n <div><span>选旅伴</span>点头像或按 C，最多两人</div>\n <div><span>同行手记</span>J 看回信、画烟花、分享邀请</div>\n <div><span>沿途活动</span>走进新场景，点金色按钮或按 E</div>\n <div><span>去出口</span>点问路或按 N 带路</div>\n <div><span>到达路口</span>步行可直穿，马车按 E 选</div>\n <div><span>走快一点</span>按住 Shift 行走</div>\n <div><span>换个地方</span>点景点名或左右箭头</div>\n <div><span>停下慢游</span>拖动画面或再点一次</div>\n <div><span>旅伴</span>P 个人页，C 选人，J 手记</div>\n <div><span>留影</span>K 合影，O 风景，H 隐藏界面</div>\n <div><span>回到俯瞰</span>右上角或 Esc</div>\n <small>R 下雨　 M 声音　 G 地图　 F 全屏</small>\n</section>\n<section id=\"reel\" hidden aria-label=\"星灯夜游\">\n  <div id=\"slug\"><div><i></i><span>星灯夜游</span><b></b><span id=\"part\"></span><i></i></div><h3 id=\"lyric\"></h3></div>\n  <div id=\"reelnav\" class=\"glass\">\n    <button id=\"reelhold\" title=\"暂停夜游\" aria-label=\"暂停夜游\"><svg viewBox=\"0 0 24 24\"><path d=\"M8 5v14m8-14v14\"/></svg></button>\n    <button id=\"reelskip\" title=\"下一幕\" aria-label=\"下一幕\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5v14l11-7zM19 5v14\"/></svg></button>\n    <button id=\"reelsound\" aria-label=\"音乐\"></button>\n    <button id=\"reelshot\" title=\"留影 · P\" aria-label=\"留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v13H3ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z\"/></svg></button>\n    <button id=\"free\">自由漫步</button>\n  </div>\n  <div id=\"running\"><i></i></div>\n  <p id=\"pitchmark\" hidden></p>\n</section>\n<section id=\"overture\" aria-label=\"星灯夜游\" hidden>\n <div id=\"frontnav\">\n   <button id=\"frontsound\" class=\"glass\" type=\"button\" aria-label=\"原声\"></button>\n   <button id=\"frontmap\" class=\"glass\" type=\"button\" aria-label=\"马车地图\" title=\"马车地图 · G\">\n    <svg viewBox=\"0 0 24 24\"><path d=\"m2.8 5.9 6.2-3 6 2.5 6.2-2.6v15.4l-6.2 3-6-2.6-6.2 2.6zM9 3v15.6m6-13.3v15.8\"/></svg>地图\n   </button>\n </div>\n <div id=\"verse\">\n  <div id=\"lampmark\" aria-hidden=\"true\">\n   <i></i>\n   <svg viewBox=\"0 0 122 78\" stroke-width=\"1.24\">\n    <path d=\"M42 50a26 26 0 1 1 38 0\" opacity=\".74\" stroke-dasharray=\"1.35 3.4\"/>\n    <path d=\"M48.6 48.7A22 22 0 1 1 73.5 49M61 5V1M37 16l3 2M85 16l-3 2\" />\n    <path d=\"M65 14c-12 2-14 21 2 23 3 .4 6-.6 8-2.5-6.6 14-30.7 8.4-28-7.5 1.2-8.9 10-14.1 18-13Z\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"m69 18 1.55 5.22L76 25l-5.45 1.68L69 32l-1.65-5.32L62 25l5.35-1.78Z\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M61 64C54 58 53 50 61 42c8 8 7 16 0 22ZM60 64C49 63 43 55 42 45q10 2 14 8M62 64q15-2 18-19-9 2-14 8M54 64q-19 1-23-11 8 0 14 4m23 7q19 1 23-11-8 0-14 4M18 64h20m46 0h20M40 69h42M54 74h14\"/>\n    <g fill=\"currentColor\" stroke=\"none\"><path d=\"m15 43 1.4 5.4L22 50l-5.6 1.4L15 57l-1.4-5.6L8 50l5.6-1.6Zm92 0 1.4 5.4L114 50l-5.6 1.4L107 57l-1.4-5.6L100 50l5.6-1.6Z\"/><circle cx=\"26\" cy=\"33\" r=\"1.46\"/><circle cx=\"96\" cy=\"33\" r=\"1.46\"/></g>\n   </svg><i></i>\n  </div>\n  <h1>星灯夜游</h1>\n  <p id=\"nights\">边境的村落<i></i>林间酒馆<i></i>木莲湖畔</p>\n  <div id=\"frontactions\">\n    <button id=\"embark\" title=\"开始夜游 · 回车\" aria-label=\"开始夜游，约九十秒\">\n     <svg viewBox=\"0 0 24 24\"><path d=\"M6 4v16l13.7-8z\" fill=\"currentColor\" stroke=\"none\"/></svg>\n     <b>启程</b><span>约 90 秒</span>\n    </button>\n    <button id=\"ramble\" title=\"自由漫步 · Esc\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9.7\"/><path d=\"m16.3 6.9-2.38 6.9L7 16.9l2.72-7.1zM12 12l4.3-5.1M13.92 13.8 9.72 9.8\"/></svg>自由漫步</button>\n  </div>\n </div>\n</section>\n<div id=\"friendsDock\" hidden>\n  <button class=\"glass\" id=\"pair\" aria-label=\"选择同行伙伴\" title=\"选择同行伙伴 · C\">\n    <span id=\"heads\"></span><span id=\"pairName\">邀同行</span>\n    <svg viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\"/></svg>\n  </button>\n  <button class=\"glass\" id=\"albumBtn\" title=\"个人页 · P\">个人页</button>\n  <button class=\"glass\" id=\"keeps\" title=\"同行手记 · J\" aria-label=\"同行手记\">\n   <svg viewBox=\"0 0 24 24\"><path d=\"M4 5q4-2 8 1 4-3 8-1v14q-4-2-8 1-4-3-8-1ZM12 6v14M7 9l2 .4m-2 3 2 .4m6-3.4 2-.4m-2 3.8 2-.4\"/></svg>\n   <b id=\"sealCount\"></b>\n  </button>\n</div>\n<div id=\"skySpeech\" hidden><b></b><span></span></div>\n<div id=\"arrival\" hidden><i></i><span></span><i></i></div>\n<button id=\"together\" class=\"glass\" title=\"邀请对方同行\">邀同行</button>\n<button id=\"doScene\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M11 2c-1 6-3 8-9 9 6 1 8 3 9 9 1-6 3-8 9-9-6-1-8-3-9-9ZM19 2v5m-2.5-2.5h5M19 16v6m-3-3h6\"/></svg><span></span></button>\n<section id=\"buddies\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"选择旅伴\">\n <article>\n  <header><div><small id=\"partyHeading\">今夜同游</small><h2>选个旅伴</h2></div>\n    <div id=\"slots\"></div>\n    <button class=\"xBtn\" id=\"leaveParty\" aria-label=\"关闭旅伴册\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div class=\"leftBook\">\n    <div class=\"findFriend\"><svg viewBox=\"0 0 24 24\"><circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"m15 15 6 6\"/></svg><input type=\"search\" placeholder=\"搜名字或职业\" autocomplete=\"off\" id=\"findFriend\" aria-label=\"搜名字或职业\"><small id=\"friendTotal\"></small></div>\n    <div id=\"gallery\"></div>\n  </div>\n  <div class=\"rightBook\">\n    <button id=\"stand\" aria-label=\"让小人转身\"><span class=\"floor\"></span><canvas height=\"62\" width=\"74\" id=\"standee\"></canvas></button>\n    <div class=\"friendBio\"><div class=\"friendName\"><h3 id=\"friendName\"></h3><small id=\"friendJob\"></small></div>\n     <div id=\"wardrobe\"></div>\n     <p id=\"friendWords\"></p>\n    </div>\n    <div id=\"personActions\">\n     <button id=\"murmur\" class=\"glass\">聊聊</button>\n     <button id=\"albumLink\" class=\"glass\" hidden>个人页</button>\n     <button id=\"befriend\" class=\"special\"></button>\n    </div>\n  </div>\n  <footer><button id=\"unpair\">独自走走</button><button id=\"portraitTogether\" title=\"一起留影\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v13H3z\"/><circle cx=\"12\" cy=\"13\" r=\"4.2\"/></svg>合影</button><button id=\"letsGo\" class=\"special\">一起走</button></footer>\n </article>\n</section>\n<section id=\"journal\" class=\"velvet\" hidden role=\"dialog\" aria-label=\"同行手记\" aria-modal=\"true\"><article>\n <header><div><small>星 灯 同 行</small><h2>同行手记</h2></div><button class=\"xBtn\" id=\"journalClose\" aria-label=\"合上手记\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <div id=\"journalList\"></div>\n <p id=\"journalLine\"></p>\n <input id=\"inviteLink\" type=\"text\" readonly aria-label=\"同行邀请链接\" hidden><div class=\"journalActions\"><button class=\"glass\" id=\"copyInvite\">复制邀请</button><button id=\"goPhoto\" class=\"special\">一起合影</button><button id=\"againWhale\" class=\"glass\">去看星鲸</button></div>\n</article></section>\n<section id=\"activity\" class=\"glass\" hidden role=\"dialog\" aria-label=\"沿途活动\"><header><span id=\"actMark\"></span><button id=\"stopGame\" class=\"xBtn\" aria-label=\"结束活动\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <h3 id=\"actName\"></h3><p id=\"actText\"></p><div id=\"choices\"></div><div id=\"actSteps\"></div></section>\n<div id=\"fireflies\" hidden></div>\n<section id=\"memo\" class=\"velvet\" hidden role=\"dialog\" aria-label=\"旅行明信片\" aria-modal=\"true\">\n  <article><div><canvas id=\"film\"></canvas></div><footer><button id=\"outFilm\" class=\"glass\">收起</button><button id=\"downloadFilm\" class=\"special\">存下合影</button><button id=\"shareFilm\" class=\"glass\" hidden>分享</button></footer></article>\n</section>\n<section id=\"beginStory\" hidden>\n <div id=\"introTop\"><span><i></i>朝圣者之道</span><div id=\"shortWays\">\n  <button class=\"glass\" id=\"resumeStop\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M3 5v6h6M4 10a8.5 8.5 0 1 1 .6 6M12 7v5l4 2\"/></svg><b>继续</b></button>\n  <button id=\"firstDates\" class=\"glass\" aria-label=\"明天见，翻开角色约定\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 6h18v13H3zM3 7l9 7 9-7\"/></svg><b>赴约</b></button>\n  <button class=\"glass\" id=\"springStart\"><svg viewBox=\"0 0 24 24\"><path d=\"M8 15q-2.6-2.7 0-5t0-5M12 13q-2.7-2.7 0-5t0-6M16 15q-2.7-2.7 0-5t0-5M5 12c-6 2-3 8 7 8s13-6 7-8\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M2 5h20v14H2zM2 6l10 7L22 6\"/></svg><b>去浴场</b></button>\n  </div><button id=\"earlySound\" class=\"glass\" aria-label=\"开启声音\"></button></div>\n <div id=\"introType\">\n  <svg class=\"skySigil\" viewBox=\"0 0 200 48\"><path d=\"M5 33h57l10-6 12 6h8m16 0h8l12-6 10 6h57M66 33l6 5 6-5M122 33l6 5 6-5M100 3q-1 18-14 21 13 2 14 20 2-18 14-20-13-3-14-21Z\"/><path d=\"M88 11 126 38M111 11 74 38\" opacity=\".48\"/><circle cx=\"100\" cy=\"24\" r=\"16\" opacity=\".8\"/></svg>\n  <h1>星灯同行</h1><p>风铃响过三次，星鲸就会游回来。</p>\n  <div id=\"welcomePals\"></div>\n  <div class=\"startButtons\"><button id=\"setOut\" class=\"special\">一起出发 <svg viewBox=\"0 0 24 24\"><path d=\"M3 12h18m-7-7 7 7-7 7\"/></svg></button><button id=\"selectFirst\" class=\"glass\">挑选旅伴</button><button id=\"albumStart\" class=\"glass\">个人页</button></div>\n </div>\n <div id=\"introFoot\"><span>拖动环视</span><i></i><span id=\"introHow\">WASD 行走</span><i></i><span>点角色聊天</span></div>\n</section>\n<section id=\"album\" class=\"velvet\" role=\"dialog\" aria-label=\"个人页\" aria-modal=\"true\" hidden>\n <article>\n  <header>\n   <div class=\"albumHead\"><small>星 灯 同 行</small><h2>个人页</h2></div>\n   <div class=\"folioSwitch\" aria-label=\"选择册页\"><button id=\"allPages\" aria-pressed=\"true\">角色 <b>18</b></button><button id=\"alsoPages\" aria-pressed=\"false\">旧作 <b>3</b></button></div>\n   <button class=\"xBtn\" id=\"bookBack\" aria-label=\"合上个人页\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5l14 14M5 19 19 5\"/></svg></button>\n  </header>\n  <div id=\"folioGrid\"></div>\n  <footer><button id=\"lastPage\" hidden></button><span id=\"albumInfo\">选择肖像进入个人页</span><button id=\"allPals\" class=\"glass\">挑选旅伴</button></footer>\n </article>\n</section>\n<section id=\"spring\" role=\"dialog\" aria-modal=\"true\" aria-label=\"学院浴场\" hidden>\n <article class=\"tub\">\n  <header><button id=\"changeBather\" title=\"换一位旅伴\"><i id=\"springFace\"></i><b id=\"springName\"></b><svg viewBox=\"0 0 24 24\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n   <div class=\"mistTitle\"><small id=\"springMark\"></small><p aria-live=\"polite\" id=\"springWhisper\"></p></div>\n   <button id=\"springBack\" class=\"xBtn\" aria-label=\"离开池畔\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div id=\"brews\" aria-label=\"浴盐\"></div>\n  <div id=\"springChoice\"></div>\n  <div id=\"guests\" hidden><div id=\"guestFilter\"></div><div id=\"guestRoll\"></div></div>\n  <footer><div id=\"saltCaption\"></div><button class=\"special\" id=\"infuse\"></button></footer>\n </article>\n</section>\n<button id=\"pickPost\" class=\"special\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M2 5.5h20v13H2zM2 6l10 7L22 6\"/></svg><span></span></button>\n<section id=\"letters\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"漂流纸舟\"><article>\n <header><div><small>木 莲 湖</small><h2>漂流纸舟</h2></div><button id=\"letterClose\" class=\"xBtn\" aria-label=\"合上书信\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></header>\n <div id=\"paperFold\"><div id=\"envelopes\"></div><section id=\"letterSheet\"><div id=\"waxSeal\"></div><div id=\"letterText\"></div></section></div>\n <footer><button class=\"glass\" id=\"writeAgain\">再寄一封</button><button id=\"inkDate\" class=\"glass\">看烟花</button><div></div><button class=\"glass\" id=\"respondent\">个人页</button><button class=\"special\" id=\"saveLetter\">保存信笺</button></footer>\n</article></section>\n<section id=\"wishLake\" hidden role=\"dialog\" aria-label=\"湖上烟花\" aria-modal=\"true\">\n  <header id=\"sparkTop\">\n   <div id=\"skyNames\"><span id=\"skyFaces\"></span><b></b></div>\n   <button class=\"glass\" id=\"keepInk\" hidden aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\"><path d=\"m12 3 3 6 6 .8-4.5 4.7 1.1 6.4-5.6-3.1-5.6 3.1 1.1-6.4L3 9.8 9 9Z\"/></svg><b>收藏</b></button>\n   <button class=\"glass\" id=\"inkAudio\" aria-label=\"原声\"></button>\n   <button class=\"glass\" id=\"inkOut\" aria-label=\"回到木莲湖\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n  </header>\n  <section id=\"draftDesk\" class=\"glass\">\n    <div class=\"pencil\">\n      <div class=\"sparkHead\"><em>木 莲 湖　 /　夜 航</em><h2>画一场烟花</h2><p id=\"inkHint\"></p></div>\n      <div id=\"inkPaint\" aria-label=\"烟花颜色\"></div>\n      <div id=\"inkTools\"><button id=\"inkUndo\">撤一笔</button><i></i><button id=\"inkClear\">清空</button></div>\n    </div>\n    <div id=\"inkBox\">\n     <div class=\"inkFrame\"><canvas id=\"skyPad\" width=\"1020\" height=\"610\" aria-label=\"在星空中画出想放的烟花\"></canvas>\n      <div id=\"skyPlaceholder\" hidden>在这里画一笔</div>\n     </div>\n    </div>\n    <div class=\"plate\">\n     <button id=\"nextSketch\"><svg viewBox=\"0 0 24 24\"><path d=\"M4.5 10a8.5 8.5 0 0 1 15.4-3M20 3v5h-5M19.5 14a8.5 8.5 0 0 1-15.4 3M4 21v-5h5\"/></svg>换个图案</button>\n     <button id=\"liftOff\" class=\"special\">放到天上<svg viewBox=\"0 0 24 24\"><path d=\"m4 12 16-8-6 16-3-6zM11 14l9-10\"/></svg></button>\n    </div>\n  </section>\n  <div id=\"inBottle\" class=\"glass\" hidden>\n    <svg viewBox=\"0 0 72 66\"><path d=\"m36 5 3 17 15 5-15 4-3 18-3-18-15-4 15-5ZM15 34l1 7 7 2-7 1-1 9-2-9-6-1 6-2ZM55 4l1 6 6 2-6 1-1 7-2-7-5-1 5-2ZM46 49l1 5 5 1-5 2-1 6-2-6-4-2 4-1Z\"/></svg>\n    <p>星 灯 同 行　·　木 莲 湖</p><h2>有人给你留了一场烟花</h2>\n    <button class=\"special\" id=\"lightGift\">一起看</button>\n  </div>\n  <div id=\"inkLine\" class=\"glass\" hidden aria-live=\"polite\"><b></b><span></span></div>\n  <div id=\"sparkBar\" class=\"glass\" hidden>\n    <button id=\"againInk\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 5v6h5M4 10a8.5 8.5 0 1 1 .6 6M11 9l5 3-5 3Z\"/></svg>再放一次</button>\n    <button id=\"editInk\">我来画</button>\n    <button id=\"stillInk\" title=\"存下烟花明信片\">留影</button>\n    <button id=\"sendInk\" class=\"special\">分享烟花</button>\n  </div>\n  <div id=\"sparkNews\" class=\"glass\" role=\"status\" hidden></div>\n  <div id=\"shareSketch\" class=\"glass\" hidden><label id=\"shareHint\" for=\"skyInvite\">复制链接，让朋友打开看</label><input id=\"skyInvite\" type=\"text\" readonly aria-label=\"烟花链接\"><button id=\"closeSketch\" aria-label=\"收起链接\">好</button></div>\n</section>\n<section id=\"skyBook\" class=\"velvet\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"烟花收藏\">\n <article>\n  <header><div><small>同 行 手 记</small><h2>烟花收藏</h2></div>\n  <button id=\"fromSkies\" class=\"glass\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 12H5m6-6-6 6 6 6\"/></svg>手记</button>\n  <button id=\"shelfOut\" class=\"xBtn\" aria-label=\"收起\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 5 19 19M19 5 5 19\"/></svg></button></header>\n  <div id=\"skyShelf\"></div>\n  <div id=\"afterSky\">轻点一张，和那晚的旅伴再看一回。收藏保存在这台设备上。</div>\n </article>\n</section>\n<section id=\"listening\" class=\"velvet\" role=\"dialog\" aria-modal=\"true\" aria-label=\"声音\" hidden>\n <article>\n  <header>\n   <div><small id=\"acousticPlace\"></small><h2>声音</h2></div>\n   <button class=\"glass\" id=\"roomMute\"></button>\n   <button class=\"xBtn\" aria-label=\"收起声音设置\" id=\"soundBack\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6 18 18 M18 6 6 18\"/></svg></button>\n  </header>\n  <label>音乐<input type=\"range\" id=\"songLevel\" min=\"0\" max=\"100\" aria-label=\"音乐\"><output for=\"songLevel\"></output></label>\n  <label>环境<input type=\"range\" id=\"airLevel\" min=\"0\" max=\"100\" aria-label=\"环境\"><output for=\"airLevel\"></output></label>\n  <footer>\n   <button class=\"glass\" id=\"oneSound\" hidden></button>\n   <button class=\"glass\" id=\"rainSound\">只听雨声</button>\n   <button id=\"roomReset\">恢复默认</button>\n  </footer>\n </article>\n</section>\n<section id=\"dawnTalk\" hidden role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"dawnWho\" aria-describedby=\"dawnLine\">\n <article>\n  <div id=\"dawnFace\"></div>\n  <section>\n   <header><span id=\"dawnWho\"></span><i></i><small id=\"dawnPlace\"></small></header>\n   <p id=\"dawnLine\" aria-live=\"polite\"></p>\n   <div id=\"dawnAnswers\"></div>\n  </section>\n </article>\n</section>\n<div id=\"dawnShutter\" aria-hidden=\"true\"></div>\n<section id=\"photoWall\" class=\"velvet\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"wallTitle\" hidden>\n <article>\n  <header>\n   <div><small id=\"wallCount\"></small><h2 id=\"wallTitle\">自室照片墙</h2></div>\n   <button id=\"wallOut\" class=\"xBtn\" aria-label=\"关上照片墙\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n  </header>\n  <div id=\"wallHangers\"></div>\n  <figure id=\"wallDetail\" hidden><img id=\"wallPrint\" alt=\"\"><figcaption id=\"wallCaption\"></figcaption></figure>\n  <p id=\"wallNote\" role=\"status\"></p>\n  <footer id=\"wallActions\">\n   <button id=\"wallTogether\" class=\"glass\">一起合影</button>\n   <button id=\"wallCapture\" class=\"special\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 7h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"12.5\" r=\"3.6\"/></svg>去抓拍</button>\n  </footer>\n  <footer id=\"printActions\" hidden>\n   <button id=\"wallBack\" class=\"glass\">返回</button><button id=\"wallRemove\" class=\"glass\">摘下</button><button id=\"wallSave\" class=\"special\">保存小照</button>\n  </footer>\n </article>\n</section>\n<div id=\"filmTools\" hidden>\n <div id=\"filmIdentity\" aria-hidden=\"true\"><span id=\"filmAvatar\"></span><span id=\"filmTitle\"></span></div>\n <p id=\"filmReview\" role=\"status\"></p>\n <nav aria-label=\"合影和抓拍\"><button class=\"glass\" id=\"changePose\">换姿势</button><button class=\"glass\" id=\"filmLive\">抓拍</button><button class=\"glass\" id=\"filmWall\">照片墙</button><button class=\"glass\" id=\"hangPrint\">挂回自室</button></nav>\n</div>\n<section id=\"viewfinder\" aria-label=\"抓拍取景器\" hidden>\n <span id=\"finderPrompt\"></span>\n <button id=\"finderShot\" aria-label=\"按下快门\" title=\"按下快门 · 空格\"><i></i></button>\n <button id=\"finderOut\" aria-label=\"退出抓拍\" title=\"退出抓拍 · Esc\" class=\"glass\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M6 18 18 6\"/></svg></button>\n</section>\n<section id=\"promises\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"promiseTitle\" hidden>\n <div class=\"promiseBook\">\n  <div id=\"promiseCover\">\n   <div id=\"promiseView\" aria-hidden=\"true\"></div>\n   <div class=\"pcHead\"><i></i><b>星 灯 同 行</b><i></i></div>\n   <div class=\"pcWords\">\n    <div id=\"promiseCast\"></div>\n    <div class=\"pcWhen\"></div>\n    <h2 id=\"promiseTitle\"></h2>\n    <p id=\"promiseLetter\"></p>\n    <button class=\"special\" id=\"promiseGo\"></button>\n   </div>\n  </div>\n  <div class=\"pcPage\">\n   <header>\n    <div class=\"pcTabs\">\n     <button data-tab=\"dates\">约定</button>\n     <button data-tab=\"keeps\">纪念</button>\n     <button data-tab=\"notes\">手记</button>\n    </div>\n    <button id=\"promiseClose\" class=\"xBtn\" aria-label=\"合起约定\"><svg viewBox=\"0 0 24 24\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n   </header>\n   <div id=\"promiseList\"></div>\n   <footer><button id=\"promiseHome\">回自室</button><i></i><button id=\"promisePhotos\">照片墙</button><i></i><button id=\"promisePack\">备份与恢复</button></footer>\n  </div>\n </div>\n</section>\n<div id=\"dawnCue\" role=\"status\" aria-live=\"polite\" hidden><i></i><span></span></div>\n<div id=\"dawnHush\" aria-hidden=\"true\"></div>\n<canvas id=\"dawnSky\" aria-hidden=\"true\"></canvas>\n<input type=\"file\" id=\"dawnImport\" hidden accept=\".json,application/json\">\n\n<section id=\"frostTable\" role=\"dialog\" aria-label=\"在窗上画一笔\" hidden>\n <div id=\"frostGlass\">\n  <canvas id=\"frostPaper\" width=\"640\" height=\"640\" aria-label=\"用手指或鼠标在这里画\"></canvas>\n  <i aria-hidden=\"true\"></i>\n </div>\n <article>\n  <small>自室　·　清晨</small>\n  <h2>在窗上画一笔</h2>\n  <p id=\"frostGuide\">把手指贴在玻璃上。<br>明早还会见到它。</p>\n  <div><button id=\"frostUndo\">撤一笔</button><button id=\"frostExit\">算了</button></div>\n  <button class=\"special\" id=\"frostDone\" disabled>留给他看</button>\n </article>\n</section>\n","program":{"vert":"#version 300 es\nprecision highp float;\nlayout(location=0) in vec3 P;\nlayout(location=1) in vec2 ST;\nlayout(location=2) in vec4 tint;\nlayout(location=3) in vec3 offset;\nout vec4 m;\nout vec3 world;\nout vec2 uv;\nflat out int k;\nflat out float centerD;\nflat out vec2 anchor;\nuniform vec4 rot,eye,lens,light;\nuniform int pass;\nuniform vec3 origin;\nvoid main(){\n k=int(offset.z+.12);\n centerD=k==2?distance(P.xz,eye.xz):1000.;\n vec3 q=P;anchor=P.xz;\n if(k==8){\n  float f=offset.x;\n  q.z+=offset.y*f*(1.1+sin(5.*f+light.x*2.44+P.x*.043)+.52*sin(7.*f+light.x*3.5+P.z*.2));\n  q.y+=f*f*.58*sin(P.x*.174+light.x*2.55);\n }\n bool bill=k==1||k==2||k==6||k==4;\n if(bill){\n   float dx=offset.x+(k==1?.009*offset.y*sin(light.x*.49+P.x+P.z*.7):0.);\n   vec2 rt=rot.yx*vec2(1.,-1.);\n   if(k!=4){\n    vec2 v=eye.xz-q.xz;\n    if(dot(v,v)>.0001)rt=normalize(vec2(v.y,-v.x));\n   }\n   if(pass==2)rt=vec2(.54,.842);\n   q.xz+=dx*rt;\n   q.y+=offset.y;\n   if(k==4){\n    q.y-=offset.y*(1.-rot.w);\n    q.xz+=rot.xy*rot.z*offset.y;\n    q.xz+=rot.xy*1.75;\n   }\n }\n world=q;uv=ST;m=tint;\n if(pass==2){\n   vec2 p=(q.xz-origin.xz+q.y*vec2(.661,-.394))/origin.y;\n   gl_Position=vec4(p,-q.y/680.,1.);\n   return;\n }\n if(pass==1)q.y=eye.w*2.-q.y;\n vec3 d=q-eye.xyz;\n float depth=-dot(d.xz,rot.xy);\n float z=depth*rot.w+d.y*rot.z;\n float x=dot(d.xz,vec2(rot.y,-rot.x));\n float y=d.y*rot.w-depth*rot.z;\n gl_Position=vec4(x*lens.x,y*lens.y,z*lens.z-lens.w,z);\n}\n","frag":"#version 300 es\nprecision highp float;precision highp int;\nprecision highp sampler2DShadow;\nuniform highp sampler2D book,reflection;\nuniform highp sampler2DShadow shade;\nuniform vec4 light,eye,screen,moon,cabin;\nuniform vec3 origin,weather;\nuniform highp sampler3D irradiance;\nuniform vec4 fire[16];\nuniform vec3 glow[16];\nuniform int pass,which,album;\nuniform vec4 roadGate,roadState;\nuniform vec2 dawnTone;\n\nin vec4 m;\nin vec3 world;\nin vec2 uv;\nflat in int k;\nflat in float centerD;\nflat in vec2 anchor;\nout vec4 result;\nfloat hash(vec2 p){\n vec3 v=fract(p.xyx*vec3(.1031,.103,.0973));v+=dot(v,v.yzx+31.32);return fract((v.x+v.y)*v.z);\n}\nfloat noise(vec2 p){\n vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);\n return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);\n}\nfloat lit(){\n vec2 st=.5+.5*(world.xz-origin.xz+world.y*vec2(.661,-.394))/origin.y;\n float z=.5-world.y/1360.;\n float bias=min(.0045,.00054+1.68*max(abs(dFdx(z)),abs(dFdy(z))));\n float d=1.05/screen.w;\n vec3 p=vec3(st,z-bias);\n float s=texture(shade,p)*.34;\n s+=texture(shade,p+vec3(d,d*.34,0.))*.22;\n s+=texture(shade,p+vec3(-d*.37,-d,0.))*.22;\n s+=texture(shade,p+vec3(-d*.87,d*.77,0.))*.22;\n return mix(s,1.,smoothstep(.444,.50,max(abs(st.x-.5),abs(st.y-.5))));\n}\nvec3 lamp(vec3 p){\n vec3 sum=album==1?vec3(0.):texture(irradiance,(p+vec3(135.,63.,135.))/vec3(2088.,270.,2088.)).rgb;\n if(album==0&&(which!=4||world.y>45.0))return sum;\n for(int i=0;i<16;i++){\n  vec3 d=p-fire[i].xyz;\n  float a=max(0.,1.-dot(d,d)*fire[i].w);\n  sum+=a*a*glow[i];\n }\n return sum;\n}\nvec2 ripples(vec2 p,float t){\n vec2 b=p*.07;\n float a=sin(b.x*.68+b.y*1.7+t*.87+sin(b.y*.31-t*.68))+.53*cos(b.x*1.13-b.y*2.04+t*1.37);\n vec2 h=vec2(noise(b+vec2(t*.44,-t*.41)),noise(b.yx*vec2(2.1,.49)-t*.31))-.5;\n h+=.46*(noise(b*vec2(2.24,4.3)+t*.74)-.5);\n return h*vec2(.59,1.04)+a*vec2(.06,.16);\n}\nfloat ring(vec2 p,float t){\n vec2 grid=floor(p);float id=hash(grid),v=fract(id+t*1.71);\n vec2 c=.5+.55*(vec2(hash(grid.yx+5.),id)-.5);\n float r=length(fract(p)-c);\n return (1.-smoothstep(.01,.045,abs(r-v*.263)))*(1.-v)*(1.-v);\n}\n// 三层火舌沿炉膛前后分布。向上的热流拖长纹理，每一层分别在铁栏与木柴后测试深度。\nvec3 fireColor(vec3 point,float t,float fuel){\n float layer=clamp((584.4-point.x)/2.72,0.,2.);\n float heat=1.+.27*fuel;\n float h=(point.y-76.2)/((23.6-4.7*layer)*heat);\n float x=point.z-210.;\n vec2 flow=vec2(x*.32+.17*layer,point.y*.193-3.24*t+6.98*layer);\n float wind=sin(2.8*t-x*.83+h*6.2)*.38+.45*sin(x*.78-h*9.28+t*3.73);\n flow.x+=wind*(.13+.89*h)+.266*sin(t*1.66);\n float plume=noise(flow+40.)*.54+noise(flow*1.89-10.)*.28+noise(flow*4.31)*.133+noise(flow*9.46)*.047;\n float body=.54+.76*(plume-.5)-.147*abs(x)*.067;\n float bright=body-h+sin(x*1.312+t*.64)*.092+.077*cos(x*1.76-t*1.87)+.123*sin(4.27*t+x*.28);\n bright-=smoothstep(12.7,17.1,abs(x))*.79;\n if(bright<-.039||h>1.09)discard;\n vec3 flicker=mix(vec3(.824,.132,.018),vec3(1.,.494,.034),smoothstep(-.046,.196,bright));\n flicker=mix(flicker,vec3(1.,.86,.203),smoothstep(.066,.393,bright+.055*layer));\n flicker=mix(flicker,vec3(1.,.946,.665),smoothstep(.29,.68,bright+.033*layer));\n return flicker;\n}\n// The original grey-blue water stays visible below the five lightly tinted infusions.\nvec3 bathHue(){\n float a=cabin.y;\n if(a<.5)return vec3(.27,.47,.58);\n if(a<1.5)return vec3(.74,.47,.52);\n if(a<2.5)return vec3(.29,.59,.49);\n if(a<3.5)return vec3(.73,.62,.35);\n if(a<4.5)return vec3(.51,.43,.65);\n return vec3(.71,.66,.47);\n}\nvec3 mineral(vec2 st,float t,float edge,vec2 rip,vec3 mirror,float dist){\n vec2 p=st-vec2(roadGate.x+627.,roadGate.y-260.);\n float wave=sin(dot(p,vec2(.22,.11))+t*.74)+cos(dot(p,vec2(.084,-.155))+t*.51);\n float strength=smoothstep(0.,1.,cabin.y)*smoothstep(-25.,29.,cabin.z*68.-length(p));\n vec3 base=mix(vec3(.218,.401,.488),bathHue(),strength*.44);\n base*=.855+.115*edge+.018*wave;\n float shine=smoothstep(.57,.89,rip.y+rip.x*.22);\n float gloss=pow(clamp(1.-edge,0.,1.),2.);\n return mix(base,mirror*.91,.21+.32*gloss)+vec3(.036,.053,.055)*shine;\n}\n\n// All three streams use the same scene reflection, then pick up the colour\n// of their own bed. Coastline distance is measured along the gate, so foam\n// stays attached to wet sand through swells and camera turns.\nvec3 wildWater(vec3 col,vec2 xz,float t,float edge,vec2 rip,vec3 mirror,float dist){\n vec2 local=xz-roadGate.xy;\n float s=dot(local,roadGate.zw);\n float u=dot(local,vec2(-roadGate.w,roadGate.z));\n float dusk=light.z,night=light.w;\n float sun=max(0.,1.-dusk-night);\n float close=1.-smoothstep(166.,670.,dist);\n if(roadState.y==8.){\n   // The sand used by the mesh is the same smooth terrace as the footprint field.\n   float bed=6.-12.*smoothstep(212.,628.,s)+.41*sin(u*.036)+.15*sin(s*.061+u*.053);\n   float depth=world.y-roadState.w-bed;\n   float channel=s+12.*sin(u*.036)+4.*sin(s*.04+u*.053);\n   float slope=smoothstep(-.06,4.6,depth);\n   vec3 shallows=sun*vec3(.135,.755,.71)+dusk*vec3(.19,.45,.54)+night*vec3(.026,.374,.405);\n   vec3 deep=sun*vec3(.033,.36,.46)+dusk*vec3(.093,.23,.34)+night*vec3(.013,.071,.221);\n   vec3 base=mix(shallows,deep,slope);\n   float gloss=clamp(.24+.67*pow(1.-edge,2.4)+.12*slope,.0,.95);\n   vec3 wine=sun*vec3(.89,.716,.449)+dusk*vec3(.903,.58,.351)+night*vec3(.131,.192,.271);\n   base=mix(wine,base,smoothstep(.02,1.65,depth));\n   col=mix(base,col,gloss);\n   float lengthwise=noise(vec2(u*.083,channel*.121-t*.62));\n   float fine=noise(vec2(u*.239+t*.29,s*.314+t*.51));\n   float line=depth-.12-lengthwise*.31-.078*rip.y;\n   float lace=(1.-smoothstep(.008,.089,abs(line)))*(.61+fine*.4)\n             +(1.-smoothstep(.11,.77,depth))*smoothstep(.41,.66,fine+.39*rip.y);\n   float groove=sin(channel*.168+t*2.1+lengthwise*1.85+.69*rip.y);\n   float wave=smoothstep(.84,.994,groove)*smoothstep(.49,.78,fine+.26*rip.x)\n             *smoothstep(.33,.67,depth)*(1.-smoothstep(2.6,6.,depth));\n   vec3 foam=sun*vec3(.92,1.,.96)+dusk*vec3(1.,.85,.63)+night*vec3(.26,.94,1.);\n   col=mix(col,foam,min(.94,lace+.64*wave)*(.53+.47*close));\n   col+=foam*night*.23*exp(-.8*depth)*(.38+fine);\n   col+=smoothstep(.64,.89,rip.y+.38*fine)*smoothstep(.36,1.24,depth)*foam*(.12+.29*close);\n }else if(roadState.y==9.){\n   vec3 jade=vec3(.072,.564,.514)*sun+vec3(.116,.423,.392)*dusk+vec3(.036,.196,.251)*night;\n   vec2 eddy=vec2(u*.033,s*.061+t*.65);\n   float p=noise(eddy+rip*.39)+.33*noise(eddy*3.1+t*.51);\n   col=mix(col,jade*(.71+.38*p),.22+.24*edge);\n   col+=vec3(.34,.76,.69)*smoothstep(.993,1.26,p)*(.22+.4*edge);\n }else{\n   float wisp=noise(local*.026+vec2(.026,-.045)*t);\n   vec3 tint=vec3(.041,.316,.277)*sun+vec3(.091,.19,.23)*dusk+vec3(.023,.132,.166)*night;\n   col=mix(col,tint,.21+edge*.31);\n   col+=vec3(.287,.864,.731)*(.063+.26*night)*smoothstep(.57,1.02,wisp+.27*rip.x);\n }\n return col;\n}\n\nvoid main(){\n if(pass==1&&(world.y<=eye.w+.021||k==7))discard;\n bool portal=roadState.y==3.||roadState.y==6.||roadState.y==10.||roadState.y==12.||roadState.y==13.;\n bool school=album==1&&(portal||roadState.y==11.||(roadState.y>=14.&&roadState.y<=16.));\n if(roadState.x>.1){\n  vec2 dd=(k==1?anchor:world.xz)-roadGate.xy;\n  float dp=dot(dd,roadGate.zw),u=abs(dot(dd,vec2(-roadGate.w,roadGate.z)));\n  if(portal){\n    float w=roadState.y==10.?31.:roadState.y>=12.?15.:20.;\n    if(album==0){\n      if(dp>=-.03){\n         if(roadState.z>-.01)discard;\n         // Remove only exterior pixels seen through the actual doorway, including distant\n         // roof and tree fragments. A side view of the neighbouring wall stays intact.\n         vec3 p=mix(eye.xyz,world,clamp(-roadState.z/max(.01,eye.z-world.z),0.,1.));\n         if(abs(p.x-roadGate.x)<w&&p.y<72.2)discard;\n      }\n    }else if(roadState.z<-.01){\n      if(dp<-.3)discard;\n      vec3 p=mix(eye.xyz,world,-roadState.z/max(.01,eye.z-world.z));\n      if(abs(p.x-roadGate.x)>w+.12||p.y>72.22)discard;\n    }\n  }else if(!school&&roadState.y!=5.&&roadState.y!=17.){\n   if(album==0){\n    float w=roadState.x+7.+max(dp,0.)*.74;\n    if(dp>=-.03&&(u<w||dp>22.&&roadState.z>23.))discard;\n    if(roadState.z>99.&&dp>-22.&&u<roadState.z*3.)discard;\n   }else if(roadState.y<7.&&dp<-.3&&k!=2&&k!=4&&k!=5&&k!=10&&k!=15&&roadState.z<57.)discard;\n  }\n }\n if(k==17&&album==0){result=vec4(fireColor(world,light.x,cabin.z),0.);return;}\n if(album==1&&k==17){\n   float t=light.x;\n   vec2 p=vec2((world.x+world.z+world.y*.31)*.24,world.y*.037+t*1.72);\n   float a=noise(p),b=noise(p*vec2(2.1,2.7));\n   vec3 water=mix(vec3(.023,.31,.43),vec3(.72,.984,1.),smoothstep(.21,.95,a*.66+b*.5));\n   result=vec4(water*vec3(.88-light.w*.46,.93-light.w*.21,1.),1.);return;\n }\n if(album==1&&k==18){\n   vec2 z=world.xz*.0037+vec2(.032,.015)*light.x;\n   float cloud=noise(z)+noise(2.67*z)*.5+.25*noise(z*5.3);\n   float range=smoothstep(303.,1900.,distance(eye.xz,world.xz));\n   vec3 low=mix(vec3(.404,.63,.76),vec3(.048,.115,.242),light.w)+light.z*vec3(.42,-.126,-.13);\n   vec3 fog=mix(low,weather,range)+smoothstep(.53,1.42,cloud)*vec3(.3,.26,.31)*(1.-.66*light.w);\n   result=vec4(fog,1.);return;\n }\n if(album==1&&k==16){result=vec4(m.rgb,1.);return;}\n vec2 dims=vec2(textureSize(book,0));\n vec2 px=uv*dims;\n vec2 fw=max(fwidth(px),vec2(.05)),b=floor(px+.5);\n float lod=clamp(log2(max(fw.x,fw.y))-.58,0.,1.65);\n vec2 texel=b+clamp((px-b)/min(vec2(1.),max(fw,vec2(.15))),vec2(-.50),vec2(.50));\n vec4 s=textureLod(book,texel/dims,lod);\n if(k==4){\n   float a=s.a*m.a*smoothstep(1.6,30.,length(world-eye.xyz));\n   a*=mix(.94,.69,float(which==2&&album==0));\n   result=vec4(m.rgb,a);return;\n }\n if(k==5||k==10){result=vec4(.041,.029,.067,s.a*m.a);return;}\n if(k==12){result=vec4(s.rgb*m.rgb,s.a*m.a);return;}\n if(s.a<.39)discard;\n if(k==2&&(album==1?centerD<14.:which==0&&centerD<21.))discard;\n float t=light.x,r=light.y,e=light.z,n=light.w,h=1.-e-n;\n vec3 ray=world-eye.xyz;\n float dist=length(ray);\n ray/=max(.01,dist);\n vec3 a=s.rgb*m.rgb;\n float vis=album==1?.955:lit();\n bool person=(k==2&&(which!=2||album==1))||(k==6&&which==2);\n if(k==1)vis=.44+.56*vis;\n if(person)vis=.76+.24*vis;\n vec3 direct=h*vec3(1.025,1.0,.919)+e*vec3(1.051,.78,.595)+n*vec3(.338,.505,.749);\n if(which==2&&album==0)direct=k==3?vec3(.784,.878,.969):k==1?vec3(.88,.98,1.07):vec3(.827,.81,.793);\n vec3 shadeCol=vec3(.584,.715,.89)+n*vec3(.047,.00,-.016);\n vec3 col=a*mix(direct,direct*shadeCol,(1.-vis)*(.82-.51*r));\n col=mix(col,col*vec3(.72,.842,.95)+vec3(.004,.02,.043),r*.88);\n vec3 illum=lamp(world)*(.955+.029*sin(t*3.37+world.z*.006)+.023*sin(t*5.03));\n if(school){\n   // Diffuse masonry and unglazed timber. Keep the native colours in daylight.\n   bool coolRoom=roadState.y==6.;\n   vec3 noon=coolRoom?vec3(.94,.958,.982):vec3(1.014,.998,.975);\n   vec3 dusk=coolRoom?vec3(.91,.874,.882):vec3(1.02,.906,.79);\n   vec3 dark=coolRoom?vec3(.645,.724,.803):vec3(.772,.723,.694);\n   float low=.93+.07*smoothstep(0.,14.,world.y);\n   col=a*(h*noon+e*dusk+n*dark)*(person?1.026:low);\n   illum*=.52+.14*e+.37*n;\n   // Soft light cast by real windows, in local stone-floor coordinates.\n   if(!person&&world.y<36.&&k==0){\n      vec2 uv=vec2(world.x-roadGate.x,roadGate.y-world.z);\n      float spill=0.;\n      if(roadState.y==11.){\n         float deep=216.-uv.y;\n         float side=uv.x-deep*(.24+.15*e);\n         float pane=1.-smoothstep(21.,31.,abs(side));\n         spill=pane*smoothstep(9.,35.,deep)*(1.-smoothstep(84.,109.,deep));\n         spill*=.57+.43*smoothstep(.3,3.4,abs(deep-73.));\n      }else if(roadState.y==10.){\n         float deep=420.-uv.y;\n         spill=(1.-smoothstep(12.,33.,abs(abs(uv.x+.21*deep)-78.)))*(1.-smoothstep(22.,96.,deep));\n      }else if(roadState.y==12.){\n         float deep=275.-uv.y;\n         spill=(1.-smoothstep(5.,23.,abs(abs(uv.x+240.-deep*.17)-30.)))*(1.-smoothstep(31.,122.,deep));\n      }\n      col+=a*spill*(h+.52*e)*vec3(.22,.174,.102)*(1.-smoothstep(13.,36.,world.y));\n   }\n }else illum*=.056+.479*e+.98*n+.066*r;\n if(album==1&&roadState.y==2.&&k==1)col+=a*vec3(.21,.03,.19);\n if(album==1&&person){\n    col+=a*vec3(.24,.18,.11)*n*(school?.29:1.);\n    illum*=.55;\n }\n col+=min(illum,vec3(.924,.723,.623))*(a*.69+vec3(.19,.147,.089));\n if(k==14)col=mix(col,a*vec3(.613,.68,.801)+illum*.21,.338*n);\n if(k==15)col=mix(col,a*vec3(.924,.898,1.),.52*n+.14);\n if((k==11||k==13)&&!school){\n   col=mix(col,a*(1.04+.34*n),clamp(.36+.61*n+.42*e,0.,.99));\n }\n if(person)col=mix(col,a*vec3(1.02,.993,.961),.135+.31*n);\n if(k==6&&which!=2)col=mix(col,a*vec3(1.1,1.04,.99),.79);\n if(which==2&&album==0&&k==0&&a.r>.68&&a.g>.4)col=max(col,a*vec3(1.09,1.036,.99));\n bool inside=cabin.x>.5&&world.z>134.&&world.y>62.;\n if(inside){\n  vec3 firePoint=world-vec3(577.,85.,210.);\n  vec3 tint=vec3(1.,.443,.137);\n  float pulse=.949+.077*sin(t*8.7)+.041*sin(t*12.3+world.z*.16);\n  float wood=pulse*(1.+cabin.z*.6)/(1.+.0028*dot(firePoint,firePoint));\n  vec3 wax1=world-vec3(503.,97.,159.);\n  vec3 wax2=world-vec3(557.,96.,162.);\n  float taper=cabin.w*(1./(1.+.0115*dot(wax1,wax1))+1./(1.+.014*dot(wax2,wax2)));\n  float cold=exp(-abs(world.z-143.)*.047)*smoothstep(61.,103.,world.y);\n  vec3 warm=wood*tint*1.786+taper*vec3(1.,.682,.323)*pulse*1.35;\n  float shine=1.0;\n  float indoors=.88+.075*smoothstep(66.,93.,world.y);\n  if(world.y<86.05&&world.z>148.&&world.z<172.&&world.x>491.&&world.x<569.)shine=.65+.35*smoothstep(81.,86.,world.y);\n  col=a*vec3(.637,.569,.518)*indoors+warm*(a*.746+vec3(.117,.079,.017))+cold*a*vec3(.073,.195,.282);\n  col+=illum*.37*(a+vec3(.154,.094,.025));\n  // 桌面短距离的接触阴影。杯底、托盘和书页会压暗各自遮住的木纹。\n  if(world.y>85.93&&world.y<86.25&&world.z>145.&&world.z<173.){\n    vec2 p=world.xz;\n    float a=length((p-vec2(526.,164.4))*vec2(.91,.99));\n    float b=length((p-vec2(515.31,157.68))*vec2(.961,.85));\n    vec2 edge=max(abs(p-vec2(540.8,164.76))-vec2(7.42,4.82),vec2(0.));\n    float shadow=.45*exp(-a*a*.045)+.61*exp(-b*b*.064)+.57*exp(-dot(edge,edge)*.57);\n    shadow+=.32*exp(-pow(length(p-vec2(550.2,154.1)),2.)*.032);\n    shine*=1.-clamp(shadow,.0,.84);\n  }\n  if(abs(world.y-86.51)<.04)shine*=.89-.46*exp2(-.146*pow(length(world.xz-vec2(526.,164.4)),2.));\n  if(abs(world.y-90.58)<.012&&length(world.xz-vec2(526.,164.4))<2.26){\n    vec2 uvTea=world.xz-vec2(526.1,164.4);\n    col*=.833+.081*cos(uvTea.y*.81+light.x*.63);\n    col+=vec3(.95,.726,.322)*smoothstep(.64,.91,cos(uvTea.x+light.x*.14))*exp(-pow(abs(length(uvTea)-1.81),2.)*87.)*.741;\n  }\n  col*=shine;\n  if(world.x>577.&&world.x<586.&&world.y>77.&&world.y<104.&&a.r>.751&&a.g>.28)\n    col=max(col,a*vec3(1.39,1.18,.89));\n  if(world.y>88.&&a.r>.87&&a.g>.626&&a.b<.55)col=max(col,a*1.14);\n }\n if(!inside&&(k==3||k==7)){\n  vec2 xz=world.xz;\n  float edge=clamp(-ray.y,0.,1.);\n  bool water=k==7;\n  if(cabin.x<.5&&pass==0&&(water||r>.002)&&abs(eye.w-world.y)<2.7){\n   vec2 st=gl_FragCoord.xy/screen.xy;\n   vec2 rip=ripples(xz,t);\n   float d=clamp(135./max(10.,dist),.19,1.27);\n   float peak=0.;\n   if(r>.018){\n    peak=ring(xz*.055,t)+ring((xz+vec2(7.75,11.))*.059,t+.47);\n    rip+=r*peak*.98;\n   }\n   vec2 delta=rip*vec2(.016,.049)*d;\n   vec3 mirror=textureLod(reflection,clamp(st+delta*(water?1.:.53),.001,.999),water?.45:1.25).rgb;\n   if(water){\n    float gloss=pow(1.-edge,2.43);\n    vec3 ink=h*vec3(.087,.405,.494)+e*vec3(.149,.23,.335)+n*vec3(.019,.113,.172);\n    vec3 bed=mix(ink,ink*vec3(.41,.65,.67),smoothstep(.13,.69,edge));\n    float shine=smoothstep(.46,.85,rip.y+.1*rip.x);\n    col=mix(bed+a*vec3(.104,.18,.22),mirror*vec3(.95,.99,1.05),.37+.49*gloss);\n    col+=vec3(.083,.18,.22)*shine*(1.-edge)*(.9-.48*n);\n    vec3 lampHit=max(vec3(0.),mirror-.51);\n    col+=lampHit*vec3(.79,.58,.44)*(.64+shine);\n    vec3 v=normalize(vec3(ray.x+rip.x*.23,-ray.y+rip.y*.29,ray.z+rip.x*.15));\n    float highlight=pow(max(0.,dot(v,moon.xyz)),625.);\n    // 月亮在波峰上跳成细长的亮片，波谷保持暗蓝。\n    float deviation=abs(dot(ray.xz,vec2(moon.z,-moon.x)))+.026*rip.x;\n    float path=exp2(-deviation*deviation*182.-pow(abs(edge-abs(moon.y)),2.)*12.)*smoothstep(.04,.72,dot(ray.xz,moon.xz));\n    float glimmer=path*smoothstep(.33,.79,rip.y+.38*rip.x)*(.48+.37*n);\n    col+=mix(vec3(1.,.658,.33),vec3(.64,.855,1.),n)*(highlight*(.419+.48*shine)+glimmer)*(1.-r);\n    if(album==1&&roadState.y==6.)col=mineral(xz,t,edge,rip,mirror,dist);\n    if(album==1&&roadState.y>=7.&&roadState.y<=9.)col=wildWater(col,xz,t,edge,rip,mirror,dist);\n   }else{\n    float puddle=noise(xz*.025)+.36*noise(xz*.088);\n    float damp=(.096+.52*smoothstep(.52,.98,puddle))*(1.-edge*.84);\n    col=mix(col*.93,mirror*r*.91+col*(1.-r),damp*r);\n    col+=max(vec3(0.),mirror-.38)*r*vec3(.189,.138,.096);\n   }\n   col+=vec3(.59,.77,.93)*peak*.53*r*min(1.,d*1.7);\n  }\n  if(k==3)col*=1.+.013*sin(xz.x*.06+xz.y*.079+t*.15)+.023*(hash(floor(xz*.6))-.5);\n }\n float faraway=smoothstep(77.,1250.,dist);\n float haze=1.-exp2(-max(0.,dist-88.)*(.00098+r*.00083)*(which==4&&album==0?.85:1.));\n float bank=.075*exp2(-.026*abs(world.y-10.))*(.7+.3*sin(world.x*.028+world.z*.009+t*.197))*smoothstep(100.,410.,dist);\n if(school){\n   if(roadState.y==6.&&k==7)col=mix(col,a*vec3(.8,.86,.91),.14);\n   if(k==11)col=mix(col,a,.43);\n   col=mix(col,roadState.y==6.?vec3(.52,.58,.62):vec3(.51,.46,.37),haze*.23);\n }\n else col=mix(col,weather,min(.97,haze*.80+bank+faraway*.075));\n if(roadState.x>.1){\n   if(album==0)col=mix(col,weather,smoothstep(143.,332.,roadState.z));\n   else{\n    if(roadState.y==1.&&k==3){\n      float depth=dot(world.xz-roadGate.xy,roadGate.zw);\n      float rough=2.*noise(world.xz*.111)-1.;\n      float blend=smoothstep(1.,106.,depth+rough*12.);\n      col*=mix(vec3(.56,.48,.53)+vec3(.16)*h+.122*rough,vec3(1.),blend);\n    }\n    \n    if(k==11)col=max(col,a*(1.-smoothstep(125.,850.,dist)*.37));\n   }\n }\n if(dawnTone.x>.0&&!school){\n   float veil=smoothstep(29.,432.,dist)*.44+smoothstep(210.,870.,dist)*.17;\n   float cool=exp2(-.024*abs(world.y-11.));\n   float shafts=.5+.5*sin((world.x+.32*world.z)*.028+t*.17);\n   col=mix(col*vec3(1.078,.982,.97)+vec3(.012,.014,.029),mix(vec3(.63,.78,.88),vec3(1.,.804,.631),.15+.48*shafts),veil*(.7+cool*.32));\n }\n vec3 hl=max(col-.72,vec3(0.));\n col=min(col,vec3(.72))+.32*(1.-exp(-hl*3.13));\n result=vec4(col,inside?0.:1.);\n}\n","sky":"#version 300 es\nprecision highp float;\nin vec2 v;\nout vec4 result;\nuniform highp sampler2D sky;\nuniform vec4 rot,light,lens,moon;\nuniform vec3 weather;\nuniform vec2 dawnTone;\nuniform int pass;\nuniform float festival,skyShift;\nuniform int greeting;\nfloat hash(vec2 p){\n vec3 u=fract(p.xyx*vec3(.1031,.103,.0973));u+=dot(u,u.yzx+31.32);return fract((u.x+u.y)*u.z);\n}\nfloat noise(vec2 p){\n vec2 f=fract(p);f=f*f*(3.-2.*f);vec2 a=floor(p);\n return mix(mix(hash(a),hash(a+vec2(1.,0)),f.x),mix(hash(a+vec2(0.,1)),hash(a+1.),f.x),f.y);\n}\nvec3 sheet(vec2 p,float u,float n){\n p.x=1.-abs(mod(p.x,2.)-1.);\n return texture(sky,(vec2(u,n)+clamp(p,.002,.998))*vec2(.5,.25)).rgb;\n}\nfloat stars(vec2 p,float t){\n vec2 id=floor(p);\n float s=hash(id);\n if(s>.176)return 0.;\n vec2 q=fract(p)-(.11+.78*vec2(hash(id+34.),hash(id+73.)));\n float size=.011+.033*hash(id+7.);\n float g=exp2(-dot(q,q)/(size*size));\n if(s<.0017)g+=.51*exp(-36.*min(abs(q.x),abs(q.y))-11.*length(q));\n return g*(.66+.34*cos(s*400.+t*(1.+4.*s)));\n}\nfloat shooting(vec2 p,float t){\n float id=floor(t/14.);\n float event=mod(t,14.)-1.8;\n if(event>1.21||event<0.)return 0.;\n vec2 pos=vec2((hash(vec2(id,9.))-.5)*1.26,.39+.29*hash(vec2(id,8.)));\n vec2 d=normalize(vec2(-1.,-.48));\n vec2 q=p-pos-.52*event*d;\n float x=dot(q,d),y=dot(q,vec2(-d.y,d.x));\n float f=exp(-abs(y)*720.)*smoothstep(-.232,0.,x)*(1.-smoothstep(.0,.004,x))*.75+exp2(-dot(q,q)*28400.)*.83;\n return f*smoothstep(0.,.27,event)*(1.-smoothstep(.58,1.21,event));\n}\n// 风从湖面拂过，两层薄光沿同一片天幕流动。倒影也沿用同一个方向。\nvec3 curtains(float az,float height,float t){\n float alpha=smoothstep(.085,.245,height)*(1.-smoothstep(.64,.94,height));\n if(alpha<=.002)return vec3(0.);\n vec3 aurora=vec3(0.);\n for(int j=0;j<2;j++){\n  float d=float(j),x=az+d*1.91+t*(.015+.011*d);\n  float ripple=sin(x*4.+.17*t+d*.7);\n  float lane=x+.13*ripple+.062*sin(x*8.-t*.258);\n  float fold=sin(12.*lane+.23*t);\n  float heel=.292+d*.125+.099*sin(x*3.-.73)+.045*fold+.013*sin(lane*19.-t*.37);\n  float y=height-heel;\n  float strand=lane*123.+5.5*height+2.1*sin(lane*15.-t*.29);\n  float ray=noise(vec2(strand,t*.22+d))+noise(vec2(strand*2.93,t*.37))*.52;\n  float fade=.45+.55*pow(.5+.5*sin(x*5.-.3*t),2.);\n  float cloth=smoothstep(-.036,.019,y)*exp(-max(0.,y)*(8.2-3.37*ray))*(.29+.39*ray);\n  float hem=exp2(-abs(y)*61.)*.32;\n  vec3 hue=mix(vec3(.076,.924,.673),vec3(.359,.229,.879),clamp(4.9*y+.34*d,0.,1.));\n  aurora+=hue*(cloth+hem)*fade*(.61-.19*d);\n }\n return aurora*alpha;\n}\nfloat shootingStar(vec2 p,float phase,float seed){\n if(phase<0.||phase>1.45)return 0.;\n float k=hash(vec2(seed,39.));\n float x=mod(p.x+1.04719755,2.0943951)-1.04719755;\n vec2 dirt=normalize(vec2(1.,.37+.48*k));\n vec2 center=vec2((hash(vec2(seed,14.))-.5)*.99,.405+.267*hash(vec2(seed,11.)));\n if(seed==0.)center=vec2(-.135,.444);\n vec2 at=vec2(x,p.y)-center+dirt*(phase-.54)*(.47+.09*k);\n float h=dot(at,dirt),v=abs(dot(at,vec2(dirt.y,-dirt.x)));\n float tail=exp(-v*909.)*smoothstep(.0,.319,.319-h)*(1.-smoothstep(.0,.006,-h));\n float spark=exp2(-dot(at,at)*38600.)+exp2(-dot(at,at)*2119.)*.188;\n return (.967*tail+spark)*smoothstep(.0,.212,phase)*(1.-smoothstep(.739,1.44,phase));\n}\nvoid main(){\n vec2 st=(v*2.-1.)/lens.xy;\n float z=rot.w-st.y*rot.z;\n vec3 ray=normalize(vec3(-rot.x*z+rot.y*st.x,rot.z+st.y*rot.w,-rot.y*z-rot.x*st.x));\n if(pass==1)ray.y*=-1.;\n float t=light.x,r=light.y,e=light.z,n=light.w,h=1.-e-n;\n float angle=atan(-ray.x,-ray.z)-skyShift;angle=atan(sin(angle),cos(angle));\n vec2 p=vec2(angle*.63661977+.45,ray.y);\n vec2 drift=vec2(p.x+t*.005,.79-.85*ray.y);\n vec2 ridge=vec2(p.x,.581-1.43*ray.y);\n vec3 clouds=sheet(drift,1.,0.)*h+sheet(drift,1.,1.)*e;\n vec3 vapor=sheet(drift,1.,3.);\n vec3 cosmos=sheet(vec2(p.x-.09+.0006*t,.82-.953*ray.y),1.,2.);\n float line=smoothstep(-.08,.51,ray.y);\n vec3 night=mix(vec3(.079,.181,.318),vec3(.022,.032,.113),line)+cosmos*vec3(.69,.78,.86);\n vec2 sh=vec2(p.x,ray.y*.638);\n float w=sh.y-.088*sin(3.7*p.x-.98)-.273;\n float star=stars(sh*47.,t)+.46*stars(sh*96.,t*.7);\n night+=vec3(.734,.891,1.)*star*smoothstep(.02,.24,ray.y);\n float band=noise(sh*10.)*.6+noise(sh*24.)*.26+noise(sh*64.)*.14;\n night+=vec3(.135,.109,.197)*exp2(-w*w*87.)*smoothstep(.24,.82,band);\n night+=shooting(vec2(angle+moon.w,ray.y),t)*vec3(.80,.891,1.);\n if((greeting>0||(festival>0.&&festival<31.))&&ray.y>.063){\n  float rise=greeting>0?.856:smoothstep(.2,4.13,festival)*(1.-smoothstep(14.81,30.94,festival));\n  night+=curtains(angle+moon.w,ray.y,festival)*rise;\n  float elapse=(greeting>0?mod(festival,22.):festival)/.697;\n  for(int i=0;i<3;i++){\n   float j=floor(elapse)-float(i);\n   if(j<0.||j>18.)continue;\n   float phase=(elapse-j)*.697;\n   vec3 hue=mod(j,3.)<1.?vec3(.98,.84,.632):vec3(.716,.903,1.);\n   night+=hue*shootingStar(vec2(angle+moon.w,ray.y),phase,j);\n  }\n }\n vec3 color=clouds+night*n;\n vec3 ridgeColor=sheet(ridge,0.,0.)*h+sheet(ridge,0.,1.)*e+sheet(ridge,0.,2.)*n*vec3(.83,1.24,1.82);\n float hill=1.-smoothstep(.075,.157,ray.y);\n color=mix(color,ridgeColor,hill);\n vec3 storm=mix(vapor,sheet(ridge,0.,3.)*.94,hill);\n // 雨中放灯时云层露出一角，水面与雨声照旧。\n float opening=festival<31.?smoothstep(.0,2.3,festival)*(1.-smoothstep(14.,31.,festival)):0.;\n float cloudCover=r*(1.-.924*opening*smoothstep(.086,.227,ray.y));\n color=mix(color,storm*(h*vec3(.91,.98,1.06)+e*vec3(.924,.75,.71)+n*vec3(.14,.239,.41)),cloudCover*.912);\n // 光源方向固定在世界坐标，月面和倒影沿用同一条射线。\n vec3 delta=ray-moon.xyz;\n float d=length(delta);\n vec3 origin=vec3(-rot.x*rot.w,rot.z,-rot.y*rot.w);if(pass==1)origin.y*=-1.;\n float q=dot(delta,origin)/max(.44,dot(moon.xyz,origin));\n if(d<.44)d=sqrt(d*d+q*q);\n vec3 hot=mix(vec3(1.,.637,.239),vec3(.39,.669,.99),n);\n float brighten=(1.-.958*cloudCover)*smoothstep(.024,.161,ray.y);\n color+=hot*(.157*exp(-d*4.2)+.41*exp(-d*13.)+.73*exp(-abs(d-.048)*75.))*brighten;\n float disc=1.-smoothstep(.046,.0486,d);\n // 月海和环形山。用局部月面坐标，环视时保持纹理跟随月亮。\n if(disc>.0){\n   vec3 axis=normalize(vec3(moon.z,0.,-moon.x));\n   vec2 disk=vec2(dot(ray,axis),dot(ray,cross(moon.xyz,axis)))/.0486;\n   float z=sqrt(max(.0,1.-dot(disk,disk)));\n   vec2 coord=disk*(1.2-.21*z);\n   float earth=noise(coord*3.1+51.)+.52*noise(coord*7.7)+.27*noise(coord*24.6+15.);\n   float maria=smoothstep(.823,1.286,earth+coord.x*.22);\n   float detail=.033*noise(coord*26.)+.014*noise(coord*52.);\n   vec2 c=coord*4.1;vec2 cell=floor(c);\n   float r=length(fract(c)-.5),rim=(.07+.21*hash(cell));\n   float craters=(smoothstep(-.06,.02,r-rim)-smoothstep(.027,.105,r-rim))*.065-.028*(1.-smoothstep(.0,rim,r));\n   vec3 pearl=mix(vec3(1.,.963,.75),vec3(.774,.866,.893)+vec3(craters-detail)-maria*vec3(.168,.12,.077)+.074*(1.-z),n);\n   color=mix(color,pearl,disc*brighten);\n }\n color=mix(weather,color,smoothstep(-.076,.06,ray.y));\n if(dawnTone.x>.0){\n    float rim=1.-smoothstep(.02,.53,abs(ray.y));\n    color=mix(color*vec3(1.03,.95,1.),vec3(1.,.748,.55),.48*rim);\n    color+=vec3(.27,.14,.065)*pow(max(dot(ray,moon.xyz),.0),12.);\n }\n result=vec4(color,1.);\n}\n","post":"#version 300 es\nprecision highp float;\nuniform highp sampler2D viewMap;\nuniform vec2 dawnTone;\nuniform vec4 light,screen,cabin,lens,eye,rot,roadState;\nin vec2 v;\nout vec4 result;\nfloat hash(vec2 p){\n vec3 h=fract(p.xyx*vec3(.1031,.1371,.0973));h+=dot(h,h.yzx+33.33);return fract((h.x+h.y)*h.z);\n}\nfloat rainLayer(float f,float t){\n vec2 p=(v-.5)*vec2(screen.x/screen.y,1.);\n p.x-=p.y*(.13+.022*cos(t*.42));\n p.y+=t*(1.48+f*.57);\n vec2 w=p*vec2(142.,12.)/f;\n vec2 id=floor(w);float speed=hash(vec2(id.x,8.32));\n w.y+=t*(.4+10.*speed);id=floor(w);\n float n=hash(id);\n vec2 d=abs(fract(w)-vec2(.18+.64*n,.5));\n float a=smoothstep(.807,.972,n);\n return a*(1.-smoothstep(.0,.102,d.x))*(1.-smoothstep(.011,.19+.17*speed,d.y));\n}\n// 水珠锚在实际的玻璃上。推动木窗时连同折射的光点一起滑走。\nvec3 droplets(vec2 plane,float time,float density){\n vec2 z=plane*vec2(.472,.251)*density,cell=floor(z);\n float lane=hash(vec2(cell.x,38.13));\n z.y+=time*(.41+1.34*lane)*density;\n cell=floor(z);float seed=hash(cell);\n vec2 u=fract(z)-vec2(.51+.29*sin(seed*661.+cell.y),.43+.18*lane);\n u.x+=.028*sin(13.1*u.y+lane*100.);\n u.y*=1.71;\n float radius=.013+.064*pow(hash(cell-184.38),2.);\n u/=radius;\n float d=length(u),bead=(1.-smoothstep(.68,1.02,d))*smoothstep(.278,.7,seed);\n float stem=(1.-smoothstep(.036,.277,abs(u.x)))*smoothstep(.14,.78,u.y)*(1.-smoothstep(.85,7.,u.y))*step(.87,seed);\n return vec3(u*vec2(.63,.97)*bead,bead*.65+stem*.46);\n}\nvec3 wetWindow(vec3 col,float rain,float t){\n vec2 st=(v*2.-1.)/lens.xy;\n float z=rot.w-st.y*rot.z;\n vec3 ray=vec3(-rot.x*z+rot.y*st.x,rot.z+st.y*rot.w,-rot.y*z-rot.x*st.x);\n if(ray.z>=-.0001||textureLod(viewMap,v,0.).a<.98)return col;\n vec3 meet=eye.xyz+ray*((145.35-eye.z)/ray.z);\n if(meet.y<84.||meet.y>131.||abs(meet.x-530.)>54.)return col;\n float x=meet.x-530.;\n float movement=24.*cabin.y*float(meet.y<117.7);\n bool glass=abs(x)>movement;\n float drop=rainLayer(.73,t)*.61+rainLayer(.41,t+77.)*.46;\n col+=drop*rain*vec3(.55,.77,.93);\n if(!glass)return col;\n vec2 pane=vec2(x-sign(x)*movement,meet.y);\n vec3 lightSpot=vec3(1.,.627,.266)*cabin.w*(.023+.004*sin(t*3.6));\n col+=vec3(.028,.049,.077)+lightSpot*exp(-.16*abs(meet.y-96.));\n if(rain<.01)return col;\n vec3 smear=droplets(pane,t*.56,1.)+droplets(pane+7.,t*.144,1.518)*.83;\n vec2 tiny=pane*vec2(1.33,1.04);vec2 id=floor(tiny);\n vec2 q=fract(tiny)-vec2(.25+.5*hash(id),.25+.5*hash(id+19.8));\n float sparkle=(1.-smoothstep(.015,.067,length(q)))*smoothstep(.58,.97,hash(id-111.));\n vec2 uv=clamp(v+smear.xy*vec2(.028,.057),.001,.999);\n vec3 ref=textureLod(viewMap,uv,1.28).rgb;\n vec3 water=ref*.78+vec3(.163,.216,.282)*(.51+max(.0,-smear.y)*2.17);\n float condensation=.085+.052*cos(pane.x*1.62+pane.y*.06);\n vec3 mist=mix(col,textureLod(viewMap,v,2.17).rgb+vec3(.02,.04,.058),condensation*rain);\n return mix(mist,water,clamp(smear.z*1.46*rain,0.,1.))+sparkle*rain*vec3(.159,.23,.31);\n}\nvoid main(){\n float t=light.x,r=light.y,n=light.w;\n vec3 c=textureLod(viewMap,v,0.).rgb;\n bool school=roadState.y==3.||roadState.y==6.||(roadState.y>=10.&&roadState.y<=16.);\n float inside=school?smoothstep(-.01,24.,roadState.z):0.;\n vec3 s=textureLod(viewMap,v,2.11).rgb;\n vec3 g=textureLod(viewMap,v,3.83).rgb;\n vec3 w=textureLod(viewMap,v,5.26).rgb;\n vec3 bloom=.18*s+.46*g+.36*w;\n float hot=max(max(bloom.r,bloom.b*.82),bloom.g);\n c+=(1.-inside*.87)*bloom*smoothstep(.34-.16*n,.98,hot)*(.036+.071*light.z+.127*n);\n c+=max(vec3(0.),s-.67)*(.073-.051*inside);\n float gray=dot(c,vec3(.21,.69,.10));\n c=mix(vec3(gray),c,1.066-.099*inside);\n c=(c-.36)*(1.054+n*.012)+.368+vec3(.004,.009,.02)*n;\n vec2 q=(v-.5);\n c*=1.-.387*pow(max(.0,1.84*dot(q,q)),1.46);\n if(cabin.x>.5)c=wetWindow(c,r,t);\n else if(r>.001){\n   float rain=rainLayer(1.04,t)+.57*rainLayer(.581,t+59.)+.617*rainLayer(1.68,t-17.);\n   c=mix(c,vec3(.85,.922,.984),min(1.,rain*r*.365));\n }\n c+=vec3((hash(gl_FragCoord.xy)-.5)*.0045);\n c=mix(c,vec3(.76,.849,.991),dawnTone.y*(.21+.25*v.y));\n result=vec4(c,1.);\n}\n"},"sky":"assets/cf187dd9b2c53570976.webp","step":"assets/61d3d7e2db950c5daff.mp3"}}
 ;
-function makeTrip(place){return localPassage(place,{"HALL":{"name":"训练场","label":"训练学院 · 广场","file":"hall.html?v=dawn-411","picture":"assets/b0740e13c5cc3c680a4.webp"},"FARM":{"name":"欧卡涅的庄园","label":"石阶下的南牧场","file":"farm.html?v=dawn-411","picture":"assets/33c7b573cc5389fd176.webp"},"INN":{"name":"林间酒馆","label":"森林深处的灯火","file":"inn.html?v=dawn-411","picture":"assets/dfd1d98398b4faa940b.webp"},"EDGE":{"name":"边境的村落","label":"石墙内的山脚小镇","file":"edge.html?v=dawn-411","picture":"assets/2a407c70c0efc1f38eb.webp"},"LAKE":{"name":"木莲湖畔","label":"水中有一轮月亮","file":"lake.html?v=dawn-411","picture":"assets/9cef274746b243592ef.webp"}},"<style>:host{all:initial;--fg:#fff4d9;--gold:#f0cc8a;--body:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft Yahei\",system-ui,sans-serif;--head:\"Songti SC\",STSong,\"Noto Serif CJK SC\",serif;position:fixed;inset:0;display:block;pointer-events:none;user-select:none;-webkit-user-select:none;z-index:19;font:14px/1.5 var(--body);color:var(--fg);-webkit-tap-highlight-color:transparent;--inset:max(22px,max(env(safe-area-inset-right),var(--outer-right,0px)))}\n:host([hidden]),[hidden]{display:none!important}*{box-sizing:border-box}\nbutton{border:0;background:transparent;font:inherit;color:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;letter-spacing:.055em;transition:opacity .2s,background-color .2s;touch-action:manipulation}\nbutton:focus-visible{outline:2px solid #ffd692;outline-offset:4px}\nbutton>svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none;pointer-events:none}\n#map,#hover{border:1px solid #fff1be45;background:linear-gradient(145deg,#25312df2,#111d1cdb);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);text-shadow:0 1px 4px #080d07;box-shadow:0 3px 18px #16140733,inset 0 1px 0 #ffffef08;pointer-events:auto}\n#map{position:absolute;right:var(--inset);top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));height:42px;gap:8px;padding:0 16px;border-radius:30px;font-size:13px}\n#map svg{width:17px;color:#ffe4a8}\n#hover{position:absolute;border-radius:10px;padding:6px 11px;font-size:12px;letter-spacing:.08em;pointer-events:none}\n#map:active{transform:scale(.96)}\n:host(.quiet) #map{opacity:.64}\n#road,#pass{position:absolute;inset:0;display:grid;place-items:center;pointer-events:auto}\n#road{padding:18px;background:radial-gradient(ellipse at 50% 48%,#29281635,#051718b5),#0817157a;backdrop-filter:blur(11px);-webkit-backdrop-filter:blur(11px);animation:show .26s both}\n@keyframes show{0%{opacity:0}100%{opacity:1}}\n@keyframes unfold{from{transform:translateY(9px) scale(.974);opacity:0}to{transform:none;opacity:1}}\n#pass{background:#101c19;opacity:0;transition:opacity .44s ease-in-out;z-index:3}\n#pass:not(.go){pointer-events:none}#pass.go{opacity:1}#pass span{color:#ffde9f;font:500 18px var(--head);letter-spacing:.23em}\n#pass span:before,#pass span:after{content:\"\";display:inline-block;position:relative;top:-.16em;transform:rotate(45deg);width:5px;height:5px;margin:0 14px;background:#dbb778}\n@media(hover:hover){#leave:hover,#map:hover,:host(.quiet) #map:hover{background-color:#7b5c39;opacity:1;color:#ffdf9e}.station:not(:disabled):hover .picture{transform:translateY(-5px);box-shadow:0 14px 21px #020b0954,0 0 0 1px #fbe6aa}.station:not(:disabled):hover img,.station:focus-visible img{transform:scale(1.066)}.station:not(:disabled):hover em,.station:focus-visible em{background:#ffdfa2;color:#47301b}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}\n\n#trail{position:absolute;top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:calc(var(--inset) + 95px);padding:0 16px;height:42px;gap:8px;font-size:13px;border-radius:30px;background:linear-gradient(135deg,#263a32ee,#122124ea);box-shadow:0 3px 18px #16140733,inset 0 1px 0 #ffffef08;pointer-events:auto;border:1px solid #fce4a552;color:#ffebbf;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}\n#trail svg{color:#ffda8c;width:17px}\n#trail:active{transform:scale(.96)}\n#map,#trail{transition:opacity .51s,background .2s}\n:host(.quiet) #trail{opacity:.7}\n:host(.faint) #map,:host(.faint) #trail{opacity:.45}\n:host(.bare) #map,:host(.bare) #trail{opacity:0;pointer-events:none}\n@media(hover:hover){:host(:not(.bare)) #trail:hover,:host(:not(.bare)) #map:hover{opacity:1;color:#ffdb96;background:#4c4633}}\n@media(max-width:700px){\n #map{top:max(17px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:max(16px,max(env(safe-area-inset-right),var(--outer-right,0px)));padding:0 13px;height:37px;font-size:12px}\n #trail{top:max(17px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:calc(max(16px,max(env(safe-area-inset-right),var(--outer-right,0px))) + 84px);height:37px;font-size:12px;padding:0 13px}\n}\n@media(max-width:360px) and (orientation:portrait){#map,#trail{gap:5px;padding-inline:10px}#trail{right:85px}#scroll{padding-inline:15px}}\n@media(max-height:550px){#map,#trail{height:36px;top:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px)));font-size:12px}#map{right:max(12px,max(env(safe-area-inset-right),var(--outer-right,0px)))}#trail{right:calc(max(12px,max(env(safe-area-inset-right),var(--outer-right,0px))) + 92px)}}\n:host(.companions) :is(#trail,#map,#hover),:host(.starStart) :is(#trail,#map,#hover),:host(.inGame) :is(#trail,#map,#hover){display:none!important}\n/* Travel board. Each room belongs to the courtyard; walks are grouped by their two end points. */\n#road{padding:max(14px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(14px,max(env(safe-area-inset-left),var(--outer-left,0px)));background:#04142392;overscroll-behavior:contain}\n#scroll{--g:clamp(9px,1.1vw,15px);--row:clamp(92px,18vh,186px);--last:clamp(83px,14.5vh,160px);--round:16px;width:min(1050px,100%);max-height:100%;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y;border-radius:28px;position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;background:radial-gradient(ellipse at 18% -15%,#37536388,transparent 61%),linear-gradient(135deg,#152f39f5,#102332fc 68%,#152d37fa);box-shadow:0 27px 100px #0008,inset 0 0 70px #3c635819;padding:24px 32px 28px;border:1px solid #ebc88268;animation:unfold .31s ease-out both}\n#mapHead{display:flex;align-items:center;gap:16px;flex:none;order:-1;width:100%;margin:0 0 17px}\n#mapHead .crest{width:43px;flex:none;color:var(--gold);order:-3}\n#mapHead .crest svg{display:block}\n#rtitle{font:600 28px/1.4 var(--head);margin:0;letter-spacing:.144em;white-space:nowrap;order:-2}\n#rsubtitle{margin:0 auto 0 0;font-size:12px;letter-spacing:.07em;line-height:1.6;color:#e4ddc8d1;padding-left:17px;border-left:1px solid #f6d49758;order:-1}\n#evening{white-space:nowrap;gap:10px;letter-spacing:.045em;padding:0 16px;height:38px;border:1px solid #dfb86468;background:linear-gradient(128deg,#fdc16f12,#8055240a);color:#f4d7ab;flex-shrink:0;font-size:12px;border-radius:40px}\n#evening .nighticon{width:20px;height:20px;color:#ffda82}\n#evening b{font:600 15px/1.4 var(--head);letter-spacing:.11em;color:#ffdda1}\n#evening span{padding-left:10px;border-left:1px solid #ffe3b946;line-height:1.3}\n#evening small{opacity:.84;font-size:11px}\n#evening .play{width:14px;height:14px;fill:#ffcd7d;stroke:#ffcd7d}\n#evening:hover{border-color:#ffc470cd;background-color:#e4b85816}\n#leave{order:3;border:1px solid #efddb54d;background:#051f1538;border-radius:50%;width:36px;height:36px;color:#f2deba;flex:none}\n#leave:hover{background:#f0be7133}\n#routeList{display:grid;grid-template-columns:1fr 1.23fr;gap:19px clamp(18px,2.3vw,30px);width:100%;flex:none;margin:0;padding:0;min-width:0}\n#routeList section{min-width:0}\n#routeList h3{display:flex;align-items:center;gap:10px;letter-spacing:.154em;font:600 15px/1.34 var(--head);color:#f1d59b;margin:0 0 11px 1px;white-space:nowrap}\n#routeList h3 i{background:#d8b16b;width:6px;height:6px;transform:rotate(45deg);border-radius:1px;box-shadow:0 0 6px #ffc86d47;margin-left:1px}\n#routeList h3:after{height:1px;background:linear-gradient(to right,#fee2ac47,#fee2ac10);content:'';flex:1;margin-left:5px}\n#academyPlaces,#insidePlaces,#alltrails,#furtherPlaces{display:grid;grid-auto-rows:var(--row);gap:var(--g);grid-template-columns:repeat(2,minmax(0,1fr))}\n#academyPlaces{grid-template-columns:1fr;grid-auto-rows:calc(var(--row) * 1.08)}\n#insidePlaces{margin-top:var(--g);grid-auto-rows:calc(var(--row) * .92)}\n#connecting{grid-column:1/-1}#alltrails{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:var(--last)}\n.wayTile{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;overflow:hidden;min-height:0;min-width:0;border-radius:var(--round);letter-spacing:.06em;--radius:var(--round);color:#fff9df;background:#112335}\n.wayTile:before,.wayTile:after{content:\"\";position:absolute;inset:0;pointer-events:none;border-radius:inherit}\n.wayTile:before{background:linear-gradient(180deg,transparent 4%,#050d201a 24%,#070b1a47 52%,#020b18ee),linear-gradient(50deg,#11243283,transparent 59%);z-index:-1}\n.wayTile:after{box-shadow:inset 0 0 0 1px #ffe7b647;transition:box-shadow .22s}\n.wayTile .vista,.wayTile .vista img{display:block;position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none;z-index:-2}\n.wayTile .vista img{object-fit:cover;object-position:50% 51%;transition:transform .4s ease}\n.wayTile[data-stop=HALL] .vista img{object-position:50% 49%}\n.wayTile .placeLabel{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0 15px 12px;line-height:1.28;text-shadow:0 2px 8px #08131b}\n.wayTile .placeLabel strong{font:600 clamp(16px,1.75vw,20px)/1.39 var(--head);letter-spacing:.116em;white-space:nowrap}\n.wayTile .placeLabel small{color:#f1dfbf;font-size:11.5px;font-weight:430;letter-spacing:.072em;line-height:1.52;white-space:nowrap}\n.wayTile em{display:flex;align-items:center;gap:5px;position:absolute;right:10px;top:9px;font:550 11px/1 var(--body);padding:6px 9px;border-radius:16px;color:#ffe8b2;background:#122130b3;box-shadow:inset 0 0 0 1px #edcb7e61;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}\n.wayTile em:empty{display:none}\n.wayTile.current:after{box-shadow:inset 0 0 0 2px #f7d893,inset 0 0 18px #f6be4c29}\n.wayTile.current em{background:#f7d893;color:#3e2e20}\n.wayTile.current em:before{content:'';width:4px;height:4px;background:currentColor;transform:rotate(45deg)}\n.wayTile:active{transform:scale(.986)}\n@media(hover:hover){.wayTile:hover .vista img{transform:scale(1.07)}.wayTile:hover:after{box-shadow:inset 0 0 0 2px #ffe6ba}}\n@media(max-width:834px){#rsubtitle{font-size:11px}#evening span{display:none}#scroll{padding:19px 21px 22px}.wayTile .placeLabel{margin:0 12px 10px}}\n@media(min-width:701px) and (max-height:670px){\n #scroll{--row:17vh;--last:15vh;--round:13px;padding:16px 25px 18px}#rtitle{font-size:23px}#mapHead{margin-bottom:12px}\n #routeList{row-gap:15px}#routeList h3{margin-bottom:8px;font-size:14px}#evening{height:34px}\n .wayTile .placeLabel{margin:0 12px 8px}.wayTile .placeLabel strong{font-size:17px}\n}\n@media(max-width:700px) and (orientation:portrait){\n #road{padding-inline:max(8px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(8px,max(env(safe-area-inset-right),var(--outer-right,0px)))}\n #scroll{max-width:492px;padding:15px 14px 18px;--g:8px;--row:clamp(78px,10.9dvh,120px);--last:clamp(74px,9.9dvh,112px);--round:12px;border-radius:21px}\n #mapHead{gap:9px;margin-bottom:14px}#mapHead .crest{display:none}#rtitle{font-size:22px;margin-right:auto}\n #rsubtitle{display:none}#evening{gap:6px;padding-inline:10px;height:33px}#evening b{font-size:13px}\n #evening .nighticon{width:16px}#evening .play{width:11px}#evening small{display:none}#leave{width:32px;height:32px}\n #routeList{grid-template-columns:1fr;gap:14px}\n #routeList h3{font-size:14px;letter-spacing:.116em;gap:8px;margin:0 0 7px 2px}\n #academy{display:grid;grid-template-columns:.92fr 1fr;gap:0 var(--g);align-items:stretch}\n #academy h3{grid-column:1/-1}\n #insidePlaces{grid-template-columns:1fr;grid-auto-rows:calc(var(--row) * .806);margin:0}\n #academyPlaces{grid-auto-rows:1fr}\n #alltrails{grid-template-columns:repeat(2,minmax(0,1fr))}\n .wayTile .placeLabel{margin:0 10px 7px;gap:1px}\n .wayTile .placeLabel strong{font-size:16px;letter-spacing:.07em}\n .wayTile .placeLabel small{font-size:11px;letter-spacing:.02em}\n .wayTile em{right:6px;top:6px;font-size:10px;padding:4px 7px}\n .wayTile:before{background:linear-gradient(177deg,#07162908 12%,#0915244f 48%,#030b18e3)}\n .annex .placeLabel{flex-direction:row;align-items:baseline;gap:7px;white-space:nowrap}\n .annex .placeLabel small{font-size:10px}\n}\n@media(max-width:700px) and (max-height:710px) and (orientation:portrait){\n #scroll{--row:clamp(64px,10.8dvh,76px);--last:clamp(62px,10.2dvh,73px);--g:6px;padding-block:10px}\n #routeList{gap:10px}#mapHead{margin-bottom:8px}#routeList h3{margin-bottom:5px;line-height:1.12;font-size:13px}\n .wayTile .placeLabel{gap:0;margin-bottom:5px}.wayTile .placeLabel small{font-size:10px}.wayTile em{top:4px;right:4px}\n}\n@media(max-width:372px) and (orientation:portrait){\n #scroll{padding-inline:11px;--g:7px}\n .wayTile .placeLabel{margin-inline:9px}\n .wayTile .placeLabel strong{font-size:14px}\n #mapHead{gap:7px}#rtitle{font-size:19px}\n}\n@media(orientation:landscape) and (max-height:500px){\n #road{padding:max(6px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(10px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(6px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(10px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n #scroll{padding:10px 17px 14px;--row:clamp(54px,20.6dvh,97px);--last:clamp(51px,18.9dvh,89px);--round:10px;--g:7px;max-width:913px;border-radius:17px}\n #mapHead{gap:12px;margin-bottom:7px}#mapHead .crest{width:31px}#rtitle{font-size:18px}\n #rsubtitle{font-size:11px;padding-left:11px;letter-spacing:.02em}\n #evening{height:29px;gap:6px;padding-inline:12px}#evening b{font-size:13px}\n #evening .nighticon{width:15px;height:15px}#evening .play{width:12px}#evening span{display:none}\n #leave{height:30px;width:30px}\n #routeList{gap:10px 16px;grid-template-columns:1fr 1.15fr}#routeList h3{font-size:12px;gap:7px;line-height:1.3;margin:0 0 6px 1px;letter-spacing:.1em}\n .wayTile .placeLabel{margin:0 10px 6px;gap:0}\n .wayTile .placeLabel strong{font-size:14px;letter-spacing:.04em}\n .wayTile .placeLabel small{font-size:10px;line-height:1.3;letter-spacing:.01em}\n .wayTile em{right:5px;top:5px;font-size:10px;padding:4px 6px}\n .wayTile:before{background:linear-gradient(178deg,#07162904 6%,#09152457 42%,#030b18ec)}\n}\n@media(orientation:landscape) and (max-height:369px){\n #scroll{padding:7px 12px 9px;--row:19.5dvh;--last:18dvh;--g:6px}\n #mapHead{margin-bottom:5px}#routeList{row-gap:8px}#routeList h3{margin-bottom:5px}\n #rsubtitle{letter-spacing:0}#evening small{display:none}\n .wayTile .placeLabel{margin:0 7px 5px}\n .wayTile .placeLabel strong{font-size:13px}\n #mapHead .crest{display:none}\n}\n@media(orientation:landscape) and (max-width:658px){#rsubtitle{display:none}#rtitle{margin-right:auto}}\n\n\n/* Four places to look. The six academy tiles share the same baseline. */\n#routeList{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:\"academy country\" \"beyond beyond\" \"roads roads\"}\n#academy{grid-area:academy;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--g);grid-auto-rows:auto;align-items:stretch}\n#country{grid-area:country}#connecting{grid-area:roads}#beyond{grid-area:beyond}\n#academy h3{grid-column:1/-1}\n#academyPlaces,#insidePlaces{display:contents}\n#academy .wayTile{height:var(--school)}\n#academy .wayTile:not(:nth-child(1)),#insidePlaces .wayTile:nth-child(n+2){margin-top:var(--g)}\n#furtherPlaces{grid-auto-rows:calc((3 * var(--school) + var(--g)) / 2)}\n#getaways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:var(--last);gap:var(--g)}\n#scroll{--school:clamp(83px,11.5vh,128px);--last:clamp(82px,14vh,155px)}\n#scroll .wayTile .placeLabel{margin:0 12px clamp(8px,1.28vh,15px);min-width:0}\n#academy .wayTile strong{font-size:clamp(16px,2vh,20px)}\n#scroll .wayTile .placeLabel small{letter-spacing:.035em}\n#scroll .wayTile .vista{background:linear-gradient(130deg,#2b5956,#152736)}\n@media(max-width:700px) and (orientation:portrait){\n #scroll{--school:clamp(73px,10.5vh,102px);--last:var(--school)}\n #routeList{grid-template-columns:1fr;grid-template-areas:\"academy\" \"country\" \"beyond\" \"roads\";row-gap:17px}\n #furtherPlaces,#alltrails{grid-auto-rows:var(--school)}\n #getaways{grid-template-columns:repeat(2,minmax(0,1fr))}\n #getaways button:first-child{grid-column:1/-1}\n #scroll .wayTile strong{font-size:16px}\n #scroll .wayTile .placeLabel small{font-size:11px}\n}\n@media(orientation:landscape) and (max-height:551px){\n #scroll{--school:clamp(59px,18.4vh,82px);--last:clamp(68px,21vh,96px)}\n #scroll .wayTile .placeLabel{margin:0 10px 7px}\n #scroll .wayTile strong{font-size:15.5px}\n #scroll .wayTile .placeLabel small{font-size:10.5px}\n}\n@media(orientation:landscape) and (max-width:670px){\n #scroll .wayTile .placeLabel{margin:0 7px 6px}\n #scroll .wayTile strong{font-size:14px;letter-spacing:.05em}\n #scroll .wayTile .placeLabel small{letter-spacing:0;font-size:10px}\n}\n\n\n/* The map title, page turner and close control remain fixed while browsing. */\n#scroll{overflow:hidden;min-height:0}\n#routeList{position:relative;flex:0 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;padding:1px 2px 4px;scrollbar-color:#efce854f transparent}\n#routeList button{touch-action:pan-y;scroll-margin-block:5px}\n#turnAtlas{flex:none;order:0;color:#ffe1a5;gap:5px;letter-spacing:.056em;font-size:13px;min-height:31px;padding-inline:5px;border-radius:7px}\n#turnAtlas svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .24s}\n#turnAtlas.turned svg{transform:rotate(180deg)}\n#turnAtlas:hover{background:#ffffff14}\n@media(orientation:landscape) and (max-height:555px){#turnAtlas{font-size:12px}#rsubtitle{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}\n@media(orientation:portrait),(max-width:560px){#turnAtlas{font-size:12px;padding:0;gap:3px}#mapHead{gap:8px}#evening .play,#evening small{display:none}#scroll #rtitle{font-size:19px}}\n@media(max-width:385px){#mapHead{gap:6px}#turnAtlas span{letter-spacing:0}#evening .nighticon{display:none}#evening{padding-inline:8px}#evening b{font-size:12px;letter-spacing:.04em}#scroll #rtitle{font-size:16px;letter-spacing:.04em}}\n@media(orientation:portrait){\n #scroll .annex .placeLabel{flex-direction:column;gap:1px;align-items:flex-start}\n #scroll .wayTile .placeLabel{min-width:0;margin-inline:10px}\n #scroll .wayTile .placeLabel strong{font-size:15px;letter-spacing:.07em}\n #scroll .wayTile .placeLabel small{font-size:10.5px;letter-spacing:.014em}\n #scroll .wayTile em:not(:empty){top:5px;right:6px;line-height:1.12;padding-block:4px}\n}\n@media(max-width:350px){\n #scroll .wayTile .placeLabel{margin:0 7px 6px}\n #scroll .wayTile .placeLabel strong{letter-spacing:.024em}\n #scroll .wayTile .placeLabel small{font-size:10px}\n}\n</style><button id=\"trail\" title=\"平视漫步 · V\" aria-label=\"平视漫步\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M5 20h14\"/></svg><span>漫步</span></button>\n<button id=\"map\" title=\"马车地图 · G\" aria-label=\"马车地图\" aria-haspopup=\"dialog\" hidden>\n <svg viewBox=\"0 0 24 24\"><path d=\"m2.8 5.9 6.2-3 6 2.5 6.2-2.6v15.4l-6.2 3-6-2.6-6.2 2.6zM9 3v15.6m6-13.3v15.8\"/></svg>\n <span>地图</span>\n</button>\n<div id=\"hover\" hidden>马车地图</div>\n<div id=\"road\" hidden>\n <section id=\"scroll\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"rtitle\">\n  <div id=\"mapHead\">\n  <button id=\"leave\" aria-label=\"收起地图\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n  <div class=\"crest\"><i></i><svg viewBox=\"0 0 60 33\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\">\n  <circle cx=\"11\" cy=\"25\" r=\"5.5\"/><circle cx=\"28\" cy=\"25\" r=\"4\"/><path d=\"M16 25h8M5 20h30l9-5M7 19V9q1-6 10-6t11 6v10m-20-7h19m-10-8v14M38 18q-4-7 5-7h5l4-8h2l4 6-3 2-2-2-1 8-4 2-2 7m-8-10-3 9m8-8-2 9m10-10 3 8M40 11q-7-3-8 4\"/></g></svg><i></i></div>\n  <h2 id=\"rtitle\">旅行地图</h2>\n  <p class=\"sub\" id=\"rsubtitle\"></p>\n  <button id=\"turnAtlas\" hidden type=\"button\" aria-controls=\"routeList\"><span>林海与沿途</span><svg viewBox=\"0 0 24 24\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n  </div>\n  <div id=\"routeList\">\n   <section id=\"academy\" aria-label=\"训练场及场内设施\">\n    <h3><i></i>训练场</h3>\n    <div id=\"academyPlaces\"></div>\n    <div id=\"insidePlaces\" aria-label=\"训练场内\"></div>\n   </section>\n   <section id=\"country\"><h3><i></i>城镇与湖畔</h3><div id=\"furtherPlaces\"></div></section>\n   <section id=\"beyond\"><h3><i></i>林间与海岸</h3><div id=\"getaways\"></div></section>\n   <section id=\"connecting\"><h3><i></i>沿途风景</h3><div id=\"alltrails\"></div></section>\n  </div>\n  <button type=\"button\" id=\"evening\" aria-label=\"星灯夜游\" title=\"从村里的黄昏，走到酒馆的雨夜与木莲湖的星光\">\n   <svg viewBox=\"0 0 32 32\" class=\"nighticon\"><path d=\"M18.8 4A12.2 12.2 0 1 0 28 19.4 11.2 11.2 0 0 1 18.8 4Z\"/><path d=\"m23.9 5 1.2 4.1 4 1.1-4 1.1-1.2 4-1-4-4-1.1 4-1.1Z\"/></svg>\n   <b>星灯夜游</b><span>村落 · 酒馆 · 湖畔</span><small>约 90 秒</small><svg viewBox=\"0 0 24 24\" class=\"play\"><path d=\"M6 4v16l13-8z\"/></svg>\n  </button>\n </section>\n</div>\n<div id=\"pass\" hidden aria-live=\"polite\"><span></span></div>\n","assets/672009ce111a7b13ab5.mp3")}
+function makeTrip(place){return localPassage(place,{"HALL":{"name":"训练场","label":"训练学院 · 广场","file":"hall.html?v=academy-412","picture":"assets/b0740e13c5cc3c680a4.webp"},"FARM":{"name":"欧卡涅的庄园","label":"石阶下的南牧场","file":"farm.html?v=academy-412","picture":"assets/33c7b573cc5389fd176.webp"},"INN":{"name":"林间酒馆","label":"森林深处的灯火","file":"inn.html?v=academy-412","picture":"assets/dfd1d98398b4faa940b.webp"},"EDGE":{"name":"边境的村落","label":"石墙内的山脚小镇","file":"edge.html?v=academy-412","picture":"assets/2a407c70c0efc1f38eb.webp"},"LAKE":{"name":"木莲湖畔","label":"水中有一轮月亮","file":"lake.html?v=academy-412","picture":"assets/9cef274746b243592ef.webp"}},"<style>:host{all:initial;--fg:#fff4d9;--gold:#f0cc8a;--body:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft Yahei\",system-ui,sans-serif;--head:\"Songti SC\",STSong,\"Noto Serif CJK SC\",serif;position:fixed;inset:0;display:block;pointer-events:none;user-select:none;-webkit-user-select:none;z-index:19;font:14px/1.5 var(--body);color:var(--fg);-webkit-tap-highlight-color:transparent;--inset:max(22px,max(env(safe-area-inset-right),var(--outer-right,0px)))}\n:host([hidden]),[hidden]{display:none!important}*{box-sizing:border-box}\nbutton{border:0;background:transparent;font:inherit;color:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;letter-spacing:.055em;transition:opacity .2s,background-color .2s;touch-action:manipulation}\nbutton:focus-visible{outline:2px solid #ffd692;outline-offset:4px}\nbutton>svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none;pointer-events:none}\n#map,#hover{border:1px solid #fff1be45;background:linear-gradient(145deg,#25312df2,#111d1cdb);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);text-shadow:0 1px 4px #080d07;box-shadow:0 3px 18px #16140733,inset 0 1px 0 #ffffef08;pointer-events:auto}\n#map{position:absolute;right:var(--inset);top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));height:42px;gap:8px;padding:0 16px;border-radius:30px;font-size:13px}\n#map svg{width:17px;color:#ffe4a8}\n#hover{position:absolute;border-radius:10px;padding:6px 11px;font-size:12px;letter-spacing:.08em;pointer-events:none}\n#map:active{transform:scale(.96)}\n:host(.quiet) #map{opacity:.64}\n#road,#pass{position:absolute;inset:0;display:grid;place-items:center;pointer-events:auto}\n#road{padding:18px;background:radial-gradient(ellipse at 50% 48%,#29281635,#051718b5),#0817157a;backdrop-filter:blur(11px);-webkit-backdrop-filter:blur(11px);animation:show .26s both}\n@keyframes show{0%{opacity:0}100%{opacity:1}}\n@keyframes unfold{from{transform:translateY(9px) scale(.974);opacity:0}to{transform:none;opacity:1}}\n#pass{background:#101c19;opacity:0;transition:opacity .44s ease-in-out;z-index:3}\n#pass:not(.go){pointer-events:none}#pass.go{opacity:1}#pass span{color:#ffde9f;font:500 18px var(--head);letter-spacing:.23em}\n#pass span:before,#pass span:after{content:\"\";display:inline-block;position:relative;top:-.16em;transform:rotate(45deg);width:5px;height:5px;margin:0 14px;background:#dbb778}\n@media(hover:hover){#leave:hover,#map:hover,:host(.quiet) #map:hover{background-color:#7b5c39;opacity:1;color:#ffdf9e}.station:not(:disabled):hover .picture{transform:translateY(-5px);box-shadow:0 14px 21px #020b0954,0 0 0 1px #fbe6aa}.station:not(:disabled):hover img,.station:focus-visible img{transform:scale(1.066)}.station:not(:disabled):hover em,.station:focus-visible em{background:#ffdfa2;color:#47301b}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}\n\n#trail{position:absolute;top:max(23px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:calc(var(--inset) + 95px);padding:0 16px;height:42px;gap:8px;font-size:13px;border-radius:30px;background:linear-gradient(135deg,#263a32ee,#122124ea);box-shadow:0 3px 18px #16140733,inset 0 1px 0 #ffffef08;pointer-events:auto;border:1px solid #fce4a552;color:#ffebbf;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}\n#trail svg{color:#ffda8c;width:17px}\n#trail:active{transform:scale(.96)}\n#map,#trail{transition:opacity .51s,background .2s}\n:host(.quiet) #trail{opacity:.7}\n:host(.faint) #map,:host(.faint) #trail{opacity:.45}\n:host(.bare) #map,:host(.bare) #trail{opacity:0;pointer-events:none}\n@media(hover:hover){:host(:not(.bare)) #trail:hover,:host(:not(.bare)) #map:hover{opacity:1;color:#ffdb96;background:#4c4633}}\n@media(max-width:700px){\n #map{top:max(17px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:max(16px,max(env(safe-area-inset-right),var(--outer-right,0px)));padding:0 13px;height:37px;font-size:12px}\n #trail{top:max(17px,max(env(safe-area-inset-top),var(--outer-top,0px)));right:calc(max(16px,max(env(safe-area-inset-right),var(--outer-right,0px))) + 84px);height:37px;font-size:12px;padding:0 13px}\n}\n@media(max-width:360px) and (orientation:portrait){#map,#trail{gap:5px;padding-inline:10px}#trail{right:85px}#scroll{padding-inline:15px}}\n@media(max-height:550px){#map,#trail{height:36px;top:max(12px,max(env(safe-area-inset-top),var(--outer-top,0px)));font-size:12px}#map{right:max(12px,max(env(safe-area-inset-right),var(--outer-right,0px)))}#trail{right:calc(max(12px,max(env(safe-area-inset-right),var(--outer-right,0px))) + 92px)}}\n:host(.companions) :is(#trail,#map,#hover),:host(.starStart) :is(#trail,#map,#hover),:host(.inGame) :is(#trail,#map,#hover){display:none!important}\n/* Travel board. Each room belongs to the courtyard; walks are grouped by their two end points. */\n#road{padding:max(14px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(14px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(14px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(14px,max(env(safe-area-inset-left),var(--outer-left,0px)));background:#04142392;overscroll-behavior:contain}\n#scroll{--g:clamp(9px,1.1vw,15px);--row:clamp(92px,18vh,186px);--last:clamp(83px,14.5vh,160px);--round:16px;width:min(1050px,100%);max-height:100%;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y;border-radius:28px;position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;background:radial-gradient(ellipse at 18% -15%,#37536388,transparent 61%),linear-gradient(135deg,#152f39f5,#102332fc 68%,#152d37fa);box-shadow:0 27px 100px #0008,inset 0 0 70px #3c635819;padding:24px 32px 28px;border:1px solid #ebc88268;animation:unfold .31s ease-out both}\n#mapHead{display:flex;align-items:center;gap:16px;flex:none;order:-1;width:100%;margin:0 0 17px}\n#mapHead .crest{width:43px;flex:none;color:var(--gold);order:-3}\n#mapHead .crest svg{display:block}\n#rtitle{font:600 28px/1.4 var(--head);margin:0;letter-spacing:.144em;white-space:nowrap;order:-2}\n#rsubtitle{margin:0 auto 0 0;font-size:12px;letter-spacing:.07em;line-height:1.6;color:#e4ddc8d1;padding-left:17px;border-left:1px solid #f6d49758;order:-1}\n#evening{white-space:nowrap;gap:10px;letter-spacing:.045em;padding:0 16px;height:38px;border:1px solid #dfb86468;background:linear-gradient(128deg,#fdc16f12,#8055240a);color:#f4d7ab;flex-shrink:0;font-size:12px;border-radius:40px}\n#evening .nighticon{width:20px;height:20px;color:#ffda82}\n#evening b{font:600 15px/1.4 var(--head);letter-spacing:.11em;color:#ffdda1}\n#evening span{padding-left:10px;border-left:1px solid #ffe3b946;line-height:1.3}\n#evening small{opacity:.84;font-size:11px}\n#evening .play{width:14px;height:14px;fill:#ffcd7d;stroke:#ffcd7d}\n#evening:hover{border-color:#ffc470cd;background-color:#e4b85816}\n#leave{order:3;border:1px solid #efddb54d;background:#051f1538;border-radius:50%;width:36px;height:36px;color:#f2deba;flex:none}\n#leave:hover{background:#f0be7133}\n#routeList{display:grid;grid-template-columns:1fr 1.23fr;gap:19px clamp(18px,2.3vw,30px);width:100%;flex:none;margin:0;padding:0;min-width:0}\n#routeList section{min-width:0}\n#routeList h3{display:flex;align-items:center;gap:10px;letter-spacing:.154em;font:600 15px/1.34 var(--head);color:#f1d59b;margin:0 0 11px 1px;white-space:nowrap}\n#routeList h3 i{background:#d8b16b;width:6px;height:6px;transform:rotate(45deg);border-radius:1px;box-shadow:0 0 6px #ffc86d47;margin-left:1px}\n#routeList h3:after{height:1px;background:linear-gradient(to right,#fee2ac47,#fee2ac10);content:'';flex:1;margin-left:5px}\n#academyPlaces,#insidePlaces,#alltrails,#furtherPlaces{display:grid;grid-auto-rows:var(--row);gap:var(--g);grid-template-columns:repeat(2,minmax(0,1fr))}\n#academyPlaces{grid-template-columns:1fr;grid-auto-rows:calc(var(--row) * 1.08)}\n#insidePlaces{margin-top:var(--g);grid-auto-rows:calc(var(--row) * .92)}\n#connecting{grid-column:1/-1}#alltrails{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:var(--last)}\n.wayTile{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;overflow:hidden;min-height:0;min-width:0;border-radius:var(--round);letter-spacing:.06em;--radius:var(--round);color:#fff9df;background:#112335}\n.wayTile:before,.wayTile:after{content:\"\";position:absolute;inset:0;pointer-events:none;border-radius:inherit}\n.wayTile:before{background:linear-gradient(180deg,transparent 4%,#050d201a 24%,#070b1a47 52%,#020b18ee),linear-gradient(50deg,#11243283,transparent 59%);z-index:-1}\n.wayTile:after{box-shadow:inset 0 0 0 1px #ffe7b647;transition:box-shadow .22s}\n.wayTile .vista,.wayTile .vista img{display:block;position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none;z-index:-2}\n.wayTile .vista img{object-fit:cover;object-position:50% 51%;transition:transform .4s ease}\n.wayTile[data-stop=HALL] .vista img{object-position:50% 49%}\n.wayTile .placeLabel{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0 15px 12px;line-height:1.28;text-shadow:0 2px 8px #08131b}\n.wayTile .placeLabel strong{font:600 clamp(16px,1.75vw,20px)/1.39 var(--head);letter-spacing:.116em;white-space:nowrap}\n.wayTile .placeLabel small{color:#f1dfbf;font-size:11.5px;font-weight:430;letter-spacing:.072em;line-height:1.52;white-space:nowrap}\n.wayTile em{display:flex;align-items:center;gap:5px;position:absolute;right:10px;top:9px;font:550 11px/1 var(--body);padding:6px 9px;border-radius:16px;color:#ffe8b2;background:#122130b3;box-shadow:inset 0 0 0 1px #edcb7e61;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}\n.wayTile em:empty{display:none}\n.wayTile.current:after{box-shadow:inset 0 0 0 2px #f7d893,inset 0 0 18px #f6be4c29}\n.wayTile.current em{background:#f7d893;color:#3e2e20}\n.wayTile.current em:before{content:'';width:4px;height:4px;background:currentColor;transform:rotate(45deg)}\n.wayTile:active{transform:scale(.986)}\n@media(hover:hover){.wayTile:hover .vista img{transform:scale(1.07)}.wayTile:hover:after{box-shadow:inset 0 0 0 2px #ffe6ba}}\n@media(max-width:834px){#rsubtitle{font-size:11px}#evening span{display:none}#scroll{padding:19px 21px 22px}.wayTile .placeLabel{margin:0 12px 10px}}\n@media(min-width:701px) and (max-height:670px){\n #scroll{--row:17vh;--last:15vh;--round:13px;padding:16px 25px 18px}#rtitle{font-size:23px}#mapHead{margin-bottom:12px}\n #routeList{row-gap:15px}#routeList h3{margin-bottom:8px;font-size:14px}#evening{height:34px}\n .wayTile .placeLabel{margin:0 12px 8px}.wayTile .placeLabel strong{font-size:17px}\n}\n@media(max-width:700px) and (orientation:portrait){\n #road{padding-inline:max(8px,max(env(safe-area-inset-left),var(--outer-left,0px))) max(8px,max(env(safe-area-inset-right),var(--outer-right,0px)))}\n #scroll{max-width:492px;padding:15px 14px 18px;--g:8px;--row:clamp(78px,10.9dvh,120px);--last:clamp(74px,9.9dvh,112px);--round:12px;border-radius:21px}\n #mapHead{gap:9px;margin-bottom:14px}#mapHead .crest{display:none}#rtitle{font-size:22px;margin-right:auto}\n #rsubtitle{display:none}#evening{gap:6px;padding-inline:10px;height:33px}#evening b{font-size:13px}\n #evening .nighticon{width:16px}#evening .play{width:11px}#evening small{display:none}#leave{width:32px;height:32px}\n #routeList{grid-template-columns:1fr;gap:14px}\n #routeList h3{font-size:14px;letter-spacing:.116em;gap:8px;margin:0 0 7px 2px}\n #academy{display:grid;grid-template-columns:.92fr 1fr;gap:0 var(--g);align-items:stretch}\n #academy h3{grid-column:1/-1}\n #insidePlaces{grid-template-columns:1fr;grid-auto-rows:calc(var(--row) * .806);margin:0}\n #academyPlaces{grid-auto-rows:1fr}\n #alltrails{grid-template-columns:repeat(2,minmax(0,1fr))}\n .wayTile .placeLabel{margin:0 10px 7px;gap:1px}\n .wayTile .placeLabel strong{font-size:16px;letter-spacing:.07em}\n .wayTile .placeLabel small{font-size:11px;letter-spacing:.02em}\n .wayTile em{right:6px;top:6px;font-size:10px;padding:4px 7px}\n .wayTile:before{background:linear-gradient(177deg,#07162908 12%,#0915244f 48%,#030b18e3)}\n .annex .placeLabel{flex-direction:row;align-items:baseline;gap:7px;white-space:nowrap}\n .annex .placeLabel small{font-size:10px}\n}\n@media(max-width:700px) and (max-height:710px) and (orientation:portrait){\n #scroll{--row:clamp(64px,10.8dvh,76px);--last:clamp(62px,10.2dvh,73px);--g:6px;padding-block:10px}\n #routeList{gap:10px}#mapHead{margin-bottom:8px}#routeList h3{margin-bottom:5px;line-height:1.12;font-size:13px}\n .wayTile .placeLabel{gap:0;margin-bottom:5px}.wayTile .placeLabel small{font-size:10px}.wayTile em{top:4px;right:4px}\n}\n@media(max-width:372px) and (orientation:portrait){\n #scroll{padding-inline:11px;--g:7px}\n .wayTile .placeLabel{margin-inline:9px}\n .wayTile .placeLabel strong{font-size:14px}\n #mapHead{gap:7px}#rtitle{font-size:19px}\n}\n@media(orientation:landscape) and (max-height:500px){\n #road{padding:max(6px,max(env(safe-area-inset-top),var(--outer-top,0px))) max(10px,max(env(safe-area-inset-right),var(--outer-right,0px))) max(6px,max(env(safe-area-inset-bottom),var(--outer-bottom,0px))) max(10px,max(env(safe-area-inset-left),var(--outer-left,0px)))}\n #scroll{padding:10px 17px 14px;--row:clamp(54px,20.6dvh,97px);--last:clamp(51px,18.9dvh,89px);--round:10px;--g:7px;max-width:913px;border-radius:17px}\n #mapHead{gap:12px;margin-bottom:7px}#mapHead .crest{width:31px}#rtitle{font-size:18px}\n #rsubtitle{font-size:11px;padding-left:11px;letter-spacing:.02em}\n #evening{height:29px;gap:6px;padding-inline:12px}#evening b{font-size:13px}\n #evening .nighticon{width:15px;height:15px}#evening .play{width:12px}#evening span{display:none}\n #leave{height:30px;width:30px}\n #routeList{gap:10px 16px;grid-template-columns:1fr 1.15fr}#routeList h3{font-size:12px;gap:7px;line-height:1.3;margin:0 0 6px 1px;letter-spacing:.1em}\n .wayTile .placeLabel{margin:0 10px 6px;gap:0}\n .wayTile .placeLabel strong{font-size:14px;letter-spacing:.04em}\n .wayTile .placeLabel small{font-size:10px;line-height:1.3;letter-spacing:.01em}\n .wayTile em{right:5px;top:5px;font-size:10px;padding:4px 6px}\n .wayTile:before{background:linear-gradient(178deg,#07162904 6%,#09152457 42%,#030b18ec)}\n}\n@media(orientation:landscape) and (max-height:369px){\n #scroll{padding:7px 12px 9px;--row:19.5dvh;--last:18dvh;--g:6px}\n #mapHead{margin-bottom:5px}#routeList{row-gap:8px}#routeList h3{margin-bottom:5px}\n #rsubtitle{letter-spacing:0}#evening small{display:none}\n .wayTile .placeLabel{margin:0 7px 5px}\n .wayTile .placeLabel strong{font-size:13px}\n #mapHead .crest{display:none}\n}\n@media(orientation:landscape) and (max-width:658px){#rsubtitle{display:none}#rtitle{margin-right:auto}}\n\n\n/* Academy foyer, then the four courtyard rooms and the four side doors. */\n#routeList{grid-template-columns:1fr;grid-template-areas:\"academy\" \"country\" \"beyond\" \"roads\";align-content:start}\n#academy{grid-area:academy;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);grid-auto-rows:auto;align-items:stretch}\n#country{grid-area:country}#connecting{grid-area:roads}#beyond{grid-area:beyond}\n#routeList #academy h3{grid-column:1/-1;margin-bottom:0}\n#academyPlaces .wayTile{grid-column:span 2}\n#academyPlaces,#insidePlaces{display:contents}\n#academy .wayTile{height:var(--school)}\n#furtherPlaces{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:var(--school)}\n#getaways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:var(--last);gap:var(--g)}\n#scroll{--school:clamp(83px,11.5vh,128px);--last:var(--school)}\n#scroll .wayTile .placeLabel{margin:0 12px clamp(8px,1.28vh,15px);min-width:0}\n#academy .wayTile strong{font-size:clamp(16px,2vh,20px)}\n#scroll .wayTile .placeLabel small{letter-spacing:.035em}\n#scroll .wayTile .vista{background:linear-gradient(130deg,#2b5956,#152736)}\n@media(max-width:700px) and (orientation:portrait){\n #scroll{--school:clamp(73px,10.5vh,102px);--last:var(--school)}\n #routeList{grid-template-columns:1fr;grid-template-areas:\"academy\" \"country\" \"beyond\" \"roads\";row-gap:17px}\n #academy,#furtherPlaces,#alltrails{grid-template-columns:repeat(2,minmax(0,1fr))}\n #furtherPlaces,#alltrails{grid-auto-rows:var(--school)}\n #getaways{grid-template-columns:repeat(2,minmax(0,1fr))}\n #getaways button:first-child{grid-column:1/-1}\n #scroll .wayTile strong{font-size:16px}\n #scroll .wayTile .placeLabel small{font-size:11px}\n}\n@media(orientation:landscape) and (max-height:551px){\n #scroll{--school:clamp(59px,18.4vh,82px);--last:clamp(68px,21vh,96px)}\n #scroll .wayTile .placeLabel{margin:0 10px 7px}\n #scroll .wayTile strong{font-size:15.5px}\n #scroll .wayTile .placeLabel small{font-size:10.5px}\n}\n@media(orientation:landscape) and (max-width:670px){\n #scroll .wayTile .placeLabel{margin:0 7px 6px}\n #scroll .wayTile strong{font-size:14px;letter-spacing:.05em}\n #scroll .wayTile .placeLabel small{letter-spacing:0;font-size:10px}\n}\n\n\n/* The map title, page turner and close control remain fixed while browsing. */\n#scroll{overflow:hidden;min-height:0}\n#routeList{position:relative;flex:0 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;padding:1px 2px 4px;scrollbar-color:#efce854f transparent}\n#routeList button{touch-action:pan-y;scroll-margin-block:5px}\n#turnAtlas{flex:none;order:0;color:#ffe1a5;gap:5px;letter-spacing:.056em;font-size:13px;min-height:31px;padding-inline:5px;border-radius:7px}\n#turnAtlas svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .24s}\n#turnAtlas.turned svg{transform:rotate(180deg)}\n#turnAtlas:hover{background:#ffffff14}\n@media(orientation:landscape) and (max-height:555px){#turnAtlas{font-size:12px}#rsubtitle{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}\n@media(orientation:portrait),(max-width:560px){#turnAtlas{font-size:12px;padding:0;gap:3px}#mapHead{gap:8px}#evening .play,#evening small{display:none}#scroll #rtitle{font-size:19px}}\n@media(max-width:385px){#mapHead{gap:6px}#turnAtlas span{letter-spacing:0}#evening .nighticon{display:none}#evening{padding-inline:8px}#evening b{font-size:12px;letter-spacing:.04em}#scroll #rtitle{font-size:16px;letter-spacing:.04em}}\n@media(orientation:portrait){\n #scroll .annex .placeLabel{flex-direction:column;gap:1px;align-items:flex-start}\n #scroll .wayTile .placeLabel{min-width:0;margin-inline:10px}\n #scroll .wayTile .placeLabel strong{font-size:15px;letter-spacing:.07em}\n #scroll .wayTile .placeLabel small{font-size:10.5px;letter-spacing:.014em}\n #scroll .wayTile em:not(:empty){top:5px;right:6px;line-height:1.12;padding-block:4px}\n}\n@media(max-width:350px){\n #scroll .wayTile .placeLabel{margin:0 7px 6px}\n #scroll .wayTile .placeLabel strong{letter-spacing:.024em}\n #scroll .wayTile .placeLabel small{font-size:10px}\n}\n</style><button id=\"trail\" title=\"平视漫步 · V\" aria-label=\"平视漫步\" hidden><svg viewBox=\"0 0 24 24\"><path d=\"M5 20h14\"/></svg><span>漫步</span></button>\n<button id=\"map\" title=\"马车地图 · G\" aria-label=\"马车地图\" aria-haspopup=\"dialog\" hidden>\n <svg viewBox=\"0 0 24 24\"><path d=\"m2.8 5.9 6.2-3 6 2.5 6.2-2.6v15.4l-6.2 3-6-2.6-6.2 2.6zM9 3v15.6m6-13.3v15.8\"/></svg>\n <span>地图</span>\n</button>\n<div id=\"hover\" hidden>马车地图</div>\n<div id=\"road\" hidden>\n <section id=\"scroll\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"rtitle\">\n  <div id=\"mapHead\">\n  <button id=\"leave\" aria-label=\"收起地图\"><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button>\n  <div class=\"crest\"><i></i><svg viewBox=\"0 0 60 33\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\">\n  <circle cx=\"11\" cy=\"25\" r=\"5.5\"/><circle cx=\"28\" cy=\"25\" r=\"4\"/><path d=\"M16 25h8M5 20h30l9-5M7 19V9q1-6 10-6t11 6v10m-20-7h19m-10-8v14M38 18q-4-7 5-7h5l4-8h2l4 6-3 2-2-2-1 8-4 2-2 7m-8-10-3 9m8-8-2 9m10-10 3 8M40 11q-7-3-8 4\"/></g></svg><i></i></div>\n  <h2 id=\"rtitle\">旅行地图</h2>\n  <p class=\"sub\" id=\"rsubtitle\"></p>\n  <button id=\"turnAtlas\" hidden type=\"button\" aria-controls=\"routeList\"><span>去校外</span><svg viewBox=\"0 0 24 24\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n  </div>\n  <div id=\"routeList\">\n   <section id=\"academy\" aria-label=\"训练场及场内设施\">\n    <h3><i></i>训练场</h3>\n    <div id=\"academyPlaces\"></div>\n    <div id=\"insidePlaces\" aria-label=\"训练场内\"></div>\n   </section>\n   <section id=\"country\"><h3><i></i>城镇与湖畔</h3><div id=\"furtherPlaces\"></div></section>\n   <section id=\"beyond\"><h3><i></i>林间与海岸</h3><div id=\"getaways\"></div></section>\n   <section id=\"connecting\"><h3><i></i>沿途风景</h3><div id=\"alltrails\"></div></section>\n  </div>\n  <button type=\"button\" id=\"evening\" aria-label=\"星灯夜游\" title=\"从村里的黄昏，走到酒馆的雨夜与木莲湖的星光\">\n   <svg viewBox=\"0 0 32 32\" class=\"nighticon\"><path d=\"M18.8 4A12.2 12.2 0 1 0 28 19.4 11.2 11.2 0 0 1 18.8 4Z\"/><path d=\"m23.9 5 1.2 4.1 4 1.1-4 1.1-1.2 4-1-4-4-1.1 4-1.1Z\"/></svg>\n   <b>星灯夜游</b><span>村落 · 酒馆 · 湖畔</span><small>约 90 秒</small><svg viewBox=\"0 0 24 24\" class=\"play\"><path d=\"M6 4v16l13-8z\"/></svg>\n  </button>\n </section>\n</div>\n<div id=\"pass\" hidden aria-live=\"polite\"><span></span></div>\n","assets/672009ce111a7b13ab5.mp3")}
